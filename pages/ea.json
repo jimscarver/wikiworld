@@ -1,0 +1,161 @@
+{
+ "title": "EA",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "97486f530af6e20a",
+   "text": "## ENTERPRISE INFRASTRUCTURE"
+  },
+  {
+   "type": "markdown",
+   "id": "aba1cee12227f4ae",
+   "text": "### OPERATIONS"
+  },
+  {
+   "type": "markdown",
+   "id": "888929a26e32b546",
+   "text": "- Facilitated Enterprise Life Cycle reengineering, process improvement, organizational redesign, and change management.  (BPM/ERP) \n- Developed policies and procedures, strategic planning, and performance analysis. \n- Programmed scheduling and work assignments. \n- Developed and managed equipment and fleet maintenance programs.\n- Managed consulting projects."
+  },
+  {
+   "type": "markdown",
+   "id": "44aa192bcdb2e837",
+   "text": "### LOSS PREVENTION"
+  },
+  {
+   "type": "markdown",
+   "id": "2c6c20b13138c6d2",
+   "text": "- Developed and administered loss prevention programs. \n- Promoted compliance for Operations, HR and Loss Prevention issues specific to DOT, OSHA, EPA, DOL, EEOC, HIPPA, and other Federal and State agency specifications. \n- Developed and administered training programs. \n- Administered insurance programs."
+  },
+  {
+   "type": "markdown",
+   "id": "0311dd8b149141c7",
+   "text": "### HUMAN RESOURCES"
+  },
+  {
+   "type": "markdown",
+   "id": "879c7391f890d5fb",
+   "text": "- Facilitated union negotiations, relations and arbitration proceedings. \n- Managed employee recruiting and evaluation. \n- Administered benefit and compensation design. \n- Developed and administered employee performance and disciplinary metrics."
+  },
+  {
+   "type": "markdown",
+   "id": "1b64e0a9f5068e3e",
+   "text": "### CONSULTANT"
+  },
+  {
+   "type": "markdown",
+   "id": "d488256f6f3345c0",
+   "text": "- Information Technology\n- Loss Prevention - NJMTA\n- Training – Chemical Emergency - Defensive Driving - Equipment migration"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "EA",
+    "story": []
+   },
+   "date": 1285288614000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "97486f530af6e20a",
+   "item": {
+    "type": "markdown",
+    "id": "97486f530af6e20a",
+    "text": "## ENTERPRISE INFRASTRUCTURE"
+   },
+   "date": 1285288614001
+  },
+  {
+   "type": "add",
+   "id": "aba1cee12227f4ae",
+   "item": {
+    "type": "markdown",
+    "id": "aba1cee12227f4ae",
+    "text": "### OPERATIONS"
+   },
+   "after": "97486f530af6e20a",
+   "date": 1285288614002
+  },
+  {
+   "type": "add",
+   "id": "888929a26e32b546",
+   "item": {
+    "type": "markdown",
+    "id": "888929a26e32b546",
+    "text": "- Facilitated Enterprise Life Cycle reengineering, process improvement, organizational redesign, and change management.  (BPM/ERP) \n- Developed policies and procedures, strategic planning, and performance analysis. \n- Programmed scheduling and work assignments. \n- Developed and managed equipment and fleet maintenance programs.\n- Managed consulting projects."
+   },
+   "after": "aba1cee12227f4ae",
+   "date": 1285288614003
+  },
+  {
+   "type": "add",
+   "id": "44aa192bcdb2e837",
+   "item": {
+    "type": "markdown",
+    "id": "44aa192bcdb2e837",
+    "text": "### LOSS PREVENTION"
+   },
+   "after": "888929a26e32b546",
+   "date": 1285288614004
+  },
+  {
+   "type": "add",
+   "id": "2c6c20b13138c6d2",
+   "item": {
+    "type": "markdown",
+    "id": "2c6c20b13138c6d2",
+    "text": "- Developed and administered loss prevention programs. \n- Promoted compliance for Operations, HR and Loss Prevention issues specific to DOT, OSHA, EPA, DOL, EEOC, HIPPA, and other Federal and State agency specifications. \n- Developed and administered training programs. \n- Administered insurance programs."
+   },
+   "after": "44aa192bcdb2e837",
+   "date": 1285288614005
+  },
+  {
+   "type": "add",
+   "id": "0311dd8b149141c7",
+   "item": {
+    "type": "markdown",
+    "id": "0311dd8b149141c7",
+    "text": "### HUMAN RESOURCES"
+   },
+   "after": "2c6c20b13138c6d2",
+   "date": 1285288614006
+  },
+  {
+   "type": "add",
+   "id": "879c7391f890d5fb",
+   "item": {
+    "type": "markdown",
+    "id": "879c7391f890d5fb",
+    "text": "- Facilitated union negotiations, relations and arbitration proceedings. \n- Managed employee recruiting and evaluation. \n- Administered benefit and compensation design. \n- Developed and administered employee performance and disciplinary metrics."
+   },
+   "after": "0311dd8b149141c7",
+   "date": 1285288614007
+  },
+  {
+   "type": "add",
+   "id": "1b64e0a9f5068e3e",
+   "item": {
+    "type": "markdown",
+    "id": "1b64e0a9f5068e3e",
+    "text": "### CONSULTANT"
+   },
+   "after": "879c7391f890d5fb",
+   "date": 1285538203000,
+   "author": "BillScarver",
+   "summary": "/* HUMAN RESOURCES */"
+  },
+  {
+   "type": "add",
+   "id": "d488256f6f3345c0",
+   "item": {
+    "type": "markdown",
+    "id": "d488256f6f3345c0",
+    "text": "- Information Technology\n- Loss Prevention - NJMTA\n- Training – Chemical Emergency - Defensive Driving - Equipment migration"
+   },
+   "after": "1b64e0a9f5068e3e",
+   "date": 1285538203001
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "HerOffice",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c68aef101b055f3a",
+   "text": "[http://www.veridian.com/ http://www.veridian.com/]"
+  },
+  {
+   "type": "markdown",
+   "id": "a3712d9af4acf006",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7450e51416be3232",
+   "text": "Looks pretty spooky===="
+  },
+  {
+   "type": "markdown",
+   "id": "0ec64b58ffaa5f27",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "HerOffice",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c68aef101b055f3a",
+   "item": {
+    "type": "markdown",
+    "id": "c68aef101b055f3a",
+    "text": "[http://www.veridian.com/ http://www.veridian.com/]"
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "a3712d9af4acf006",
+   "item": {
+    "type": "markdown",
+    "id": "a3712d9af4acf006",
+    "text": "---"
+   },
+   "after": "c68aef101b055f3a",
+   "date": 1151876428002
+  },
+  {
+   "type": "add",
+   "id": "7450e51416be3232",
+   "item": {
+    "type": "markdown",
+    "id": "7450e51416be3232",
+    "text": "Looks pretty spooky===="
+   },
+   "after": "a3712d9af4acf006",
+   "date": 1151876428003
+  },
+  {
+   "type": "add",
+   "id": "0ec64b58ffaa5f27",
+   "item": {
+    "type": "markdown",
+    "id": "0ec64b58ffaa5f27",
+    "text": "## =="
+   },
+   "after": "7450e51416be3232",
+   "date": 1151876428004
+  }
+ ]
+}

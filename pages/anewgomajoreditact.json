@@ -1,0 +1,336 @@
+{
+ "title": "AnewGoMajorEditAct",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "97c7cb1eefb46976",
+   "text": "To invoke the [[AnewGoMajorEditAct]] involves reaching a resolution before making the edit, recognising the the [[WikiPageLineage]] authors of the ideas in dispute and reaching a resolution, then recording the Edit in [[AnewGoCourt]]."
+  },
+  {
+   "type": "markdown",
+   "id": "587b45d46902737c",
+   "text": "If a resolution cannot be reached another citizen is nominated as a mediator."
+  },
+  {
+   "type": "markdown",
+   "id": "0fc388a348d8aa10",
+   "text": "An appeal to the Edit can be recorded in [[AnewGoCourt]], and the earlier page reinstated."
+  },
+  {
+   "type": "markdown",
+   "id": "f08a61a624a9ee81",
+   "text": "If the page is repeatedly in [[AnewGoCourt]] over the same issue it will deemed to be in [[AnewGoCourt]], and the [[AnewGoMajorEditAct]] cannot be invoked anymore."
+  },
+  {
+   "type": "markdown",
+   "id": "2f3b710261ecee01",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "411269a993e5f2a9",
+   "text": "===Discussion:"
+  },
+  {
+   "type": "markdown",
+   "id": "4bc3b968c7122158",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "8ae143403c677b26",
+   "text": "I don't really understand the need for this on pages which are not official business or signed declarations. I think the less structured wiki model of collaborative authorship is great for discussing and creating general documents."
+  },
+  {
+   "type": "markdown",
+   "id": "77211cdd46b64b26",
+   "text": "Is this mainly for the purpose of changing pages already signed by people? I propose that we go further than this (but also simpler). How about: no one's signature may be attached to anything other than the exact text which they signed."
+  },
+  {
+   "type": "markdown",
+   "id": "ece28f7caf9a8714",
+   "text": "In more detail: each signatory must be notified on their [[AnewGo]] homepage of a proposed change -- then, when the change is made (which might be immediately), their signatures are removed from the changed page, and the old page (with all signatures) is archived in a new page."
+  },
+  {
+   "type": "markdown",
+   "id": "b126fa84b51a6c2e",
+   "text": "If the document in question is not just a declaration of a bunch of individuals, but is to be a formal Law or Act of [[AnewGo]], I think we need a different, more formal process. See [[CongressionalProcedure]] for my ideas."
+  },
+  {
+   "type": "markdown",
+   "id": "9759c2db77133e9a",
+   "text": "-- [[BayleShanks]]"
+  },
+  {
+   "type": "markdown",
+   "id": "791483b29000beb2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7b0f33e10ffcb804",
+   "text": "Their are two problems, as I see it. They are related to each (similar), but of different flavors."
+  },
+  {
+   "type": "markdown",
+   "id": "d858558e950ebab9",
+   "text": "Flavor #1) An [[AnewGoAct]]. On an Act, we do not want someone just changing the text of what was just signed."
+  },
+  {
+   "type": "markdown",
+   "id": "d8e6c9a80e887a80",
+   "text": "However, that's why people sign their signatures. You sign that you agree with something, as that [[AnewGoAct]] appears, on a certain date. While tricksters can cause some mischief, so long as they do not have access to the source control backend, they will always leave an auditable trail, and in time I believe the matter can be resolved via [[AnewGoCourt]]."
+  },
+  {
+   "type": "markdown",
+   "id": "95d8c83fd36b312e",
+   "text": "Flavor #2) A discussion or opinion piece. (Normal Wiki stuff.) While being able to edit anything anyone else has put up is a strength of Wiki, sometimes that is used against the Wiki community. Such as what someone did to the [[Islam]] page. If done subtlely, it might not be detected for a while."
+  },
+  {
+   "type": "markdown",
+   "id": "8d822987ef78e273",
+   "text": "Again, this can be tracked down and corrected, so long as those having done this do not have access to the source control backend."
+  },
+  {
+   "type": "markdown",
+   "id": "204f5be3bd897ef4",
+   "text": "Combined, I think that eventually, to vote for an [[AnewGoAct]], one is going to have to email in their vote for or against to a specific bot, or sign in with a hard account (with a requirement to have to register via an active process and only allowing one account per email box, etc). If [[AnewGo]] grows to the size some hope for, at least. The more people, the more trouble they will cause, after all."
+  },
+  {
+   "type": "markdown",
+   "id": "17373825b90c1985",
+   "text": "---StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoMajorEditAct",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "97c7cb1eefb46976",
+   "item": {
+    "type": "markdown",
+    "id": "97c7cb1eefb46976",
+    "text": "To invoke the [[AnewGoMajorEditAct]] involves reaching a resolution before making the edit, recognising the the [[WikiPageLineage]] authors of the ideas in dispute and reaching a resolution, then recording the Edit in [[AnewGoCourt]]."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "587b45d46902737c",
+   "item": {
+    "type": "markdown",
+    "id": "587b45d46902737c",
+    "text": "If a resolution cannot be reached another citizen is nominated as a mediator."
+   },
+   "after": "97c7cb1eefb46976",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "0fc388a348d8aa10",
+   "item": {
+    "type": "markdown",
+    "id": "0fc388a348d8aa10",
+    "text": "An appeal to the Edit can be recorded in [[AnewGoCourt]], and the earlier page reinstated."
+   },
+   "after": "587b45d46902737c",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "f08a61a624a9ee81",
+   "item": {
+    "type": "markdown",
+    "id": "f08a61a624a9ee81",
+    "text": "If the page is repeatedly in [[AnewGoCourt]] over the same issue it will deemed to be in [[AnewGoCourt]], and the [[AnewGoMajorEditAct]] cannot be invoked anymore."
+   },
+   "after": "0fc388a348d8aa10",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "2f3b710261ecee01",
+   "item": {
+    "type": "markdown",
+    "id": "2f3b710261ecee01",
+    "text": "---"
+   },
+   "after": "f08a61a624a9ee81",
+   "date": 1151876419005
+  },
+  {
+   "type": "add",
+   "id": "411269a993e5f2a9",
+   "item": {
+    "type": "markdown",
+    "id": "411269a993e5f2a9",
+    "text": "===Discussion:"
+   },
+   "after": "2f3b710261ecee01",
+   "date": 1151876419006
+  },
+  {
+   "type": "add",
+   "id": "4bc3b968c7122158",
+   "item": {
+    "type": "markdown",
+    "id": "4bc3b968c7122158",
+    "text": "## ="
+   },
+   "after": "411269a993e5f2a9",
+   "date": 1151876419007
+  },
+  {
+   "type": "add",
+   "id": "8ae143403c677b26",
+   "item": {
+    "type": "markdown",
+    "id": "8ae143403c677b26",
+    "text": "I don't really understand the need for this on pages which are not official business or signed declarations. I think the less structured wiki model of collaborative authorship is great for discussing and creating general documents."
+   },
+   "after": "4bc3b968c7122158",
+   "date": 1151876419008
+  },
+  {
+   "type": "add",
+   "id": "77211cdd46b64b26",
+   "item": {
+    "type": "markdown",
+    "id": "77211cdd46b64b26",
+    "text": "Is this mainly for the purpose of changing pages already signed by people? I propose that we go further than this (but also simpler). How about: no one's signature may be attached to anything other than the exact text which they signed."
+   },
+   "after": "8ae143403c677b26",
+   "date": 1151876419009
+  },
+  {
+   "type": "add",
+   "id": "ece28f7caf9a8714",
+   "item": {
+    "type": "markdown",
+    "id": "ece28f7caf9a8714",
+    "text": "In more detail: each signatory must be notified on their [[AnewGo]] homepage of a proposed change -- then, when the change is made (which might be immediately), their signatures are removed from the changed page, and the old page (with all signatures) is archived in a new page."
+   },
+   "after": "77211cdd46b64b26",
+   "date": 1151876419010
+  },
+  {
+   "type": "add",
+   "id": "b126fa84b51a6c2e",
+   "item": {
+    "type": "markdown",
+    "id": "b126fa84b51a6c2e",
+    "text": "If the document in question is not just a declaration of a bunch of individuals, but is to be a formal Law or Act of [[AnewGo]], I think we need a different, more formal process. See [[CongressionalProcedure]] for my ideas."
+   },
+   "after": "ece28f7caf9a8714",
+   "date": 1151876419011
+  },
+  {
+   "type": "add",
+   "id": "9759c2db77133e9a",
+   "item": {
+    "type": "markdown",
+    "id": "9759c2db77133e9a",
+    "text": "-- [[BayleShanks]]"
+   },
+   "after": "b126fa84b51a6c2e",
+   "date": 1151876419012
+  },
+  {
+   "type": "add",
+   "id": "791483b29000beb2",
+   "item": {
+    "type": "markdown",
+    "id": "791483b29000beb2",
+    "text": "---"
+   },
+   "after": "9759c2db77133e9a",
+   "date": 1151876419013
+  },
+  {
+   "type": "add",
+   "id": "7b0f33e10ffcb804",
+   "item": {
+    "type": "markdown",
+    "id": "7b0f33e10ffcb804",
+    "text": "Their are two problems, as I see it. They are related to each (similar), but of different flavors."
+   },
+   "after": "791483b29000beb2",
+   "date": 1151876419014
+  },
+  {
+   "type": "add",
+   "id": "d858558e950ebab9",
+   "item": {
+    "type": "markdown",
+    "id": "d858558e950ebab9",
+    "text": "Flavor #1) An [[AnewGoAct]]. On an Act, we do not want someone just changing the text of what was just signed."
+   },
+   "after": "7b0f33e10ffcb804",
+   "date": 1151876419015
+  },
+  {
+   "type": "add",
+   "id": "d8e6c9a80e887a80",
+   "item": {
+    "type": "markdown",
+    "id": "d8e6c9a80e887a80",
+    "text": "However, that's why people sign their signatures. You sign that you agree with something, as that [[AnewGoAct]] appears, on a certain date. While tricksters can cause some mischief, so long as they do not have access to the source control backend, they will always leave an auditable trail, and in time I believe the matter can be resolved via [[AnewGoCourt]]."
+   },
+   "after": "d858558e950ebab9",
+   "date": 1151876419016
+  },
+  {
+   "type": "add",
+   "id": "95d8c83fd36b312e",
+   "item": {
+    "type": "markdown",
+    "id": "95d8c83fd36b312e",
+    "text": "Flavor #2) A discussion or opinion piece. (Normal Wiki stuff.) While being able to edit anything anyone else has put up is a strength of Wiki, sometimes that is used against the Wiki community. Such as what someone did to the [[Islam]] page. If done subtlely, it might not be detected for a while."
+   },
+   "after": "d8e6c9a80e887a80",
+   "date": 1151876419017
+  },
+  {
+   "type": "add",
+   "id": "8d822987ef78e273",
+   "item": {
+    "type": "markdown",
+    "id": "8d822987ef78e273",
+    "text": "Again, this can be tracked down and corrected, so long as those having done this do not have access to the source control backend."
+   },
+   "after": "95d8c83fd36b312e",
+   "date": 1151876419018
+  },
+  {
+   "type": "add",
+   "id": "204f5be3bd897ef4",
+   "item": {
+    "type": "markdown",
+    "id": "204f5be3bd897ef4",
+    "text": "Combined, I think that eventually, to vote for an [[AnewGoAct]], one is going to have to email in their vote for or against to a specific bot, or sign in with a hard account (with a requirement to have to register via an active process and only allowing one account per email box, etc). If [[AnewGo]] grows to the size some hope for, at least. The more people, the more trouble they will cause, after all."
+   },
+   "after": "8d822987ef78e273",
+   "date": 1151876419019
+  },
+  {
+   "type": "add",
+   "id": "17373825b90c1985",
+   "item": {
+    "type": "markdown",
+    "id": "17373825b90c1985",
+    "text": "---StarPilot"
+   },
+   "after": "204f5be3bd897ef4",
+   "date": 1151876419020
+  }
+ ]
+}

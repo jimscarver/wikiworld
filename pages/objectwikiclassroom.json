@@ -1,0 +1,704 @@
+{
+ "title": "ObjectWikiClassroom",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "61ada23f7c731495",
+   "text": "I am still in the process of taking in all the new information found at the information hub we lovingly call [[WikiWorld]].  I want to participate in [[ObjectWiki]] but am feeling a bit overwhelmed by all the different directions of research I could explore.  Could [[WE]] put together a concise list of references, either internal or external (to [[WikiWorld]]), that would bring a new or potential collaborator up to speed.  Might also include just a very basic example of an instance of an object that is generally familiar."
+  },
+  {
+   "type": "markdown",
+   "id": "de8a6b28db12ce48",
+   "text": "In my newfound vernacular: { ? ? ? }"
+  },
+  {
+   "type": "markdown",
+   "id": "c85fdc1bb5f31584",
+   "text": "<OutputError>In trying to describe this using total system terminology (made that up), I realized we don’t have a class of software that develops new software (to my knowledge).  My analogy just broke down.</OutputError>"
+  },
+  {
+   "type": "markdown",
+   "id": "dccfbae6b3247a71",
+   "text": "The ability to have self modifying code is what make modern computers (Von Neuman Archetecture) general purpose."
+  },
+  {
+   "type": "markdown",
+   "id": "009e15c4f1fc7122",
+   "text": "==== Object oriented principles"
+  },
+  {
+   "type": "markdown",
+   "id": "26522e0351869112",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "7be2062c3d8da492",
+   "text": "1. Everything is an object.\n1. Objects communicate (send and receive messages)  (i always left this one out for some reason)\n1. Objects only respond to messages.\n1. Object inherit behavior/attributes"
+  },
+  {
+   "type": "markdown",
+   "id": "7ddb25a9f09a98f4",
+   "text": "[[WikiWorld]]:ObjectWikiClassroom.\"Object oriented principles\".listSize = 4"
+  },
+  {
+   "type": "markdown",
+   "id": "49637d226ee3fb54",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4165cae99fe5918d",
+   "text": "===Exercise: Define a high level object class."
+  },
+  {
+   "type": "markdown",
+   "id": "7776a21bc266539c",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "bbec4702f75d91ec",
+   "text": "Define an object that represents an initiative.  Will be used to describe the high level direction(s) a collaborative is taking or may take.  Answers the question, \"What is this collaborative working on right now?\"  Should include a collection of goals, objectives, <more>"
+  },
+  {
+   "type": "markdown",
+   "id": "29ee9e2dbf547765",
+   "text": "===First Attempt"
+  },
+  {
+   "type": "markdown",
+   "id": "1b1cfac6f1972908",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "0edb32124a3c6918",
+   "text": "====class:WikiObject"
+  },
+  {
+   "type": "markdown",
+   "id": "80eb777ab02061b2",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "7f6e514eadc6df57",
+   "text": "====className: initiative or WikiInitiative"
+  },
+  {
+   "type": "markdown",
+   "id": "bdf0e419d0bcf7c5",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "84870b9765ae1e54",
+   "text": "====Purpose:"
+  },
+  {
+   "type": "markdown",
+   "id": "89fc48a46c9f580a",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "3733977ff4091b8b",
+   "text": "To provide a high level summary of all the major projects(threads, discussions) the collaborative is working on.  Will help existing and potential WikiUsers determine how they can best serve the collaborative."
+  },
+  {
+   "type": "markdown",
+   "id": "0989af0f0800a937",
+   "text": "====projectPage: [[CollaborativeWebObjects]]"
+  },
+  {
+   "type": "markdown",
+   "id": "c5f55ced2f1faff3",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "09704a01a61a97a9",
+   "text": "====relatedPages:"
+  },
+  {
+   "type": "markdown",
+   "id": "52c816a164c5e13e",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "9caaef334dfe76c5",
+   "text": "- [[HomePage]]\n- <addMore>"
+  },
+  {
+   "type": "markdown",
+   "id": "1fc7098029b6c798",
+   "text": "====author: everybody"
+  },
+  {
+   "type": "markdown",
+   "id": "c0975e8c4da1e96a",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "d2f2794ce45ad46f",
+   "text": "====properties:"
+  },
+  {
+   "type": "markdown",
+   "id": "0e554523715a3ce2",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "0f0b94517cdb3d01",
+   "text": "- goals(objectives)\n- introduction\n- tasks\n- sponsor(s)"
+  },
+  {
+   "type": "markdown",
+   "id": "c2017f6ab66fada8",
+   "text": "===Discussion:"
+  },
+  {
+   "type": "markdown",
+   "id": "dc3f946e883af300",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "9b9366fb960f27de",
+   "text": "This may simply become a type of page and may not need to be defined as an object.  I am still trying to wrap my mind around the whole idea of [[ObjectWiki]].  One of the first methods of learning is emulation or mimicking.  I have tried to mimic some of the things previously posted."
+  },
+  {
+   "type": "markdown",
+   "id": "f57f2b73880bdd20",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "713549f7f79468e3",
+   "text": "Unfortuantely, [[ObjectWiki]] is still pretty fuzzy, as soon as we specify something we start to question it.  The main issue in learning object wiki now is which aspects are we keeping and which will we improve.  We can explore that in [[ObjectWikiDesignLab]] and continue here with the basics."
+  },
+  {
+   "type": "markdown",
+   "id": "af0ab58c16499c3f",
+   "text": "Everything is an object, the [[LanguageOfObjects]] defines their interactions.  Unlike most formal object system, [[ObjectWiki]] supports objects in the state of becomming.  Thus formal class definitions are not always required and each reference to an object becomes a instance that inherits from the referenced object all that is not specifically overridden."
+  },
+  {
+   "type": "markdown",
+   "id": "cc6af01593bd84c3",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "130db60d18571aea",
+   "text": "===Exercise:  Define a small, basic set of objects from which all other objects can be defined."
+  },
+  {
+   "type": "markdown",
+   "id": "f1ecccc632a7eb37",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "eeb884f96f7c0e01",
+   "text": "This exercise is not required for the purposes of [[ObjectWiki]].  See [[OrdinalObjects]] and [[Meta Classes in [[ObjectWiki]]|A discussion of why metaclasses, and object classes are not needed in [[ObjectWiki]]|]]."
+  },
+  {
+   "type": "markdown",
+   "id": "1b0a5431328d8fbe",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "47b15026d50224be",
+   "text": "[[LanguageOfObjects]], [[ObjectWikiDesignLab]], [[PrinciplesOfObjects]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ObjectWikiClassroom",
+    "story": []
+   },
+   "date": 1151876436000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "61ada23f7c731495",
+   "item": {
+    "type": "markdown",
+    "id": "61ada23f7c731495",
+    "text": "I am still in the process of taking in all the new information found at the information hub we lovingly call [[WikiWorld]].  I want to participate in [[ObjectWiki]] but am feeling a bit overwhelmed by all the different directions of research I could explore.  Could [[WE]] put together a concise list of references, either internal or external (to [[WikiWorld]]), that would bring a new or potential collaborator up to speed.  Might also include just a very basic example of an instance of an object that is generally familiar."
+   },
+   "date": 1151876436001
+  },
+  {
+   "type": "add",
+   "id": "de8a6b28db12ce48",
+   "item": {
+    "type": "markdown",
+    "id": "de8a6b28db12ce48",
+    "text": "In my newfound vernacular: { ? ? ? }"
+   },
+   "after": "61ada23f7c731495",
+   "date": 1151876436002
+  },
+  {
+   "type": "add",
+   "id": "c85fdc1bb5f31584",
+   "item": {
+    "type": "markdown",
+    "id": "c85fdc1bb5f31584",
+    "text": "<OutputError>In trying to describe this using total system terminology (made that up), I realized we don’t have a class of software that develops new software (to my knowledge).  My analogy just broke down.</OutputError>"
+   },
+   "after": "de8a6b28db12ce48",
+   "date": 1151876436003
+  },
+  {
+   "type": "add",
+   "id": "dccfbae6b3247a71",
+   "item": {
+    "type": "markdown",
+    "id": "dccfbae6b3247a71",
+    "text": "The ability to have self modifying code is what make modern computers (Von Neuman Archetecture) general purpose."
+   },
+   "after": "c85fdc1bb5f31584",
+   "date": 1151876436004
+  },
+  {
+   "type": "add",
+   "id": "009e15c4f1fc7122",
+   "item": {
+    "type": "markdown",
+    "id": "009e15c4f1fc7122",
+    "text": "==== Object oriented principles"
+   },
+   "after": "dccfbae6b3247a71",
+   "date": 1151876436005
+  },
+  {
+   "type": "add",
+   "id": "26522e0351869112",
+   "item": {
+    "type": "markdown",
+    "id": "26522e0351869112",
+    "text": "## =="
+   },
+   "after": "009e15c4f1fc7122",
+   "date": 1151876436006
+  },
+  {
+   "type": "add",
+   "id": "7be2062c3d8da492",
+   "item": {
+    "type": "markdown",
+    "id": "7be2062c3d8da492",
+    "text": "1. Everything is an object.\n1. Objects communicate (send and receive messages)  (i always left this one out for some reason)\n1. Objects only respond to messages.\n1. Object inherit behavior/attributes"
+   },
+   "after": "26522e0351869112",
+   "date": 1151876436007
+  },
+  {
+   "type": "add",
+   "id": "7ddb25a9f09a98f4",
+   "item": {
+    "type": "markdown",
+    "id": "7ddb25a9f09a98f4",
+    "text": "[[WikiWorld]]:ObjectWikiClassroom.\"Object oriented principles\".listSize = 4"
+   },
+   "after": "7be2062c3d8da492",
+   "date": 1151876436008
+  },
+  {
+   "type": "add",
+   "id": "49637d226ee3fb54",
+   "item": {
+    "type": "markdown",
+    "id": "49637d226ee3fb54",
+    "text": "---"
+   },
+   "after": "7ddb25a9f09a98f4",
+   "date": 1151876436009
+  },
+  {
+   "type": "add",
+   "id": "4165cae99fe5918d",
+   "item": {
+    "type": "markdown",
+    "id": "4165cae99fe5918d",
+    "text": "===Exercise: Define a high level object class."
+   },
+   "after": "49637d226ee3fb54",
+   "date": 1151876436010
+  },
+  {
+   "type": "add",
+   "id": "7776a21bc266539c",
+   "item": {
+    "type": "markdown",
+    "id": "7776a21bc266539c",
+    "text": "## ="
+   },
+   "after": "4165cae99fe5918d",
+   "date": 1151876436011
+  },
+  {
+   "type": "add",
+   "id": "bbec4702f75d91ec",
+   "item": {
+    "type": "markdown",
+    "id": "bbec4702f75d91ec",
+    "text": "Define an object that represents an initiative.  Will be used to describe the high level direction(s) a collaborative is taking or may take.  Answers the question, \"What is this collaborative working on right now?\"  Should include a collection of goals, objectives, <more>"
+   },
+   "after": "7776a21bc266539c",
+   "date": 1151876436012
+  },
+  {
+   "type": "add",
+   "id": "29ee9e2dbf547765",
+   "item": {
+    "type": "markdown",
+    "id": "29ee9e2dbf547765",
+    "text": "===First Attempt"
+   },
+   "after": "bbec4702f75d91ec",
+   "date": 1151876436013
+  },
+  {
+   "type": "add",
+   "id": "1b1cfac6f1972908",
+   "item": {
+    "type": "markdown",
+    "id": "1b1cfac6f1972908",
+    "text": "## ="
+   },
+   "after": "29ee9e2dbf547765",
+   "date": 1151876436014
+  },
+  {
+   "type": "add",
+   "id": "0edb32124a3c6918",
+   "item": {
+    "type": "markdown",
+    "id": "0edb32124a3c6918",
+    "text": "====class:WikiObject"
+   },
+   "after": "1b1cfac6f1972908",
+   "date": 1151876436015
+  },
+  {
+   "type": "add",
+   "id": "80eb777ab02061b2",
+   "item": {
+    "type": "markdown",
+    "id": "80eb777ab02061b2",
+    "text": "## =="
+   },
+   "after": "0edb32124a3c6918",
+   "date": 1151876436016
+  },
+  {
+   "type": "add",
+   "id": "7f6e514eadc6df57",
+   "item": {
+    "type": "markdown",
+    "id": "7f6e514eadc6df57",
+    "text": "====className: initiative or WikiInitiative"
+   },
+   "after": "80eb777ab02061b2",
+   "date": 1151876436017
+  },
+  {
+   "type": "add",
+   "id": "bdf0e419d0bcf7c5",
+   "item": {
+    "type": "markdown",
+    "id": "bdf0e419d0bcf7c5",
+    "text": "## =="
+   },
+   "after": "7f6e514eadc6df57",
+   "date": 1151876436018
+  },
+  {
+   "type": "add",
+   "id": "84870b9765ae1e54",
+   "item": {
+    "type": "markdown",
+    "id": "84870b9765ae1e54",
+    "text": "====Purpose:"
+   },
+   "after": "bdf0e419d0bcf7c5",
+   "date": 1151876436019
+  },
+  {
+   "type": "add",
+   "id": "89fc48a46c9f580a",
+   "item": {
+    "type": "markdown",
+    "id": "89fc48a46c9f580a",
+    "text": "## =="
+   },
+   "after": "84870b9765ae1e54",
+   "date": 1151876436020
+  },
+  {
+   "type": "add",
+   "id": "3733977ff4091b8b",
+   "item": {
+    "type": "markdown",
+    "id": "3733977ff4091b8b",
+    "text": "To provide a high level summary of all the major projects(threads, discussions) the collaborative is working on.  Will help existing and potential WikiUsers determine how they can best serve the collaborative."
+   },
+   "after": "89fc48a46c9f580a",
+   "date": 1151876436021
+  },
+  {
+   "type": "add",
+   "id": "0989af0f0800a937",
+   "item": {
+    "type": "markdown",
+    "id": "0989af0f0800a937",
+    "text": "====projectPage: [[CollaborativeWebObjects]]"
+   },
+   "after": "3733977ff4091b8b",
+   "date": 1151876436022
+  },
+  {
+   "type": "add",
+   "id": "c5f55ced2f1faff3",
+   "item": {
+    "type": "markdown",
+    "id": "c5f55ced2f1faff3",
+    "text": "## =="
+   },
+   "after": "0989af0f0800a937",
+   "date": 1151876436023
+  },
+  {
+   "type": "add",
+   "id": "09704a01a61a97a9",
+   "item": {
+    "type": "markdown",
+    "id": "09704a01a61a97a9",
+    "text": "====relatedPages:"
+   },
+   "after": "c5f55ced2f1faff3",
+   "date": 1151876436024
+  },
+  {
+   "type": "add",
+   "id": "52c816a164c5e13e",
+   "item": {
+    "type": "markdown",
+    "id": "52c816a164c5e13e",
+    "text": "## =="
+   },
+   "after": "09704a01a61a97a9",
+   "date": 1151876436025
+  },
+  {
+   "type": "add",
+   "id": "9caaef334dfe76c5",
+   "item": {
+    "type": "markdown",
+    "id": "9caaef334dfe76c5",
+    "text": "- [[HomePage]]\n- <addMore>"
+   },
+   "after": "52c816a164c5e13e",
+   "date": 1151876436026
+  },
+  {
+   "type": "add",
+   "id": "1fc7098029b6c798",
+   "item": {
+    "type": "markdown",
+    "id": "1fc7098029b6c798",
+    "text": "====author: everybody"
+   },
+   "after": "9caaef334dfe76c5",
+   "date": 1151876436027
+  },
+  {
+   "type": "add",
+   "id": "c0975e8c4da1e96a",
+   "item": {
+    "type": "markdown",
+    "id": "c0975e8c4da1e96a",
+    "text": "## =="
+   },
+   "after": "1fc7098029b6c798",
+   "date": 1151876436028
+  },
+  {
+   "type": "add",
+   "id": "d2f2794ce45ad46f",
+   "item": {
+    "type": "markdown",
+    "id": "d2f2794ce45ad46f",
+    "text": "====properties:"
+   },
+   "after": "c0975e8c4da1e96a",
+   "date": 1151876436029
+  },
+  {
+   "type": "add",
+   "id": "0e554523715a3ce2",
+   "item": {
+    "type": "markdown",
+    "id": "0e554523715a3ce2",
+    "text": "## =="
+   },
+   "after": "d2f2794ce45ad46f",
+   "date": 1151876436030
+  },
+  {
+   "type": "add",
+   "id": "0f0b94517cdb3d01",
+   "item": {
+    "type": "markdown",
+    "id": "0f0b94517cdb3d01",
+    "text": "- goals(objectives)\n- introduction\n- tasks\n- sponsor(s)"
+   },
+   "after": "0e554523715a3ce2",
+   "date": 1151876436031
+  },
+  {
+   "type": "add",
+   "id": "c2017f6ab66fada8",
+   "item": {
+    "type": "markdown",
+    "id": "c2017f6ab66fada8",
+    "text": "===Discussion:"
+   },
+   "after": "0f0b94517cdb3d01",
+   "date": 1151876436032
+  },
+  {
+   "type": "add",
+   "id": "dc3f946e883af300",
+   "item": {
+    "type": "markdown",
+    "id": "dc3f946e883af300",
+    "text": "## ="
+   },
+   "after": "c2017f6ab66fada8",
+   "date": 1151876436033
+  },
+  {
+   "type": "add",
+   "id": "9b9366fb960f27de",
+   "item": {
+    "type": "markdown",
+    "id": "9b9366fb960f27de",
+    "text": "This may simply become a type of page and may not need to be defined as an object.  I am still trying to wrap my mind around the whole idea of [[ObjectWiki]].  One of the first methods of learning is emulation or mimicking.  I have tried to mimic some of the things previously posted."
+   },
+   "after": "dc3f946e883af300",
+   "date": 1151876436034
+  },
+  {
+   "type": "add",
+   "id": "f57f2b73880bdd20",
+   "item": {
+    "type": "markdown",
+    "id": "f57f2b73880bdd20",
+    "text": "---"
+   },
+   "after": "9b9366fb960f27de",
+   "date": 1151876436035
+  },
+  {
+   "type": "add",
+   "id": "713549f7f79468e3",
+   "item": {
+    "type": "markdown",
+    "id": "713549f7f79468e3",
+    "text": "Unfortuantely, [[ObjectWiki]] is still pretty fuzzy, as soon as we specify something we start to question it.  The main issue in learning object wiki now is which aspects are we keeping and which will we improve.  We can explore that in [[ObjectWikiDesignLab]] and continue here with the basics."
+   },
+   "after": "f57f2b73880bdd20",
+   "date": 1151876436036
+  },
+  {
+   "type": "add",
+   "id": "af0ab58c16499c3f",
+   "item": {
+    "type": "markdown",
+    "id": "af0ab58c16499c3f",
+    "text": "Everything is an object, the [[LanguageOfObjects]] defines their interactions.  Unlike most formal object system, [[ObjectWiki]] supports objects in the state of becomming.  Thus formal class definitions are not always required and each reference to an object becomes a instance that inherits from the referenced object all that is not specifically overridden."
+   },
+   "after": "713549f7f79468e3",
+   "date": 1151876436037
+  },
+  {
+   "type": "add",
+   "id": "cc6af01593bd84c3",
+   "item": {
+    "type": "markdown",
+    "id": "cc6af01593bd84c3",
+    "text": "---"
+   },
+   "after": "af0ab58c16499c3f",
+   "date": 1151876436038
+  },
+  {
+   "type": "add",
+   "id": "130db60d18571aea",
+   "item": {
+    "type": "markdown",
+    "id": "130db60d18571aea",
+    "text": "===Exercise:  Define a small, basic set of objects from which all other objects can be defined."
+   },
+   "after": "cc6af01593bd84c3",
+   "date": 1151876436039
+  },
+  {
+   "type": "add",
+   "id": "f1ecccc632a7eb37",
+   "item": {
+    "type": "markdown",
+    "id": "f1ecccc632a7eb37",
+    "text": "## ="
+   },
+   "after": "130db60d18571aea",
+   "date": 1151876436040
+  },
+  {
+   "type": "add",
+   "id": "eeb884f96f7c0e01",
+   "item": {
+    "type": "markdown",
+    "id": "eeb884f96f7c0e01",
+    "text": "This exercise is not required for the purposes of [[ObjectWiki]].  See [[OrdinalObjects]] and [[Meta Classes in [[ObjectWiki]]|A discussion of why metaclasses, and object classes are not needed in [[ObjectWiki]]|]]."
+   },
+   "after": "f1ecccc632a7eb37",
+   "date": 1151876436041
+  },
+  {
+   "type": "add",
+   "id": "1b0a5431328d8fbe",
+   "item": {
+    "type": "markdown",
+    "id": "1b0a5431328d8fbe",
+    "text": "---"
+   },
+   "after": "eeb884f96f7c0e01",
+   "date": 1151876436042
+  },
+  {
+   "type": "add",
+   "id": "47b15026d50224be",
+   "item": {
+    "type": "markdown",
+    "id": "47b15026d50224be",
+    "text": "[[LanguageOfObjects]], [[ObjectWikiDesignLab]], [[PrinciplesOfObjects]]."
+   },
+   "after": "1b0a5431328d8fbe",
+   "date": 1151876436043
+  }
+ ]
+}

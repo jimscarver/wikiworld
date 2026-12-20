@@ -1,0 +1,139 @@
+{
+ "title": "Necessary Aggression",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "00a71cd4b2c084b1",
+   "text": "Necessary Aggression (DRAFT) Date: 2007-01-05"
+  },
+  {
+   "type": "markdown",
+   "id": "894e7e98a706dd41",
+   "text": "Peace is not impossible. The alternative is unthinkable. Choose peace and take action now to make peace a reality."
+  },
+  {
+   "type": "markdown",
+   "id": "681c5621c9ef6bc8",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b42ad675efeed87a",
+   "text": "Our animal nature is to dominate our territory and expand our territory. We have no more control over this nature than we can control our libito."
+  },
+  {
+   "type": "markdown",
+   "id": "ad9b572e16a0c793",
+   "text": "However, the common human wants freedom and safety, and will agree to non aggression in exchange for freedom and safety."
+  },
+  {
+   "type": "markdown",
+   "id": "d245f9f0f02f534c",
+   "text": "We citizens of the world choosing peace for humanity accept this pack and arm ourselves against bullies. The bullies use the meek to fullfill their animal nature. They are not bad people, they are simply people doing what it is our nature to do. They must be controlled decisively, but minimally. Minimal control requires that our own animal nature be suppressed and revenge never exersized collectively."
+  },
+  {
+   "type": "markdown",
+   "id": "2730bf6782a16745",
+   "text": "[http://peopleinaction.com/archive/peace.html Action groups]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Necessary Aggression",
+    "story": []
+   },
+   "date": 1168043638000,
+   "author": "JimScarver",
+   "summary": "short and not sweet"
+  },
+  {
+   "type": "add",
+   "id": "00a71cd4b2c084b1",
+   "item": {
+    "type": "markdown",
+    "id": "00a71cd4b2c084b1",
+    "text": "Necessary Aggression (DRAFT) Date: 2007-01-05"
+   },
+   "date": 1168043638001
+  },
+  {
+   "type": "add",
+   "id": "894e7e98a706dd41",
+   "item": {
+    "type": "markdown",
+    "id": "894e7e98a706dd41",
+    "text": "Peace is not impossible. The alternative is unthinkable. Choose peace and take action now to make peace a reality."
+   },
+   "after": "00a71cd4b2c084b1",
+   "date": 1168043638002
+  },
+  {
+   "type": "add",
+   "id": "681c5621c9ef6bc8",
+   "item": {
+    "type": "markdown",
+    "id": "681c5621c9ef6bc8",
+    "text": "---"
+   },
+   "after": "894e7e98a706dd41",
+   "date": 1168043638003
+  },
+  {
+   "type": "add",
+   "id": "b42ad675efeed87a",
+   "item": {
+    "type": "markdown",
+    "id": "b42ad675efeed87a",
+    "text": "Our animal nature is to dominate our territory and expand our territory. We have no more control over this nature than we can control our libito."
+   },
+   "after": "681c5621c9ef6bc8",
+   "date": 1168043638004
+  },
+  {
+   "type": "add",
+   "id": "ad9b572e16a0c793",
+   "item": {
+    "type": "markdown",
+    "id": "ad9b572e16a0c793",
+    "text": "However, the common human wants freedom and safety, and will agree to non aggression in exchange for freedom and safety."
+   },
+   "after": "b42ad675efeed87a",
+   "date": 1168043638005
+  },
+  {
+   "type": "add",
+   "id": "d245f9f0f02f534c",
+   "item": {
+    "type": "markdown",
+    "id": "d245f9f0f02f534c",
+    "text": "We citizens of the world choosing peace for humanity accept this pack and arm ourselves against bullies. The bullies use the meek to fullfill their animal nature. They are not bad people, they are simply people doing what it is our nature to do. They must be controlled, but minimally. Minimal control requires that our own animal nature be suppressed and revenge never exersized collectively."
+   },
+   "after": "ad9b572e16a0c793",
+   "date": 1168043638006
+  },
+  {
+   "type": "add",
+   "id": "2730bf6782a16745",
+   "item": {
+    "type": "markdown",
+    "id": "2730bf6782a16745",
+    "text": "[http://peopleinaction.com/archive/peace.html Action groups]"
+   },
+   "after": "d245f9f0f02f534c",
+   "date": 1168043638007
+  },
+  {
+   "type": "edit",
+   "id": "d245f9f0f02f534c",
+   "item": {
+    "type": "markdown",
+    "id": "d245f9f0f02f534c",
+    "text": "We citizens of the world choosing peace for humanity accept this pack and arm ourselves against bullies. The bullies use the meek to fullfill their animal nature. They are not bad people, they are simply people doing what it is our nature to do. They must be controlled decisively, but minimally. Minimal control requires that our own animal nature be suppressed and revenge never exersized collectively."
+   },
+   "date": 1169262311000,
+   "author": "JimScarver"
+  }
+ ]
+}

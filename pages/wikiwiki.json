@@ -1,0 +1,118 @@
+{
+ "title": "WikiWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d3d91296cae44ce8",
+   "text": "Wikiwiki is one of the ealier collaborative hypertext authoring systems and it is great to see it is still alive and well.  Not only can we co-author documents easily, we can build hypertext networks without using any [http://www.w3.org/MarkUp HTML]."
+  },
+  {
+   "type": "markdown",
+   "id": "85433e318a8965fe",
+   "text": "To update a page, just hit the Edit link."
+  },
+  {
+   "type": "markdown",
+   "id": "2e928cb70683f7ae",
+   "text": "Wiki words are WordsSqueezedTogether, they have more than one CapitalLetter (non consecutive) without any spaces, like [[WikiWikiWeb]]"
+  },
+  {
+   "type": "markdown",
+   "id": "e18411f6351dbc96",
+   "text": "If you want to add a topic, simply MakeUpaWikiWord for it and use it on any page, or if you don't want to use a [[WikiWord]] make a page with Any name in brackets.  It shows up with a Linked question mark you can click on to add the page at any later time."
+  },
+  {
+   "type": "markdown",
+   "id": "5b1875f8cc5867a1",
+   "text": "- What is a [[WikiWikiWeb]]? A description of this application.\n- Learn [[HowToUseWiki]] and learn about AddingPages.\n- Use the [[SandBox]] page to experiment with Wiki pages.\n- Please sign your name in [[RecentVisitors]].\n- See RecentChanges for the latest page additions and changes.\n- Find out which pages are MostPopular.\n- Read the ReleaseNotes.\n- Administer this wiki via PhpWikiAdministration.\n- See more PhpWikiDocumentation."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiWiki",
+    "story": []
+   },
+   "date": 1151876447000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "d3d91296cae44ce8",
+   "item": {
+    "type": "markdown",
+    "id": "d3d91296cae44ce8",
+    "text": "Wikiwiki is one of the ealier collaborative hypertext authoring systems and it is great to see it is still alive and well.  Not only can we co-author documents easily, we can build hypertext networks without using any [http://www.w3.org/MarkUp http://www.w3.org/MarkUp] HTML."
+   },
+   "date": 1151876447001
+  },
+  {
+   "type": "add",
+   "id": "85433e318a8965fe",
+   "item": {
+    "type": "markdown",
+    "id": "85433e318a8965fe",
+    "text": "To update a page, just hit the Edit link."
+   },
+   "after": "d3d91296cae44ce8",
+   "date": 1151876447002
+  },
+  {
+   "type": "add",
+   "id": "2e928cb70683f7ae",
+   "item": {
+    "type": "markdown",
+    "id": "2e928cb70683f7ae",
+    "text": "Wiki words are WordsSqueezedTogether, they have more than one CapitalLetter (non consecutive) without any spaces, like [[WikiWikiWeb]]"
+   },
+   "after": "85433e318a8965fe",
+   "date": 1151876447003
+  },
+  {
+   "type": "add",
+   "id": "e18411f6351dbc96",
+   "item": {
+    "type": "markdown",
+    "id": "e18411f6351dbc96",
+    "text": "If you want to add a topic, simply MakeUpaWikiWord for it and use it on any page, or if you don't want to use a [[WikiWord]] make a page with Any name in brackets.  It shows up with a Linked question mark you can click on to add the page at any later time."
+   },
+   "after": "2e928cb70683f7ae",
+   "date": 1151876447004
+  },
+  {
+   "type": "add",
+   "id": "5b1875f8cc5867a1",
+   "item": {
+    "type": "markdown",
+    "id": "5b1875f8cc5867a1",
+    "text": "- What is a [[WikiWikiWeb]]? A description of this application.\n- Learn [[HowToUseWiki]] and learn about AddingPages.\n- Use the [[SandBox]] page to experiment with Wiki pages.\n- Please sign your name in [[RecentVisitors]].\n- See RecentChanges for the latest page additions and changes.\n- Find out which pages are MostPopular.\n- Read the ReleaseNotes.\n- Administer this wiki via PhpWikiAdministration.\n- See more PhpWikiDocumentation."
+   },
+   "after": "e18411f6351dbc96",
+   "date": 1151876447005
+  },
+  {
+   "type": "edit",
+   "id": "d3d91296cae44ce8",
+   "item": {
+    "type": "markdown",
+    "id": "d3d91296cae44ce8",
+    "text": "Wikiwiki is one of the ealier collaborative hypertext authoring systems and it is great to see it is still alive and well.  Not only can we co-author documents easily, we can build hypertext networks without using any [http://www.w3.org/MarkUp|HTML http://www.w3.org/MarkUp|HTML]."
+   },
+   "date": 1154949883000,
+   "author": "81.168.161.146"
+  },
+  {
+   "type": "edit",
+   "id": "d3d91296cae44ce8",
+   "item": {
+    "type": "markdown",
+    "id": "d3d91296cae44ce8",
+    "text": "Wikiwiki is one of the ealier collaborative hypertext authoring systems and it is great to see it is still alive and well.  Not only can we co-author documents easily, we can build hypertext networks without using any [http://www.w3.org/MarkUp HTML]."
+   },
+   "date": 1154949943000,
+   "author": "81.168.161.146"
+  }
+ ]
+}

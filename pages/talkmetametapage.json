@@ -1,0 +1,874 @@
+{
+ "title": "Talk:Meta:MetaPage",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5f7405ef9084fd87",
+   "text": "### The use of meta namespace"
+  },
+  {
+   "type": "markdown",
+   "id": "6caeda1b4d9d0aec",
+   "text": "#### Notice of the existence of meta namespace Alle van Meeteren 08:03, 27 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "df58d0f59830184c",
+   "text": "I noticed this page \"[[MetaPage]]\". I also saw the technic described on this page, is hardly used. I am aware of the [[MediaWiki]] subdivision of pages in Namespaces. There exists also a standard namespace \"Meta\" in [[MediaWiki]]. Is it an idea to make a Meta namespace for [[WikiWorld]]?."
+  },
+  {
+   "type": "markdown",
+   "id": "94c1071f1de2964c",
+   "text": "Is it also an idea to create some custom namespaces for the several projects on [[WikiWorld]]? see: [http://meta.wikimedia.org/wiki/Help:Custom_namespaces http://meta.wikimedia.org/wiki/Help:Custom_namespaces]"
+  },
+  {
+   "type": "markdown",
+   "id": "034f7b47535d508b",
+   "text": "#### Good idea KenSchry 08:35, 27 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "609b944d7536b357",
+   "text": "This is a very good idea for an implementation of namespace. The only requirement is that there needs to be a way to easily access the page, for those without express knowledge of our wiki system. We would have to find a way to modify the code so that Meta is a tab: |Article|Discussion|[[MetaPage]]| or something to that effect, in that clicking on metapage would automatically result in Meta:PageName, in the same method that clicking the discussion tab results in Talk:PageName. I suppose that I should start [[Feature Requests]] as an extension of [[MediaWikiCentral]] to keep track of everything that we want to do. --"
+  },
+  {
+   "type": "markdown",
+   "id": "5dc85959af436eaa",
+   "text": "#### Meta function already exists? StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "c4a65bdce300ed40",
+   "text": "Alle, how do you envision Meta working? From what I envision/understand so far, it would seem that \"Meta\" is not needed, as that's what the \"Discussion\" tab (you know, the \"Talk:\") handles. Discussion and notation about the page's meta data and extraneous concepts."
+  },
+  {
+   "type": "markdown",
+   "id": "c5d98ac2d97c317f",
+   "text": "==== Three approximations to [[WikiWorld]] Alle van Meeteren 06:00, 28 July 2006 (EDT) StarPilot (I quess you wrote the text above),"
+  },
+  {
+   "type": "markdown",
+   "id": "5efce76bc02d3c66",
+   "text": "Meta is an instruction about the use of the article page. Talk is a place to discuss with eachother about the article page. I am not sure Meta-pages are needed, but we were thinking about that. --"
+  },
+  {
+   "type": "markdown",
+   "id": "d45007e07b8dc1f6",
+   "text": "#### Potential use of Meta KenSchry 09:19, 28 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "1962a1e7c279d963",
+   "text": "Meta does not have to be ONLY instructions, that is just one potential use of the page. For example: *Right now, the meta keywords are created based off of WikiLinks on the page. That means that the keywords aren't necessarily related to the page's content as a whole. [[MetaPage]] could contain the keywords that would better catagorize the article page for search engines. *MetaPages could contain a quick review of the discussion on the content page. *Right now, we assume that all pages behave in the same \"Back-and-forth\" discussion structure. This behavior may change in the future, and Meta could help facilitate the instructions for formatting that page according to user specifications."
+  },
+  {
+   "type": "markdown",
+   "id": "09664a65ca684b52",
+   "text": "#### Is there difference in use between Main, Meta and Talk Alle van Meeteren 10:40, 28 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "7d6b650b9a94ba9e",
+   "text": "But you agree with me Meta has another use than Talk, and Talk has another use than Main (article pages)?"
+  },
+  {
+   "type": "markdown",
+   "id": "51b58da7df2ddcd9",
+   "text": "#### The potence of Meta KenSchry 19:57, 30 July 2006"
+  },
+  {
+   "type": "markdown",
+   "id": "cace45639765f465",
+   "text": "Eh, now you're just trying to be sneaky. Meta definately has potential applications, that if put into effect, should be separate from the content page. However, I cannot blatantly say that article pages are different from their Talk counterparts; depending on the circumstances, that may not be true."
+  },
+  {
+   "type": "markdown",
+   "id": "ae7ae581530e2683",
+   "text": "Alle, you have to realize that a majority of the pages here are just simple back-and-forth discussion. Talk pages can be useful for certain tasks, side conversations that deviate from the main topic is one example, though you need to re-evaluate how you approach [[WikiWorld]]. There are three points that matter: the information, how you present it, and where you put it. You're formatting data in a way that's unfriendly to the user on pages that aren't linked from anywhere. At the very least, you need to come up with a temporary hub for these topics, our reliance on Recent Changes will run out after a while. I seem to have deviated from the focus, so we need to get back to the topic at hand: is it worth integrating MetaPages for the reasons stated above (or any other proposed future uses?)"
+  },
+  {
+   "type": "markdown",
+   "id": "5308e1a008d09b67",
+   "text": "#### Description of the several functions of Main, Talk and Meta [[JimScarver]] 22:10, 30 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "08cbe06befbd7489",
+   "text": "I think meta pages would be useful for talk about the page itself.  I think Alle is correct that we should attempt to use Mediawiki as it was intended with articles and discussions largely separated.  There is also the need to talk about the page, refactoring, deletion, should the content by moved to talk because it has become a discussion, etc."
+  },
+  {
+   "type": "markdown",
+   "id": "2c676c6be008bd8f",
+   "text": "Technically meta information is any information about the page including keywords, discriptions, etc.  In the context here is could mean any information about the page that is not already handled in some other manner.  In particular there is a needs to discuss the logistics of the page itself and that is the useful role I see meta pages filling.  Star suggested using Talk pages for that purpose and I agreed initially.  If we can add separate Meta pages for this purpose I think that would be an improvement."
+  },
+  {
+   "type": "markdown",
+   "id": "33614e3396538e6b",
+   "text": "Talk pages can be an integral part of the basic content of [[WikiWorld]], and they should be searched by default along with the article pages."
+  },
+  {
+   "type": "markdown",
+   "id": "044308fb482bbf82",
+   "text": "Here we are having a discussion that perhaps should go in a talk page.  However there is no reason to move it until we have an article on \"[[MetaPage]]\" to replace this page.  We should not be anal about forcing all discussion on talk pages unless such discussion obscures an article."
+  },
+  {
+   "type": "markdown",
+   "id": "847c4f963bf95cd8",
+   "text": "I would like to see a Meta tab at the top along with Article and Talk. * article - the topic, our synthesis to the extent it exists, initially it may start as a series of random thought and arguments from which an article/synthesis is crafted at the begining and finally the initial crap may be moved to the talk page. * talk - discussion about the topic * meta - discussion about the article and talk pages."
+  },
+  {
+   "type": "markdown",
+   "id": "d862c03c26d8f148",
+   "text": "Much of what we have done in wikiworld has been talk, but there are also articles, so why not catagorize them properly as a general rule, without being anal about it."
+  },
+  {
+   "type": "markdown",
+   "id": "1f8e20c076864c3f",
+   "text": "#### No tab needeed StarPilot 18:43, 31 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "50ceb2d48277e306",
+   "text": "Let's be honest about this: To make a system work, you have to be disciplined (meaning, you have to be anal). Otherwise, why waste the effort? If we aren't anal about it, then it will either fall to the wayside (like the .discussion system did), or we will end up with a hodge-podge that no one really understands and no one will be able to use efficently or quickly."
+  },
+  {
+   "type": "markdown",
+   "id": "2086ca6be0bf8116",
+   "text": "Now, I've been programming for a very long time. So, to me, \"Meta\" should be the \"Meta\" data of the page itself. Keywords and whatnot. It seemed to me that Alle was suggesting something more akin to yet another discussion tab. If we are going to have some process go through and pull out the meta-data (keywords, form structures, etc), then we definately do not need a tab on the page for it. Otherwise, let's just rename Discussion to Meta and be done with it. (Or rather, put up the meta tab, remove the discussion, and move all the \"talk\" pages to \"Meta\"). Or just agree that such talk can go on the \"Discussion\" tab, and not do all that moving and bother. ;-)"
+  },
+  {
+   "type": "markdown",
+   "id": "3f443a2e38bbfb1d",
+   "text": "If it's worth doing, we have to be disciplined to make it work. That's what my experience tells me. Anyone have any different experiences?"
+  },
+  {
+   "type": "markdown",
+   "id": "7515149db809e55c",
+   "text": "#### Meta is not the same as Talk Alle van Meeteren"
+  },
+  {
+   "type": "markdown",
+   "id": "0149523324432819",
+   "text": "I suggested to make use of the NAMESPACE meta. I found out that is a namespace on the wiki of WikiMedia itself. I did this suggestion after I saw that our former wiki had a [[MetaPage]], and I understood that the idea was to have a [[MetaPage]] for every page. Using the namespace looks like the technic to realize that idea."
+  },
+  {
+   "type": "markdown",
+   "id": "815532afc0abbc3c",
+   "text": "Ken likes the idea and suggested even a special tab, so that the meta-page is every time near by. I thought that Ken meant not only the formal meta-data of that page (key-words form structures), but also to leave an instruction about the use of the particular page. Perhaps a short history, the logical relation of the particular page to other pages. Perhaps  a special procedure for the way we handle that page. A cleaning team?"
+  },
+  {
+   "type": "markdown",
+   "id": "cf2d243cd79ea836",
+   "text": "That function is definitely another one than that of holding a direct dialog, with consequences for the style used, And so has the article-page also another function than Meta and Talk, with consequences for the style wherein the different pages are best written."
+  },
+  {
+   "type": "markdown",
+   "id": "a329d7d506391bd5",
+   "text": "21:01, 31 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "fb6c2a4f3a7fa607",
+   "text": "#### Alle van Meeteren 00:52, 31 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "341d05998dafdf83",
+   "text": "Sorry, that it looks like I am breaking the convention about the organization of a discussion again. Yesterday, Jim, laid down a procedure about signing an article in [[Wiki-signature]]. I reorganized this discussion according to that procedure. It is more handy in that procedure to use headers, because in this way there will be table of contents at the top of the page, with links to the particular contributions."
+  },
+  {
+   "type": "markdown",
+   "id": "8cb072e89ba42adc",
+   "text": "Ken did not see a difference between main article pages and talk pages (in [[#The potence of Meta KenSchry 19:57, 30 July 2006]]. I hope [[Description of the several functions of Main, Talk and Meta [[JimScarver]] 22:10, 30 July 2006 (EDT) will change his mind. If I find time I will move this discussion to the talk-page, and put an abstract as the potential conclusion to the article-page. I hope that will be an example of the difference."
+  },
+  {
+   "type": "markdown",
+   "id": "a5c87b19dc036433",
+   "text": "According to Ken I am formatting data in a way that makes it difficult for a user to track the changes. I am not aware of this."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:Meta:MetaPage",
+    "story": []
+   },
+   "date": 1154006392000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "26c30a5f6ec151a7",
+   "item": {
+    "type": "markdown",
+    "id": "26c30a5f6ec151a7",
+    "text": "### Name of discussion"
+   },
+   "date": 1154006392001
+  },
+  {
+   "type": "add",
+   "id": "ed8372fb98858d35",
+   "item": {
+    "type": "markdown",
+    "id": "ed8372fb98858d35",
+    "text": "#### KenSchry 08:35, 27 July 2006 (EDT)"
+   },
+   "after": "26c30a5f6ec151a7",
+   "date": 1154006392002
+  },
+  {
+   "type": "add",
+   "id": "422cc422bb9a52c3",
+   "item": {
+    "type": "markdown",
+    "id": "422cc422bb9a52c3",
+    "text": "This is a very good idea for an implementation of namespace. The only requirement is that there needs to be a way to easily access the page, for those without express knowledge of our wiki system. We would have to find a way to modify the code so that Meta is a tab: |Article|Discussion|[[MetaPage]]| or something to that effect, in that clicking on metapage would automatically result in Meta:PageName, in the same method that clicking the discussion tab results in Talk:PageName. I suppose that I should start [[Feature Requests]] as an extension of [[MediaWikiCentral]] to keep track of everything that we want to do."
+   },
+   "after": "ed8372fb98858d35",
+   "date": 1154006392003
+  },
+  {
+   "type": "add",
+   "id": "cfd4651a5f51eaf0",
+   "item": {
+    "type": "markdown",
+    "id": "cfd4651a5f51eaf0",
+    "text": "#### Alle van Meeteren 08:03, 27 July 2006 (EDT)"
+   },
+   "after": "422cc422bb9a52c3",
+   "date": 1154006392004
+  },
+  {
+   "type": "add",
+   "id": "44fe4ff11f238352",
+   "item": {
+    "type": "markdown",
+    "id": "44fe4ff11f238352",
+    "text": "I noticed this page \"[[MetaPage]]\". I also saw the technic described on this page, is hardly used. I am aware of the [[MediaWiki]] subdivision of pages in Namespaces. There exists also a standard namespace \"Meta\" in [[MediaWiki]]. Is it an idea to make a Meta namespace for [[WikiWorld]]?."
+   },
+   "after": "cfd4651a5f51eaf0",
+   "date": 1154006392005
+  },
+  {
+   "type": "add",
+   "id": "08ecbe2d802ab1ad",
+   "item": {
+    "type": "markdown",
+    "id": "08ecbe2d802ab1ad",
+    "text": "Is it also an idea to create some custom namespaces for the several projects on [[WikiWorld]]? see: [http://meta.wikimedia.org/wiki/Help:Custom_namespaces http://meta.wikimedia.org/wiki/Help:Custom_namespaces]"
+   },
+   "after": "44fe4ff11f238352",
+   "date": 1154006392006
+  },
+  {
+   "type": "edit",
+   "id": "26c30a5f6ec151a7",
+   "item": {
+    "type": "markdown",
+    "id": "26c30a5f6ec151a7",
+    "text": "### The use of namespaces"
+   },
+   "date": 1154006426000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "4cd0dfac5c30e6d3",
+   "item": {
+    "type": "markdown",
+    "id": "4cd0dfac5c30e6d3",
+    "text": "<u><b>Addendum:</b></u> Alle, don't implement your system until you can prove that it works. You claim that it does, and it's great that you have a system that you can follow, though it does not satisfy the end users. You can use your talk page and create other pages specifically on which to experiment with your system, though until you perfect it (or as close to that as you can get), let's hold off on widespread implementation in other pages. --KenSchry"
+   },
+   "after": "44fe4ff11f238352",
+   "date": 1154007231000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "5f7405ef9084fd87",
+   "item": {
+    "type": "markdown",
+    "id": "5f7405ef9084fd87",
+    "text": "### Prove of a communication-system"
+   },
+   "after": "08ecbe2d802ab1ad",
+   "date": 1154007231001
+  },
+  {
+   "type": "add",
+   "id": "6caeda1b4d9d0aec",
+   "item": {
+    "type": "markdown",
+    "id": "6caeda1b4d9d0aec",
+    "text": "#### Alle van Meeteren 09:33, 27 July 2006 (EDT)"
+   },
+   "after": "5f7405ef9084fd87",
+   "date": 1154007231002
+  },
+  {
+   "type": "add",
+   "id": "df58d0f59830184c",
+   "item": {
+    "type": "markdown",
+    "id": "df58d0f59830184c",
+    "text": "Ken,"
+   },
+   "after": "6caeda1b4d9d0aec",
+   "date": 1154007231003
+  },
+  {
+   "type": "add",
+   "id": "94c1071f1de2964c",
+   "item": {
+    "type": "markdown",
+    "id": "94c1071f1de2964c",
+    "text": "How can a language proves that it works? By the use of it, is it not? In a language tokens are changed. One learns the language by learning the meaning of this tokens. The same is the case with my design of the organization of a wiki-discussion. If you know where to look, it will be clear like christal to you, I am sure."
+   },
+   "after": "df58d0f59830184c",
+   "date": 1154007231004
+  },
+  {
+   "type": "add",
+   "id": "034f7b47535d508b",
+   "item": {
+    "type": "markdown",
+    "id": "034f7b47535d508b",
+    "text": "Are you going to discuss my design with me?"
+   },
+   "after": "94c1071f1de2964c",
+   "date": 1154007231005
+  },
+  {
+   "type": "add",
+   "id": "609b944d7536b357",
+   "item": {
+    "type": "markdown",
+    "id": "609b944d7536b357",
+    "text": "#### KenSchry"
+   },
+   "after": "034f7b47535d508b",
+   "date": 1154007231006
+  },
+  {
+   "type": "add",
+   "id": "5dc85959af436eaa",
+   "item": {
+    "type": "markdown",
+    "id": "5dc85959af436eaa",
+    "text": "<u><b>Addendum:</b></u> Alle, don't implement your system until you can prove that it works. You claim that it does, and it's great that you have a system that you can follow, though it does not satisfy the end users. You can use your talk page and create other pages specifically on which to experiment with your system, though until you perfect it (or as close to that as you can get), let's hold off on widespread implementation in other pages. --KenSchry"
+   },
+   "after": "609b944d7536b357",
+   "date": 1154007231007
+  },
+  {
+   "type": "edit",
+   "id": "034f7b47535d508b",
+   "item": {
+    "type": "markdown",
+    "id": "034f7b47535d508b",
+    "text": "Are you going to discuss my design with me? Using the system?"
+   },
+   "date": 1154007275000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Prove of a communication-system */"
+  },
+  {
+   "type": "add",
+   "id": "2b75b73ce38d567d",
+   "item": {
+    "type": "markdown",
+    "id": "2b75b73ce38d567d",
+    "text": "## Meta function already exists?"
+   },
+   "after": "5dc85959af436eaa",
+   "date": 1154035728000,
+   "author": "StarPilot",
+   "summary": "Meta function already exists?"
+  },
+  {
+   "type": "add",
+   "id": "69cc9bb1f4d4591d",
+   "item": {
+    "type": "markdown",
+    "id": "69cc9bb1f4d4591d",
+    "text": "Alle, how do you envision Meta working? From what I envision/understand so far, it would seem that \"Meta\" is not needed, as that's what the \"Discussion\" tab (you know, the \"Talk:\") handles. Discussion and notation about the page's meta data and extraneous concepts."
+   },
+   "after": "2b75b73ce38d567d",
+   "date": 1154035728001
+  },
+  {
+   "type": "remove",
+   "id": "26c30a5f6ec151a7",
+   "date": 1154036489000,
+   "author": "StarPilot",
+   "summary": "Why have the talk about Meta on both tabs? Makes no sense! Refactored."
+  },
+  {
+   "type": "remove",
+   "id": "ed8372fb98858d35",
+   "date": 1154036489001
+  },
+  {
+   "type": "remove",
+   "id": "422cc422bb9a52c3",
+   "date": 1154036489002
+  },
+  {
+   "type": "remove",
+   "id": "cfd4651a5f51eaf0",
+   "date": 1154036489003
+  },
+  {
+   "type": "remove",
+   "id": "44fe4ff11f238352",
+   "date": 1154036489004
+  },
+  {
+   "type": "remove",
+   "id": "4cd0dfac5c30e6d3",
+   "date": 1154036489005
+  },
+  {
+   "type": "remove",
+   "id": "08ecbe2d802ab1ad",
+   "date": 1154036489006
+  },
+  {
+   "type": "remove",
+   "id": "2b75b73ce38d567d",
+   "date": 1154036489007
+  },
+  {
+   "type": "remove",
+   "id": "69cc9bb1f4d4591d",
+   "date": 1154036489008
+  },
+  {
+   "type": "edit",
+   "id": "5f7405ef9084fd87",
+   "item": {
+    "type": "markdown",
+    "id": "5f7405ef9084fd87",
+    "text": "### The use of meta namespace"
+   },
+   "date": 1154321529000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "6caeda1b4d9d0aec",
+   "item": {
+    "type": "markdown",
+    "id": "6caeda1b4d9d0aec",
+    "text": "#### Notice of the existence of meta namespace Alle van Meeteren 08:03, 27 July 2006 (EDT)"
+   },
+   "date": 1154321529001
+  },
+  {
+   "type": "edit",
+   "id": "df58d0f59830184c",
+   "item": {
+    "type": "markdown",
+    "id": "df58d0f59830184c",
+    "text": "I noticed this page \"[[MetaPage]]\". I also saw the technic described on this page, is hardly used. I am aware of the [[MediaWiki]] subdivision of pages in Namespaces. There exists also a standard namespace \"Meta\" in [[MediaWiki]]. Is it an idea to make a Meta namespace for [[WikiWorld]]?."
+   },
+   "date": 1154321529002
+  },
+  {
+   "type": "edit",
+   "id": "94c1071f1de2964c",
+   "item": {
+    "type": "markdown",
+    "id": "94c1071f1de2964c",
+    "text": "Is it also an idea to create some custom namespaces for the several projects on [[WikiWorld]]? see: [http://meta.wikimedia.org/wiki/Help:Custom_namespaces http://meta.wikimedia.org/wiki/Help:Custom_namespaces]"
+   },
+   "date": 1154321529003
+  },
+  {
+   "type": "edit",
+   "id": "034f7b47535d508b",
+   "item": {
+    "type": "markdown",
+    "id": "034f7b47535d508b",
+    "text": "#### Good idea KenSchry 08:35, 27 July 2006 (EDT)"
+   },
+   "date": 1154321529004
+  },
+  {
+   "type": "edit",
+   "id": "609b944d7536b357",
+   "item": {
+    "type": "markdown",
+    "id": "609b944d7536b357",
+    "text": "This is a very good idea for an implementation of namespace. The only requirement is that there needs to be a way to easily access the page, for those without express knowledge of our wiki system. We would have to find a way to modify the code so that Meta is a tab: |Article|Discussion|[[MetaPage]]| or something to that effect, in that clicking on metapage would automatically result in Meta:PageName, in the same method that clicking the discussion tab results in Talk:PageName. I suppose that I should start [[Feature Requests]] as an extension of [[MediaWikiCentral]] to keep track of everything that we want to do. --"
+   },
+   "date": 1154321529005
+  },
+  {
+   "type": "edit",
+   "id": "5dc85959af436eaa",
+   "item": {
+    "type": "markdown",
+    "id": "5dc85959af436eaa",
+    "text": "#### Meta function already exists? StarPilot"
+   },
+   "date": 1154321529006
+  },
+  {
+   "type": "add",
+   "id": "c4a65bdce300ed40",
+   "item": {
+    "type": "markdown",
+    "id": "c4a65bdce300ed40",
+    "text": "Alle, how do you envision Meta working? From what I envision/understand so far, it would seem that \"Meta\" is not needed, as that's what the \"Discussion\" tab (you know, the \"Talk:\") handles. Discussion and notation about the page's meta data and extraneous concepts."
+   },
+   "after": "5dc85959af436eaa",
+   "date": 1154321529007
+  },
+  {
+   "type": "add",
+   "id": "c5d98ac2d97c317f",
+   "item": {
+    "type": "markdown",
+    "id": "c5d98ac2d97c317f",
+    "text": "==== Three approximations to [[WikiWorld]] Alle van Meeteren 06:00, 28 July 2006 (EDT) StarPilot (I quess you wrote the text above),"
+   },
+   "after": "c4a65bdce300ed40",
+   "date": 1154321529008
+  },
+  {
+   "type": "add",
+   "id": "5efce76bc02d3c66",
+   "item": {
+    "type": "markdown",
+    "id": "5efce76bc02d3c66",
+    "text": "Meta is an instruction about the use of the article page. Talk is a place to discuss with eachother about the article page. I am not sure Meta-pages are needed, but we were thinking about that. --"
+   },
+   "after": "c5d98ac2d97c317f",
+   "date": 1154321529009
+  },
+  {
+   "type": "add",
+   "id": "d45007e07b8dc1f6",
+   "item": {
+    "type": "markdown",
+    "id": "d45007e07b8dc1f6",
+    "text": "#### Potential use of Meta KenSchry 09:19, 28 July 2006 (EDT)"
+   },
+   "after": "5efce76bc02d3c66",
+   "date": 1154321529010
+  },
+  {
+   "type": "add",
+   "id": "1962a1e7c279d963",
+   "item": {
+    "type": "markdown",
+    "id": "1962a1e7c279d963",
+    "text": "Meta does not have to be ONLY instructions, that is just one potential use of the page. For example: *Right now, the meta keywords are created based off of WikiLinks on the page. That means that the keywords aren't necessarily related to the page's content as a whole. [[MetaPage]] could contain the keywords that would better catagorize the article page for search engines. *MetaPages could contain a quick review of the discussion on the content page. *Right now, we assume that all pages behave in the same \"Back-and-forth\" discussion structure. This behavior may change in the future, and Meta could help facilitate the instructions for formatting that page according to user specifications."
+   },
+   "after": "d45007e07b8dc1f6",
+   "date": 1154321529011
+  },
+  {
+   "type": "add",
+   "id": "09664a65ca684b52",
+   "item": {
+    "type": "markdown",
+    "id": "09664a65ca684b52",
+    "text": "#### Is there difference in use between Main, Meta and Talk Alle van Meeteren 10:40, 28 July 2006 (EDT)"
+   },
+   "after": "1962a1e7c279d963",
+   "date": 1154321529012
+  },
+  {
+   "type": "add",
+   "id": "7d6b650b9a94ba9e",
+   "item": {
+    "type": "markdown",
+    "id": "7d6b650b9a94ba9e",
+    "text": "But you agree with me Meta has another use than Talk, and Talk has another use than Main (article pages)?"
+   },
+   "after": "09664a65ca684b52",
+   "date": 1154321529013
+  },
+  {
+   "type": "add",
+   "id": "51b58da7df2ddcd9",
+   "item": {
+    "type": "markdown",
+    "id": "51b58da7df2ddcd9",
+    "text": "#### The potence of Meta KenSchry 19:57, 30 July 2006"
+   },
+   "after": "7d6b650b9a94ba9e",
+   "date": 1154321529014
+  },
+  {
+   "type": "add",
+   "id": "cace45639765f465",
+   "item": {
+    "type": "markdown",
+    "id": "cace45639765f465",
+    "text": "Eh, now you're just trying to be sneaky. Meta definately has potential applications, that if put into effect, should be separate from the content page. However, I cannot blatantly say that article pages are different from their Talk counterparts; depending on the circumstances, that may not be true."
+   },
+   "after": "51b58da7df2ddcd9",
+   "date": 1154321529015
+  },
+  {
+   "type": "add",
+   "id": "ae7ae581530e2683",
+   "item": {
+    "type": "markdown",
+    "id": "ae7ae581530e2683",
+    "text": "Alle, you have to realize that a majority of the pages here are just simple back-and-forth discussion. Talk pages can be useful for certain tasks, side conversations that deviate from the main topic is one example, though you need to re-evaluate how you approach [[WikiWorld]]. There are three points that matter: the information, how you present it, and where you put it. You're formatting data in a way that's unfriendly to the user on pages that aren't linked from anywhere. At the very least, you need to come up with a temporary hub for these topics, our reliance on Recent Changes will run out after a while. I seem to have deviated from the focus, so we need to get back to the topic at hand: is it worth integrating MetaPages for the reasons stated above (or any other proposed future uses?)"
+   },
+   "after": "cace45639765f465",
+   "date": 1154321529016
+  },
+  {
+   "type": "add",
+   "id": "5308e1a008d09b67",
+   "item": {
+    "type": "markdown",
+    "id": "5308e1a008d09b67",
+    "text": "==== Description of the several functions of Main, Talk and Meta [[JimScarver]] 22:10, 30 July 2006 (EDT) ==== I think meta pages would be useful for talk about the page itself.  I think Alle is correct that we should attempt to use Mediawiki as it was intended with articles and discussions largely separated.  There is also the need to talk about the page, refactoring, deletion, should the content by moved to talk because it has become a discussion, etc."
+   },
+   "after": "ae7ae581530e2683",
+   "date": 1154321529017
+  },
+  {
+   "type": "add",
+   "id": "2c676c6be008bd8f",
+   "item": {
+    "type": "markdown",
+    "id": "2c676c6be008bd8f",
+    "text": "Technically meta information is any information about the page including keywords, discriptions, etc.  In the context here is could mean any information about the page that is not already handled in some other manner.  In particular there is a needs to discuss the logistics of the page itself and that is the useful role I see meta pages filling.  Star suggested using Talk pages for that purpose and I agreed initially.  If we can add separate Meta pages for this purpose I think that would be an improvement."
+   },
+   "after": "5308e1a008d09b67",
+   "date": 1154321529018
+  },
+  {
+   "type": "add",
+   "id": "33614e3396538e6b",
+   "item": {
+    "type": "markdown",
+    "id": "33614e3396538e6b",
+    "text": "Talk pages can be an integral part of the basic content of [[WikiWorld]], and they should be searched by default along with the article pages."
+   },
+   "after": "2c676c6be008bd8f",
+   "date": 1154321529019
+  },
+  {
+   "type": "add",
+   "id": "044308fb482bbf82",
+   "item": {
+    "type": "markdown",
+    "id": "044308fb482bbf82",
+    "text": "Here we are having a discussion that perhaps should go in a talk page.  However there is no reason to move it until we have an article on \"[[MetaPage]]\" to replace this page.  We should not be anal about forcing all discussion on talk pages unless such discussion obscures an article."
+   },
+   "after": "33614e3396538e6b",
+   "date": 1154321529020
+  },
+  {
+   "type": "add",
+   "id": "847c4f963bf95cd8",
+   "item": {
+    "type": "markdown",
+    "id": "847c4f963bf95cd8",
+    "text": "I would like to see a Meta tab at the top along with Article and Talk. * article - the topic, our synthesis to the extent it exists, initially it may start as a series of random thought and arguments from which an article/synthesis is crafted at the begining and finally the initial crap may be moved to the talk page. * talk - discussion about the topic * meta - discussion about the article and talk pages."
+   },
+   "after": "044308fb482bbf82",
+   "date": 1154321529021
+  },
+  {
+   "type": "add",
+   "id": "d862c03c26d8f148",
+   "item": {
+    "type": "markdown",
+    "id": "d862c03c26d8f148",
+    "text": "Much of what we have done in wikiworld has been talk, but there are also articles, so why not catagorize them properly as a general rule, without being anal about it."
+   },
+   "after": "847c4f963bf95cd8",
+   "date": 1154321529022
+  },
+  {
+   "type": "add",
+   "id": "fb6c2a4f3a7fa607",
+   "item": {
+    "type": "markdown",
+    "id": "fb6c2a4f3a7fa607",
+    "text": "#### Alle van Meeteren 00:52, 31 July 2006 (EDT)"
+   },
+   "after": "d862c03c26d8f148",
+   "date": 1154321529023
+  },
+  {
+   "type": "add",
+   "id": "341d05998dafdf83",
+   "item": {
+    "type": "markdown",
+    "id": "341d05998dafdf83",
+    "text": "Sorry, that it looks like I am breaking the convention about the organization of a discussion again. Yesterday, Jim, laid down a procedure about signing an article in [[Wiki-signature]]. I reorganized this discussion according to that procedure. It is more handy in that procedure to use headers, because in this way there will be table of contents at the top of the page, with links to the particular contributions."
+   },
+   "after": "fb6c2a4f3a7fa607",
+   "date": 1154321529024
+  },
+  {
+   "type": "add",
+   "id": "8cb072e89ba42adc",
+   "item": {
+    "type": "markdown",
+    "id": "8cb072e89ba42adc",
+    "text": "Ken did not see a difference between main article pages and talk pages (in [[#The potence of Meta KenSchry 19:57, 30 July 2006]]. I hope [[Description of the several functions of Main, Talk and Meta [[JimScarver]] 22:10, 30 July 2006 (EDT) will change his mind. If I find time I will move this discussion to the talk-page, and put an abstract as the potential conclusion to the article-page. I hope that will be an example of the difference."
+   },
+   "after": "341d05998dafdf83",
+   "date": 1154321529025
+  },
+  {
+   "type": "add",
+   "id": "a5c87b19dc036433",
+   "item": {
+    "type": "markdown",
+    "id": "a5c87b19dc036433",
+    "text": "According to Ken I am formatting data in a way that makes it difficult for a user to track the changes. I am not aware of this."
+   },
+   "after": "8cb072e89ba42adc",
+   "date": 1154321529026
+  },
+  {
+   "type": "edit",
+   "id": "5308e1a008d09b67",
+   "item": {
+    "type": "markdown",
+    "id": "5308e1a008d09b67",
+    "text": "#### Description of the several functions of Main, Talk and Meta [User:JimScarver|JimScarver]] 22:10, 30 July 2006 (EDT)"
+   },
+   "date": 1154321618000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "08cbe06befbd7489",
+   "item": {
+    "type": "markdown",
+    "id": "08cbe06befbd7489",
+    "text": "I think meta pages would be useful for talk about the page itself.  I think Alle is correct that we should attempt to use Mediawiki as it was intended with articles and discussions largely separated.  There is also the need to talk about the page, refactoring, deletion, should the content by moved to talk because it has become a discussion, etc."
+   },
+   "after": "5308e1a008d09b67",
+   "date": 1154321618001
+  },
+  {
+   "type": "edit",
+   "id": "5308e1a008d09b67",
+   "item": {
+    "type": "markdown",
+    "id": "5308e1a008d09b67",
+    "text": "#### Description of the several functions of Main, Talk and Meta [[JimScarver]] 22:10, 30 July 2006 (EDT)"
+   },
+   "date": 1154321713000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "1f8e20c076864c3f",
+   "item": {
+    "type": "markdown",
+    "id": "1f8e20c076864c3f",
+    "text": "#### No tab needeed StarPilot 18:43, 31 July 2006 (EDT)"
+   },
+   "after": "d862c03c26d8f148",
+   "date": 1154394114000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Description of the several functions of Main, Talk and Meta [[User:JimScarver|JimScarver]] 22:10, 30 July 2006 (EDT) */"
+  },
+  {
+   "type": "add",
+   "id": "50ceb2d48277e306",
+   "item": {
+    "type": "markdown",
+    "id": "50ceb2d48277e306",
+    "text": "Let's be honest about this: To make a system work, you have to be disciplined (meaning, you have to be anal). Otherwise, why waste the effort? If we aren't anal about it, then it will either fall to the wayside (like the .discussion system did), or we will end up with a hodge-podge that no one really understands and no one will be able to use efficently or quickly."
+   },
+   "after": "1f8e20c076864c3f",
+   "date": 1154394114001
+  },
+  {
+   "type": "add",
+   "id": "2086ca6be0bf8116",
+   "item": {
+    "type": "markdown",
+    "id": "2086ca6be0bf8116",
+    "text": "Now, I've been programming for a very long time. So, to me, \"Meta\" should be the \"Meta\" data of the page itself. Keywords and whatnot. It seemed to me that Alle was suggesting something more akin to yet another discussion tab. If we are going to have some process go through and pull out the meta-data (keywords, form structures, etc), then we definately do not need a tab on the page for it. Otherwise, let's just rename Discussion to Meta and be done with it. (Or rather, put up the meta tab, remove the discussion, and move all the \"talk\" pages to \"Meta\"). Or just agree that such talk can go on the \"Discussion\" tab, and not do all that moving and bother. ;-)"
+   },
+   "after": "50ceb2d48277e306",
+   "date": 1154394114002
+  },
+  {
+   "type": "add",
+   "id": "3f443a2e38bbfb1d",
+   "item": {
+    "type": "markdown",
+    "id": "3f443a2e38bbfb1d",
+    "text": "If it's worth doing, we have to be disciplined to make it work. That's what my experience tells me. Anyone have any different experiences?"
+   },
+   "after": "2086ca6be0bf8116",
+   "date": 1154394114003
+  },
+  {
+   "type": "add",
+   "id": "7515149db809e55c",
+   "item": {
+    "type": "markdown",
+    "id": "7515149db809e55c",
+    "text": "#### Meta is not the same as Talk Alle van Meeteren"
+   },
+   "after": "3f443a2e38bbfb1d",
+   "date": 1154394114004
+  },
+  {
+   "type": "add",
+   "id": "0149523324432819",
+   "item": {
+    "type": "markdown",
+    "id": "0149523324432819",
+    "text": "I suggested to make use of the NAMESPACE meta. I found out that is a namespace on the wiki of WikiMedia itself. I did this suggestion after I saw that our former wiki had a [[MetaPage]], and I understood that the idea was to have a [[MetaPage]] for every page. Using the namespace looks like the technic to realize that idea."
+   },
+   "after": "7515149db809e55c",
+   "date": 1154394114005
+  },
+  {
+   "type": "add",
+   "id": "815532afc0abbc3c",
+   "item": {
+    "type": "markdown",
+    "id": "815532afc0abbc3c",
+    "text": "Ken likes the idea and suggested even a special tab, so that the meta-page is every time near by. I thought that Ken meant not only the formal meta-data of that page (key-words form structures), but also to leave an instruction about the use of the particular page. Perhaps a short history, the logical relation of the particular page to other pages. Perhaps  a special procedure for the way we handle that page. A cleaning team?"
+   },
+   "after": "0149523324432819",
+   "date": 1154394114006
+  },
+  {
+   "type": "add",
+   "id": "cf2d243cd79ea836",
+   "item": {
+    "type": "markdown",
+    "id": "cf2d243cd79ea836",
+    "text": "That function is definitely another one than that of holding a direct dialog, with consequences for the style used, And so has the article-page also another function than Meta and Talk, with consequences for the style wherein the different pages are best written."
+   },
+   "after": "815532afc0abbc3c",
+   "date": 1154394114007
+  },
+  {
+   "type": "add",
+   "id": "a329d7d506391bd5",
+   "item": {
+    "type": "markdown",
+    "id": "a329d7d506391bd5",
+    "text": "21:01, 31 July 2006 (EDT)"
+   },
+   "after": "cf2d243cd79ea836",
+   "date": 1154394114008
+  }
+ ]
+}

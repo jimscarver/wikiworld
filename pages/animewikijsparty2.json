@@ -1,0 +1,144 @@
+{
+ "title": "AnimeWikiJSParty2",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ca4b6a7d9e4c9928",
+   "text": "Following [[JimScarver]], you go to the party with him."
+  },
+  {
+   "type": "markdown",
+   "id": "8faf213487f934cb",
+   "text": "It turns out the party was nothing more then 7 people taking shots of Tequila at differernt times and shouting the slogan \"Party Hardy====\" at random times drunkenly. After 4 hours of the drinks and the stupidity, you walk to the nearest couch, collapse, and go to sleep."
+  },
+  {
+   "type": "markdown",
+   "id": "83754dd93769ac25",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "2be2fe918e007441",
+   "text": "The next morning you wake up on the couch in your house."
+  },
+  {
+   "type": "markdown",
+   "id": "e444e9ffc9354808",
+   "text": "The was no party, no [[JimScarver]], no Bullitin Board, no adventure."
+  },
+  {
+   "type": "markdown",
+   "id": "6cb7c2737f810a56",
+   "text": "But why do you still have a hangover? :-)"
+  },
+  {
+   "type": "markdown",
+   "id": "9a063f5d2e242e30",
+   "text": "The End."
+  },
+  {
+   "type": "markdown",
+   "id": "a43efe1222221cb8",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/jimchair.jpg http://synergy.xanthusinc.com/~jim/images/jimchair.jpg]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiJSParty2",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ca4b6a7d9e4c9928",
+   "item": {
+    "type": "markdown",
+    "id": "ca4b6a7d9e4c9928",
+    "text": "Following [[JimScarver]], you go to the party with him."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "8faf213487f934cb",
+   "item": {
+    "type": "markdown",
+    "id": "8faf213487f934cb",
+    "text": "It turns out the party was nothing more then 7 people taking shots of Tequila at differernt times and shouting the slogan \"Party Hardy====\" at random times drunkenly. After 4 hours of the drinks and the stupidity, you walk to the nearest couch, collapse, and go to sleep."
+   },
+   "after": "ca4b6a7d9e4c9928",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "83754dd93769ac25",
+   "item": {
+    "type": "markdown",
+    "id": "83754dd93769ac25",
+    "text": "## =="
+   },
+   "after": "8faf213487f934cb",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "2be2fe918e007441",
+   "item": {
+    "type": "markdown",
+    "id": "2be2fe918e007441",
+    "text": "The next morning you wake up on the couch in your house."
+   },
+   "after": "83754dd93769ac25",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "e444e9ffc9354808",
+   "item": {
+    "type": "markdown",
+    "id": "e444e9ffc9354808",
+    "text": "The was no party, no [[JimScarver]], no Bullitin Board, no adventure."
+   },
+   "after": "2be2fe918e007441",
+   "date": 1151876419005
+  },
+  {
+   "type": "add",
+   "id": "6cb7c2737f810a56",
+   "item": {
+    "type": "markdown",
+    "id": "6cb7c2737f810a56",
+    "text": "But why do you still have a hangover? :-)"
+   },
+   "after": "e444e9ffc9354808",
+   "date": 1151876419006
+  },
+  {
+   "type": "add",
+   "id": "9a063f5d2e242e30",
+   "item": {
+    "type": "markdown",
+    "id": "9a063f5d2e242e30",
+    "text": "The End."
+   },
+   "after": "6cb7c2737f810a56",
+   "date": 1151876419007
+  },
+  {
+   "type": "add",
+   "id": "a43efe1222221cb8",
+   "item": {
+    "type": "markdown",
+    "id": "a43efe1222221cb8",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/jimchair.jpg http://synergy.xanthusinc.com/~jim/images/jimchair.jpg]"
+   },
+   "after": "9a063f5d2e242e30",
+   "date": 1151876419008
+  }
+ ]
+}

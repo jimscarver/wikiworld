@@ -1,0 +1,64 @@
+{
+ "title": "BrainStorming",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c8370c7ee953a1e4",
+   "text": "==What it is == Technique for rapidly generating large numbers of ideas from a group of people."
+  },
+  {
+   "type": "markdown",
+   "id": "01a596533107daa7",
+   "text": "==Uses == Deciding on a name for a project (far more important than many people realise).  Enumerating possible threats or possible outcomes.  Questioning / exploring design constraints by exploring 'off-the-walls' solutions."
+  },
+  {
+   "type": "markdown",
+   "id": "4e96e423a1c760bc",
+   "text": "- One person facilitates, recording ideas on a flipchart.\n- There is an ethos of no-censoring.  Ideas are not evaluated, only put forth.\n- Organisation of the ideas is at the level of grouping related ideas together."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BrainStorming",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c8370c7ee953a1e4",
+   "item": {
+    "type": "markdown",
+    "id": "c8370c7ee953a1e4",
+    "text": "==What it is == Technique for rapidly generating large numbers of ideas from a group of people."
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "01a596533107daa7",
+   "item": {
+    "type": "markdown",
+    "id": "01a596533107daa7",
+    "text": "==Uses == Deciding on a name for a project (far more important than many people realise).  Enumerating possible threats or possible outcomes.  Questioning / exploring design constraints by exploring 'off-the-walls' solutions."
+   },
+   "after": "c8370c7ee953a1e4",
+   "date": 1151876421002
+  },
+  {
+   "type": "add",
+   "id": "4e96e423a1c760bc",
+   "item": {
+    "type": "markdown",
+    "id": "4e96e423a1c760bc",
+    "text": "- One person facilitates, recording ideas on a flipchart.\n- There is an ethos of no-censoring.  Ideas are not evaluated, only put forth.\n- Organisation of the ideas is at the level of grouping related ideas together."
+   },
+   "after": "01a596533107daa7",
+   "date": 1151876421003
+  }
+ ]
+}

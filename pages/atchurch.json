@@ -1,0 +1,80 @@
+{
+ "title": "AtChurch",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "39f14ce6549e36a6",
+   "text": "Bill and Phyl spend time with old friends at church"
+  },
+  {
+   "type": "markdown",
+   "id": "cadb3e7136994c59",
+   "text": "Speaking about church, we are so fortunate to have our old pastors here in Leesburg at HarvestChapel.  When I say old I mean it (Ron Schafer turns 49 tomorrow).  Ron and Rhonda, Jon and Julia, and Phil and Pam have been rock steady support for us.  Jim Abbott and Bud Smith came up from Florida to sing in the Christmas Musical (we had a White Christmas here)."
+  },
+  {
+   "type": "markdown",
+   "id": "7029aa9792ee0384",
+   "text": "(UPTATE)Shortly after Christmas 2003, Ron and Rhonda started planning a move back to Florida.  During that process, Ron discovered that he would require surgery on his vocal cords.  Early in 2004 Jon and Julia also took an opportunity in Florida.  Phil and Pam continue to be active and Phil celebrated his Pastoral Ordination since then."
+  },
+  {
+   "type": "markdown",
+   "id": "493992ea799f10fa",
+   "text": "BACK TO [[BillAndPhyl]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AtChurch",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "39f14ce6549e36a6",
+   "item": {
+    "type": "markdown",
+    "id": "39f14ce6549e36a6",
+    "text": "Bill and Phyl spend time with old friends at church"
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "cadb3e7136994c59",
+   "item": {
+    "type": "markdown",
+    "id": "cadb3e7136994c59",
+    "text": "Speaking about church, we are so fortunate to have our old pastors here in Leesburg at HarvestChapel.  When I say old I mean it (Ron Schafer turns 49 tomorrow).  Ron and Rhonda, Jon and Julia, and Phil and Pam have been rock steady support for us.  Jim Abbott and Bud Smith came up from Florida to sing in the Christmas Musical (we had a White Christmas here)."
+   },
+   "after": "39f14ce6549e36a6",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "7029aa9792ee0384",
+   "item": {
+    "type": "markdown",
+    "id": "7029aa9792ee0384",
+    "text": "(UPTATE)Shortly after Christmas 2003, Ron and Rhonda started planning a move back to Florida.  During that process, Ron discovered that he would require surgery on his vocal cords.  Early in 2004 Jon and Julia also took an opportunity in Florida.  Phil and Pam continue to be active and Phil celebrated his Pastoral Ordination since then."
+   },
+   "after": "cadb3e7136994c59",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "493992ea799f10fa",
+   "item": {
+    "type": "markdown",
+    "id": "493992ea799f10fa",
+    "text": "BACK TO [[BillAndPhyl]]"
+   },
+   "after": "7029aa9792ee0384",
+   "date": 1151876420004
+  }
+ ]
+}

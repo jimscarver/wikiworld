@@ -1,0 +1,320 @@
+{
+ "title": "SpellChecker",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2c5d65f0606b620c",
+   "text": "Wow, I can check my spelling here======"
+  },
+  {
+   "type": "markdown",
+   "id": "63826f6e77dd3ea8",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "9397ac22feb183d4",
+   "text": "Click Edit of a page with lots of misspellings and try it===="
+  },
+  {
+   "type": "markdown",
+   "id": "67e8df01ab6c3cb1",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "272721c75a2f46eb",
+   "text": "I adapted the SquirrelMail spelling Checker to work here."
+  },
+  {
+   "type": "markdown",
+   "id": "d1fb693f9b3483ce",
+   "text": "The source code is available at: [http://WikiWorld.com/anonftp/pub/wikisquirrelspell0.2.tar.gz http://WikiWorld.com/anonftp/pub/wikisquirrelspell0.2.tar.gz]"
+  },
+  {
+   "type": "markdown",
+   "id": "94a75446b1cb859c",
+   "text": "-- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "80aeabea67f6e852",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "f2fda3064bb0320f",
+   "text": "Hey hey==== Congradulation! Way to go! So, no more having to suck this into WinWord to get a spell check? ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "fd229b31fea29995",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "06ed84faddbd083c",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b7d0795fadd15027",
+   "text": "0.2 notes"
+  },
+  {
+   "type": "markdown",
+   "id": "50bbf0b1a63a49c8",
+   "text": "'fixed annoying single quote problem'"
+  },
+  {
+   "type": "markdown",
+   "id": "fd573947f5a1c011",
+   "text": "Fixed \"learn\" to keep collaborative (common) good word list."
+  },
+  {
+   "type": "markdown",
+   "id": "dcee3d108d645325",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "89d63cc9ff0acee5",
+   "text": "0.3 notes"
+  },
+  {
+   "type": "markdown",
+   "id": "7ef41f864b79fa71",
+   "text": "added patch to automatically add [[WikiWord]]s created to the dictionary."
+  },
+  {
+   "type": "code",
+   "id": "f61fbc24bccc6d42",
+   "text": " Great==== Thanks for the work!---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "4911e303082dd037",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SpellChecker",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2c5d65f0606b620c",
+   "item": {
+    "type": "markdown",
+    "id": "2c5d65f0606b620c",
+    "text": "Wow, I can check my spelling here======"
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "63826f6e77dd3ea8",
+   "item": {
+    "type": "markdown",
+    "id": "63826f6e77dd3ea8",
+    "text": "## =="
+   },
+   "after": "2c5d65f0606b620c",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "9397ac22feb183d4",
+   "item": {
+    "type": "markdown",
+    "id": "9397ac22feb183d4",
+    "text": "Click Edit of a page with lots of misspellings and try it===="
+   },
+   "after": "63826f6e77dd3ea8",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "67e8df01ab6c3cb1",
+   "item": {
+    "type": "markdown",
+    "id": "67e8df01ab6c3cb1",
+    "text": "## =="
+   },
+   "after": "9397ac22feb183d4",
+   "date": 1151876441004
+  },
+  {
+   "type": "add",
+   "id": "272721c75a2f46eb",
+   "item": {
+    "type": "markdown",
+    "id": "272721c75a2f46eb",
+    "text": "I adapted the SquirrelMail spelling Checker to work here."
+   },
+   "after": "67e8df01ab6c3cb1",
+   "date": 1151876441005
+  },
+  {
+   "type": "add",
+   "id": "d1fb693f9b3483ce",
+   "item": {
+    "type": "markdown",
+    "id": "d1fb693f9b3483ce",
+    "text": "The source code is available at: [http://WikiWorld.com/anonftp/pub/wikisquirrelspell0.2.tar.gz http://WikiWorld.com/anonftp/pub/wikisquirrelspell0.2.tar.gz]"
+   },
+   "after": "272721c75a2f46eb",
+   "date": 1151876441006
+  },
+  {
+   "type": "add",
+   "id": "94a75446b1cb859c",
+   "item": {
+    "type": "markdown",
+    "id": "94a75446b1cb859c",
+    "text": "-- [[JimScarver]]"
+   },
+   "after": "d1fb693f9b3483ce",
+   "date": 1151876441007
+  },
+  {
+   "type": "add",
+   "id": "80aeabea67f6e852",
+   "item": {
+    "type": "markdown",
+    "id": "80aeabea67f6e852",
+    "text": "---"
+   },
+   "after": "94a75446b1cb859c",
+   "date": 1151876441008
+  },
+  {
+   "type": "add",
+   "id": "f2fda3064bb0320f",
+   "item": {
+    "type": "markdown",
+    "id": "f2fda3064bb0320f",
+    "text": "Hey hey==== Congradulation! Way to go! So, no more having to suck this into WinWord to get a spell check? ---StarPilot"
+   },
+   "after": "80aeabea67f6e852",
+   "date": 1151876441009
+  },
+  {
+   "type": "add",
+   "id": "fd229b31fea29995",
+   "item": {
+    "type": "markdown",
+    "id": "fd229b31fea29995",
+    "text": "## =="
+   },
+   "after": "f2fda3064bb0320f",
+   "date": 1151876441010
+  },
+  {
+   "type": "add",
+   "id": "06ed84faddbd083c",
+   "item": {
+    "type": "markdown",
+    "id": "06ed84faddbd083c",
+    "text": "---"
+   },
+   "after": "fd229b31fea29995",
+   "date": 1151876441011
+  },
+  {
+   "type": "add",
+   "id": "b7d0795fadd15027",
+   "item": {
+    "type": "markdown",
+    "id": "b7d0795fadd15027",
+    "text": "0.2 notes"
+   },
+   "after": "06ed84faddbd083c",
+   "date": 1151876441012
+  },
+  {
+   "type": "add",
+   "id": "50bbf0b1a63a49c8",
+   "item": {
+    "type": "markdown",
+    "id": "50bbf0b1a63a49c8",
+    "text": "'fixed annoying single quote problem'"
+   },
+   "after": "b7d0795fadd15027",
+   "date": 1151876441013
+  },
+  {
+   "type": "add",
+   "id": "fd573947f5a1c011",
+   "item": {
+    "type": "markdown",
+    "id": "fd573947f5a1c011",
+    "text": "Fixed \"learn\" to keep collaborative (common) good word list."
+   },
+   "after": "50bbf0b1a63a49c8",
+   "date": 1151876441014
+  },
+  {
+   "type": "add",
+   "id": "dcee3d108d645325",
+   "item": {
+    "type": "markdown",
+    "id": "dcee3d108d645325",
+    "text": "---"
+   },
+   "after": "fd573947f5a1c011",
+   "date": 1151876441015
+  },
+  {
+   "type": "add",
+   "id": "89d63cc9ff0acee5",
+   "item": {
+    "type": "markdown",
+    "id": "89d63cc9ff0acee5",
+    "text": "0.3 notes"
+   },
+   "after": "dcee3d108d645325",
+   "date": 1151876441016
+  },
+  {
+   "type": "add",
+   "id": "7ef41f864b79fa71",
+   "item": {
+    "type": "markdown",
+    "id": "7ef41f864b79fa71",
+    "text": "added patch to automatically add [[WikiWord]]s created to the dictionary."
+   },
+   "after": "89d63cc9ff0acee5",
+   "date": 1151876441017
+  },
+  {
+   "type": "add",
+   "id": "f61fbc24bccc6d42",
+   "item": {
+    "type": "code",
+    "id": "f61fbc24bccc6d42",
+    "text": " Great==== Thanks for the work!---StarPilot"
+   },
+   "after": "7ef41f864b79fa71",
+   "date": 1151876441018
+  },
+  {
+   "type": "add",
+   "id": "4911e303082dd037",
+   "item": {
+    "type": "markdown",
+    "id": "4911e303082dd037",
+    "text": "## =="
+   },
+   "after": "f61fbc24bccc6d42",
+   "date": 1151876441019
+  }
+ ]
+}

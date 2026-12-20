@@ -1,0 +1,95 @@
+{
+ "title": "Intelligence",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d145a0ed3c715c6a",
+   "text": "Truth, love, work,"
+  },
+  {
+   "type": "markdown",
+   "id": "3bc1d4a586f658d0",
+   "text": "or"
+  },
+  {
+   "type": "markdown",
+   "id": "339fe104082eccc9",
+   "text": "Desire, Intent, Design, Dependability,"
+  },
+  {
+   "type": "markdown",
+   "id": "83d315e29843868e",
+   "text": "or"
+  },
+  {
+   "type": "markdown",
+   "id": "238edd02495207d9",
+   "text": "\"Intelligence is the aggregate or global capacity of the individual to act purposefully, to think rationally and to deal effectively with his environment\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Intelligence",
+    "story": []
+   },
+   "date": 1165622597000,
+   "author": "71.213.103.55"
+  },
+  {
+   "type": "add",
+   "id": "d145a0ed3c715c6a",
+   "item": {
+    "type": "markdown",
+    "id": "d145a0ed3c715c6a",
+    "text": "Truth, love, work,"
+   },
+   "date": 1165622597001
+  },
+  {
+   "type": "add",
+   "id": "3bc1d4a586f658d0",
+   "item": {
+    "type": "markdown",
+    "id": "3bc1d4a586f658d0",
+    "text": "or"
+   },
+   "after": "d145a0ed3c715c6a",
+   "date": 1165622597002
+  },
+  {
+   "type": "add",
+   "id": "339fe104082eccc9",
+   "item": {
+    "type": "markdown",
+    "id": "339fe104082eccc9",
+    "text": "Desire, Intent, Design, Dependability,"
+   },
+   "after": "3bc1d4a586f658d0",
+   "date": 1165622597003
+  },
+  {
+   "type": "add",
+   "id": "83d315e29843868e",
+   "item": {
+    "type": "markdown",
+    "id": "83d315e29843868e",
+    "text": "or"
+   },
+   "after": "339fe104082eccc9",
+   "date": 1165622597004
+  },
+  {
+   "type": "add",
+   "id": "238edd02495207d9",
+   "item": {
+    "type": "markdown",
+    "id": "238edd02495207d9",
+    "text": "\"Intelligence is the aggregate or global capacity of the individual to act purposefully, to think rationally and to deal effectively with his environment\""
+   },
+   "after": "83d315e29843868e",
+   "date": 1165622597005
+  }
+ ]
+}

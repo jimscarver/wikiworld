@@ -1,0 +1,93 @@
+{
+ "title": "DearDiary.2003-01-31",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "57e4d78911ddd608",
+   "text": "Join the Yahoo Chat today 2PM EST. YIM to Cultures & Community, Groups; User Rooms, Collective intelligence, YIM me your YIM id, or go to:"
+  },
+  {
+   "type": "markdown",
+   "id": "0f533440872f2f33",
+   "text": "> [http://chat.yahoo.com/?room=Collective%20Intelligence::1600136382 http://chat.yahoo.com/?room=Collective%20Intelligence::1600136382] for the java/browser version, or get YIM at [http://messenger.yahoo.com/messenger/chat.html http://messenger.yahoo.com/messenger/chat.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "b7fbacdce92affdf",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2003-01-31",
+    "story": []
+   },
+   "date": 1151876423000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "57e4d78911ddd608",
+   "item": {
+    "type": "markdown",
+    "id": "57e4d78911ddd608",
+    "text": "Join the Yahoo Chat today 2PM EST. YIM to Cultures & Community, Groups; User Rooms, Collective intelligence, YIM me your YIM id, or go to:"
+   },
+   "date": 1151876423001
+  },
+  {
+   "type": "add",
+   "id": "0f533440872f2f33",
+   "item": {
+    "type": "markdown",
+    "id": "0f533440872f2f33",
+    "text": "> [http://chat.yahoo.com/?room=Collective%20Intelligence::1600136382 http://chat.yahoo.com/?room=Collective%20Intelligence::1600136382] for the java/browser version, or  "
+   },
+   "after": "57e4d78911ddd608",
+   "date": 1151876423002
+  },
+  {
+   "type": "add",
+   "id": "8016f86823d83190",
+   "item": {
+    "type": "markdown",
+    "id": "8016f86823d83190",
+    "text": "> get YIM at [http://messenger.yahoo.com/messenger/chat.html http://messenger.yahoo.com/messenger/chat.html]  "
+   },
+   "after": "0f533440872f2f33",
+   "date": 1151876423003
+  },
+  {
+   "type": "add",
+   "id": "b7fbacdce92affdf",
+   "item": {
+    "type": "markdown",
+    "id": "b7fbacdce92affdf",
+    "text": "Categories: DearDiary"
+   },
+   "after": "8016f86823d83190",
+   "date": 1151971087000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "0f533440872f2f33",
+   "item": {
+    "type": "markdown",
+    "id": "0f533440872f2f33",
+    "text": "> [http://chat.yahoo.com/?room=Collective%20Intelligence::1600136382 http://chat.yahoo.com/?room=Collective%20Intelligence::1600136382] for the java/browser version, or get YIM at [http://messenger.yahoo.com/messenger/chat.html http://messenger.yahoo.com/messenger/chat.html]"
+   },
+   "date": 1153867881000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "8016f86823d83190",
+   "date": 1153867881001
+  }
+ ]
+}

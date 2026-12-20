@@ -1,0 +1,176 @@
+{
+ "title": "ThoughtExperiment",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "01ac4f8d3d3d3256",
+   "text": "A thought experiment is what often results when one uses thought as a cheap substitute for experiment.  Thought experiment, like experiment, asks \"WhatIf\".  Unlike experiment, it makes educated guesses instead of uneducated observations and produces wild speculations rather than results.  Nevertheless, it has produced valuable theoretical work in the sciences, some of which has been confirmed by experiment."
+  },
+  {
+   "type": "markdown",
+   "id": "8e48209c2b40c666",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "639a5012f23b64aa",
+   "text": "Good thought experiments are not like that."
+  },
+  {
+   "type": "markdown",
+   "id": "3e9eeefe1080c6c0",
+   "text": "When Aristotle suggested that surely a heavier body must fall faster than a lighter body he was beginning a thought experiment, however he did not follow it to it's conclusion."
+  },
+  {
+   "type": "markdown",
+   "id": "26a7ee828ad2d441",
+   "text": "Much later Galileo completed the idea, he suggested we suppose a ligher body is attached to a heavier body by a cord.  Now the lighter body must act as a drag on the heavier body and the system must fall slower that the heavy body alone.  But the total system of the heavy and light body are heavier than either body alone so the system must fall faster than either alone.  Clearly it cannot fall both faster and slower so all bodies must fall at the same rate. No one would believe that Aristotle could be wrong so he performed his famous experiments.  The experiments were, however, a cheap substitute for the thought experiment and he had to fudge the data to get people to accept that Aristotle was wrong."
+  },
+  {
+   "type": "markdown",
+   "id": "0e7e948bde0b84d1",
+   "text": "A good thought experiment separates the sensible from the insensible.  Most thought experiments are not quite so pure, they take some premise, of some theory, based of experience or observation and ask if that is true, then what are the logical outcomes or experience.  Indeed, these can be wild, and only experiment can then determine the truth.  The value of the thought experiment, in this case is that is leads to a test or experiment that can validate or disprove the theory."
+  },
+  {
+   "type": "markdown",
+   "id": "45f44b7265b125e9",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e251e054a6d65b99",
+   "text": "I stand corrected."
+  },
+  {
+   "type": "markdown",
+   "id": "b9081c273abb881b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "ff1c1a8aedf15a6c",
+   "text": "Well you discribed incomplete thought experiments, rationalizations, or .... I know there is a name for that sort of bogus argument you are describing and it is rampant....."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ThoughtExperiment",
+    "story": []
+   },
+   "date": 1151876443000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "01ac4f8d3d3d3256",
+   "item": {
+    "type": "markdown",
+    "id": "01ac4f8d3d3d3256",
+    "text": "A thought experiment is what often results when one uses thought as a cheap substitute for experiment.  Thought experiment, like experiment, asks \"WhatIf\".  Unlike experiment, it makes educated guesses instead of uneducated observations and produces wild speculations rather than results.  Nevertheless, it has produced valuable theoretical work in the sciences, some of which has been confirmed by experiment."
+   },
+   "date": 1151876443001
+  },
+  {
+   "type": "add",
+   "id": "8e48209c2b40c666",
+   "item": {
+    "type": "markdown",
+    "id": "8e48209c2b40c666",
+    "text": "---"
+   },
+   "after": "01ac4f8d3d3d3256",
+   "date": 1151876443002
+  },
+  {
+   "type": "add",
+   "id": "639a5012f23b64aa",
+   "item": {
+    "type": "markdown",
+    "id": "639a5012f23b64aa",
+    "text": "Good thought experiments are not like that."
+   },
+   "after": "8e48209c2b40c666",
+   "date": 1151876443003
+  },
+  {
+   "type": "add",
+   "id": "3e9eeefe1080c6c0",
+   "item": {
+    "type": "markdown",
+    "id": "3e9eeefe1080c6c0",
+    "text": "When Aristotle suggested that surely a heavier body must fall faster than a lighter body he was beginning a thought experiment, however he did not follow it to it's conclusion."
+   },
+   "after": "639a5012f23b64aa",
+   "date": 1151876443004
+  },
+  {
+   "type": "add",
+   "id": "26a7ee828ad2d441",
+   "item": {
+    "type": "markdown",
+    "id": "26a7ee828ad2d441",
+    "text": "Much later Galileo completed the idea, he suggested we suppose a ligher body is attached to a heavier body by a cord.  Now the lighter body must act as a drag on the heavier body and the system must fall slower that the heavy body alone.  But the total system of the heavy and light body are heavier than either body alone so the system must fall faster than either alone.  Clearly it cannot fall both faster and slower so all bodies must fall at the same rate. No one would believe that Aristotle could be wrong so he performed his famous experiments.  The experiments were, however, a cheap substitute for the thought experiment and he had to fudge the data to get people to accept that Aristotle was wrong."
+   },
+   "after": "3e9eeefe1080c6c0",
+   "date": 1151876443005
+  },
+  {
+   "type": "add",
+   "id": "0e7e948bde0b84d1",
+   "item": {
+    "type": "markdown",
+    "id": "0e7e948bde0b84d1",
+    "text": "A good thought experiment separates the sensible from the insensible.  Most thought experiments are not quite so pure, they take some premise, of some theory, based of experience or observation and ask if that is true, then what are the logical outcomes or experience.  Indeed, these can be wild, and only experiment can then determine the truth.  The value of the thought experiment, in this case is that is leads to a test or experiment that can validate or disprove the theory."
+   },
+   "after": "26a7ee828ad2d441",
+   "date": 1151876443006
+  },
+  {
+   "type": "add",
+   "id": "45f44b7265b125e9",
+   "item": {
+    "type": "markdown",
+    "id": "45f44b7265b125e9",
+    "text": "---"
+   },
+   "after": "0e7e948bde0b84d1",
+   "date": 1151876443007
+  },
+  {
+   "type": "add",
+   "id": "e251e054a6d65b99",
+   "item": {
+    "type": "markdown",
+    "id": "e251e054a6d65b99",
+    "text": "I stand corrected."
+   },
+   "after": "45f44b7265b125e9",
+   "date": 1151876443008
+  },
+  {
+   "type": "add",
+   "id": "b9081c273abb881b",
+   "item": {
+    "type": "markdown",
+    "id": "b9081c273abb881b",
+    "text": "---"
+   },
+   "after": "e251e054a6d65b99",
+   "date": 1151876443009
+  },
+  {
+   "type": "add",
+   "id": "ff1c1a8aedf15a6c",
+   "item": {
+    "type": "markdown",
+    "id": "ff1c1a8aedf15a6c",
+    "text": "Well you discribed incomplete thought experiments, rationalizations, or .... I know there is a name for that sort of bogus argument you are describing and it is rampant....."
+   },
+   "after": "b9081c273abb881b",
+   "date": 1151876443010
+  }
+ ]
+}

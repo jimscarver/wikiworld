@@ -1,0 +1,112 @@
+{
+ "title": "ClemensFischer",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "90ebe34a06fd03b9",
+   "text": "mailto:ino-qc@spotteswoode.de.eu.org"
+  },
+  {
+   "type": "markdown",
+   "id": "1c0f01863284c592",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "63bc824f89dccfb4",
+   "text": "Hi [[ClemensFischer]], welcome to [[WikiWorld]]==== --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "da629578457de76c",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ea63ee7bef2e59c9",
+   "text": "Hello [[ClemensFischer]]==== Welcome! Please feel free to add, edit, refactor, and have fun here! ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "498a4fc9275bc117",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ClemensFischer",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "90ebe34a06fd03b9",
+   "item": {
+    "type": "markdown",
+    "id": "90ebe34a06fd03b9",
+    "text": "mailto:ino-qc@spotteswoode.de.eu.org"
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "1c0f01863284c592",
+   "item": {
+    "type": "markdown",
+    "id": "1c0f01863284c592",
+    "text": "---"
+   },
+   "after": "90ebe34a06fd03b9",
+   "date": 1151876421002
+  },
+  {
+   "type": "add",
+   "id": "63bc824f89dccfb4",
+   "item": {
+    "type": "markdown",
+    "id": "63bc824f89dccfb4",
+    "text": "Hi [[ClemensFischer]], welcome to [[WikiWorld]]==== --KenSchry"
+   },
+   "after": "1c0f01863284c592",
+   "date": 1151876421003
+  },
+  {
+   "type": "add",
+   "id": "da629578457de76c",
+   "item": {
+    "type": "markdown",
+    "id": "da629578457de76c",
+    "text": "## =="
+   },
+   "after": "63bc824f89dccfb4",
+   "date": 1151876421004
+  },
+  {
+   "type": "add",
+   "id": "ea63ee7bef2e59c9",
+   "item": {
+    "type": "markdown",
+    "id": "ea63ee7bef2e59c9",
+    "text": "Hello [[ClemensFischer]]==== Welcome! Please feel free to add, edit, refactor, and have fun here! ---StarPilot"
+   },
+   "after": "da629578457de76c",
+   "date": 1151876421005
+  },
+  {
+   "type": "add",
+   "id": "498a4fc9275bc117",
+   "item": {
+    "type": "markdown",
+    "id": "498a4fc9275bc117",
+    "text": "## =="
+   },
+   "after": "ea63ee7bef2e59c9",
+   "date": 1151876421006
+  }
+ ]
+}

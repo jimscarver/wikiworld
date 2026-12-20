@@ -1,0 +1,160 @@
+{
+ "title": "FastTrack",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ead4903ab5321824",
+   "text": "Usually, [[CurrentMainMotions]] are drawn from the top of the [[MainMotionsQueue]]."
+  },
+  {
+   "type": "markdown",
+   "id": "82013a45783b2f4a",
+   "text": "However, if the chair wishes, when it is time to replenish the [[CurrentMainMotions]] from the [[MainMotionsQueue]], they may choose  to add a special incidental [[FastTrack]] motion in lieu of moving a motion from the [[MainMotionsQueue]]. The [[FastTrack]] motion moves that the next CurrentMainMotion be chosen to be a given motion which is not at the top of the queue. The [[FastTrack]] motion is undebatable and the [[VotingPeriod]] begins as soon as it is placed on the [[CurrentMainMotions]] page."
+  },
+  {
+   "type": "markdown",
+   "id": "d7e276c9f3358c82",
+   "text": "(the chair may actually break the queue ordering by general consent, but anyone may raise a PointOfOrder to force the chair to either follow the given ordering or to propose a [[FastTrack]] motion)."
+  },
+  {
+   "type": "markdown",
+   "id": "8ff1305cc8471de6",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "197418cffacd89d0",
+   "text": "=== References"
+  },
+  {
+   "type": "markdown",
+   "id": "6a0b63db630c118d",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "f0e77f31c0cec88f",
+   "text": "I don't know what the proper reference would be here, if any."
+  },
+  {
+   "type": "markdown",
+   "id": "5bec2d35cee4b485",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "918afe5fd319e124",
+   "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "FastTrack",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ead4903ab5321824",
+   "item": {
+    "type": "markdown",
+    "id": "ead4903ab5321824",
+    "text": "Usually, [[CurrentMainMotions]] are drawn from the top of the [[MainMotionsQueue]]."
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "82013a45783b2f4a",
+   "item": {
+    "type": "markdown",
+    "id": "82013a45783b2f4a",
+    "text": "However, if the chair wishes, when it is time to replenish the [[CurrentMainMotions]] from the [[MainMotionsQueue]], they may choose  to add a special incidental [[FastTrack]] motion in lieu of moving a motion from the [[MainMotionsQueue]]. The [[FastTrack]] motion moves that the next CurrentMainMotion be chosen to be a given motion which is not at the top of the queue. The [[FastTrack]] motion is undebatable and the [[VotingPeriod]] begins as soon as it is placed on the [[CurrentMainMotions]] page."
+   },
+   "after": "ead4903ab5321824",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "d7e276c9f3358c82",
+   "item": {
+    "type": "markdown",
+    "id": "d7e276c9f3358c82",
+    "text": "(the chair may actually break the queue ordering by general consent, but anyone may raise a PointOfOrder to force the chair to either follow the given ordering or to propose a [[FastTrack]] motion)."
+   },
+   "after": "82013a45783b2f4a",
+   "date": 1151876427003
+  },
+  {
+   "type": "add",
+   "id": "8ff1305cc8471de6",
+   "item": {
+    "type": "markdown",
+    "id": "8ff1305cc8471de6",
+    "text": "---"
+   },
+   "after": "d7e276c9f3358c82",
+   "date": 1151876427004
+  },
+  {
+   "type": "add",
+   "id": "197418cffacd89d0",
+   "item": {
+    "type": "markdown",
+    "id": "197418cffacd89d0",
+    "text": "=== References"
+   },
+   "after": "8ff1305cc8471de6",
+   "date": 1151876427005
+  },
+  {
+   "type": "add",
+   "id": "6a0b63db630c118d",
+   "item": {
+    "type": "markdown",
+    "id": "6a0b63db630c118d",
+    "text": "## ="
+   },
+   "after": "197418cffacd89d0",
+   "date": 1151876427006
+  },
+  {
+   "type": "add",
+   "id": "f0e77f31c0cec88f",
+   "item": {
+    "type": "markdown",
+    "id": "f0e77f31c0cec88f",
+    "text": "I don't know what the proper reference would be here, if any."
+   },
+   "after": "6a0b63db630c118d",
+   "date": 1151876427007
+  },
+  {
+   "type": "add",
+   "id": "5bec2d35cee4b485",
+   "item": {
+    "type": "markdown",
+    "id": "5bec2d35cee4b485",
+    "text": "---"
+   },
+   "after": "f0e77f31c0cec88f",
+   "date": 1151876427008
+  },
+  {
+   "type": "add",
+   "id": "918afe5fd319e124",
+   "item": {
+    "type": "markdown",
+    "id": "918afe5fd319e124",
+    "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+   },
+   "after": "5bec2d35cee4b485",
+   "date": 1151876427009
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "title": "PhpWiki2MediaWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2d58337ff04c02b2",
+   "text": "[[PhpWiki]] is non standard and not well supported lately.  [[WikiWorld]] moved to a Http://eies.org new server with Http://php.net php5.  Running [[WikiWorld]] failed miserably using either the php4 version it was using or importing into the latest php5 version, so [[WE]] decided it was time to convert to a more standard wiki, the one used by Http://wikipedia.org Wikipedia."
+  },
+  {
+   "type": "markdown",
+   "id": "83c2931131cb4633",
+   "text": "We used shell and sed like this:"
+  },
+  {
+   "type": "markdown",
+   "id": "5170631e843c5f3b",
+   "text": "[http://meta.wikimedia.org/wiki/Documentation:PhpWiki_conversion http://meta.wikimedia.org/wiki/Documentation:PhpWiki_conversion]"
+  },
+  {
+   "type": "markdown",
+   "id": "84011c4cdec7bf68",
+   "text": "I enhanced it to encode bare [[WikiWord]]s, %%% newlines, and <verbatim> markups"
+  },
+  {
+   "type": "code",
+   "id": "d610188e139e733c",
+   "text": " cat phpwikiconvert\n# typeset markup\ns/_\\([^_]*\\)_/''\\1''/g  # italic -- OK\ns/\\*\\([^\\*]*\\)\\*/'''\\1'''/g  # boldface -- OK\ns!=\\([^=]*\\)=!<code>\\1</code>!g  # fixed-width -- OK\n\n# header markup -- OK\ns/!!!\\(.*\\)$/==\\1==/g\ns/!!\\(.*\\)$/===\\1===/g\ns/!\\(.*\\)$/====\\1====/g\n\n# table markup (hopefully)\ns!\\([^|][^|]*\\)|!\\1||!g\ns!^|!|-\\n|!g  # convert row start -- OK\ns!.*plugin OldStyleTable.*!\\{\\|!  # convert table start -- mostly OK\ns!^?>$!\\|\\}!  # convert table end -- mostly OK\n\n# link markup\ns!\\[\\(.*\\)|\\(http.*\\)]![\\2 \\1]!g  # url format -- OK\ns!\\[\\(.*\\)|\\(.*\\)\\]![\\2|\\1]!g  # switch display and link text -- OK\ns!\\[\\([^]]*\\)\\]![[\\1]]!g  # double bracketize -- OK\ns!\\[\\[\\(http.*\\)\\]\\]![\\1]!g  # undo double-bracketing urls by above -- OK\n\n# redirects\ns!<?plugin RedirectTo page=\\(.*\\)?>!#REDIRECT [[\\1]]!\n\n# quotes\ns!\"!\\\\\"!g\n\n# %%% newlines - jim\ns/!%%%/<br>/\ns/<verbatim>/<pre>/\ns!</vertatim>!</ pre>! # take out space b4 running - jim\n#wikiwords - jim - allowing numbers added afterwards\ns/^\\([A-Z][a-z0-9][a-z0-9]*[A-Z][A-Za-z0-9]*\\)/[[\\1]]/\ns/ \\([A-Z][a-z0-9][a-z0-9]*[A-Z][A-Za-z0-9]*\\)/ [[\\1]]/g"
+  },
+  {
+   "type": "markdown",
+   "id": "d503361eb7e7c16a",
+   "text": "Files in the converted directory containing double back slashes got errors which I fixed by hand"
+  },
+  {
+   "type": "markdown",
+   "id": "a4cd2f448c5a7bcf",
+   "text": "grep -l \"\\\\\\\\\\\\\\\\\" *  # will list any having double slashes"
+  },
+  {
+   "type": "markdown",
+   "id": "427f64b2a6d27185",
+   "text": "Files orginally having space in the name were not loaded with spaces in the name so I updated the load script to fix that. <pre> for file in *; do title=`echo $file|sed 's!/!/!g;s|_| |g'|perl -n -e \"print ucfirst;\"` cat <<END | mysql -u <username> -p<password> <databasename> INSERT INTO page (page_id, page_namespace, page_title, page_counter, page_restrictions, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len) VALUES (NULL,0, \"$title\", 0,, 0, 1, RAND(), NOW() 0, 0, LENGTH(\"`cat $file`\"));"
+  },
+  {
+   "type": "markdown",
+   "id": "5fa3bf6e8c538db8",
+   "text": "INSERT INTO text (old_id, old_text, old_flags) VALUES (NULL, \"`cat $file`\", \"utf-8\");"
+  },
+  {
+   "type": "markdown",
+   "id": "cd6b01a52b59c0f0",
+   "text": "INSERT INTO revision (rev_id, rev_page, rev_text_id, rev_comment, rev_minor_edit, rev_user, rev_user_text, rev_timestamp) SELECT NULL, page_id, LAST_INSERT_ID(),\"PhpWikiMigration\", 0, 1 ,\"Admin\", NOW() 0 FROM page WHERE page_title = \"$title\";"
+  },
+  {
+   "type": "markdown",
+   "id": "8e253b8befa71a39",
+   "text": "UPDATE page,revision SET page.page_latest = LAST_INSERT_ID() WHERE page.page_id = revision.rev_page"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PhpWiki2MediaWiki",
+    "story": []
+   },
+   "date": 1151970656000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "2d58337ff04c02b2",
+   "item": {
+    "type": "markdown",
+    "id": "2d58337ff04c02b2",
+    "text": "[[PhpWiki]] is non standard and not well supported lately.  [[WikiWorld]] moved to a Http://eies.org new server with Http://php.net php5.  Running [[WikiWorld]] failed miserably using either the php4 version it was using or importing into the latest php5 version, so [[WE]] decided it was time to convert to a more standard wiki, the one used by Http://wikipedia.org Wikipedia."
+   },
+   "date": 1151970656001
+  },
+  {
+   "type": "add",
+   "id": "83c2931131cb4633",
+   "item": {
+    "type": "markdown",
+    "id": "83c2931131cb4633",
+    "text": "We used shell and sed like this:"
+   },
+   "after": "2d58337ff04c02b2",
+   "date": 1151970656002
+  },
+  {
+   "type": "add",
+   "id": "5170631e843c5f3b",
+   "item": {
+    "type": "markdown",
+    "id": "5170631e843c5f3b",
+    "text": "[http://meta.wikimedia.org/wiki/Documentation:PhpWiki_conversion http://meta.wikimedia.org/wiki/Documentation:PhpWiki_conversion]"
+   },
+   "after": "83c2931131cb4633",
+   "date": 1151970656003
+  },
+  {
+   "type": "add",
+   "id": "84011c4cdec7bf68",
+   "item": {
+    "type": "markdown",
+    "id": "84011c4cdec7bf68",
+    "text": "I enhanced it to encode bare [[WikiWord]]s, %%% newlines, and <verbatim> markups"
+   },
+   "after": "5170631e843c5f3b",
+   "date": 1151970656004
+  },
+  {
+   "type": "add",
+   "id": "d610188e139e733c",
+   "item": {
+    "type": "code",
+    "id": "d610188e139e733c",
+    "text": " cat phpwikiconvert\n# typeset markup\ns/_\\([^_]*\\)_/''\\1''/g  # italic -- OK\ns/\\*\\([^\\*]*\\)\\*/'''\\1'''/g  # boldface -- OK\ns!=\\([^=]*\\)=!<code>\\1</code>!g  # fixed-width -- OK\n\n# header markup -- OK\ns/!!!\\(.*\\)$/==\\1==/g\ns/!!\\(.*\\)$/===\\1===/g\ns/!\\(.*\\)$/====\\1====/g\n\n# table markup (hopefully)\ns!\\([^|][^|]*\\)|!\\1||!g\ns!^|!|-\\n|!g  # convert row start -- OK\ns!.*plugin OldStyleTable.*!\\{\\|!  # convert table start -- mostly OK\ns!^?>$!\\|\\}!  # convert table end -- mostly OK\n\n# link markup\ns!\\[\\(.*\\)|\\(http.*\\)]![\\2 \\1]!g  # url format -- OK\ns!\\[\\(.*\\)|\\(.*\\)\\]![\\2|\\1]!g  # switch display and link text -- OK\ns!\\[\\([^]]*\\)\\]![[\\1]]!g  # double bracketize -- OK\ns!\\[\\[\\(http.*\\)\\]\\]![\\1]!g  # undo double-bracketing urls by above -- OK\n\n# redirects\ns!<?plugin RedirectTo page=\\(.*\\)?>!#REDIRECT [[\\1]]!\n\n# quotes\ns!\"!\\\\\"!g\n\n# %%% newlines - jim\ns/!%%%/<br>/\ns/<verbatim>/<pre>/\ns!</vertatim>!</ pre>! # take out space b4 running - jim\n#wikiwords - jim\ns/^\\([A-Z][a-z0-9][a-z0-9]*[A-Z][A-Za-z0-9]*\\)/[[\\1]]/\ns/ \\([A-Z][a-z0-9][a-z0-9]*[A-Z][A-Za-z0-9]*\\)/ [[\\1]]/g"
+   },
+   "after": "84011c4cdec7bf68",
+   "date": 1151970656005
+  },
+  {
+   "type": "add",
+   "id": "8e253b8befa71a39",
+   "item": {
+    "type": "markdown",
+    "id": "8e253b8befa71a39",
+    "text": "---"
+   },
+   "after": "d610188e139e733c",
+   "date": 1151970656006
+  },
+  {
+   "type": "add",
+   "id": "56fe2f7851b3da31",
+   "item": {
+    "type": "markdown",
+    "id": "56fe2f7851b3da31",
+    "text": "This patch it after model is for fixing things using php which we might look at:"
+   },
+   "after": "8e253b8befa71a39",
+   "date": 1151970656007
+  },
+  {
+   "type": "add",
+   "id": "57afe94fe83bde5b",
+   "item": {
+    "type": "markdown",
+    "id": "57afe94fe83bde5b",
+    "text": "[http://www.webforce.co.nz/phpwiki2mediawiki.php.txt http://www.webforce.co.nz/phpwiki2mediawiki.php.txt]"
+   },
+   "after": "56fe2f7851b3da31",
+   "date": 1151970656008
+  },
+  {
+   "type": "edit",
+   "id": "d610188e139e733c",
+   "item": {
+    "type": "code",
+    "id": "d610188e139e733c",
+    "text": " cat phpwikiconvert\n# typeset markup\ns/_\\([^_]*\\)_/''\\1''/g  # italic -- OK\ns/\\*\\([^\\*]*\\)\\*/'''\\1'''/g  # boldface -- OK\ns!=\\([^=]*\\)=!<code>\\1</code>!g  # fixed-width -- OK\n\n# header markup -- OK\ns/!!!\\(.*\\)$/==\\1==/g\ns/!!\\(.*\\)$/===\\1===/g\ns/!\\(.*\\)$/====\\1====/g\n\n# table markup (hopefully)\ns!\\([^|][^|]*\\)|!\\1||!g\ns!^|!|-\\n|!g  # convert row start -- OK\ns!.*plugin OldStyleTable.*!\\{\\|!  # convert table start -- mostly OK\ns!^?>$!\\|\\}!  # convert table end -- mostly OK\n\n# link markup\ns!\\[\\(.*\\)|\\(http.*\\)]![\\2 \\1]!g  # url format -- OK\ns!\\[\\(.*\\)|\\(.*\\)\\]![\\2|\\1]!g  # switch display and link text -- OK\ns!\\[\\([^]]*\\)\\]![[\\1]]!g  # double bracketize -- OK\ns!\\[\\[\\(http.*\\)\\]\\]![\\1]!g  # undo double-bracketing urls by above -- OK\n\n# redirects\ns!<?plugin RedirectTo page=\\(.*\\)?>!#REDIRECT [[\\1]]!\n\n# quotes\ns!\"!\\\\\"!g\n\n# %%% newlines - jim\ns/!%%%/<br>/\ns/<verbatim>/<pre>/\ns!</vertatim>!</ pre>! # take out space b4 running - jim\n#wikiwords - jim - allowing numbers added afterwards\ns/^\\([A-Z][a-z0-9][a-z0-9]*[A-Z][A-Za-z0-9]*\\)/[[\\1]]/\ns/ \\([A-Z][a-z0-9][a-z0-9]*[A-Z][A-Za-z0-9]*\\)/ [[\\1]]/g"
+   },
+   "date": 1151971188000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "d503361eb7e7c16a",
+   "item": {
+    "type": "markdown",
+    "id": "d503361eb7e7c16a",
+    "text": "Files in the converted directory containing double back slashes got errors which I fixed by hand"
+   },
+   "after": "d610188e139e733c",
+   "date": 1152020607000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "a4cd2f448c5a7bcf",
+   "item": {
+    "type": "markdown",
+    "id": "a4cd2f448c5a7bcf",
+    "text": "grep -l \"\\\\\\\\\\\\\\\\\" *  # will list any having double slashes"
+   },
+   "after": "d503361eb7e7c16a",
+   "date": 1152020607001
+  },
+  {
+   "type": "add",
+   "id": "427f64b2a6d27185",
+   "item": {
+    "type": "markdown",
+    "id": "427f64b2a6d27185",
+    "text": "Files orginally having space in the name were not loaded with spaces in the name so I updated the load script to fix that."
+   },
+   "after": "a4cd2f448c5a7bcf",
+   "date": 1152020607002
+  },
+  {
+   "type": "add",
+   "id": "5fa3bf6e8c538db8",
+   "item": {
+    "type": "code",
+    "id": "5fa3bf6e8c538db8",
+    "text": "for file in *; do\ntitle=`echo $file|sed 's!%2F!/!g;s|_| |g'|perl -n -e \"print ucfirst;\"`\ncat <<END | mysql -u <username> -p<password> <databasename>\nINSERT INTO page\n(page_id, page_namespace, page_title, page_counter, page_restrictions, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len)\nVALUES\n(NULL,0, \"$title\", 0,'', 0, 1, RAND(), NOW()+0, 0, LENGTH(\"`cat $file`\"));\n\nINSERT INTO text (old_id, old_text, old_flags)\nVALUES (NULL, \"`cat $file`\", \"utf-8\");\n\nINSERT INTO revision\n(rev_id, rev_page, rev_text_id, rev_comment, rev_minor_edit, rev_user, rev_user_text, rev_timestamp)\nSELECT NULL, page_id, LAST_INSERT_ID(),\"PhpWikiMigration\", 0, 1 ,\"Admin\", NOW()+0 FROM page WHERE page_title = \"$title\";\n\nUPDATE page,revision\nSET page.page_latest = LAST_INSERT_ID()\nWHERE page.page_id = revision.rev_page && revision.rev_id = LAST_INSERT_ID();\n\nEND\ndone"
+   },
+   "after": "427f64b2a6d27185",
+   "date": 1152020607003
+  },
+  {
+   "type": "add",
+   "id": "cd6b01a52b59c0f0",
+   "item": {
+    "type": "markdown",
+    "id": "cd6b01a52b59c0f0",
+    "text": "only the second line was changed adding ;s|_| |g to the sed command.  More %XX values should be fixed here as many ended up in the text."
+   },
+   "after": "5fa3bf6e8c538db8",
+   "date": 1152020607004
+  },
+  {
+   "type": "edit",
+   "id": "427f64b2a6d27185",
+   "item": {
+    "type": "markdown",
+    "id": "427f64b2a6d27185",
+    "text": "Files orginally having space in the name were not loaded with spaces in the name so I updated the load script to fix that. <pre> for file in *; do title=`echo $file|sed 's!/!/!g;s|_| |g'|perl -n -e \"print ucfirst;\"` cat <<END | mysql -u <username> -p<password> <databasename> INSERT INTO page (page_id, page_namespace, page_title, page_counter, page_restrictions, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len) VALUES (NULL,0, \"$title\", 0,, 0, 1, RAND(), NOW() 0, 0, LENGTH(\"`cat $file`\"));"
+   },
+   "date": 1176252883000,
+   "author": "200.238.102.162"
+  },
+  {
+   "type": "edit",
+   "id": "5fa3bf6e8c538db8",
+   "item": {
+    "type": "markdown",
+    "id": "5fa3bf6e8c538db8",
+    "text": "INSERT INTO text (old_id, old_text, old_flags) VALUES (NULL, \"`cat $file`\", \"utf-8\");"
+   },
+   "date": 1176252883001
+  },
+  {
+   "type": "edit",
+   "id": "cd6b01a52b59c0f0",
+   "item": {
+    "type": "markdown",
+    "id": "cd6b01a52b59c0f0",
+    "text": "INSERT INTO revision (rev_id, rev_page, rev_text_id, rev_comment, rev_minor_edit, rev_user, rev_user_text, rev_timestamp) SELECT NULL, page_id, LAST_INSERT_ID(),\"PhpWikiMigration\", 0, 1 ,\"Admin\", NOW() 0 FROM page WHERE page_title = \"$title\";"
+   },
+   "date": 1176252883002
+  },
+  {
+   "type": "edit",
+   "id": "8e253b8befa71a39",
+   "item": {
+    "type": "markdown",
+    "id": "8e253b8befa71a39",
+    "text": "UPDATE page,revision SET page.page_latest = LAST_INSERT_ID() WHERE page.page_id = revision.rev_page"
+   },
+   "date": 1176252883003
+  },
+  {
+   "type": "remove",
+   "id": "56fe2f7851b3da31",
+   "date": 1176252883004
+  },
+  {
+   "type": "remove",
+   "id": "57afe94fe83bde5b",
+   "date": 1176252883005
+  }
+ ]
+}

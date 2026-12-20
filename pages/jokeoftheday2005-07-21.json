@@ -1,0 +1,144 @@
+{
+ "title": "JokeOfTheDay.2005-07-21",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "daac6f17d1dbbc94",
+   "text": "[[JokeOfTheDay]]"
+  },
+  {
+   "type": "markdown",
+   "id": "6a3fdbc1331aab79",
+   "text": "A burglar broke into a house one night. He shined his flashlight around, looking for valuables, and when he picked up a CD player to place in his sack, a strange, disembodied voice echoed from the dark saying,   \"Jesus is watching you.\""
+  },
+  {
+   "type": "markdown",
+   "id": "bdaee35d8924aa7e",
+   "text": "He nearly jumped out of his skin, clicked his flashlight out, and froze.   When he heard nothing more after a bit, he shook his head, promised himself a vacation after the next big score, then clicked the light on and began searching for more valuables.   Just as he pulled the stereo out so he could disconnect the wires, clear as a bell he heard, \"Jesus is watching you.\""
+  },
+  {
+   "type": "markdown",
+   "id": "801244742c9bdf66",
+   "text": "Freaked out, he shone his light around frantically, looking for the source of the voice.  Finally, in the corner of the room,  his flashlight beam came to rest on a parrot. \"Did you say that?\"  He hissed at the parrot."
+  },
+  {
+   "type": "markdown",
+   "id": "744751580f0390e1",
+   "text": "\"Yep,\" the parrot confessed, then squawked, \"I'm just trying to warn you.\"  The burglar relaxed. \"Warn me, huh? Who in the world are you?\""
+  },
+  {
+   "type": "markdown",
+   "id": "8a62989e603f2c94",
+   "text": "\"Moses,\" replied the bird."
+  },
+  {
+   "type": "markdown",
+   "id": "9ffa4a741dc96d84",
+   "text": "\"Moses?\" the burglar laughed. \"What kind of people would name a bird Moses?\""
+  },
+  {
+   "type": "markdown",
+   "id": "e9da1ab9fe37712b",
+   "text": "\"The kind of people that would name a rottweiler Jesus.  Go get him Jesus.\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2005-07-21",
+    "story": []
+   },
+   "date": 1151876432000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "daac6f17d1dbbc94",
+   "item": {
+    "type": "markdown",
+    "id": "daac6f17d1dbbc94",
+    "text": "[[JokeOfTheDay]]"
+   },
+   "date": 1151876432001
+  },
+  {
+   "type": "add",
+   "id": "6a3fdbc1331aab79",
+   "item": {
+    "type": "markdown",
+    "id": "6a3fdbc1331aab79",
+    "text": "A burglar broke into a house one night. He shined his flashlight around, looking for valuables, and when he picked up a CD player to place in his sack, a strange, disembodied voice echoed from the dark saying,   \"Jesus is watching you.\""
+   },
+   "after": "daac6f17d1dbbc94",
+   "date": 1151876432002
+  },
+  {
+   "type": "add",
+   "id": "bdaee35d8924aa7e",
+   "item": {
+    "type": "markdown",
+    "id": "bdaee35d8924aa7e",
+    "text": "He nearly jumped out of his skin, clicked his flashlight out, and froze.   When he heard nothing more after a bit, he shook his head, promised himself a vacation after the next big score, then clicked the light on and began searching for more valuables.   Just as he pulled the stereo out so he could disconnect the wires, clear as a bell he heard, \"Jesus is watching you.\""
+   },
+   "after": "6a3fdbc1331aab79",
+   "date": 1151876432003
+  },
+  {
+   "type": "add",
+   "id": "801244742c9bdf66",
+   "item": {
+    "type": "markdown",
+    "id": "801244742c9bdf66",
+    "text": "Freaked out, he shone his light around frantically, looking for the source of the voice.  Finally, in the corner of the room,  his flashlight beam came to rest on a parrot. \"Did you say that?\"  He hissed at the parrot."
+   },
+   "after": "bdaee35d8924aa7e",
+   "date": 1151876432004
+  },
+  {
+   "type": "add",
+   "id": "744751580f0390e1",
+   "item": {
+    "type": "markdown",
+    "id": "744751580f0390e1",
+    "text": "\"Yep,\" the parrot confessed, then squawked, \"I'm just trying to warn you.\"  The burglar relaxed. \"Warn me, huh? Who in the world are you?\""
+   },
+   "after": "801244742c9bdf66",
+   "date": 1151876432005
+  },
+  {
+   "type": "add",
+   "id": "8a62989e603f2c94",
+   "item": {
+    "type": "markdown",
+    "id": "8a62989e603f2c94",
+    "text": "\"Moses,\" replied the bird."
+   },
+   "after": "744751580f0390e1",
+   "date": 1151876432006
+  },
+  {
+   "type": "add",
+   "id": "9ffa4a741dc96d84",
+   "item": {
+    "type": "markdown",
+    "id": "9ffa4a741dc96d84",
+    "text": "\"Moses?\" the burglar laughed. \"What kind of people would name a bird Moses?\""
+   },
+   "after": "8a62989e603f2c94",
+   "date": 1151876432007
+  },
+  {
+   "type": "add",
+   "id": "e9da1ab9fe37712b",
+   "item": {
+    "type": "markdown",
+    "id": "e9da1ab9fe37712b",
+    "text": "\"The kind of people that would name a rottweiler Jesus.  Go get him Jesus.\""
+   },
+   "after": "9ffa4a741dc96d84",
+   "date": 1151876432008
+  }
+ ]
+}

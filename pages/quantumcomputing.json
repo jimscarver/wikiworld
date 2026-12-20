@@ -1,0 +1,400 @@
+{
+ "title": "QuantumComputing",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "198d6132853bd5e3",
+   "text": "A lot of the ado about quantum computing is really very funny. In the 70's we had a version of the quantum computer called and optical computer programmed using holograms. These amazing devices could do complex problems like pattern recognition instantaneously."
+  },
+  {
+   "type": "markdown",
+   "id": "29b0f7c22264aa4f",
+   "text": "One cool example was a hologram of the word God which when illuminated by a laser through the rear into a page of the Bible would make a bright spot everywhere the word God appeared on the page, instantly===="
+  },
+  {
+   "type": "markdown",
+   "id": "96b13a0aa238e720",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "c3d98f191deef7ea",
+   "text": "The new quantum computers are not that different, the same quantum processes are involved, but they may eventually prove to be more practical. They are still in the \"toy\" stage and are likely to have only token application for many years."
+  },
+  {
+   "type": "markdown",
+   "id": "49f61d6f394fa0ed",
+   "text": "First of all, we are now solving problems proven intractable by other means, notably digitally simulated neural networks and evolutionary programming. Quantum computers will not replace these techniques for quite a while and the improvements will be marginal if any for a much longer while. There will not be a revolution in computing due to quantum computing."
+  },
+  {
+   "type": "markdown",
+   "id": "7af486637a166d2d",
+   "text": "There are two aspects of quantum computing that are quite interesting. One is they use QBIT logic, where the state of things in the present is indeterminate until the state value is used in the future."
+  },
+  {
+   "type": "markdown",
+   "id": "bd6bdcce87bae0eb",
+   "text": "This delayed value reasoning actually gives different answers than classical logic for the same problems and the answers seem apply better to the real world because the include a time dimension absent in classical logic. See [[QuantumLogic]]"
+  },
+  {
+   "type": "markdown",
+   "id": "b3424ad7f9ef6ca2",
+   "text": "The second aspect is that the future values are all computed in parallel yielding potentially high speed, near instantaneous results depending on the problem setup."
+  },
+  {
+   "type": "markdown",
+   "id": "b348c140badbe360",
+   "text": "But the problems will be finite and the solutions will be finite. In the quantum, nature herself has a finite nature, But with a large number of QBITS it will seem practically infinite."
+  },
+  {
+   "type": "markdown",
+   "id": "4aab337c7d339344",
+   "text": "\"I believe that such a computer could be capable of producing a virtual reality with (near) infinite possibilities for an (near) infinite number of individuals linked to it.\" - the Matrix :)"
+  },
+  {
+   "type": "markdown",
+   "id": "dbbbd8adda5b7f52",
+   "text": "Absolutely===="
+  },
+  {
+   "type": "markdown",
+   "id": "ceba3c20cfd6a928",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "71aea0925b235d48",
+   "text": "I know this from first hand knowledge, I call it the physical world. The universe is after all nothing but a quantum computer with a gazillion QBITS."
+  },
+  {
+   "type": "markdown",
+   "id": "acaa5256db8661da",
+   "text": "Quantum computers, like the old analog and optical computers, for most applications will be simulated on ordinary sequential machines even when our computing elements are themselves quantum elements. Setting up problems for quantum computers is like trying to build an ocean liner out of Lego bricks. Testing real systems or digital simulations will be much easier than making a quantum models for the foreseeable future."
+  },
+  {
+   "type": "markdown",
+   "id": "f07b84992e02ed07",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "9b7b4db3f60ed135",
+   "text": "The nature of quantum communication is that it is discrete and private among the participants.  There are no definite states manifest between communication events because nothing happens to manifest them.  State change events are propagated by events either 100% or not at all.  It is not possible to probe the state of a qbit as it assumes a definite value when probed."
+  },
+  {
+   "type": "markdown",
+   "id": "1dc70acca82bfa52",
+   "text": "The mystique of the qbit is overrated.  No superposition of states or quantum entangelment is ever manifest.  It is equivalent to think of them as being in a state that is not manifest until an event occurs and the state change is manifest in some participant in the future.  The set of future potential participants will determine the outcome later."
+  },
+  {
+   "type": "markdown",
+   "id": "b0d5a33358428566",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7236205e3f2c33b6",
+   "text": "No probability has ever been measured.  Events happen or they don't, probabilities are emergent, not fundamental."
+  },
+  {
+   "type": "markdown",
+   "id": "ecd0a8418f804669",
+   "text": "You are in good company if you take QM literally and think reality really computes all the probabilities of everything before making a decision as to what happens or that everything that might happens actually happens in some other world.  Many great scientists including Penrose and even Wheeler may agree with you.  But I don't believe there is any magic in the quantum.  I don't believe the laws of physics are any different in quantum systems.  The probabilistic behavior of quantum systems is readily explained by irreducible incomplete knowledge.  There is no call to invoke special quantum powers.  For example, Hoofts article [http://arxiv.org/abs/quant-ph/0212095 http://arxiv.org/abs/quant-ph/0212095] confirms many prior results that show a deterministic underlying system is consistent with QM explained by loss of information locally.  Nobody ever witnessed a qbit and nobody ever will, what is manifest is discriminated in ordinary bits by actual participants.  There is no reason to think that eigenvalues that are not discerned by any actual participant exist anywhere but in our minds."
+  },
+  {
+   "type": "markdown",
+   "id": "01f8ce02c471d1fd",
+   "text": "It is true that there is tremendous parallelism in quantum interactions and there is no simpler mathematical model then the quantum system itself.  But, QM itself dictates that events happen discretely, 100%,  or they dont.  The probability of a measurable being manifest without a participant disposed to witness, bu QM itself, is zero.  We are limited in how we can know the possibilities, but the quantum is free manifest itself deterministically.  If we knew what measurement future participants would make and how they will propagate them we would not need to keep trace of all those possibilities.  We must consider all that might happen, but nature herself only need only manifest what actually happens.  Schrodindgers cat is either dead or alive, only our knowlege changes when we look and manifest it as alive or dead by making such a discrimination part of our world."
+  },
+  {
+   "type": "markdown",
+   "id": "3fc37ad1b8c1449e",
+   "text": "Despite the fact that the quantum need not be nearly so complex as our limited view of it must be, it still suggests our universe is a information processor with formidable power in an information ecology manifesting order on every scale.  From simple systems great complexity emerges."
+  },
+  {
+   "type": "markdown",
+   "id": "e033d5f4e04bf3c9",
+   "text": "Quantum theory does not distinguish between what happen and what might happen.  As scientists we ought to.  If you put aside orthodox QM for a moment and reconsider the arguments, the distintion is clear.  What exists is manifest by participants, nothing else exists.  Probabilities are not anything real.  The probability of rain does not cause rain, a cloud overhead with water falling out of it does."
+  },
+  {
+   "type": "markdown",
+   "id": "a22f8e434f509194",
+   "text": "--JimScarver"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "QuantumComputing",
+    "story": []
+   },
+   "date": 1151876438000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "198d6132853bd5e3",
+   "item": {
+    "type": "markdown",
+    "id": "198d6132853bd5e3",
+    "text": "A lot of the ado about quantum computing is really very funny. In the 70's we had a version of the quantum computer called and optical computer programmed using holograms. These amazing devices could do complex problems like pattern recognition instantaneously."
+   },
+   "date": 1151876438001
+  },
+  {
+   "type": "add",
+   "id": "29b0f7c22264aa4f",
+   "item": {
+    "type": "markdown",
+    "id": "29b0f7c22264aa4f",
+    "text": "One cool example was a hologram of the word God which when illuminated by a laser through the rear into a page of the Bible would make a bright spot everywhere the word God appeared on the page, instantly===="
+   },
+   "after": "198d6132853bd5e3",
+   "date": 1151876438002
+  },
+  {
+   "type": "add",
+   "id": "96b13a0aa238e720",
+   "item": {
+    "type": "markdown",
+    "id": "96b13a0aa238e720",
+    "text": "## =="
+   },
+   "after": "29b0f7c22264aa4f",
+   "date": 1151876438003
+  },
+  {
+   "type": "add",
+   "id": "c3d98f191deef7ea",
+   "item": {
+    "type": "markdown",
+    "id": "c3d98f191deef7ea",
+    "text": "The new quantum computers are not that different, the same quantum processes are involved, but they may eventually prove to be more practical. They are still in the \"toy\" stage and are likely to have only token application for many years."
+   },
+   "after": "96b13a0aa238e720",
+   "date": 1151876438004
+  },
+  {
+   "type": "add",
+   "id": "49f61d6f394fa0ed",
+   "item": {
+    "type": "markdown",
+    "id": "49f61d6f394fa0ed",
+    "text": "First of all, we are now solving problems proven intractable by other means, notably digitally simulated neural networks and evolutionary programming. Quantum computers will not replace these techniques for quite a while and the improvements will be marginal if any for a much longer while. There will not be a revolution in computing due to quantum computing."
+   },
+   "after": "c3d98f191deef7ea",
+   "date": 1151876438005
+  },
+  {
+   "type": "add",
+   "id": "7af486637a166d2d",
+   "item": {
+    "type": "markdown",
+    "id": "7af486637a166d2d",
+    "text": "There are two aspects of quantum computing that are quite interesting. One is they use QBIT logic, where the state of things in the present is indeterminate until the state value is used in the future."
+   },
+   "after": "49f61d6f394fa0ed",
+   "date": 1151876438006
+  },
+  {
+   "type": "add",
+   "id": "bd6bdcce87bae0eb",
+   "item": {
+    "type": "markdown",
+    "id": "bd6bdcce87bae0eb",
+    "text": "This delayed value reasoning actually gives different answers than classical logic for the same problems and the answers seem apply better to the real world because the include a time dimension absent in classical logic. See [[QuantumLogic]]"
+   },
+   "after": "7af486637a166d2d",
+   "date": 1151876438007
+  },
+  {
+   "type": "add",
+   "id": "b3424ad7f9ef6ca2",
+   "item": {
+    "type": "markdown",
+    "id": "b3424ad7f9ef6ca2",
+    "text": "The second aspect is that the future values are all computed in parallel yielding potentially high speed, near instantaneous results depending on the problem setup."
+   },
+   "after": "bd6bdcce87bae0eb",
+   "date": 1151876438008
+  },
+  {
+   "type": "add",
+   "id": "b348c140badbe360",
+   "item": {
+    "type": "markdown",
+    "id": "b348c140badbe360",
+    "text": "But the problems will be finite and the solutions will be finite. In the quantum, nature herself has a finite nature, But with a large number of QBITS it will seem practically infinite."
+   },
+   "after": "b3424ad7f9ef6ca2",
+   "date": 1151876438009
+  },
+  {
+   "type": "add",
+   "id": "4aab337c7d339344",
+   "item": {
+    "type": "markdown",
+    "id": "4aab337c7d339344",
+    "text": "\"I believe that such a computer could be capable of producing a virtual reality with (near) infinite possibilities for an (near) infinite number of individuals linked to it.\" - the Matrix :)"
+   },
+   "after": "b348c140badbe360",
+   "date": 1151876438010
+  },
+  {
+   "type": "add",
+   "id": "dbbbd8adda5b7f52",
+   "item": {
+    "type": "markdown",
+    "id": "dbbbd8adda5b7f52",
+    "text": "Absolutely===="
+   },
+   "after": "4aab337c7d339344",
+   "date": 1151876438011
+  },
+  {
+   "type": "add",
+   "id": "ceba3c20cfd6a928",
+   "item": {
+    "type": "markdown",
+    "id": "ceba3c20cfd6a928",
+    "text": "## =="
+   },
+   "after": "dbbbd8adda5b7f52",
+   "date": 1151876438012
+  },
+  {
+   "type": "add",
+   "id": "71aea0925b235d48",
+   "item": {
+    "type": "markdown",
+    "id": "71aea0925b235d48",
+    "text": "I know this from first hand knowledge, I call it the physical world. The universe is after all nothing but a quantum computer with a gazillion QBITS."
+   },
+   "after": "ceba3c20cfd6a928",
+   "date": 1151876438013
+  },
+  {
+   "type": "add",
+   "id": "acaa5256db8661da",
+   "item": {
+    "type": "markdown",
+    "id": "acaa5256db8661da",
+    "text": "Quantum computers, like the old analog and optical computers, for most applications will be simulated on ordinary sequential machines even when our computing elements are themselves quantum elements. Setting up problems for quantum computers is like trying to build an ocean liner out of Lego bricks. Testing real systems or digital simulations will be much easier than making a quantum models for the foreseeable future."
+   },
+   "after": "71aea0925b235d48",
+   "date": 1151876438014
+  },
+  {
+   "type": "add",
+   "id": "f07b84992e02ed07",
+   "item": {
+    "type": "markdown",
+    "id": "f07b84992e02ed07",
+    "text": "---"
+   },
+   "after": "acaa5256db8661da",
+   "date": 1151876438015
+  },
+  {
+   "type": "add",
+   "id": "9b7b4db3f60ed135",
+   "item": {
+    "type": "markdown",
+    "id": "9b7b4db3f60ed135",
+    "text": "The nature of quantum communication is that it is discrete and private among the participants.  There are no definite states manifest between communication events because nothing happens to manifest them.  State change events are propagated by events either 100% or not at all.  It is not possible to probe the state of a qbit as it assumes a definite value when probed."
+   },
+   "after": "f07b84992e02ed07",
+   "date": 1151876438016
+  },
+  {
+   "type": "add",
+   "id": "1dc70acca82bfa52",
+   "item": {
+    "type": "markdown",
+    "id": "1dc70acca82bfa52",
+    "text": "The mystique of the qbit is overrated.  No superposition of states or quantum entangelment is ever manifest.  It is equivalent to think of them as being in a state that is not manifest until an event occurs and the state change is manifest in some participant in the future.  The set of future potential participants will determine the outcome later."
+   },
+   "after": "9b7b4db3f60ed135",
+   "date": 1151876438017
+  },
+  {
+   "type": "add",
+   "id": "b0d5a33358428566",
+   "item": {
+    "type": "markdown",
+    "id": "b0d5a33358428566",
+    "text": "---"
+   },
+   "after": "1dc70acca82bfa52",
+   "date": 1151876438018
+  },
+  {
+   "type": "add",
+   "id": "7236205e3f2c33b6",
+   "item": {
+    "type": "markdown",
+    "id": "7236205e3f2c33b6",
+    "text": "No probability has ever been measured.  Events happen or they don't, probabilities are emergent, not fundamental."
+   },
+   "after": "b0d5a33358428566",
+   "date": 1151876438019
+  },
+  {
+   "type": "add",
+   "id": "ecd0a8418f804669",
+   "item": {
+    "type": "markdown",
+    "id": "ecd0a8418f804669",
+    "text": "You are in good company if you take QM literally and think reality really computes all the probabilities of everything before making a decision as to what happens or that everything that might happens actually happens in some other world.  Many great scientists including Penrose and even Wheeler may agree with you.  But I don't believe there is any magic in the quantum.  I don't believe the laws of physics are any different in quantum systems.  The probabilistic behavior of quantum systems is readily explained by irreducible incomplete knowledge.  There is no call to invoke special quantum powers.  For example, Hoofts article [http://arxiv.org/abs/quant-ph/0212095 http://arxiv.org/abs/quant-ph/0212095] confirms many prior results that show a deterministic underlying system is consistent with QM explained by loss of information locally.  Nobody ever witnessed a qbit and nobody ever will, what is manifest is discriminated in ordinary bits by actual participants.  There is no reason to think that eigenvalues that are not discerned by any actual participant exist anywhere but in our minds."
+   },
+   "after": "7236205e3f2c33b6",
+   "date": 1151876438020
+  },
+  {
+   "type": "add",
+   "id": "01f8ce02c471d1fd",
+   "item": {
+    "type": "markdown",
+    "id": "01f8ce02c471d1fd",
+    "text": "It is true that there is tremendous parallelism in quantum interactions and there is no simpler mathematical model then the quantum system itself.  But, QM itself dictates that events happen discretely, 100%,  or they dont.  The probability of a measurable being manifest without a participant disposed to witness, bu QM itself, is zero.  We are limited in how we can know the possibilities, but the quantum is free manifest itself deterministically.  If we knew what measurement future participants would make and how they will propagate them we would not need to keep trace of all those possibilities.  We must consider all that might happen, but nature herself only need only manifest what actually happens.  Schrodindgers cat is either dead or alive, only our knowlege changes when we look and manifest it as alive or dead by making such a discrimination part of our world."
+   },
+   "after": "ecd0a8418f804669",
+   "date": 1151876438021
+  },
+  {
+   "type": "add",
+   "id": "3fc37ad1b8c1449e",
+   "item": {
+    "type": "markdown",
+    "id": "3fc37ad1b8c1449e",
+    "text": "Despite the fact that the quantum need not be nearly so complex as our limited view of it must be, it still suggests our universe is a information processor with formidable power in an information ecology manifesting order on every scale.  From simple systems great complexity emerges."
+   },
+   "after": "01f8ce02c471d1fd",
+   "date": 1151876438022
+  },
+  {
+   "type": "add",
+   "id": "e033d5f4e04bf3c9",
+   "item": {
+    "type": "markdown",
+    "id": "e033d5f4e04bf3c9",
+    "text": "Quantum theory does not distinguish between what happen and what might happen.  As scientists we ought to.  If you put aside orthodox QM for a moment and reconsider the arguments, the distintion is clear.  What exists is manifest by participants, nothing else exists.  Probabilities are not anything real.  The probability of rain does not cause rain, a cloud overhead with water falling out of it does."
+   },
+   "after": "3fc37ad1b8c1449e",
+   "date": 1151876438023
+  },
+  {
+   "type": "add",
+   "id": "a22f8e434f509194",
+   "item": {
+    "type": "markdown",
+    "id": "a22f8e434f509194",
+    "text": "--JimScarver"
+   },
+   "after": "e033d5f4e04bf3c9",
+   "date": 1151876438024
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProcessModeling — WikiWorld</title>
+    <meta name="description" content="A process involves zero or more persons and zero or more things. A typical process involves getting these elements close to each other in space, but there are certainly…" />
+    <link rel="canonical" href="https://wikiworld.com/view/processmodeling/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/processmodeling.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>ProcessModeling</h1>
+      <article class="article"><p>A process involves zero or more persons and zero or more things.  A typical process involves getting these elements close to each other in space, but there are certainly (nontypical?) exceptions.  For the sake of simplicity, the first draft of a process model might deal only with the "typical" type of process.  This is especially true if the model is to draw heavily on SpatialModeling tactics such as SpringEmbedding.  I| (<a class="internal" href="/view/lorrainelee/" data-slug="lorrainelee">LorraineLee</a>)'m not recommending this, merely suggesting it.  If someone actually knows something about the subject, please do tell me I'm all wet and recommend whatever makes more sense.</p>
+<p>If <a class="internal" href="/view/wikiworld/" data-slug="wikiworld">WikiWorld</a> were to go forward with a process modeling project using SpatialModeling kludges, it might proceed along the following lines.  A processes might be represented in a database as having a name, as might a person or a thing.  An object class encompassing processes, persons and things (among possible other subclasses) might be apropos.  Although persons and things possess a certain tangibility or concreteness that processes do not, they have a sense of locality, at least in the case of "typical" (localized) processes.  I suggest trying a model which uses the process as an attractor for its associated tangible objects.</p>
+<p>Let's consider some examples.  I am using household processes as examples for a number of reasons:</p>
+<ul>
+<li>They involve consumer goods, which are the stuff of another project I'm interested in, <a class="internal" href="/view/pubwan/" data-slug="pubwan">PubWan</a></li>
+<li>The focus on consumable rather than capital goods might help avoid the complexities of capital financing.  Perhaps we can avoid an early loss of innocence brought on by a need to line up capital financing sources.</li>
+<li>They don't assume any professional knowledge (znanie) or knowhow (umetnost), so they make the early literature of WikiWorldProcessModeling accessible to most anyone.</li>
+</ul>
+<p>Here are two examples of household processes:</p>
+<ul>
+<li>Washing dishes using a dishwasher.</li>
+<li>Replenishing the drying agent in a dishwasher.</li>
+</ul>
+<p>These are two distinct but related household processes.  In practice they might be combined into one process, but usually are done at different frequencies, so modeling them as distinct processes seems to make sense.</p>
+<p>Here is how the process of using the dishwasher might be modeled:</p>
+<p>1,process,person-using-dishwasher 2,person,person 3,thing,semi-clean-dishes 4,thing,dishwasher 5,thing,dishwasher-detergent 6,thing,clean-dishes</p>
+<p>Although this is a household rather than a business process, it is certainly an economic process.  Objects 3 and 5 are "inputs", 6 is an "output", and 4 is a "capital asset", which in a formal business context would be a "depreciable asset".  Our present interest is in process modeling, not CashFlowModeling, so for our purposes our inputs and outputs serve as (graph-theoretic) connections to other processes, such as pre-washing dishes in a sink, or setting a table.</p>
+<p>Here is our other example process:</p>
+<p>7,process,person-feeding-dishwasher 2,person,person 4,thing,dishwasher 8,thing,drying-agent</p>
+<p>The leftmost number is a key, so objects common to the other process get their numbers restated.  Note that capital assets, like inputs and outputs, can be common to more than one process.  These eight objects can be arranged in a graph:</p>
+<p>{{0,1,1,1,1,1,0,0},{1,0,0,0,0,0,1,0},{1,0,0,0,0,0,0,0},{1,0,0,0,0,0,1,0},{1,0,0,0,0,0,0,0},{1,0,0,0,0,0,0,0},{0,1,0,1,0,0,0,1},{0,0,0,0,0,0,1,0}}</p>
+<p><a href="http://www.geocities.com/n8chz/graph.jpg" target="_blank" rel="noopener nofollow">http://www.geocities.com/n8chz/graph.jpg</a></p>
+<hr />
+<p>Wow. You use a different process modeling then what I am familiar with. Of course, I'm a software engineer, so my modeling is based on my design needs and what management finds acceptable as presentations.</p>
+<p>Just a note... geocities does not allow for direct linking to graphics. Would be best to make a link to the where people could see your graph.</p>
+<p>I would have modeled dish washing differently, as well.</p>
+<p>Standard Cleaning utilizing Dish Washer * Presuming: Empty Dishwasher * Presuming: Dishes( Dirty ) * Presuming: User - Actor( Person ) * Presuming: no errors or interruptions # Actor( Person ) opens the dish washer door. (Dish washer: Signal: Door Open) # Actor( Person ) loads dishes. # Actor( Person ) closes dish washer door. (Dish washer: Signal: Door Closed) # Actor( Person ) sets clean settings on Dish washer. (Dish washer: Signal: Settings Changed) # Actor( Person ) starts dish washer. (Dish washer: Signal: Start) # Dish washer washes dishes. (Dish washer: State: Washing {Note: See Work Substates}) # Dish washer done. # Actor( Person ) opens the dish washer door. (Dish washer: Signal: Door Open) # Actor( Person ) unloads dishes, putting them away in cabinet. # Actor( Person ) closes dish washer door. (Dish washer: Signal: Door Closed) Process completed.</p>
+<p>Notice that the key points I am concerned with is the interaction between the Actor and the dish washer system.</p>
+<p>Notice that the actual washing is a simple state, that can be further broken down into the sub-states of the washing/cleaning process.</p>
+<p>---StarPilot</p>
+<hr />
+<p>Your brand of process modeling is TemporalModeling and mine is SpacialModeling.  Neither gives the complete picture.  A very crude attempt to integrate some aspects of both is my essay "<a href="http://www.halfbakery.com/idea/city*20that*20never_20sleeps#1005711159" target="_blank" rel="noopener nofollow">http://www.halfbakery.com/idea/city<em>20that</em>20never_20sleeps#1005711159</a> City that never sleeps".</p></article><footer class="page-foot"><p>1 revision, 2006, by Admin.</p><p class="meta"><a href="/processmodeling.json">Page JSON</a> · <a href="/#/processmodeling">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20ProcessModeling">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

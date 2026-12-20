@@ -1,0 +1,560 @@
+{
+ "title": "CongressionalProcedure",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0229dbfd21b48b15",
+   "text": "This page is for discussing what sort of procedure [[AnewGo]] Congress will follow. As I indicated on that page, I feel that we need some sort of formal process."
+  },
+  {
+   "type": "markdown",
+   "id": "cc4e50a3791a7816",
+   "text": "I think we should start with [[RobertsRules]] of Order Revised, 1915 (public domain) version, and then simplify and modify the process to accomodate our needs."
+  },
+  {
+   "type": "markdown",
+   "id": "f068a68503410a02",
+   "text": "=== Why?"
+  },
+  {
+   "type": "markdown",
+   "id": "d497a64ea3dd5321",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "1d0b691fa7641318",
+   "text": "How would some form of [[RobertsRules]] help us?"
+  },
+  {
+   "type": "markdown",
+   "id": "fff5a1f97bd60a8e",
+   "text": "- Specifying what is the actual, adopted Law. (as opposed to what is merely discussion)"
+  },
+  {
+   "type": "markdown",
+   "id": "e1a32f06cb906e5d",
+   "text": "- Keeping track of proposed Resolutions. (everyone skimming every page in RecentChanges is too much to ask; we should have a small, manageable list of Motions under consideration at any one time)"
+  },
+  {
+   "type": "markdown",
+   "id": "2080089d7135c93d",
+   "text": "- Providing default procedures for various things we haven't thought of (like what to do if we have to suppress a member)"
+  },
+  {
+   "type": "markdown",
+   "id": "40de32e77045168b",
+   "text": "- Ensuring that Resolutions are given a proper airing before being considered Law."
+  },
+  {
+   "type": "markdown",
+   "id": "65dccd8d2ec3ca6b",
+   "text": "-- [[BayleShanks]]"
+  },
+  {
+   "type": "markdown",
+   "id": "308fd4004df228d8",
+   "text": "=== What to change?"
+  },
+  {
+   "type": "markdown",
+   "id": "69a9695395c0b1b6",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "f9c2c1af0fa62af4",
+   "text": "First, many things should be simplified."
+  },
+  {
+   "type": "markdown",
+   "id": "6ce2dc64d061c4e4",
+   "text": "Second, one of the primary concerns of Robert's Rules is to properly linearize debate (ensuring that only one person is speaking, and arranging for who that person is; ensuring that there is only one motion immediately under consideration). This is not necessary in our environment; one of the strengths of an online community is that multiple people can speak at once about multiple topics. So, we will be able to gut a lot of the Rules. However, I feel that we still need to have a notion of *which* motions are under consideration, even if that number is more than 1. This is to keep our workload in keeping up with the Congress manageable. -- [[BayleShanks]]"
+  },
+  {
+   "type": "markdown",
+   "id": "ed99549398536319",
+   "text": "=== Voting"
+  },
+  {
+   "type": "markdown",
+   "id": "ebdb95df4c7460f4",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "5cd46b5191bd3e2b",
+   "text": "We can discuss to what degree we want voting. My view is that consensus is not realistic for a body the size of a nation. It only takes 0.001% of citizens to decide that they would like to make an artistic point by halting all Congressional business  for a year."
+  },
+  {
+   "type": "markdown",
+   "id": "49c2e2c621e93331",
+   "text": "Consensus can be approximated by making the threshold of a vote high. For instance, if we required 99% of citizens voting on a proposal to be in favor of it, that's almost consensus. I would recommend a lower threshold; say, 80% (4 out of 5)."
+  },
+  {
+   "type": "markdown",
+   "id": "faf1f4acfb2c15f0",
+   "text": "I think there are better systems of voting out there than first past the post, majority vote, however, I think that system is a good one to start with; we can switch later."
+  },
+  {
+   "type": "markdown",
+   "id": "d7d5319672250647",
+   "text": "Finally, even if we want consensus, there might be value in making final decisions by consensus but ALSO having voting, \"for informational purposes\". That is, measures (or at least motions, like motion to table) could be passed by majority vote, but there could be a procedure for even a single citizen to say, \"I veto that vote\" afterwards. In other words, we could assume that everyone consents to what the votes say unless they say otherwise."
+  },
+  {
+   "type": "markdown",
+   "id": "690b1e040e2d4540",
+   "text": "I feel that when we finalize a Constitution, though, that document should be by consensus (that is, people only sign it if they agree to it). But discussion and creation of it could involve voting (or, alterating stages of voting and consensus)."
+  },
+  {
+   "type": "markdown",
+   "id": "6d58879d177d52a9",
+   "text": "-- [[BayleShanks]]"
+  },
+  {
+   "type": "markdown",
+   "id": "76b9e61b7c8bfd80",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "065c0bd52c954e59",
+   "text": "I agree with [[BayleShanks]] on several matters."
+  },
+  {
+   "type": "markdown",
+   "id": "8dc32f50ef2628db",
+   "text": "1. We certainly need to know when a proposed [[AnewGoAct]] goes into force (becomes an [[AnewGo]] Resolution ?).\n1. We need a way to track all current proposals. ([[ToDo]]: Create search for whatever formalizes out to become the keyword for [[AnewGoAct]]s.\n1. We need to be able to track all current [[AnewGo]] Resolutions. ;)"
+  },
+  {
+   "type": "markdown",
+   "id": "96130fab7c758e11",
+   "text": "However, I disagree on the proposed Voting threshold. One of the founding behaviours is that of CensensusByDefault. This works by presuming that only those that care about a particular individual issue will bother with it (whether for or against)."
+  },
+  {
+   "type": "markdown",
+   "id": "d3e99d9dd2413316",
+   "text": "Furthermore, we currently have the procedure that if you don't agree with an Act or Resolution, you file the matter with [[AnewGoCourt]], bringing your claim and reasoning forward there. This will bring the matter back up with the [[AnewGoCitizen]]ry, and eventually the court matter will be resolved, one way or another until something new has changed to all for an appeal. ;)"
+  },
+  {
+   "type": "markdown",
+   "id": "9f55ab544643a1f8",
+   "text": "Time to check out your other pages on this matter..."
+  },
+  {
+   "type": "markdown",
+   "id": "821b5990ddf89953",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "480b3f179c4d2663",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4de90113aed235fb",
+   "text": "See also [[VivartoSoftware]]."
+  },
+  {
+   "type": "markdown",
+   "id": "01cabc7dbbc39379",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "ccae3b4611a4049c",
+   "text": "I'm going to make some pages to refine my ideas along these lines. They will be in"
+  },
+  {
+   "type": "markdown",
+   "id": "a5e9dbaeaeaddd10",
+   "text": "[[CategoryCongressionalProcedure]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "CongressionalProcedure",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0229dbfd21b48b15",
+   "item": {
+    "type": "markdown",
+    "id": "0229dbfd21b48b15",
+    "text": "This page is for discussing what sort of procedure [[AnewGo]] Congress will follow. As I indicated on that page, I feel that we need some sort of formal process."
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "cc4e50a3791a7816",
+   "item": {
+    "type": "markdown",
+    "id": "cc4e50a3791a7816",
+    "text": "I think we should start with [[RobertsRules]] of Order Revised, 1915 (public domain) version, and then simplify and modify the process to accomodate our needs."
+   },
+   "after": "0229dbfd21b48b15",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "f068a68503410a02",
+   "item": {
+    "type": "markdown",
+    "id": "f068a68503410a02",
+    "text": "=== Why?"
+   },
+   "after": "cc4e50a3791a7816",
+   "date": 1151876422003
+  },
+  {
+   "type": "add",
+   "id": "d497a64ea3dd5321",
+   "item": {
+    "type": "markdown",
+    "id": "d497a64ea3dd5321",
+    "text": "## ="
+   },
+   "after": "f068a68503410a02",
+   "date": 1151876422004
+  },
+  {
+   "type": "add",
+   "id": "1d0b691fa7641318",
+   "item": {
+    "type": "markdown",
+    "id": "1d0b691fa7641318",
+    "text": "How would some form of [[RobertsRules]] help us?"
+   },
+   "after": "d497a64ea3dd5321",
+   "date": 1151876422005
+  },
+  {
+   "type": "add",
+   "id": "fff5a1f97bd60a8e",
+   "item": {
+    "type": "markdown",
+    "id": "fff5a1f97bd60a8e",
+    "text": "- Specifying what is the actual, adopted Law. (as opposed to what is merely discussion)"
+   },
+   "after": "1d0b691fa7641318",
+   "date": 1151876422006
+  },
+  {
+   "type": "add",
+   "id": "e1a32f06cb906e5d",
+   "item": {
+    "type": "markdown",
+    "id": "e1a32f06cb906e5d",
+    "text": "- Keeping track of proposed Resolutions. (everyone skimming every page in RecentChanges is too much to ask; we should have a small, manageable list of Motions under consideration at any one time)"
+   },
+   "after": "fff5a1f97bd60a8e",
+   "date": 1151876422007
+  },
+  {
+   "type": "add",
+   "id": "2080089d7135c93d",
+   "item": {
+    "type": "markdown",
+    "id": "2080089d7135c93d",
+    "text": "- Providing default procedures for various things we haven't thought of (like what to do if we have to suppress a member)"
+   },
+   "after": "e1a32f06cb906e5d",
+   "date": 1151876422008
+  },
+  {
+   "type": "add",
+   "id": "40de32e77045168b",
+   "item": {
+    "type": "markdown",
+    "id": "40de32e77045168b",
+    "text": "- Ensuring that Resolutions are given a proper airing before being considered Law."
+   },
+   "after": "2080089d7135c93d",
+   "date": 1151876422009
+  },
+  {
+   "type": "add",
+   "id": "65dccd8d2ec3ca6b",
+   "item": {
+    "type": "markdown",
+    "id": "65dccd8d2ec3ca6b",
+    "text": "-- [[BayleShanks]]"
+   },
+   "after": "40de32e77045168b",
+   "date": 1151876422010
+  },
+  {
+   "type": "add",
+   "id": "308fd4004df228d8",
+   "item": {
+    "type": "markdown",
+    "id": "308fd4004df228d8",
+    "text": "=== What to change?"
+   },
+   "after": "65dccd8d2ec3ca6b",
+   "date": 1151876422011
+  },
+  {
+   "type": "add",
+   "id": "69a9695395c0b1b6",
+   "item": {
+    "type": "markdown",
+    "id": "69a9695395c0b1b6",
+    "text": "## ="
+   },
+   "after": "308fd4004df228d8",
+   "date": 1151876422012
+  },
+  {
+   "type": "add",
+   "id": "f9c2c1af0fa62af4",
+   "item": {
+    "type": "markdown",
+    "id": "f9c2c1af0fa62af4",
+    "text": "First, many things should be simplified."
+   },
+   "after": "69a9695395c0b1b6",
+   "date": 1151876422013
+  },
+  {
+   "type": "add",
+   "id": "6ce2dc64d061c4e4",
+   "item": {
+    "type": "markdown",
+    "id": "6ce2dc64d061c4e4",
+    "text": "Second, one of the primary concerns of Robert's Rules is to properly linearize debate (ensuring that only one person is speaking, and arranging for who that person is; ensuring that there is only one motion immediately under consideration). This is not necessary in our environment; one of the strengths of an online community is that multiple people can speak at once about multiple topics. So, we will be able to gut a lot of the Rules. However, I feel that we still need to have a notion of *which* motions are under consideration, even if that number is more than 1. This is to keep our workload in keeping up with the Congress manageable. -- [[BayleShanks]]"
+   },
+   "after": "f9c2c1af0fa62af4",
+   "date": 1151876422014
+  },
+  {
+   "type": "add",
+   "id": "ed99549398536319",
+   "item": {
+    "type": "markdown",
+    "id": "ed99549398536319",
+    "text": "=== Voting"
+   },
+   "after": "6ce2dc64d061c4e4",
+   "date": 1151876422015
+  },
+  {
+   "type": "add",
+   "id": "ebdb95df4c7460f4",
+   "item": {
+    "type": "markdown",
+    "id": "ebdb95df4c7460f4",
+    "text": "## ="
+   },
+   "after": "ed99549398536319",
+   "date": 1151876422016
+  },
+  {
+   "type": "add",
+   "id": "5cd46b5191bd3e2b",
+   "item": {
+    "type": "markdown",
+    "id": "5cd46b5191bd3e2b",
+    "text": "We can discuss to what degree we want voting. My view is that consensus is not realistic for a body the size of a nation. It only takes 0.001% of citizens to decide that they would like to make an artistic point by halting all Congressional business  for a year."
+   },
+   "after": "ebdb95df4c7460f4",
+   "date": 1151876422017
+  },
+  {
+   "type": "add",
+   "id": "49c2e2c621e93331",
+   "item": {
+    "type": "markdown",
+    "id": "49c2e2c621e93331",
+    "text": "Consensus can be approximated by making the threshold of a vote high. For instance, if we required 99% of citizens voting on a proposal to be in favor of it, that's almost consensus. I would recommend a lower threshold; say, 80% (4 out of 5)."
+   },
+   "after": "5cd46b5191bd3e2b",
+   "date": 1151876422018
+  },
+  {
+   "type": "add",
+   "id": "faf1f4acfb2c15f0",
+   "item": {
+    "type": "markdown",
+    "id": "faf1f4acfb2c15f0",
+    "text": "I think there are better systems of voting out there than first past the post, majority vote, however, I think that system is a good one to start with; we can switch later."
+   },
+   "after": "49c2e2c621e93331",
+   "date": 1151876422019
+  },
+  {
+   "type": "add",
+   "id": "d7d5319672250647",
+   "item": {
+    "type": "markdown",
+    "id": "d7d5319672250647",
+    "text": "Finally, even if we want consensus, there might be value in making final decisions by consensus but ALSO having voting, \"for informational purposes\". That is, measures (or at least motions, like motion to table) could be passed by majority vote, but there could be a procedure for even a single citizen to say, \"I veto that vote\" afterwards. In other words, we could assume that everyone consents to what the votes say unless they say otherwise."
+   },
+   "after": "faf1f4acfb2c15f0",
+   "date": 1151876422020
+  },
+  {
+   "type": "add",
+   "id": "690b1e040e2d4540",
+   "item": {
+    "type": "markdown",
+    "id": "690b1e040e2d4540",
+    "text": "I feel that when we finalize a Constitution, though, that document should be by consensus (that is, people only sign it if they agree to it). But discussion and creation of it could involve voting (or, alterating stages of voting and consensus)."
+   },
+   "after": "d7d5319672250647",
+   "date": 1151876422021
+  },
+  {
+   "type": "add",
+   "id": "6d58879d177d52a9",
+   "item": {
+    "type": "markdown",
+    "id": "6d58879d177d52a9",
+    "text": "-- [[BayleShanks]]"
+   },
+   "after": "690b1e040e2d4540",
+   "date": 1151876422022
+  },
+  {
+   "type": "add",
+   "id": "76b9e61b7c8bfd80",
+   "item": {
+    "type": "markdown",
+    "id": "76b9e61b7c8bfd80",
+    "text": "---"
+   },
+   "after": "6d58879d177d52a9",
+   "date": 1151876422023
+  },
+  {
+   "type": "add",
+   "id": "065c0bd52c954e59",
+   "item": {
+    "type": "markdown",
+    "id": "065c0bd52c954e59",
+    "text": "I agree with [[BayleShanks]] on several matters."
+   },
+   "after": "76b9e61b7c8bfd80",
+   "date": 1151876422024
+  },
+  {
+   "type": "add",
+   "id": "8dc32f50ef2628db",
+   "item": {
+    "type": "markdown",
+    "id": "8dc32f50ef2628db",
+    "text": "1. We certainly need to know when a proposed [[AnewGoAct]] goes into force (becomes an [[AnewGo]] Resolution ?).\n1. We need a way to track all current proposals. ([[ToDo]]: Create search for whatever formalizes out to become the keyword for [[AnewGoAct]]s.\n1. We need to be able to track all current [[AnewGo]] Resolutions. ;)"
+   },
+   "after": "065c0bd52c954e59",
+   "date": 1151876422025
+  },
+  {
+   "type": "add",
+   "id": "96130fab7c758e11",
+   "item": {
+    "type": "markdown",
+    "id": "96130fab7c758e11",
+    "text": "However, I disagree on the proposed Voting threshold. One of the founding behaviours is that of CensensusByDefault. This works by presuming that only those that care about a particular individual issue will bother with it (whether for or against)."
+   },
+   "after": "8dc32f50ef2628db",
+   "date": 1151876422026
+  },
+  {
+   "type": "add",
+   "id": "d3e99d9dd2413316",
+   "item": {
+    "type": "markdown",
+    "id": "d3e99d9dd2413316",
+    "text": "Furthermore, we currently have the procedure that if you don't agree with an Act or Resolution, you file the matter with [[AnewGoCourt]], bringing your claim and reasoning forward there. This will bring the matter back up with the [[AnewGoCitizen]]ry, and eventually the court matter will be resolved, one way or another until something new has changed to all for an appeal. ;)"
+   },
+   "after": "96130fab7c758e11",
+   "date": 1151876422027
+  },
+  {
+   "type": "add",
+   "id": "9f55ab544643a1f8",
+   "item": {
+    "type": "markdown",
+    "id": "9f55ab544643a1f8",
+    "text": "Time to check out your other pages on this matter..."
+   },
+   "after": "d3e99d9dd2413316",
+   "date": 1151876422028
+  },
+  {
+   "type": "add",
+   "id": "821b5990ddf89953",
+   "item": {
+    "type": "markdown",
+    "id": "821b5990ddf89953",
+    "text": "---StarPilot"
+   },
+   "after": "9f55ab544643a1f8",
+   "date": 1151876422029
+  },
+  {
+   "type": "add",
+   "id": "480b3f179c4d2663",
+   "item": {
+    "type": "markdown",
+    "id": "480b3f179c4d2663",
+    "text": "---"
+   },
+   "after": "821b5990ddf89953",
+   "date": 1151876422030
+  },
+  {
+   "type": "add",
+   "id": "4de90113aed235fb",
+   "item": {
+    "type": "markdown",
+    "id": "4de90113aed235fb",
+    "text": "See also [[VivartoSoftware]]."
+   },
+   "after": "480b3f179c4d2663",
+   "date": 1151876422031
+  },
+  {
+   "type": "add",
+   "id": "01cabc7dbbc39379",
+   "item": {
+    "type": "markdown",
+    "id": "01cabc7dbbc39379",
+    "text": "---"
+   },
+   "after": "4de90113aed235fb",
+   "date": 1151876422032
+  },
+  {
+   "type": "add",
+   "id": "ccae3b4611a4049c",
+   "item": {
+    "type": "markdown",
+    "id": "ccae3b4611a4049c",
+    "text": "I'm going to make some pages to refine my ideas along these lines. They will be in"
+   },
+   "after": "01cabc7dbbc39379",
+   "date": 1151876422033
+  },
+  {
+   "type": "add",
+   "id": "a5e9dbaeaeaddd10",
+   "item": {
+    "type": "markdown",
+    "id": "a5e9dbaeaeaddd10",
+    "text": "[[CategoryCongressionalProcedure]]"
+   },
+   "after": "ccae3b4611a4049c",
+   "date": 1151876422034
+  }
+ ]
+}

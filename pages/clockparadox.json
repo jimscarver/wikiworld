@@ -1,0 +1,476 @@
+{
+ "title": "ClockParadox",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8ea34279a6f942d1",
+   "text": "Ed Greenberg wrote:"
+  },
+  {
+   "type": "code",
+   "id": "515ab6a7aa9d8c80",
+   "text": "> I think it's called the Clock Paradox (not to be confused with\n> the Twin Paradox), so the first question is whether I've got the name\n> right.  The paradox is as follows:\n>\n> We imagine two inertial frames in relative motion, e.g., two trains\n> moving in opposite directions at the same constant speed. Applying SR\n> (perhaps erroneously), we could conclude that each frame's clock must\n> be going at a slower rate than the other frame's clock since each\n> frame can be assumed to be the rest frame; i.e., by symmetry, each\n> frame's clock can be argued as moving at a slower rate than the other\n> frame's clock.\n>\n> So the second question is this: Is the\n> foregoing conclusion truly paradoxical if the clocks haven't been\n> juxtaposed?  That is, is there anything fundamentally awry with SR\n> seeming to imply that each clock runs slower than its counterpart (on\n> the other train) if the clocks are not brought together for a direct\n> comparison?\n>\n> Now we can be fairly certain, using another argument, that both train\n> clocks run at the '''same''' rate. To show this, we can compare each train\n> clock with '''one''' ground clock. Each train clock will run slower than\n> the ground clock (from the POV of the rest frame of the ground clock)\n> as a function of the relative speed of the moving frame with the rest\n> frame. Since the identical argument can applied to each clock moving\n> with each train, it's clear that both train clocks run at the '''same'''\n> rate (albeit slower than the ground clock) since the time warp doesn't\n> depend on relative velocity of the frames, but only on their relative\n> speeds.\n>\n> If the latter argument is correct, what is the flaw in the\n> former argument showing that each train clock runs at a slower rate\n> than its counterpart on the other train?\n>\n> Ed"
+  },
+  {
+   "type": "markdown",
+   "id": "d6c2ca7e274579be",
+   "text": "You have heard the expression no doubt, that one bad [[JimScarver]] picture (not to scale) is worth a gazillion misspelled words."
+  },
+  {
+   "type": "markdown",
+   "id": "4632babe48506379",
+   "text": "In SR ([[QuantumEventTimeSpace]]) or QET you can use future cones of [[LightCones]] to help understand what is happening."
+  },
+  {
+   "type": "markdown",
+   "id": "0246829f7bf4fe46",
+   "text": "Each [[ReferenceFrame]] thinks the base of it's future cone, the space dimension, is level, and the time dimension vertical.  But moving reference frames are titled with respect to on another."
+  },
+  {
+   "type": "markdown",
+   "id": "699206b879bcdfce",
+   "text": "So tilt your monitor sideways to see a moving frames point of view."
+  },
+  {
+   "type": "markdown",
+   "id": "246ff804a34e9d0e",
+   "text": "Two trains are traveling in opposite directions away from each other along the same track."
+  },
+  {
+   "type": "markdown",
+   "id": "2b30e58eb587253f",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/ClockParadox.gif http://synergy.xanthusinc.com/~jim/images/ClockParadox.gif]"
+  },
+  {
+   "type": "markdown",
+   "id": "64cc6bd455ee6a79",
+   "text": "(Units should be light years and years or the speed of light is one mile per hour)"
+  },
+  {
+   "type": "markdown",
+   "id": "a3e697b1ae7c6e0a",
+   "text": "In SR each train thinks the others time dimension is for shortened since it is tilted with respect to their own.  Each others time dimensions are tilted across each other space dimension so there is no paradox.  We only think there is a paradox if we think someones clock is really running slow.  NO clocks run slow, they all run at normal time.  It is simply that space is a manifestation of time and moving trough space relative to something else advances your time relative to them."
+  },
+  {
+   "type": "markdown",
+   "id": "bec81ee4c334e4f3",
+   "text": "Let's complete the the example."
+  },
+  {
+   "type": "markdown",
+   "id": "03de31a57e76342b",
+   "text": "Suddenly, at 2 years, train B changes direction and speeds toward train A.  At about 7 by the station clock they crash and plow into the station."
+  },
+  {
+   "type": "markdown",
+   "id": "c02c4c7cbbc9ba15",
+   "text": "Train A says it is only 5 by their clock since they experienced 2 years of station A space instead of station A time."
+  },
+  {
+   "type": "markdown",
+   "id": "8eb9ad770b2ef5e3",
+   "text": "Each observer thinks the tracks are on their own baseline and expects other perceive time and space the same same as they do."
+  },
+  {
+   "type": "markdown",
+   "id": "6c2a872868f866d4",
+   "text": "Now tilting so train A's path is vertical, we see that train A thinks that B's path started at about -2 years and he changed directions at -1 years.  (B also thinks A started at -2 years).  B's path experienced about 4 years of A's space instead of time (about 1 to the right, and 3 to the left).  So B's time to the crash is just one hour."
+  },
+  {
+   "type": "markdown",
+   "id": "f420ab8db926b3e7",
+   "text": "Going back to the station perspective, A experiences about 6 years of station A space instead of time, still one hour.  Any frames we choose have a self consistent experience."
+  },
+  {
+   "type": "markdown",
+   "id": "b5fbf8a7e8722235",
+   "text": "In the [[QuantumEventTimeSpace]] model, all clocks run at normal speed.  We know that the clocks at each end of the railway, although they are in the same reference frame are independent, and event ordering may be experienced either as time or space depending of your relative motion.  Distance between objects is really the manifestation of the event orderings they disagree with."
+  },
+  {
+   "type": "markdown",
+   "id": "e1f538fdac3bc683",
+   "text": "Disagreement on event ordering go back to electron integration where \"space\" is manifest by the exchange of a photon (discrete state change information), generating two perspectives which both perceives that it received a photon from the other.  Once an object see an event it is gone, and in the past whether it was a simultaneous interaction or not. The space between object is the measure of the number of event which they disagree on the ordering of.  This defines the relation between time and space."
+  },
+  {
+   "type": "markdown",
+   "id": "cf01a09066ab69e0",
+   "text": "To picture this think of lights turning on simultaneously all along the tracks, each train sees the closest lights come on first. The distance between the trains is proportional to the number of lights they disagree on what order they came on.  Take away the lights and there are still a gazillion events, light hitting the tracks, atoms interacting in the tracks, etc., which they perceive in a opposite ordering."
+  },
+  {
+   "type": "markdown",
+   "id": "fe987bb2a1191bd0",
+   "text": "To move from one frame to another an object must cross an event ordering disagreement.  This in effect, destroys the time delay that existed between the frames, advancing the object into the other frames future since only events orderings consistent with both the original frame and new frames are possible."
+  },
+  {
+   "type": "markdown",
+   "id": "bab9c1fcbfb3cb45",
+   "text": "Ok, each clock generates events independently and both train clocks slip into the future with respect to the originating clock as they travel toward the opposite clock.  If the trains only go the same distance at the same speed an encounter each other again their clocks will match."
+  },
+  {
+   "type": "markdown",
+   "id": "2204bbff5b4bde24",
+   "text": "All clocks are independent by t=d/c where the distance, d is an absolute value, moving relative to a clock advances your time relative to that clock, and there is no universal time reference frame or absolute clock."
+  },
+  {
+   "type": "markdown",
+   "id": "46b9855683f451bd",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "689fed6a86944bd0",
+   "text": "How can you prove or disprove that there is no absolute clock? It seems to me, that we cannot do this. This is a situation where we could arbitrarily pick a reference frame as 'the absolute', or we can ignore it (if one were to say, exist) and it would not matter. This is a logical system that works equally with or without one."
+  },
+  {
+   "type": "markdown",
+   "id": "2a4069811c6ee116",
+   "text": "And I think that one could argue, or choose to view, the universe itself as a clock. Since events are merely the tick-tock sequence of a timeline/clock, then the universe itself, taken as a whole, becomes one large and complex clock."
+  },
+  {
+   "type": "markdown",
+   "id": "4d2840c604e97e67",
+   "text": "Jim, please note: I'm not out to prove an absolute clock or frame of time reference, I'm just asking, as this seems to be a logical case where it doesn't matter. All time lines are their own zero frame, and all other time lines are relative to their zero frame. Logically, it seems that we could just as easily pick Big Ben as the 'zero frame-line'. You know, name our zero point, just as was done with Longitudes on Earth. Is this just a matter of following Occum and his razor?"
+  },
+  {
+   "type": "markdown",
+   "id": "0bd4b29b165d1283",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "2488033fe5529982",
+   "text": "Good point Star.  I will give a description of UMT (Universal mean time) when I have a minute to spare to show why it won't work very well at all.  They have discovered a \"special\" frame of the cosmic background radiation.  Since enerbody can \"see\" this frame it would be the most ideal, but it still would be very confusing.  This has implications for physics in general and the philosophy of science.  -- [[JimScarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ClockParadox",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8ea34279a6f942d1",
+   "item": {
+    "type": "markdown",
+    "id": "8ea34279a6f942d1",
+    "text": "Ed Greenberg wrote:"
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "515ab6a7aa9d8c80",
+   "item": {
+    "type": "markdown",
+    "id": "515ab6a7aa9d8c80",
+    "text": "> I think it's called the Clock Paradox (not to be confused with > the Twin Paradox), so the first question is whether I've got the name > right.  The paradox is as follows: > > We imagine two inertial frames in relative motion, e.g., two trains > moving in opposite directions at the same constant speed. Applying SR > (perhaps erroneously), we could conclude that each frame's clock must > be going at a slower rate than the other frame's clock since each > frame can be assumed to be the rest frame; i.e., by symmetry, each > frame's clock can be argued as moving at a slower rate than the other > frame's clock. > > So the second question is this: Is the > foregoing conclusion truly paradoxical if the clocks haven't been > juxtaposed?  That is, is there anything fundamentally awry with SR > seeming to imply that each clock runs slower than its counterpart (on > the other train) if the clocks are not brought together for a direct > comparison? > > Now we can be fairly certain, using another argument, that both train > clocks run at the **same** rate. To show this, we can compare each train > clock with **one** ground clock. Each train clock will run slower than > the ground clock (from the POV of the rest frame of the ground clock) > as a function of the relative speed of the moving frame with the rest > frame. Since the identical argument can applied to each clock moving > with each train, it's clear that both train clocks run at the **same** > rate (albeit slower than the ground clock) since the time warp doesn't > depend on relative velocity of the frames, but only on their relative > speeds. > > If the latter argument is correct, what is the flaw in the > former argument showing that each train clock runs at a slower rate > than its counterpart on the other train? > > Ed"
+   },
+   "after": "8ea34279a6f942d1",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "d6c2ca7e274579be",
+   "item": {
+    "type": "markdown",
+    "id": "d6c2ca7e274579be",
+    "text": "You have heard the expression no doubt, that one bad [[JimScarver]] picture (not to scale) is worth a gazillion misspelled words."
+   },
+   "after": "515ab6a7aa9d8c80",
+   "date": 1151876422003
+  },
+  {
+   "type": "add",
+   "id": "4632babe48506379",
+   "item": {
+    "type": "markdown",
+    "id": "4632babe48506379",
+    "text": "In SR ([[QuantumEventTimeSpace]]) or QET you can use future cones of [[LightCones]] to help understand what is happening."
+   },
+   "after": "d6c2ca7e274579be",
+   "date": 1151876422004
+  },
+  {
+   "type": "add",
+   "id": "0246829f7bf4fe46",
+   "item": {
+    "type": "markdown",
+    "id": "0246829f7bf4fe46",
+    "text": "Each [[ReferenceFrame]] thinks the base of it's future cone, the space dimension, is level, and the time dimension vertical.  But moving reference frames are titled with respect to on another."
+   },
+   "after": "4632babe48506379",
+   "date": 1151876422005
+  },
+  {
+   "type": "add",
+   "id": "699206b879bcdfce",
+   "item": {
+    "type": "markdown",
+    "id": "699206b879bcdfce",
+    "text": "So tilt your monitor sideways to see a moving frames point of view."
+   },
+   "after": "0246829f7bf4fe46",
+   "date": 1151876422006
+  },
+  {
+   "type": "add",
+   "id": "246ff804a34e9d0e",
+   "item": {
+    "type": "markdown",
+    "id": "246ff804a34e9d0e",
+    "text": "Two trains are traveling in opposite directions away from each other along the same track."
+   },
+   "after": "699206b879bcdfce",
+   "date": 1151876422007
+  },
+  {
+   "type": "add",
+   "id": "2b30e58eb587253f",
+   "item": {
+    "type": "markdown",
+    "id": "2b30e58eb587253f",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/ClockParadox.gif http://synergy.xanthusinc.com/~jim/images/ClockParadox.gif]"
+   },
+   "after": "246ff804a34e9d0e",
+   "date": 1151876422008
+  },
+  {
+   "type": "add",
+   "id": "64cc6bd455ee6a79",
+   "item": {
+    "type": "markdown",
+    "id": "64cc6bd455ee6a79",
+    "text": "(Units should be light years and years or the speed of light is one mile per hour)"
+   },
+   "after": "2b30e58eb587253f",
+   "date": 1151876422009
+  },
+  {
+   "type": "add",
+   "id": "a3e697b1ae7c6e0a",
+   "item": {
+    "type": "markdown",
+    "id": "a3e697b1ae7c6e0a",
+    "text": "In SR each train thinks the others time dimension is for shortened since it is tilted with respect to their own.  Each others time dimensions are tilted across each other space dimension so there is no paradox.  We only think there is a paradox if we think someones clock is really running slow.  NO clocks run slow, they all run at normal time.  It is simply that space is a manifestation of time and moving trough space relative to something else advances your time relative to them."
+   },
+   "after": "64cc6bd455ee6a79",
+   "date": 1151876422010
+  },
+  {
+   "type": "add",
+   "id": "bec81ee4c334e4f3",
+   "item": {
+    "type": "markdown",
+    "id": "bec81ee4c334e4f3",
+    "text": "Let's complete the the example."
+   },
+   "after": "a3e697b1ae7c6e0a",
+   "date": 1151876422011
+  },
+  {
+   "type": "add",
+   "id": "03de31a57e76342b",
+   "item": {
+    "type": "markdown",
+    "id": "03de31a57e76342b",
+    "text": "Suddenly, at 2 years, train B changes direction and speeds toward train A.  At about 7 by the station clock they crash and plow into the station."
+   },
+   "after": "bec81ee4c334e4f3",
+   "date": 1151876422012
+  },
+  {
+   "type": "add",
+   "id": "c02c4c7cbbc9ba15",
+   "item": {
+    "type": "markdown",
+    "id": "c02c4c7cbbc9ba15",
+    "text": "Train A says it is only 5 by their clock since they experienced 2 years of station A space instead of station A time."
+   },
+   "after": "03de31a57e76342b",
+   "date": 1151876422013
+  },
+  {
+   "type": "add",
+   "id": "8eb9ad770b2ef5e3",
+   "item": {
+    "type": "markdown",
+    "id": "8eb9ad770b2ef5e3",
+    "text": "Each observer thinks the tracks are on their own baseline and expects other perceive time and space the same same as they do."
+   },
+   "after": "c02c4c7cbbc9ba15",
+   "date": 1151876422014
+  },
+  {
+   "type": "add",
+   "id": "6c2a872868f866d4",
+   "item": {
+    "type": "markdown",
+    "id": "6c2a872868f866d4",
+    "text": "Now tilting so train A's path is vertical, we see that train A thinks that B's path started at about -2 years and he changed directions at -1 years.  (B also thinks A started at -2 years).  B's path experienced about 4 years of A's space instead of time (about 1 to the right, and 3 to the left).  So B's time to the crash is just one hour."
+   },
+   "after": "8eb9ad770b2ef5e3",
+   "date": 1151876422015
+  },
+  {
+   "type": "add",
+   "id": "f420ab8db926b3e7",
+   "item": {
+    "type": "markdown",
+    "id": "f420ab8db926b3e7",
+    "text": "Going back to the station perspective, A experiences about 6 years of station A space instead of time, still one hour.  Any frames we choose have a self consistent experience."
+   },
+   "after": "6c2a872868f866d4",
+   "date": 1151876422016
+  },
+  {
+   "type": "add",
+   "id": "b5fbf8a7e8722235",
+   "item": {
+    "type": "markdown",
+    "id": "b5fbf8a7e8722235",
+    "text": "In the [[QuantumEventTimeSpace]] model, all clocks run at normal speed.  We know that the clocks at each end of the railway, although they are in the same reference frame are independent, and event ordering may be experienced either as time or space depending of your relative motion.  Distance between objects is really the manifestation of the event orderings they disagree with."
+   },
+   "after": "f420ab8db926b3e7",
+   "date": 1151876422017
+  },
+  {
+   "type": "add",
+   "id": "e1f538fdac3bc683",
+   "item": {
+    "type": "markdown",
+    "id": "e1f538fdac3bc683",
+    "text": "Disagreement on event ordering go back to electron integration where \"space\" is manifest by the exchange of a photon (discrete state change information), generating two perspectives which both perceives that it received a photon from the other.  Once an object see an event it is gone, and in the past whether it was a simultaneous interaction or not. The space between object is the measure of the number of event which they disagree on the ordering of.  This defines the relation between time and space."
+   },
+   "after": "b5fbf8a7e8722235",
+   "date": 1151876422018
+  },
+  {
+   "type": "add",
+   "id": "cf01a09066ab69e0",
+   "item": {
+    "type": "markdown",
+    "id": "cf01a09066ab69e0",
+    "text": "To picture this think of lights turning on simultaneously all along the tracks, each train sees the closest lights come on first. The distance between the trains is proportional to the number of lights they disagree on what order they came on.  Take away the lights and there are still a gazillion events, light hitting the tracks, atoms interacting in the tracks, etc., which they perceive in a opposite ordering."
+   },
+   "after": "e1f538fdac3bc683",
+   "date": 1151876422019
+  },
+  {
+   "type": "add",
+   "id": "fe987bb2a1191bd0",
+   "item": {
+    "type": "markdown",
+    "id": "fe987bb2a1191bd0",
+    "text": "To move from one frame to another an object must cross an event ordering disagreement.  This in effect, destroys the time delay that existed between the frames, advancing the object into the other frames future since only events orderings consistent with both the original frame and new frames are possible."
+   },
+   "after": "cf01a09066ab69e0",
+   "date": 1151876422020
+  },
+  {
+   "type": "add",
+   "id": "bab9c1fcbfb3cb45",
+   "item": {
+    "type": "markdown",
+    "id": "bab9c1fcbfb3cb45",
+    "text": "Ok, each clock generates events independently and both train clocks slip into the future with respect to the originating clock as they travel toward the opposite clock.  If the trains only go the same distance at the same speed an encounter each other again their clocks will match."
+   },
+   "after": "fe987bb2a1191bd0",
+   "date": 1151876422021
+  },
+  {
+   "type": "add",
+   "id": "2204bbff5b4bde24",
+   "item": {
+    "type": "markdown",
+    "id": "2204bbff5b4bde24",
+    "text": "All clocks are independent by t=d/c where the distance, d is an absolute value, moving relative to a clock advances your time relative to that clock, and there is no universal time reference frame or absolute clock."
+   },
+   "after": "bab9c1fcbfb3cb45",
+   "date": 1151876422022
+  },
+  {
+   "type": "add",
+   "id": "46b9855683f451bd",
+   "item": {
+    "type": "markdown",
+    "id": "46b9855683f451bd",
+    "text": "---"
+   },
+   "after": "2204bbff5b4bde24",
+   "date": 1151876422023
+  },
+  {
+   "type": "add",
+   "id": "689fed6a86944bd0",
+   "item": {
+    "type": "markdown",
+    "id": "689fed6a86944bd0",
+    "text": "How can you prove or disprove that there is no absolute clock? It seems to me, that we cannot do this. This is a situation where we could arbitrarily pick a reference frame as 'the absolute', or we can ignore it (if one were to say, exist) and it would not matter. This is a logical system that works equally with or without one."
+   },
+   "after": "46b9855683f451bd",
+   "date": 1151876422024
+  },
+  {
+   "type": "add",
+   "id": "2a4069811c6ee116",
+   "item": {
+    "type": "markdown",
+    "id": "2a4069811c6ee116",
+    "text": "And I think that one could argue, or choose to view, the universe itself as a clock. Since events are merely the tick-tock sequence of a timeline/clock, then the universe itself, taken as a whole, becomes one large and complex clock."
+   },
+   "after": "689fed6a86944bd0",
+   "date": 1151876422025
+  },
+  {
+   "type": "add",
+   "id": "4d2840c604e97e67",
+   "item": {
+    "type": "markdown",
+    "id": "4d2840c604e97e67",
+    "text": "Jim, please note: I'm not out to prove an absolute clock or frame of time reference, I'm just asking, as this seems to be a logical case where it doesn't matter. All time lines are their own zero frame, and all other time lines are relative to their zero frame. Logically, it seems that we could just as easily pick Big Ben as the 'zero frame-line'. You know, name our zero point, just as was done with Longitudes on Earth. Is this just a matter of following Occum and his razor?"
+   },
+   "after": "2a4069811c6ee116",
+   "date": 1151876422026
+  },
+  {
+   "type": "add",
+   "id": "0bd4b29b165d1283",
+   "item": {
+    "type": "markdown",
+    "id": "0bd4b29b165d1283",
+    "text": "---"
+   },
+   "after": "4d2840c604e97e67",
+   "date": 1151876422027
+  },
+  {
+   "type": "add",
+   "id": "2488033fe5529982",
+   "item": {
+    "type": "markdown",
+    "id": "2488033fe5529982",
+    "text": "Good point Star.  I will give a description of UMT (Universal mean time) when I have a minute to spare to show why it won't work very well at all.  They have discovered a \"special\" frame of the cosmic background radiation.  Since enerbody can \"see\" this frame it would be the most ideal, but it still would be very confusing.  This has implications for physics in general and the philosophy of science.  -- [[JimScarver]]"
+   },
+   "after": "0bd4b29b165d1283",
+   "date": 1151876422028
+  },
+  {
+   "type": "edit",
+   "id": "515ab6a7aa9d8c80",
+   "item": {
+    "type": "code",
+    "id": "515ab6a7aa9d8c80",
+    "text": "> I think it's called the Clock Paradox (not to be confused with\n> the Twin Paradox), so the first question is whether I've got the name\n> right.  The paradox is as follows:\n>\n> We imagine two inertial frames in relative motion, e.g., two trains\n> moving in opposite directions at the same constant speed. Applying SR\n> (perhaps erroneously), we could conclude that each frame's clock must\n> be going at a slower rate than the other frame's clock since each\n> frame can be assumed to be the rest frame; i.e., by symmetry, each\n> frame's clock can be argued as moving at a slower rate than the other\n> frame's clock.\n>\n> So the second question is this: Is the\n> foregoing conclusion truly paradoxical if the clocks haven't been\n> juxtaposed?  That is, is there anything fundamentally awry with SR\n> seeming to imply that each clock runs slower than its counterpart (on\n> the other train) if the clocks are not brought together for a direct\n> comparison?\n>\n> Now we can be fairly certain, using another argument, that both train\n> clocks run at the '''same''' rate. To show this, we can compare each train\n> clock with '''one''' ground clock. Each train clock will run slower than\n> the ground clock (from the POV of the rest frame of the ground clock)\n> as a function of the relative speed of the moving frame with the rest\n> frame. Since the identical argument can applied to each clock moving\n> with each train, it's clear that both train clocks run at the '''same'''\n> rate (albeit slower than the ground clock) since the time warp doesn't\n> depend on relative velocity of the frames, but only on their relative\n> speeds.\n>\n> If the latter argument is correct, what is the flaw in the\n> former argument showing that each train clock runs at a slower rate\n> than its counterpart on the other train?\n>\n> Ed"
+   },
+   "date": 1156870068000,
+   "author": "KenSchry",
+   "summary": "formatting fixes"
+  }
+ ]
+}

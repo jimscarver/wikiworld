@@ -1,0 +1,204 @@
+{
+ "title": "Distracted thinking",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5c3f16195874b7e6",
+   "text": "[[Distracted thinking]] is typified by a loss of focus. It can lead to imaginative creativity while at the same time it will dissipate any approach to concensus thinking. So is it more desireable to encourage the dull uniformity of concensus thinking or the the chaos of unfocused imaginative creativity?--Xi 13:45, 24 December 2006 (EST)"
+  },
+  {
+   "type": "markdown",
+   "id": "f2ddf72cac678408",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "11ef3c14b9fd1203",
+   "text": "Taking the road less travelled may be a distraction. Yet if truth can lead, then may the distraction begin.  There is a concensus of truth which is not the least bit dull.  Relative truth does not preclude actualized Truth.  The bridge we build fails or not."
+  },
+  {
+   "type": "markdown",
+   "id": "d958e24a0cb219a7",
+   "text": "There are so many paths to consider and true concensus bridges them all."
+  },
+  {
+   "type": "markdown",
+   "id": "578edc27a791d329",
+   "text": "My obsession with truth leads me to distraction."
+  },
+  {
+   "type": "markdown",
+   "id": "111f7e7f3063d61e",
+   "text": "The consensus I focus on is the positive fantasy that is becomming, concensus by default, Love, in the distant future, rewriting the past to invoke a positive future while obeying physics."
+  },
+  {
+   "type": "markdown",
+   "id": "6c304fe5d05df351",
+   "text": "To me God is Truth."
+  },
+  {
+   "type": "markdown",
+   "id": "a579a4fc382a0c92",
+   "text": "I expect it will be beyond our wildest dreams."
+  },
+  {
+   "type": "markdown",
+   "id": "cc60a4bf790baf9f",
+   "text": "Intelligence wins in the information ecology of the computational universe."
+  },
+  {
+   "type": "markdown",
+   "id": "8f87ebd43abab146",
+   "text": "om."
+  },
+  {
+   "type": "markdown",
+   "id": "18434d0c767a6c72",
+   "text": "69.115.53.232 08:26, 30 December 2006 (EST)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Distracted thinking",
+    "story": []
+   },
+   "date": 1166985950000,
+   "author": "Xi"
+  },
+  {
+   "type": "add",
+   "id": "5c3f16195874b7e6",
+   "item": {
+    "type": "markdown",
+    "id": "5c3f16195874b7e6",
+    "text": "[[Distracted thinking]] is typified by a loss of focus. It can lead to imaginative creativity while at the same time it will dissipate any approach to concensus thinking. So is it more desireable to encourage the dull uniformity of concensus thinking or the the chaos of unfocused imaginative creativity?--Xi 13:45, 24 December 2006 (EST)"
+   },
+   "date": 1166985950001
+  },
+  {
+   "type": "add",
+   "id": "f2ddf72cac678408",
+   "item": {
+    "type": "markdown",
+    "id": "f2ddf72cac678408",
+    "text": "---"
+   },
+   "after": "5c3f16195874b7e6",
+   "date": 1167485174000,
+   "author": "69.115.53.232",
+   "summary": "the zen"
+  },
+  {
+   "type": "add",
+   "id": "11ef3c14b9fd1203",
+   "item": {
+    "type": "markdown",
+    "id": "11ef3c14b9fd1203",
+    "text": "Taking the road less travelled may be a distraction. Yet if truth can lead, then may the distraction begin.  There is a concensus of truth which is not the least bit dull.  Relative truth does not preclude actualized Truth."
+   },
+   "after": "f2ddf72cac678408",
+   "date": 1167485174001
+  },
+  {
+   "type": "add",
+   "id": "d958e24a0cb219a7",
+   "item": {
+    "type": "markdown",
+    "id": "d958e24a0cb219a7",
+    "text": "There are so many paths to consider and true concensus bridges them all."
+   },
+   "after": "11ef3c14b9fd1203",
+   "date": 1167485174002
+  },
+  {
+   "type": "add",
+   "id": "578edc27a791d329",
+   "item": {
+    "type": "markdown",
+    "id": "578edc27a791d329",
+    "text": "My obsession with truth leads me to distraction."
+   },
+   "after": "d958e24a0cb219a7",
+   "date": 1167485174003
+  },
+  {
+   "type": "add",
+   "id": "111f7e7f3063d61e",
+   "item": {
+    "type": "markdown",
+    "id": "111f7e7f3063d61e",
+    "text": "The consensus I focus on is the positive fantasy that is becomming, concensus by default, Love, in the distant future, rewriting the past to invoke a positive future while obeying physics."
+   },
+   "after": "578edc27a791d329",
+   "date": 1167485174004
+  },
+  {
+   "type": "add",
+   "id": "6c304fe5d05df351",
+   "item": {
+    "type": "markdown",
+    "id": "6c304fe5d05df351",
+    "text": "To me God is Truth."
+   },
+   "after": "111f7e7f3063d61e",
+   "date": 1167485174005
+  },
+  {
+   "type": "add",
+   "id": "a579a4fc382a0c92",
+   "item": {
+    "type": "markdown",
+    "id": "a579a4fc382a0c92",
+    "text": "I expect it will be beyond our wildest dreams."
+   },
+   "after": "6c304fe5d05df351",
+   "date": 1167485174006
+  },
+  {
+   "type": "add",
+   "id": "cc60a4bf790baf9f",
+   "item": {
+    "type": "markdown",
+    "id": "cc60a4bf790baf9f",
+    "text": "Intelligence wins in the information ecology of the computational universe."
+   },
+   "after": "a579a4fc382a0c92",
+   "date": 1167485174007
+  },
+  {
+   "type": "add",
+   "id": "8f87ebd43abab146",
+   "item": {
+    "type": "markdown",
+    "id": "8f87ebd43abab146",
+    "text": "om."
+   },
+   "after": "cc60a4bf790baf9f",
+   "date": 1167485174008
+  },
+  {
+   "type": "add",
+   "id": "18434d0c767a6c72",
+   "item": {
+    "type": "markdown",
+    "id": "18434d0c767a6c72",
+    "text": "69.115.53.232 08:26, 30 December 2006 (EST)"
+   },
+   "after": "8f87ebd43abab146",
+   "date": 1167485174009
+  },
+  {
+   "type": "edit",
+   "id": "11ef3c14b9fd1203",
+   "item": {
+    "type": "markdown",
+    "id": "11ef3c14b9fd1203",
+    "text": "Taking the road less travelled may be a distraction. Yet if truth can lead, then may the distraction begin.  There is a concensus of truth which is not the least bit dull.  Relative truth does not preclude actualized Truth.  The bridge we build fails or not."
+   },
+   "date": 1167485382000,
+   "author": "69.115.53.232"
+  }
+ ]
+}

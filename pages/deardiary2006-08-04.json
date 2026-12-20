@@ -1,0 +1,159 @@
+{
+ "title": "DearDiary.2006-08-04",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "121e2286a24f09ff",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "f29fdf71054bfde9",
+   "text": "Wrote a short letter, boy am I late for work..."
+  },
+  {
+   "type": "markdown",
+   "id": "fea1fa340da638c8",
+   "text": "Greetings fellow Synthesist,"
+  },
+  {
+   "type": "markdown",
+   "id": "0e8cd1abf25e4b0b",
+   "text": "I am an advocate of the Synthesist ideology."
+  },
+  {
+   "type": "markdown",
+   "id": "a55112c223e1e349",
+   "text": "I plan to share your work at [http://WikiWorld.com http://WikiWorld.com] and support the ideology on your site as time permits."
+  },
+  {
+   "type": "markdown",
+   "id": "c52c0ebaabfd0159",
+   "text": "It is very clearly much more than a random collection of ideas as has been suggested."
+  },
+  {
+   "type": "markdown",
+   "id": "bd92ca53759bc295",
+   "text": "Perhaps I am taking it too far :-p ..."
+  },
+  {
+   "type": "markdown",
+   "id": "2010ab20e9261625",
+   "text": "I thank you for your efforts.  Nothing could be more worthwhile in my view.  I applaud [http://www.synthesism.com/ http://www.synthesism.com/]"
+  },
+  {
+   "type": "markdown",
+   "id": "88782f143d4ec96a",
+   "text": "-- [[JimScarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2006-08-04",
+    "story": []
+   },
+   "date": 1154696074000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "121e2286a24f09ff",
+   "item": {
+    "type": "markdown",
+    "id": "121e2286a24f09ff",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1154696074001
+  },
+  {
+   "type": "add",
+   "id": "f29fdf71054bfde9",
+   "item": {
+    "type": "markdown",
+    "id": "f29fdf71054bfde9",
+    "text": "Wrote a short letter, boy am I late for work..."
+   },
+   "after": "121e2286a24f09ff",
+   "date": 1154696074002
+  },
+  {
+   "type": "add",
+   "id": "fea1fa340da638c8",
+   "item": {
+    "type": "markdown",
+    "id": "fea1fa340da638c8",
+    "text": "Greetings fellow Synthesist,"
+   },
+   "after": "f29fdf71054bfde9",
+   "date": 1154696074003
+  },
+  {
+   "type": "add",
+   "id": "0e8cd1abf25e4b0b",
+   "item": {
+    "type": "markdown",
+    "id": "0e8cd1abf25e4b0b",
+    "text": "I am an advocate of the Synthesist ideology."
+   },
+   "after": "fea1fa340da638c8",
+   "date": 1154696074004
+  },
+  {
+   "type": "add",
+   "id": "a55112c223e1e349",
+   "item": {
+    "type": "markdown",
+    "id": "a55112c223e1e349",
+    "text": "I plan to share your work at [http://WikiWorld.com http://WikiWorld.com] and support the ideology on your site as time permits."
+   },
+   "after": "0e8cd1abf25e4b0b",
+   "date": 1154696074005
+  },
+  {
+   "type": "add",
+   "id": "c52c0ebaabfd0159",
+   "item": {
+    "type": "markdown",
+    "id": "c52c0ebaabfd0159",
+    "text": "It is very clearly much more than a random collection of ideas as has been suggested."
+   },
+   "after": "a55112c223e1e349",
+   "date": 1154696074006
+  },
+  {
+   "type": "add",
+   "id": "bd92ca53759bc295",
+   "item": {
+    "type": "markdown",
+    "id": "bd92ca53759bc295",
+    "text": "Perhaps I am taking it too far :-p ..."
+   },
+   "after": "c52c0ebaabfd0159",
+   "date": 1154696074007
+  },
+  {
+   "type": "add",
+   "id": "2010ab20e9261625",
+   "item": {
+    "type": "markdown",
+    "id": "2010ab20e9261625",
+    "text": "I thank you for your efforts.  Nothing could be more worthwhile in my view.  I applaud [http://www.synthesism.com/ http://www.synthesism.com/]"
+   },
+   "after": "bd92ca53759bc295",
+   "date": 1154696074008
+  },
+  {
+   "type": "add",
+   "id": "88782f143d4ec96a",
+   "item": {
+    "type": "markdown",
+    "id": "88782f143d4ec96a",
+    "text": "-- [[JimScarver]]"
+   },
+   "after": "2010ab20e9261625",
+   "date": 1154696074009
+  }
+ ]
+}

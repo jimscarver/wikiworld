@@ -1,0 +1,384 @@
+{
+ "title": "BankOfAnewGo",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "4da1f95b521f7abc",
+   "text": "The Bank of [[AnewGo]], operated by [[AnewGoInc]], will operate:"
+  },
+  {
+   "type": "markdown",
+   "id": "054602a8955cbeee",
+   "text": "- [[BankofAnewGoAccount]]"
+  },
+  {
+   "type": "markdown",
+   "id": "4f2b92e16de8a447",
+   "text": "* Investment Club * International money market fund * index funds * selected stocks, bonds, futures * real estate (green acres, urban renewal, green living) * selected enterprises * Barter Club * [[NewEconomy]] chit exchange * Issue [[AnewGo]] Chits based on future value and good for collateral * [[AnewGoHours]]"
+  },
+  {
+   "type": "markdown",
+   "id": "906a205acb71f9a7",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "3a474a2f3dcc115b",
+   "text": "We may have a discussion about this."
+  },
+  {
+   "type": "markdown",
+   "id": "2d2438eec35a7929",
+   "text": "At first i suggest issuing currency based on an hours concept [http://www.ithacahours.org/ http://www.ithacahours.org/] to recompense citizens for time donated in service of [[AnewGo]] (See [[AnewGoHours]])"
+  },
+  {
+   "type": "markdown",
+   "id": "314338a4f213508f",
+   "text": "--If there was a way.... to combine [[NewEconomy]] and other good ideas.... It would be grand."
+  },
+  {
+   "type": "markdown",
+   "id": "ad032a8864fc19a0",
+   "text": "The [[BankOfAnewGo]] has recieved its first [[AnewGoLaw]] - [[TheAnewGo]]"
+  },
+  {
+   "type": "markdown",
+   "id": "b3d84082b9948e10",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "1c5544246a51ca86",
+   "text": "The [[BankOfAnewGo]] declares Assets of a total of @ngo 8000 as of 4/6/03"
+  },
+  {
+   "type": "markdown",
+   "id": "22b76897661a9fa6",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "5dac71d8ac01ac2c",
+   "text": "Frankly I don't yet see where the @mgo gets is *value*.  Particularly is it is worth nothing after a year.  My bet is on currencies that represent future value.  But I favor supporting all currencies in a free market.  If the @ngo can represent value I am all for it along with any national currency or any currency anyone wants to issue in a free market.Any that are accepted by anyone as real value represent an increase in capital without a corresponding increase in debt."
+  },
+  {
+   "type": "markdown",
+   "id": "4452f5bbcdb4e6a7",
+   "text": "The important thing is that managing all the different chits (currencies) is handeled pretty transparently to the citizen, otherwize it will be a nightmare.  The free market gamblers will help distribute our risk."
+  },
+  {
+   "type": "markdown",
+   "id": "6acbcd2578d00972",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d36626ae84d5060b",
+   "text": "It may be infeasable for @ngo to last only one year, but quite possible for [[AnewGoHours]]"
+  },
+  {
+   "type": "markdown",
+   "id": "f6a495a24c633b11",
+   "text": "Transparency may be achieved by making all accounts public. The value may achieved by using the currency as a medium for exchanges between citizens or for the benifit of [[AnewGo]]. An example, I could exchange $100 US for @ngo 100. My account is credited with @ngo 100. The [[BankOfAnewGo]] has $100 US. This could be used to purchase services needed ie. Web space etc. Remember with only a pop. currently at 5 we can't expect a lot of economic activity in [[AnewGo]]. see [[BankofAnewGoAccount]]"
+  },
+  {
+   "type": "markdown",
+   "id": "582e6b8a9ee8e4ac",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "fa327e187adcc433",
+   "text": "Now we get to a curly one. Interest. I would not like to see it, but to remain competitive we will have to be very clever how we engineer this."
+  },
+  {
+   "type": "markdown",
+   "id": "81b6f60de03e3825",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "ab58e29b2c20a466",
+   "text": "The [[BankOfAnewGo]] declares Assets of a total of @ngo 11970 as of 2003-05-14"
+  },
+  {
+   "type": "markdown",
+   "id": "ec0a13c33e859f25",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e827c40d7067af92",
+   "text": "It seems that as of now, the [[BankOfAnewGo]] will operate with a policy of no interest."
+  },
+  {
+   "type": "markdown",
+   "id": "aa703a52a5f4843f",
+   "text": "---"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BankOfAnewGo",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "4da1f95b521f7abc",
+   "item": {
+    "type": "markdown",
+    "id": "4da1f95b521f7abc",
+    "text": "The Bank of [[AnewGo]], operated by [[AnewGoInc]], will operate:"
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "054602a8955cbeee",
+   "item": {
+    "type": "markdown",
+    "id": "054602a8955cbeee",
+    "text": "- [[BankofAnewGoAccount]]"
+   },
+   "after": "4da1f95b521f7abc",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "4f2b92e16de8a447",
+   "item": {
+    "type": "markdown",
+    "id": "4f2b92e16de8a447",
+    "text": "* Investment Club * International money market fund * index funds * selected stocks, bonds, futures * real estate (green acres, urban renewal, green living) * selected enterprises * Barter Club * [[NewEconomy]] chit exchange * Issue [[AnewGo]] Chits based on future value and good for collateral * [[AnewGoHours]]"
+   },
+   "after": "054602a8955cbeee",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "906a205acb71f9a7",
+   "item": {
+    "type": "markdown",
+    "id": "906a205acb71f9a7",
+    "text": "---"
+   },
+   "after": "4f2b92e16de8a447",
+   "date": 1151876420004
+  },
+  {
+   "type": "add",
+   "id": "3a474a2f3dcc115b",
+   "item": {
+    "type": "markdown",
+    "id": "3a474a2f3dcc115b",
+    "text": "We may have a discussion about this."
+   },
+   "after": "906a205acb71f9a7",
+   "date": 1151876420005
+  },
+  {
+   "type": "add",
+   "id": "2d2438eec35a7929",
+   "item": {
+    "type": "markdown",
+    "id": "2d2438eec35a7929",
+    "text": "At first i suggest issuing currency based on an hours concept [http://www.ithacahours.org/ http://www.ithacahours.org/] to recompense citizens for time donated in service of [[AnewGo]] (See [[AnewGoHours]])"
+   },
+   "after": "3a474a2f3dcc115b",
+   "date": 1151876420006
+  },
+  {
+   "type": "add",
+   "id": "314338a4f213508f",
+   "item": {
+    "type": "markdown",
+    "id": "314338a4f213508f",
+    "text": "--If there was a way.... to combine [[NewEconomy]] and other good ideas.... It would be grand."
+   },
+   "after": "2d2438eec35a7929",
+   "date": 1151876420007
+  },
+  {
+   "type": "add",
+   "id": "ad032a8864fc19a0",
+   "item": {
+    "type": "markdown",
+    "id": "ad032a8864fc19a0",
+    "text": "The [[BankOfAnewGo]] has recieved its first [[AnewGoLaw]] - [[TheAnewGo]]"
+   },
+   "after": "314338a4f213508f",
+   "date": 1151876420008
+  },
+  {
+   "type": "add",
+   "id": "b3d84082b9948e10",
+   "item": {
+    "type": "markdown",
+    "id": "b3d84082b9948e10",
+    "text": "---"
+   },
+   "after": "ad032a8864fc19a0",
+   "date": 1151876420009
+  },
+  {
+   "type": "add",
+   "id": "1c5544246a51ca86",
+   "item": {
+    "type": "markdown",
+    "id": "1c5544246a51ca86",
+    "text": "The [[BankOfAnewGo]] declares Assets of a total of @ngo 8000 as of 4/6/03"
+   },
+   "after": "b3d84082b9948e10",
+   "date": 1151876420010
+  },
+  {
+   "type": "add",
+   "id": "22b76897661a9fa6",
+   "item": {
+    "type": "markdown",
+    "id": "22b76897661a9fa6",
+    "text": "---"
+   },
+   "after": "1c5544246a51ca86",
+   "date": 1151876420011
+  },
+  {
+   "type": "add",
+   "id": "5dac71d8ac01ac2c",
+   "item": {
+    "type": "markdown",
+    "id": "5dac71d8ac01ac2c",
+    "text": "Frankly I don't yet see where the @mgo gets is *value*.  Particularly is it is worth nothing after a year.  My bet is on currencies that represent future value.  But I favor supporting all currencies in a free market.  If the @ngo can represent value I am all for it along with any national currency or any currency anyone wants to issue in a free market.Any that are accepted by anyone as real value represent an increase in capital without a corresponding increase in debt."
+   },
+   "after": "22b76897661a9fa6",
+   "date": 1151876420012
+  },
+  {
+   "type": "add",
+   "id": "4452f5bbcdb4e6a7",
+   "item": {
+    "type": "markdown",
+    "id": "4452f5bbcdb4e6a7",
+    "text": "The important thing is that managing all the different chits (currencies) is handeled pretty transparently to the citizen, otherwize it will be a nightmare.  The free market gamblers will help distribute our risk."
+   },
+   "after": "5dac71d8ac01ac2c",
+   "date": 1151876420013
+  },
+  {
+   "type": "add",
+   "id": "6acbcd2578d00972",
+   "item": {
+    "type": "markdown",
+    "id": "6acbcd2578d00972",
+    "text": "---"
+   },
+   "after": "4452f5bbcdb4e6a7",
+   "date": 1151876420014
+  },
+  {
+   "type": "add",
+   "id": "d36626ae84d5060b",
+   "item": {
+    "type": "markdown",
+    "id": "d36626ae84d5060b",
+    "text": "It may be infeasable for @ngo to last only one year, but quite possible for [[AnewGoHours]]"
+   },
+   "after": "6acbcd2578d00972",
+   "date": 1151876420015
+  },
+  {
+   "type": "add",
+   "id": "f6a495a24c633b11",
+   "item": {
+    "type": "markdown",
+    "id": "f6a495a24c633b11",
+    "text": "Transparency may be achieved by making all accounts public. The value may achieved by using the currency as a medium for exchanges between citizens or for the benifit of [[AnewGo]]. An example, I could exchange $100 US for @ngo 100. My account is credited with @ngo 100. The [[BankOfAnewGo]] has $100 US. This could be used to purchase services needed ie. Web space etc. Remember with only a pop. currently at 5 we can't expect a lot of economic activity in [[AnewGo]]. see [[BankofAnewGoAccount]]"
+   },
+   "after": "d36626ae84d5060b",
+   "date": 1151876420016
+  },
+  {
+   "type": "add",
+   "id": "582e6b8a9ee8e4ac",
+   "item": {
+    "type": "markdown",
+    "id": "582e6b8a9ee8e4ac",
+    "text": "---"
+   },
+   "after": "f6a495a24c633b11",
+   "date": 1151876420017
+  },
+  {
+   "type": "add",
+   "id": "fa327e187adcc433",
+   "item": {
+    "type": "markdown",
+    "id": "fa327e187adcc433",
+    "text": "Now we get to a curly one. Interest. I would not like to see it, but to remain competitive we will have to be very clever how we engineer this."
+   },
+   "after": "582e6b8a9ee8e4ac",
+   "date": 1151876420018
+  },
+  {
+   "type": "add",
+   "id": "81b6f60de03e3825",
+   "item": {
+    "type": "markdown",
+    "id": "81b6f60de03e3825",
+    "text": "---"
+   },
+   "after": "fa327e187adcc433",
+   "date": 1151876420019
+  },
+  {
+   "type": "add",
+   "id": "ab58e29b2c20a466",
+   "item": {
+    "type": "markdown",
+    "id": "ab58e29b2c20a466",
+    "text": "The [[BankOfAnewGo]] declares Assets of a total of @ngo 11970 as of 2003-05-14"
+   },
+   "after": "81b6f60de03e3825",
+   "date": 1151876420020
+  },
+  {
+   "type": "add",
+   "id": "ec0a13c33e859f25",
+   "item": {
+    "type": "markdown",
+    "id": "ec0a13c33e859f25",
+    "text": "---"
+   },
+   "after": "ab58e29b2c20a466",
+   "date": 1151876420021
+  },
+  {
+   "type": "add",
+   "id": "e827c40d7067af92",
+   "item": {
+    "type": "markdown",
+    "id": "e827c40d7067af92",
+    "text": "It seems that as of now, the [[BankOfAnewGo]] will operate with a policy of no interest."
+   },
+   "after": "ec0a13c33e859f25",
+   "date": 1151876420022
+  },
+  {
+   "type": "add",
+   "id": "aa703a52a5f4843f",
+   "item": {
+    "type": "markdown",
+    "id": "aa703a52a5f4843f",
+    "text": "---"
+   },
+   "after": "e827c40d7067af92",
+   "date": 1151876420023
+  }
+ ]
+}

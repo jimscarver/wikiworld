@@ -1,0 +1,159 @@
+{
+ "title": "DearDiary.2006-10-10",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8b2614db5f6e2ed5",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "831cb58a3c461878",
+   "text": "I am sailing with cousin Ted on Miame Bay on Suyday."
+  },
+  {
+   "type": "markdown",
+   "id": "2b68a32f6d8a0852",
+   "text": "My honey thinks of the boat as:"
+  },
+  {
+   "type": "markdown",
+   "id": "0b32073fe2a57526",
+   "text": "[http://www.whitescarver.com/albums/061015boatingInFlorida/dingy.jpg http://www.whitescarver.com/albums/061015boatingInFlorida/dingy.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "486b8240ecc25fb7",
+   "text": "I think of the boat as:"
+  },
+  {
+   "type": "markdown",
+   "id": "3ea6d3c4c72fd38e",
+   "text": "[http://www.whitescarver.com/albums/061015boatingInFlorida/Maltese.jpg http://www.whitescarver.com/albums/061015boatingInFlorida/Maltese.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "ecebba1820f2c3b8",
+   "text": "This is the actual boat:"
+  },
+  {
+   "type": "markdown",
+   "id": "b7d8205766311cd9",
+   "text": "[http://www.whitescarver.com/albums/061015boatingInFlorida/Catalina28.jpg http://www.whitescarver.com/albums/061015boatingInFlorida/Catalina28.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "5cf5add26601fe5f",
+   "text": "[[JimScarver]] 09:52, 10 October 2006 (EDT)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2006-10-10",
+    "story": []
+   },
+   "date": 1160488327000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "8b2614db5f6e2ed5",
+   "item": {
+    "type": "markdown",
+    "id": "8b2614db5f6e2ed5",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1160488327001
+  },
+  {
+   "type": "add",
+   "id": "831cb58a3c461878",
+   "item": {
+    "type": "markdown",
+    "id": "831cb58a3c461878",
+    "text": "I am sailing with cousin Ted on Miame Bay on Suyday."
+   },
+   "after": "8b2614db5f6e2ed5",
+   "date": 1160488327002
+  },
+  {
+   "type": "add",
+   "id": "2b68a32f6d8a0852",
+   "item": {
+    "type": "markdown",
+    "id": "2b68a32f6d8a0852",
+    "text": "My honey thinks of the boat as:"
+   },
+   "after": "831cb58a3c461878",
+   "date": 1160488327003
+  },
+  {
+   "type": "add",
+   "id": "0b32073fe2a57526",
+   "item": {
+    "type": "markdown",
+    "id": "0b32073fe2a57526",
+    "text": "[http://www.whitescarver.com/albums/061015boatingInFlorida/dingy.jpg http://www.whitescarver.com/albums/061015boatingInFlorida/dingy.jpg]"
+   },
+   "after": "2b68a32f6d8a0852",
+   "date": 1160488327004
+  },
+  {
+   "type": "add",
+   "id": "486b8240ecc25fb7",
+   "item": {
+    "type": "markdown",
+    "id": "486b8240ecc25fb7",
+    "text": "I think of the boat as:"
+   },
+   "after": "0b32073fe2a57526",
+   "date": 1160488327005
+  },
+  {
+   "type": "add",
+   "id": "3ea6d3c4c72fd38e",
+   "item": {
+    "type": "markdown",
+    "id": "3ea6d3c4c72fd38e",
+    "text": "[http://www.whitescarver.com/albums/061015boatingInFlorida/Maltese.jpg http://www.whitescarver.com/albums/061015boatingInFlorida/Maltese.jpg]"
+   },
+   "after": "486b8240ecc25fb7",
+   "date": 1160488327006
+  },
+  {
+   "type": "add",
+   "id": "ecebba1820f2c3b8",
+   "item": {
+    "type": "markdown",
+    "id": "ecebba1820f2c3b8",
+    "text": "This is the actual boat:"
+   },
+   "after": "3ea6d3c4c72fd38e",
+   "date": 1160488327007
+  },
+  {
+   "type": "add",
+   "id": "b7d8205766311cd9",
+   "item": {
+    "type": "markdown",
+    "id": "b7d8205766311cd9",
+    "text": "[http://www.whitescarver.com/albums/061015boatingInFlorida/Catalina28.jpg http://www.whitescarver.com/albums/061015boatingInFlorida/Catalina28.jpg]"
+   },
+   "after": "ecebba1820f2c3b8",
+   "date": 1160488327008
+  },
+  {
+   "type": "add",
+   "id": "5cf5add26601fe5f",
+   "item": {
+    "type": "markdown",
+    "id": "5cf5add26601fe5f",
+    "text": "[[JimScarver]] 09:52, 10 October 2006 (EDT)"
+   },
+   "after": "b7d8205766311cd9",
+   "date": 1160488327009
+  }
+ ]
+}

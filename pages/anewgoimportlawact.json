@@ -1,0 +1,32 @@
+{
+ "title": "AnewGoImportLawAct",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "876d5cef2b78e239",
+   "text": "see [[ImportLaw]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoImportLawAct",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "876d5cef2b78e239",
+   "item": {
+    "type": "markdown",
+    "id": "876d5cef2b78e239",
+    "text": "see [[ImportLaw]]"
+   },
+   "date": 1151876418001
+  }
+ ]
+}

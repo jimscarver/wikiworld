@@ -1,0 +1,26 @@
+<p>The page <a class="internal" href="#/wikiobjectusecases" data-slug="wikiobjectusecases">WikiObjectUseCases</a> describes some Wiki use cases which are strong candidates for implementing using <a class="internal" href="#/wikiobjects" data-slug="wikiobjects">WikiObjects</a>.  They all (as of 5-Aug-02) involve combining information across multiple wikis.</p>
+<p>When it comes to extensions of a single wiki, the argument for using <a class="internal" href="#/wikiobjects" data-slug="wikiobjects">WikiObjects</a> is less compelling.  You could simply extend the basic support provided by the underlying wiki.</p>
+<p>The use cases on this page are ones which could be achieved simply by more PHP code in the base wiki.  My expectation is that as this list grows it will become apparent that some of these use cases can be generalised and move to the <a class="internal" href="#/wikiobjectusecases" data-slug="wikiobjectusecases">WikiObjectUseCases</a> page.</p>
+<hr />
+<p>==== Simple Wiki Discussion page</p>
+<h2>==</h2>
+<p>A simple discussion page would have a comment text box at the bottom where users can submit a comment that either appends or prepends the page with a timestamp. ==== Page rename function.</p>
+<h2>==</h2>
+<p>Renaming a page in <a class="internal" href="#/phpwiki" data-slug="phpwiki">PhpWiki</a> is labor intensive.  All the links to the page must be modifies and the new page created by copy and pasting from the old page and then the administrator must delete the orphaned original page.  A simple rename function could handle everything with one click.</p>
+<hr />
+<p>==Corporate Wiki Features ==</p>
+<p>These features have actually been added to a base wiki at a company where I worked and have proven useful:</p>
+<blockquote>
+<p><strong>Example:</strong> Meetings Record.  Whenever a new page is created with the title 'M<strong>eetingXyz' the default empty page instead of saying 'describe M</strong>eetingXyz is now created instead as a copy of page 'M<strong>eetingTemplate'.  This template has standard sections in it for date and time, attendees, agenda, minutes and actions.  Another page M</strong>eetingSummary lists all meetings in date order and shows oustanding actions from the meetings.  </p>
+</blockquote>
+<blockquote>
+<p><strong>Example:</strong> Bug List.  Whenever a new page is created with the title 'B<strong>ugNnn' the default empty page instead of saying 'describe B</strong>ugNnn' is now created instead as a copy of 'B<strong>ugTemplate'.  This template has standard sections in it for date and time, person reporting the bug, description of bug, component where bug is believed to be, status (fixed/not fixed/feature request), priority, repeatability of bug.  Various pages B</strong>ugsByDate, B<strong>ugsBySeverity, B</strong>ugsByCategory list extracts from these pages in glorious technicolour (red for priority one etc...).  If you edit a page such as BugsByDate you find that it contains a couple of function calls in square bracket syntax, one which gives a summary count at the top and a second which specifies the pages to combine and the sort order.  </p>
+</blockquote>
+<hr />
+<p>Suggestions for Corporate Use:</p>
+<p>I've looked at, appraised, designed, extended, and in general supported several 'similar' systems to Wiki on a corporate level. One finds that most businesses and government agencies are always looking for similar things.</p>
+<p>Your Meeting Planner would meet one of these features, in a broad way.</p>
+<p>The Bug List is more of a specialization of the more general 'Issue' Tracker (Also known as Trouble Ticket and Problem Resolution systems, depending on current corporate cultural and regional spin).</p>
+<p>Entirely missing: Work Flow Specializing of Work Flow missing: Order Entry/tracking. (End Customer, Shipping, Manu, etc etc etc. Everyone wants the same thing, only tailored for their specific department/section needs.) Specializing of Work Flow missing: Action Tracking. (No, I'm not trying to put our hosts out of work. Just listing what my experience with Corporations and Agencies are always looking for.)</p>
+<p>A major element missing from Corporate/Agency use: Grainularity to 'pigeon hole' information so that only approved users/roles/groups may browse/edit/delete information. This is especially big must have in government Agencies, where it is illegal to share information with the world.</p>
+<p class="history">1 revision, 2006, by Admin.</p>

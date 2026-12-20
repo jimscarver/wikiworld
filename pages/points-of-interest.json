@@ -1,0 +1,276 @@
+{
+ "title": "Points of Interest",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "800c746714dacfa7",
+   "text": "Rather than to dig through the Recent changes for new and ongoing topics, this page can serve for \"headlines\" of recently active discussions."
+  },
+  {
+   "type": "markdown",
+   "id": "e41f50a576f9f7a2",
+   "text": "[[GoTakeAhike06]]- Last edit by [[JimScarver]] on 12:14, 28 August 2006 as an addendum.<br> [[Synthesism]]- Last edit by [[JimScarver]] on 20:16, 26 August 2006 as a New Page.<br> [[NegativeTruth]]- Last edit by KenSchry on 00:36, 31 August 2006 in response to [[JimScarver]].<br> [[Meta:MetaPage]]- Last edit by KenSchry on 00:01, 29 August 2006 in response to Alle van Meeteren.<br>"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Points of Interest",
+    "story": []
+   },
+   "date": 1157306996000,
+   "author": "69.248.22.65"
+  },
+  {
+   "type": "add",
+   "id": "800c746714dacfa7",
+   "item": {
+    "type": "markdown",
+    "id": "800c746714dacfa7",
+    "text": "Rather than to dig through the Recent changes for new and ongoing topics, this page can serve for \"headlines\" of recently active discussions."
+   },
+   "date": 1157306996001
+  },
+  {
+   "type": "add",
+   "id": "5ab05a113d0c90f9",
+   "item": {
+    "type": "markdown",
+    "id": "5ab05a113d0c90f9",
+    "text": "[[GoTakeAhike06]] - Currently in progress [[Synthesism]] [[NegativeTruth]] [[Meta:MetaPage]]"
+   },
+   "after": "800c746714dacfa7",
+   "date": 1157306996002
+  },
+  {
+   "type": "edit",
+   "id": "5ab05a113d0c90f9",
+   "item": {
+    "type": "markdown",
+    "id": "5ab05a113d0c90f9",
+    "text": "[[GoTakeAhike06]]<br> [[Synthesism]]<br> [[NegativeTruth]]<br> [[Meta:MetaPage]]<br>"
+   },
+   "date": 1157307032000,
+   "author": "69.248.22.65"
+  },
+  {
+   "type": "edit",
+   "id": "5ab05a113d0c90f9",
+   "item": {
+    "type": "markdown",
+    "id": "5ab05a113d0c90f9",
+    "text": "[[GoTakeAhike06]]- Last edit by [[JimScarver]] on 12:14, 28 August 2006 as an addendum.<br> [[Synthesism]]- Last edit by [[JimScarver]] on 20:16, 26 August 2006 as a New Page.<br> [[NegativeTruth]]- Last edit by KenSchry on 00:36, 31 August 2006 in response to [[JimScarver]].<br> [[Meta:MetaPage]]- Last edit by KenSchry on 00:01, 29 August 2006 in response to Alle van Meeteren.<br>"
+   },
+   "date": 1157373608000,
+   "author": "KenSchry",
+   "summary": "adding relevant info"
+  },
+  {
+   "type": "edit",
+   "id": "800c746714dacfa7",
+   "item": {
+    "type": "markdown",
+    "id": "800c746714dacfa7",
+    "text": "This site is gay.  Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160658357000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "5ab05a113d0c90f9",
+   "date": 1160658357001
+  },
+  {
+   "type": "edit",
+   "id": "800c746714dacfa7",
+   "item": {
+    "type": "markdown",
+    "id": "800c746714dacfa7",
+    "text": "Rather than to dig through the Recent changes for new and ongoing topics, this page can serve for \"headlines\" of recently active discussions."
+   },
+   "date": 1160692675000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:KenSchry|KenSchry]]"
+  },
+  {
+   "type": "add",
+   "id": "e41f50a576f9f7a2",
+   "item": {
+    "type": "markdown",
+    "id": "e41f50a576f9f7a2",
+    "text": "[[GoTakeAhike06]]- Last edit by [[JimScarver]] on 12:14, 28 August 2006 as an addendum.<br> [[Synthesism]]- Last edit by [[JimScarver]] on 20:16, 26 August 2006 as a New Page.<br> [[NegativeTruth]]- Last edit by KenSchry on 00:36, 31 August 2006 in response to [[JimScarver]].<br> [[Meta:MetaPage]]- Last edit by KenSchry on 00:01, 29 August 2006 in response to Alle van Meeteren.<br>"
+   },
+   "after": "800c746714dacfa7",
+   "date": 1160692675001
+  },
+  {
+   "type": "edit",
+   "id": "800c746714dacfa7",
+   "item": {
+    "type": "markdown",
+    "id": "800c746714dacfa7",
+    "text": "REMEMBER:"
+   },
+   "date": 1163549577000,
+   "author": "Anherosbadday"
+  },
+  {
+   "type": "edit",
+   "id": "e41f50a576f9f7a2",
+   "item": {
+    "type": "markdown",
+    "id": "e41f50a576f9f7a2",
+    "text": "THIS SITE SUCKS BALLS."
+   },
+   "date": 1163549577001
+  },
+  {
+   "type": "add",
+   "id": "86eb7bd18fc4e5f1",
+   "item": {
+    "type": "markdown",
+    "id": "86eb7bd18fc4e5f1",
+    "text": "www.wikipedia.org for a better version"
+   },
+   "after": "e41f50a576f9f7a2",
+   "date": 1163549577002
+  },
+  {
+   "type": "edit",
+   "id": "800c746714dacfa7",
+   "item": {
+    "type": "markdown",
+    "id": "800c746714dacfa7",
+    "text": "Rather than to dig through the Recent changes for new and ongoing topics, this page can serve for \"headlines\" of recently active discussions."
+   },
+   "date": 1163549997000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/Anherosbadday|Anherosbadday]] ([[User_talk:Anherosbadday|Talk]]); changed back to last version by [[User:JimScarver|JimScarver]]"
+  },
+  {
+   "type": "edit",
+   "id": "e41f50a576f9f7a2",
+   "item": {
+    "type": "markdown",
+    "id": "e41f50a576f9f7a2",
+    "text": "[[GoTakeAhike06]]- Last edit by [[JimScarver]] on 12:14, 28 August 2006 as an addendum.<br> [[Synthesism]]- Last edit by [[JimScarver]] on 20:16, 26 August 2006 as a New Page.<br> [[NegativeTruth]]- Last edit by KenSchry on 00:36, 31 August 2006 in response to [[JimScarver]].<br> [[Meta:MetaPage]]- Last edit by KenSchry on 00:01, 29 August 2006 in response to Alle van Meeteren.<br>"
+   },
+   "date": 1163549997001
+  },
+  {
+   "type": "remove",
+   "id": "86eb7bd18fc4e5f1",
+   "date": 1163549997002
+  },
+  {
+   "type": "edit",
+   "id": "800c746714dacfa7",
+   "item": {
+    "type": "markdown",
+    "id": "800c746714dacfa7",
+    "text": "I, KenSchry, have decided to revamp the Points of Interest page here at Wikiworld."
+   },
+   "date": 1165424219000,
+   "author": "71.91.137.1",
+   "summary": "This was posted by KenSchry.  Seriously.  I'm just using a proxy."
+  },
+  {
+   "type": "edit",
+   "id": "e41f50a576f9f7a2",
+   "item": {
+    "type": "markdown",
+    "id": "e41f50a576f9f7a2",
+    "text": "Some points of interest, that I, KenSchry, find interesting:"
+   },
+   "date": 1165424219001
+  },
+  {
+   "type": "add",
+   "id": "5953ba9af7697cd8",
+   "item": {
+    "type": "markdown",
+    "id": "5953ba9af7697cd8",
+    "text": "1.)  Your mother's anus -- An oldie, but a goodie. 2.)  Your mother's... well you know -- A classic. 3.)  Your father's anus -- Get a little creative with this one. 4.)  Norway -- Because it's there. 5.)  My own anus -- Because, well, you know... Oh yeah, just like that. 6.)  Resistance 2: Fall of Woman"
+   },
+   "after": "e41f50a576f9f7a2",
+   "date": 1165424219002
+  },
+  {
+   "type": "add",
+   "id": "86bf9a318ef5734f",
+   "item": {
+    "type": "markdown",
+    "id": "86bf9a318ef5734f",
+    "text": "That's about all I can think of right now.  More updates later."
+   },
+   "after": "5953ba9af7697cd8",
+   "date": 1165424219003
+  },
+  {
+   "type": "add",
+   "id": "8d15584c7b6113a0",
+   "item": {
+    "type": "markdown",
+    "id": "8d15584c7b6113a0",
+    "text": "-  KenSchry."
+   },
+   "after": "86bf9a318ef5734f",
+   "date": 1165424219004
+  },
+  {
+   "type": "add",
+   "id": "fd2ae47cdeb4c862",
+   "item": {
+    "type": "markdown",
+    "id": "fd2ae47cdeb4c862",
+    "text": "Seriously.  I am KenSchry.  Don't believe me?  Ask your mom.  I was with her all night long.  OH YEAH.  WHO'S YOUR DADDY?!"
+   },
+   "after": "8d15584c7b6113a0",
+   "date": 1165424219005
+  },
+  {
+   "type": "edit",
+   "id": "800c746714dacfa7",
+   "item": {
+    "type": "markdown",
+    "id": "800c746714dacfa7",
+    "text": "Rather than to dig through the Recent changes for new and ongoing topics, this page can serve for \"headlines\" of recently active discussions."
+   },
+   "date": 1165455841000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:KenSchry|KenSchry]]"
+  },
+  {
+   "type": "edit",
+   "id": "e41f50a576f9f7a2",
+   "item": {
+    "type": "markdown",
+    "id": "e41f50a576f9f7a2",
+    "text": "[[GoTakeAhike06]]- Last edit by [[JimScarver]] on 12:14, 28 August 2006 as an addendum.<br> [[Synthesism]]- Last edit by [[JimScarver]] on 20:16, 26 August 2006 as a New Page.<br> [[NegativeTruth]]- Last edit by KenSchry on 00:36, 31 August 2006 in response to [[JimScarver]].<br> [[Meta:MetaPage]]- Last edit by KenSchry on 00:01, 29 August 2006 in response to Alle van Meeteren.<br>"
+   },
+   "date": 1165455841001
+  },
+  {
+   "type": "remove",
+   "id": "5953ba9af7697cd8",
+   "date": 1165455841002
+  },
+  {
+   "type": "remove",
+   "id": "86bf9a318ef5734f",
+   "date": 1165455841003
+  },
+  {
+   "type": "remove",
+   "id": "8d15584c7b6113a0",
+   "date": 1165455841004
+  },
+  {
+   "type": "remove",
+   "id": "fd2ae47cdeb4c862",
+   "date": 1165455841005
+  }
+ ]
+}

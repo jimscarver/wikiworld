@@ -1,0 +1,209 @@
+{
+ "title": "DearDiary.2003-01-05",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c2be78c28579839c",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "9cc5bdc28ed2a15f",
+   "text": "What WE can do to make a better world is make persistent connections.  This is confirmed by [[NetworkTheory]]."
+  },
+  {
+   "type": "markdown",
+   "id": "69796a65d171ff17",
+   "text": "Money was never important to me.  Studies consistently show that wealth, above the subsistence level has an inverse relation to contentment.  Everybody thinks they are different, and that money will make them happy.  But, lets face it, everybody is different but chances are, that for most of us, more money will bring more misery, not happiness."
+  },
+  {
+   "type": "markdown",
+   "id": "a9f4210bbe052044",
+   "text": "My family was pretty well off, money was never a problem, and it was given little importance by my parents.  I felt blessed that I did not suffer the slavery to materialism that imprisoned most of the people I knew."
+  },
+  {
+   "type": "markdown",
+   "id": "5587db71fec54ecc",
+   "text": "My grandfathers last words to me were, \"Get rich Jim.  Get rich.\"  He was rich, what did wealth get him?  Sure he had a comfortable life, 5th Ave apartment with a doorman, but I'd be happy living in a tent, this \"Get rich\" thing seemed very silly to me."
+  },
+  {
+   "type": "markdown",
+   "id": "2b63c416d1c4770c",
+   "text": "Yet I always assumed that I would be wealthy, and we have always had plenty, but there is so much I want to do that I have not been able to do.  My parents provided for me much better than I provided for my children.  I have often wished I had enough money to build the next generation killer application, get rich, fund my own research, give more to my children, invest in the future of humanity, and never have to worry about money again."
+  },
+  {
+   "type": "markdown",
+   "id": "1122b9dddb8681a6",
+   "text": "I have been in the right place at the right time in technology but lack the business sense to make it profitable.  We ([[EIES Legacy]]) have always been way ahead of the curve but failed to even get the recognition we deserve."
+  },
+  {
+   "type": "markdown",
+   "id": "6c2c23c6b45e1825",
+   "text": "[[NetworkTheory]] can provide some incite into why some succeed and others don't.  WE can all get rich if we make sufficient connections.  How do WE do that?"
+  },
+  {
+   "type": "markdown",
+   "id": "dd329dacb4bf0802",
+   "text": "1. market our existing products effectively by building a marketing network"
+  },
+  {
+   "type": "markdown",
+   "id": "02250329184431ab",
+   "text": "# [[XanthusInc]] # VacationMIX (our now defunct travel site) # build a network to realize any [[MillionDollarIdea]]."
+  },
+  {
+   "type": "markdown",
+   "id": "9a31767924e4b6a6",
+   "text": "Doing right is profitable."
+  },
+  {
+   "type": "markdown",
+   "id": "7c00ae3af3e731f8",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2003-01-05",
+    "story": []
+   },
+   "date": 1151876423000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c2be78c28579839c",
+   "item": {
+    "type": "markdown",
+    "id": "c2be78c28579839c",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876423001
+  },
+  {
+   "type": "add",
+   "id": "9cc5bdc28ed2a15f",
+   "item": {
+    "type": "markdown",
+    "id": "9cc5bdc28ed2a15f",
+    "text": "What WE can do to make a better world is make persistent connections.  This is confirmed by [[NetworkTheory]]."
+   },
+   "after": "c2be78c28579839c",
+   "date": 1151876423002
+  },
+  {
+   "type": "add",
+   "id": "69796a65d171ff17",
+   "item": {
+    "type": "markdown",
+    "id": "69796a65d171ff17",
+    "text": "Money was never important to me.  Studies consistently show that wealth, above the subsistence level has an inverse relation to contentment.  Everybody thinks they are different, and that money will make them happy.  But, lets face it, everybody is different but chances are, that for most of us, more money will bring more misery, not happiness."
+   },
+   "after": "9cc5bdc28ed2a15f",
+   "date": 1151876423003
+  },
+  {
+   "type": "add",
+   "id": "a9f4210bbe052044",
+   "item": {
+    "type": "markdown",
+    "id": "a9f4210bbe052044",
+    "text": "My family was pretty well off, money was never a problem, and it was given little importance by my parents.  I felt blessed that I did not suffer the slavery to materialism that imprisoned most of the people I knew."
+   },
+   "after": "69796a65d171ff17",
+   "date": 1151876423004
+  },
+  {
+   "type": "add",
+   "id": "5587db71fec54ecc",
+   "item": {
+    "type": "markdown",
+    "id": "5587db71fec54ecc",
+    "text": "My grandfathers last words to me were, \"Get rich Jim.  Get rich.\"  He was rich, what did wealth get him?  Sure he had a comfortable life, 5th Ave apartment with a doorman, but I'd be happy living in a tent, this \"Get rich\" thing seemed very silly to me."
+   },
+   "after": "a9f4210bbe052044",
+   "date": 1151876423005
+  },
+  {
+   "type": "add",
+   "id": "2b63c416d1c4770c",
+   "item": {
+    "type": "markdown",
+    "id": "2b63c416d1c4770c",
+    "text": "Yet I always assumed that I would be wealthy, and we have always had plenty, but there is so much I want to do that I have not been able to do.  My parents provided for me much better than I provided for my children.  I have often wished I had enough money to build the next generation killer application, get rich, fund my own research, give more to my children, invest in the future of humanity, and never have to worry about money again."
+   },
+   "after": "5587db71fec54ecc",
+   "date": 1151876423006
+  },
+  {
+   "type": "add",
+   "id": "1122b9dddb8681a6",
+   "item": {
+    "type": "markdown",
+    "id": "1122b9dddb8681a6",
+    "text": "I have been in the right place at the right time in technology but lack the business sense to make it profitable.  We ([[EIES Legacy]]) have always been way ahead of the curve but failed to even get the recognition we deserve."
+   },
+   "after": "2b63c416d1c4770c",
+   "date": 1151876423007
+  },
+  {
+   "type": "add",
+   "id": "6c2c23c6b45e1825",
+   "item": {
+    "type": "markdown",
+    "id": "6c2c23c6b45e1825",
+    "text": "[[NetworkTheory]] can provide some incite into why some succeed and others don't.  WE can all get rich if we make sufficient connections.  How do WE do that?"
+   },
+   "after": "1122b9dddb8681a6",
+   "date": 1151876423008
+  },
+  {
+   "type": "add",
+   "id": "dd329dacb4bf0802",
+   "item": {
+    "type": "markdown",
+    "id": "dd329dacb4bf0802",
+    "text": "1. market our existing products effectively by building a marketing network"
+   },
+   "after": "6c2c23c6b45e1825",
+   "date": 1151876423009
+  },
+  {
+   "type": "add",
+   "id": "02250329184431ab",
+   "item": {
+    "type": "markdown",
+    "id": "02250329184431ab",
+    "text": "# [[XanthusInc]] # VacationMIX (our now defunct travel site) # build a network to realize any [[MillionDollarIdea]]."
+   },
+   "after": "dd329dacb4bf0802",
+   "date": 1151876423010
+  },
+  {
+   "type": "add",
+   "id": "9a31767924e4b6a6",
+   "item": {
+    "type": "markdown",
+    "id": "9a31767924e4b6a6",
+    "text": "Doing right is profitable."
+   },
+   "after": "02250329184431ab",
+   "date": 1151876423011
+  },
+  {
+   "type": "add",
+   "id": "7c00ae3af3e731f8",
+   "item": {
+    "type": "markdown",
+    "id": "7c00ae3af3e731f8",
+    "text": "Categories: DearDiary"
+   },
+   "after": "9a31767924e4b6a6",
+   "date": 1151969913000,
+   "author": "KenSchry"
+  }
+ ]
+}

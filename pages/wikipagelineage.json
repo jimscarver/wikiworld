@@ -1,0 +1,396 @@
+{
+ "title": "WikiPageLineage",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "53c3d4ce97d4dd06",
+   "text": "Every Wiki page must have an authorship lineage."
+  },
+  {
+   "type": "markdown",
+   "id": "9f18e515bb9c9e10",
+   "text": "The page orginator for a time must be the primary author."
+  },
+  {
+   "type": "markdown",
+   "id": "81013c40cff380d4",
+   "text": "This can change if less than 50% of the original page remains."
+  },
+  {
+   "type": "markdown",
+   "id": "9b3739cf61b3e3b7",
+   "text": "The primary authour is consulted."
+  },
+  {
+   "type": "markdown",
+   "id": "bcefb6ca4de4b833",
+   "text": "Each Wiki link has a owner, the primary author of that page title."
+  },
+  {
+   "type": "markdown",
+   "id": "da1c6ae3d368e526",
+   "text": "They are consulted in turn. Purely for the removal of a link."
+  },
+  {
+   "type": "markdown",
+   "id": "53462b00885d56b5",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "14108a8f7f1bdaa7",
+   "text": "I don't get it?  This seems anti-wiki.  Email notifications of page modifications would be a nice features, but if you dont like a chage someone make you just change it back (edit old version, copy and paste into new edit)."
+  },
+  {
+   "type": "markdown",
+   "id": "8e006aa5d16ca792",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d5dd7ee4a522685c",
+   "text": "This is not an automatic machine feature here. It is a human communication issue. In order to proceed I feel courtesy needs to be employed to allow reasonable edits to be made."
+  },
+  {
+   "type": "markdown",
+   "id": "ed56ec46a189f481",
+   "text": "The [[AnewGoErasureAct]] is for edits the user feels will be non-contentious, or has a lot of backup if it is."
+  },
+  {
+   "type": "markdown",
+   "id": "fb533bb1687bba83",
+   "text": "The [[AnewGoMajorEditAct]] is for negotiated Edits, and therefore the page lineage needs some attention."
+  },
+  {
+   "type": "markdown",
+   "id": "e5ca835bd0838b3b",
+   "text": "True wiki would imply this is unecessary, but eventually pages will be modified that i may not see for months or even years."
+  },
+  {
+   "type": "markdown",
+   "id": "ce9afa394b4c4c68",
+   "text": "This may be able to be automated in the future."
+  },
+  {
+   "type": "markdown",
+   "id": "1229e149b666548c",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "882dc496dc29b34a",
+   "text": "This is two different concerns (ideas) battling here."
+  },
+  {
+   "type": "markdown",
+   "id": "ab60591a9122f1bd",
+   "text": "In Wiki, it doesn't matter WHO authored the page. Anyone can add, modify, or delete on that page. There is some courtesy extended (people do not do complete refactoring on other people's home pages), but still..."
+  },
+  {
+   "type": "markdown",
+   "id": "86a0c645974b08b5",
+   "text": "In [[AnewGo]], [[AnewGo]] is concerned that serious [[AnewGo]] pages are not editted beyond their original intent/meaning, and therefore show a bunch of [[AnewGoCitizens]] signing up for 'The Protection of the Amazon Rain Forest' have it changed to state: We think: [[BushIsAnIdiot]]!"
+  },
+  {
+   "type": "markdown",
+   "id": "2d14c25f6b525d6e",
+   "text": "Now, here at [[WikiWorld]], we always have a tag as to who did what to a page, but... as we work on the Honor system for logins, there is no guarantee that it really was StarPilot that made that change/edit, even though the tag says StarPilot."
+  },
+  {
+   "type": "markdown",
+   "id": "eb7bc30d25684724",
+   "text": "It is a simple conflict between ease of use and confidentiality, versus the need for hard ownership and audit trails. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "cca78dd4c391917d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8b15691ac192f48f",
+   "text": "(Note: This page was part of an old conversation concerning [[AnewGo]] processes.)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiPageLineage",
+    "story": []
+   },
+   "date": 1151876446000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "53c3d4ce97d4dd06",
+   "item": {
+    "type": "markdown",
+    "id": "53c3d4ce97d4dd06",
+    "text": "Every Wiki page must have an authorship lineage."
+   },
+   "date": 1151876446001
+  },
+  {
+   "type": "add",
+   "id": "9f18e515bb9c9e10",
+   "item": {
+    "type": "markdown",
+    "id": "9f18e515bb9c9e10",
+    "text": "The page orginator for a time must be the primary author."
+   },
+   "after": "53c3d4ce97d4dd06",
+   "date": 1151876446002
+  },
+  {
+   "type": "add",
+   "id": "81013c40cff380d4",
+   "item": {
+    "type": "markdown",
+    "id": "81013c40cff380d4",
+    "text": "This can change if less than 50% of the original page remains."
+   },
+   "after": "9f18e515bb9c9e10",
+   "date": 1151876446003
+  },
+  {
+   "type": "add",
+   "id": "9b3739cf61b3e3b7",
+   "item": {
+    "type": "markdown",
+    "id": "9b3739cf61b3e3b7",
+    "text": "The primary authour is consulted."
+   },
+   "after": "81013c40cff380d4",
+   "date": 1151876446004
+  },
+  {
+   "type": "add",
+   "id": "bcefb6ca4de4b833",
+   "item": {
+    "type": "markdown",
+    "id": "bcefb6ca4de4b833",
+    "text": "Each Wiki link has a owner, the primary author of that page title."
+   },
+   "after": "9b3739cf61b3e3b7",
+   "date": 1151876446005
+  },
+  {
+   "type": "add",
+   "id": "da1c6ae3d368e526",
+   "item": {
+    "type": "markdown",
+    "id": "da1c6ae3d368e526",
+    "text": "They are consulted in turn. Purely for the removal of a link."
+   },
+   "after": "bcefb6ca4de4b833",
+   "date": 1151876446006
+  },
+  {
+   "type": "add",
+   "id": "53462b00885d56b5",
+   "item": {
+    "type": "markdown",
+    "id": "53462b00885d56b5",
+    "text": "---"
+   },
+   "after": "da1c6ae3d368e526",
+   "date": 1151876446007
+  },
+  {
+   "type": "add",
+   "id": "14108a8f7f1bdaa7",
+   "item": {
+    "type": "markdown",
+    "id": "14108a8f7f1bdaa7",
+    "text": "I don't get it?  This seems anti-wiki.  Email notifications of page modifications would be a nice features, but if you dont like a chage someone make you just change it back (edit old version, copy and paste into new edit)."
+   },
+   "after": "53462b00885d56b5",
+   "date": 1151876446008
+  },
+  {
+   "type": "add",
+   "id": "8e006aa5d16ca792",
+   "item": {
+    "type": "markdown",
+    "id": "8e006aa5d16ca792",
+    "text": "---"
+   },
+   "after": "14108a8f7f1bdaa7",
+   "date": 1151876446009
+  },
+  {
+   "type": "add",
+   "id": "d5dd7ee4a522685c",
+   "item": {
+    "type": "markdown",
+    "id": "d5dd7ee4a522685c",
+    "text": "This is not an automatic machine feature here. It is a human communication issue. In order to proceed I feel courtesy needs to be employed to allow reasonable edits to be made."
+   },
+   "after": "8e006aa5d16ca792",
+   "date": 1151876446010
+  },
+  {
+   "type": "add",
+   "id": "ed56ec46a189f481",
+   "item": {
+    "type": "markdown",
+    "id": "ed56ec46a189f481",
+    "text": "The [[AnewGoErasureAct]] is for edits the user feels will be non-contentious, or has a lot of backup if it is."
+   },
+   "after": "d5dd7ee4a522685c",
+   "date": 1151876446011
+  },
+  {
+   "type": "add",
+   "id": "fb533bb1687bba83",
+   "item": {
+    "type": "markdown",
+    "id": "fb533bb1687bba83",
+    "text": "The [[AnewGoMajorEditAct]] is for negotiated Edits, and therefore the page lineage needs some attention."
+   },
+   "after": "ed56ec46a189f481",
+   "date": 1151876446012
+  },
+  {
+   "type": "add",
+   "id": "e5ca835bd0838b3b",
+   "item": {
+    "type": "markdown",
+    "id": "e5ca835bd0838b3b",
+    "text": "True wiki would imply this is unecessary, but eventually pages will be modified that i may not see for months or even years."
+   },
+   "after": "fb533bb1687bba83",
+   "date": 1151876446013
+  },
+  {
+   "type": "add",
+   "id": "ce9afa394b4c4c68",
+   "item": {
+    "type": "markdown",
+    "id": "ce9afa394b4c4c68",
+    "text": "This may be able to be automated in the future."
+   },
+   "after": "e5ca835bd0838b3b",
+   "date": 1151876446014
+  },
+  {
+   "type": "add",
+   "id": "1229e149b666548c",
+   "item": {
+    "type": "markdown",
+    "id": "1229e149b666548c",
+    "text": "---"
+   },
+   "after": "ce9afa394b4c4c68",
+   "date": 1151876446015
+  },
+  {
+   "type": "add",
+   "id": "882dc496dc29b34a",
+   "item": {
+    "type": "markdown",
+    "id": "882dc496dc29b34a",
+    "text": "This is two different concerns (ideas) battling here."
+   },
+   "after": "1229e149b666548c",
+   "date": 1151876446016
+  },
+  {
+   "type": "add",
+   "id": "ab60591a9122f1bd",
+   "item": {
+    "type": "markdown",
+    "id": "ab60591a9122f1bd",
+    "text": "In Wiki, it doesn't matter WHO authored the page. Anyone can add, modify, or delete on that page. There is some courtesy extended (people do not do complete refactoring on other people's home pages), but still..."
+   },
+   "after": "882dc496dc29b34a",
+   "date": 1151876446017
+  },
+  {
+   "type": "add",
+   "id": "86a0c645974b08b5",
+   "item": {
+    "type": "markdown",
+    "id": "86a0c645974b08b5",
+    "text": "In [[AnewGo]], [[AnewGo]] is concerned that serious [[AnewGo]] pages are not editted beyond their original intent/meaning, and therefore show a bunch of [[AnewGoCitizens]] signing up for 'The Protection of the Amazon Rain Forest' have it changed to state: We think: [[BushIsAnIdiot]]===="
+   },
+   "after": "ab60591a9122f1bd",
+   "date": 1151876446018
+  },
+  {
+   "type": "add",
+   "id": "b693c7143f0718d7",
+   "item": {
+    "type": "markdown",
+    "id": "b693c7143f0718d7",
+    "text": "## =="
+   },
+   "after": "86a0c645974b08b5",
+   "date": 1151876446019
+  },
+  {
+   "type": "add",
+   "id": "2d14c25f6b525d6e",
+   "item": {
+    "type": "markdown",
+    "id": "2d14c25f6b525d6e",
+    "text": "Now, here at [[WikiWorld]], we always have a tag as to who did what to a page, but... as we work on the Honor system for logins, there is no guarantee that it really was StarPilot that made that change/edit, even though the tag says StarPilot."
+   },
+   "after": "b693c7143f0718d7",
+   "date": 1151876446020
+  },
+  {
+   "type": "add",
+   "id": "eb7bc30d25684724",
+   "item": {
+    "type": "markdown",
+    "id": "eb7bc30d25684724",
+    "text": "It is a simple conflict between ease of use and confidentiality, versus the need for hard ownership and audit trails. ---StarPilot"
+   },
+   "after": "2d14c25f6b525d6e",
+   "date": 1151876446021
+  },
+  {
+   "type": "edit",
+   "id": "86a0c645974b08b5",
+   "item": {
+    "type": "markdown",
+    "id": "86a0c645974b08b5",
+    "text": "In [[AnewGo]], [[AnewGo]] is concerned that serious [[AnewGo]] pages are not editted beyond their original intent/meaning, and therefore show a bunch of [[AnewGoCitizens]] signing up for 'The Protection of the Amazon Rain Forest' have it changed to state: We think: [[BushIsAnIdiot]]!"
+   },
+   "date": 1153176495000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "b693c7143f0718d7",
+   "date": 1153176495001
+  },
+  {
+   "type": "add",
+   "id": "cca78dd4c391917d",
+   "item": {
+    "type": "markdown",
+    "id": "cca78dd4c391917d",
+    "text": "---"
+   },
+   "after": "eb7bc30d25684724",
+   "date": 1153176495002
+  },
+  {
+   "type": "add",
+   "id": "8b15691ac192f48f",
+   "item": {
+    "type": "markdown",
+    "id": "8b15691ac192f48f",
+    "text": "(Note: This page was part of an old conversation concerning [[AnewGo]] processes.)"
+   },
+   "after": "cca78dd4c391917d",
+   "date": 1153176495003
+  }
+ ]
+}

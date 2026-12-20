@@ -1,0 +1,1570 @@
+{
+ "title": "ToDo",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9d17f00ea241ae85",
+   "text": "## [[ToDo]]: How WE get things done."
+  },
+  {
+   "type": "markdown",
+   "id": "ccccf188142e7a1e",
+   "text": "We have implemented a new task management solution, replacing the older method of FullTextSearching for [[ToDo]]. This allows for prioritizing tasks, and is very simple to implement."
+  },
+  {
+   "type": "markdown",
+   "id": "b21a6dde9ce9155a",
+   "text": "Please see the Help file for how to create a task."
+  },
+  {
+   "type": "markdown",
+   "id": "03ac729690d5705d",
+   "text": "Current ToDoList is at Special:Tasks."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ToDo",
+    "story": []
+   },
+   "date": 1151876443000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "9d17f00ea241ae85",
+   "item": {
+    "type": "markdown",
+    "id": "9d17f00ea241ae85",
+    "text": "How [[WE]] Get things done."
+   },
+   "date": 1151876443001
+  },
+  {
+   "type": "add",
+   "id": "ac177432eb5b884c",
+   "item": {
+    "type": "markdown",
+    "id": "ac177432eb5b884c",
+    "text": "Syntax: [[ToDo]]:*Command*"
+   },
+   "after": "9d17f00ea241ae85",
+   "date": 1151876443002
+  },
+  {
+   "type": "add",
+   "id": "f12a9b96d2a9ba38",
+   "item": {
+    "type": "markdown",
+    "id": "f12a9b96d2a9ba38",
+    "text": "Use: Add line independently from all other edits.  This will clearly identify author."
+   },
+   "after": "ac177432eb5b884c",
+   "date": 1151876443003
+  },
+  {
+   "type": "add",
+   "id": "028f384e8140baa2",
+   "item": {
+    "type": "markdown",
+    "id": "028f384e8140baa2",
+    "text": "List everything that needs to be done by clicking on the BackLinks button for this page or search for the key word *[[ToDo]]:*."
+   },
+   "after": "f12a9b96d2a9ba38",
+   "date": 1151876443004
+  },
+  {
+   "type": "add",
+   "id": "592189b65c726cdf",
+   "item": {
+    "type": "markdown",
+    "id": "592189b65c726cdf",
+    "text": "This is like a command to the [[WE]] by one of its agents.  The originating agent will be recorded by the current code base. %%% %%% %%%"
+   },
+   "after": "028f384e8140baa2",
+   "date": 1151876443005
+  },
+  {
+   "type": "add",
+   "id": "3a7e37a0c6cc0fa3",
+   "item": {
+    "type": "markdown",
+    "id": "3a7e37a0c6cc0fa3",
+    "text": "---"
+   },
+   "after": "592189b65c726cdf",
+   "date": 1151876443006
+  },
+  {
+   "type": "add",
+   "id": "98dc34e8d386848d",
+   "item": {
+    "type": "markdown",
+    "id": "98dc34e8d386848d",
+    "text": "==Discussion %%% =="
+   },
+   "after": "3a7e37a0c6cc0fa3",
+   "date": 1151876443007
+  },
+  {
+   "type": "add",
+   "id": "201befe3f80570a8",
+   "item": {
+    "type": "markdown",
+    "id": "201befe3f80570a8",
+    "text": "[[ToDo]]: Submit feedback discussion here."
+   },
+   "after": "98dc34e8d386848d",
+   "date": 1151876443008
+  },
+  {
+   "type": "add",
+   "id": "584dea5a0e12441c",
+   "item": {
+    "type": "markdown",
+    "id": "584dea5a0e12441c",
+    "text": "[[ToDo]] may be more self evident than WeDo. AllDo? *I agree.  StarPilot has begun using it and in true herd fashion I will move in this direction as well. :-) (Couldn't find the reference to herd intelligence.) I'm glad you like it. I had been using a \"Make Me:\" comment on some of the [[PubWan]] stuff, from my personalized priority form of [[ToDo]]. And HerdIntelligence is merely a CollaborativeIntelligence, er, I mean, [[CollectiveIntelligence]]. I think we call that MobRule here. Whether that MobRule is a SmartMob has yet to be proven.---StarPilot"
+   },
+   "after": "201befe3f80570a8",
+   "date": 1151876443009
+  },
+  {
+   "type": "add",
+   "id": "7ab3316bcf7bc224",
+   "item": {
+    "type": "markdown",
+    "id": "7ab3316bcf7bc224",
+    "text": "The syntax should be either XML or preferably, once defined well enough, [[ObjectWiki]] compatible.  Guess it doesn't matter too much at this point...."
+   },
+   "after": "584dea5a0e12441c",
+   "date": 1151876443010
+  },
+  {
+   "type": "add",
+   "id": "56ab8417c6261720",
+   "item": {
+    "type": "markdown",
+    "id": "56ab8417c6261720",
+    "text": "task: Define WikiObject Syntax *who: everybody *why: so we can start writing objects...."
+   },
+   "after": "7ab3316bcf7bc224",
+   "date": 1151876443011
+  },
+  {
+   "type": "add",
+   "id": "cc2130394a4d5fbc",
+   "item": {
+    "type": "markdown",
+    "id": "cc2130394a4d5fbc",
+    "text": "---"
+   },
+   "after": "56ab8417c6261720",
+   "date": 1151876443012
+  },
+  {
+   "type": "add",
+   "id": "714893995df1fc74",
+   "item": {
+    "type": "markdown",
+    "id": "714893995df1fc74",
+    "text": "===Is the [[ToDo]] concept worth perusing in [[WikiWorld]]?"
+   },
+   "after": "cc2130394a4d5fbc",
+   "date": 1151876443013
+  },
+  {
+   "type": "add",
+   "id": "309a51717c176003",
+   "item": {
+    "type": "markdown",
+    "id": "309a51717c176003",
+    "text": "## ="
+   },
+   "after": "714893995df1fc74",
+   "date": 1151876443014
+  },
+  {
+   "type": "add",
+   "id": "5847b0e197fe3d66",
+   "item": {
+    "type": "markdown",
+    "id": "5847b0e197fe3d66",
+    "text": "====Task management is needed, The [[ToDo]] concept alone is not enough."
+   },
+   "after": "309a51717c176003",
+   "date": 1151876443015
+  },
+  {
+   "type": "add",
+   "id": "caa2cae0e4fabc97",
+   "item": {
+    "type": "markdown",
+    "id": "caa2cae0e4fabc97",
+    "text": "## =="
+   },
+   "after": "5847b0e197fe3d66",
+   "date": 1151876443016
+  },
+  {
+   "type": "add",
+   "id": "e789dceb37de8710",
+   "item": {
+    "type": "markdown",
+    "id": "e789dceb37de8710",
+    "text": "> *I Agree with this as well.  Maybe the [[ToDo]] concept can be a first step to task management.  --DavidSiegel  \n> What kind of Task management? That means a Visionary. You know, ProjectManagement. As a collaboration with all participants being equal, this means we all do what we want or think needs be done, doesn't it? ---StarPilot  "
+   },
+   "after": "caa2cae0e4fabc97",
+   "date": 1151876443017
+  },
+  {
+   "type": "add",
+   "id": "a2ef79affb9412b8",
+   "item": {
+    "type": "markdown",
+    "id": "a2ef79affb9412b8",
+    "text": "> *Task management could mean all individuals are equal therefore all individuals have the ability add a task.  I may add a task because it needs to be done but I don’t have time at the moment, or I may not be the right individual to do it.  At some point it would be cool to have machine agents review the task list to determine what they can do.  I could envision machine agents adding to the list as well. --DavidSiegel  \n> * Our research ([[EIES Legacy]]) has shown that successfull groups have clear assignment of responsibilities with deliverables and timelines.  [[JimScarverToDo]] and [[JimScarverCalendar]] may be helpfull.  "
+   },
+   "after": "e789dceb37de8710",
+   "date": 1151876443018
+  },
+  {
+   "type": "add",
+   "id": "6bb60b104a6880a0",
+   "item": {
+    "type": "markdown",
+    "id": "6bb60b104a6880a0",
+    "text": "===Does a command in the context of [[WikiWorld]] require motivational statements or explanation statements?"
+   },
+   "after": "a2ef79affb9412b8",
+   "date": 1151876443019
+  },
+  {
+   "type": "add",
+   "id": "3068172a66252329",
+   "item": {
+    "type": "markdown",
+    "id": "3068172a66252329",
+    "text": "## ="
+   },
+   "after": "6bb60b104a6880a0",
+   "date": 1151876443020
+  },
+  {
+   "type": "add",
+   "id": "321c8de0ed44ca40",
+   "item": {
+    "type": "markdown",
+    "id": "321c8de0ed44ca40",
+    "text": "See [http://www.wikipedia.org/wiki/Command http://www.wikipedia.org/wiki/Command] definition of command on wikipediea"
+   },
+   "after": "3068172a66252329",
+   "date": 1151876443021
+  },
+  {
+   "type": "add",
+   "id": "51ad3f870dec9574",
+   "item": {
+    "type": "markdown",
+    "id": "51ad3f870dec9574",
+    "text": "====ToDo does not need either."
+   },
+   "after": "321c8de0ed44ca40",
+   "date": 1151876443022
+  },
+  {
+   "type": "add",
+   "id": "4c8977fb06280fba",
+   "item": {
+    "type": "markdown",
+    "id": "4c8977fb06280fba",
+    "text": "## =="
+   },
+   "after": "51ad3f870dec9574",
+   "date": 1151876443023
+  },
+  {
+   "type": "add",
+   "id": "ac5f9b6b08a8c07e",
+   "item": {
+    "type": "markdown",
+    "id": "ac5f9b6b08a8c07e",
+    "text": "A command, by definition, needs no explanation, and not motivational statements."
+   },
+   "after": "4c8977fb06280fba",
+   "date": 1151876443024
+  },
+  {
+   "type": "add",
+   "id": "9e6871f718275840",
+   "item": {
+    "type": "markdown",
+    "id": "9e6871f718275840",
+    "text": "====ToDo needs both."
+   },
+   "after": "ac5f9b6b08a8c07e",
+   "date": 1151876443025
+  },
+  {
+   "type": "add",
+   "id": "4c35345dbd8a6500",
+   "item": {
+    "type": "markdown",
+    "id": "4c35345dbd8a6500",
+    "text": "## =="
+   },
+   "after": "9e6871f718275840",
+   "date": 1151876443026
+  },
+  {
+   "type": "add",
+   "id": "328b4012e0c40e3b",
+   "item": {
+    "type": "markdown",
+    "id": "328b4012e0c40e3b",
+    "text": "A command contains both motivation and explanation either implicitly or explicitly."
+   },
+   "after": "4c35345dbd8a6500",
+   "date": 1151876443027
+  },
+  {
+   "type": "add",
+   "id": "ce582d5aeac51dd6",
+   "item": {
+    "type": "markdown",
+    "id": "ce582d5aeac51dd6",
+    "text": "Is it possible to program a [[CollectiveIntelligence]] in a similar manner that one programs a computer?  This is exactly what the [[ToDo]] command proposes to do.  Consider it a proof of concept experiment.  The command structure proposed here will be carried out by [[HumanAgents]] initially."
+   },
+   "after": "328b4012e0c40e3b",
+   "date": 1151876443028
+  },
+  {
+   "type": "add",
+   "id": "854f4304e15360b8",
+   "item": {
+    "type": "markdown",
+    "id": "854f4304e15360b8",
+    "text": "All agents who follow commands do so because they are motivated to do so.  In the case of MachineAgents the motivation is implied.  They operate according to the very predictable principles of Quantum Dynamics.  In other words, each transistor is motivated to follow predictable behavior based on the interactions of all the electrons within it.  [[HumanAgents]] are constantly deciding how they will spend their time and resources based on their own internal motivations.  A motivational statement in this context will help [[HumanAgents]] decide if the command in question converges with his/her own priorities.  This convention will work only if the users/members of [[WikiWorld]] believe that serving the collective will in turn benefit themselves."
+   },
+   "after": "ce582d5aeac51dd6",
+   "date": 1151876443029
+  },
+  {
+   "type": "add",
+   "id": "5f40a7a91454c70f",
+   "item": {
+    "type": "markdown",
+    "id": "5f40a7a91454c70f",
+    "text": "Commands require either an explicit step by step list of instructions or an understanding of the desired result. Intelligent agents can process a description of the desired result and decide how best to achieve that result.  Most MachineAgents need a detailed list of steps in order to achieve a result."
+   },
+   "after": "854f4304e15360b8",
+   "date": 1151876443030
+  },
+  {
+   "type": "add",
+   "id": "d64bfbca5af694b8",
+   "item": {
+    "type": "markdown",
+    "id": "d64bfbca5af694b8",
+    "text": "---"
+   },
+   "after": "5f40a7a91454c70f",
+   "date": 1151876443031
+  },
+  {
+   "type": "add",
+   "id": "e650d433aa96e636",
+   "item": {
+    "type": "markdown",
+    "id": "e650d433aa96e636",
+    "text": "Er... Say what?"
+   },
+   "after": "d64bfbca5af694b8",
+   "date": 1151876443032
+  },
+  {
+   "type": "add",
+   "id": "b13d14b82fbec249",
+   "item": {
+    "type": "markdown",
+    "id": "b13d14b82fbec249",
+    "text": "First off, a resistor is not an Agent. See the discussion that is currently in [[HumanAgents]] for that."
+   },
+   "after": "e650d433aa96e636",
+   "date": 1151876443033
+  },
+  {
+   "type": "add",
+   "id": "d894206560906187",
+   "item": {
+    "type": "markdown",
+    "id": "d894206560906187",
+    "text": "Second, if you make the syntax too complex, only you are going to use it."
+   },
+   "after": "b13d14b82fbec249",
+   "date": 1151876443034
+  },
+  {
+   "type": "add",
+   "id": "e827c611eb800516",
+   "item": {
+    "type": "markdown",
+    "id": "e827c611eb800516",
+    "text": "Third, I've got a big [[ToDo]] for Wiki... Be able to alias Wikiable terms. For instance, [[MachineAgent]] and MachineAgents. David only has one defined, and as he swaps plurality, he goes back and forth between a currently defined term and one that is undefined (in this Wiki)."
+   },
+   "after": "d894206560906187",
+   "date": 1151876443035
+  },
+  {
+   "type": "add",
+   "id": "cb18769ff540ef1e",
+   "item": {
+    "type": "markdown",
+    "id": "cb18769ff540ef1e",
+    "text": "Fourth, of course you can program a collective. But collectives involving [[HumanAnimal]]s, you have to find the control points of the collective and program or condition them to act as you desire them to. This can be complex, near impossible, or easily achieved, depending on the particulars. *Depending on the what the programmer is trying to accomplish this can become tricky indeed.  See HumanAgentMotivation.  --DavidSiegel"
+   },
+   "after": "e827c611eb800516",
+   "date": 1151876443036
+  },
+  {
+   "type": "add",
+   "id": "64523db199d4e376",
+   "item": {
+    "type": "markdown",
+    "id": "64523db199d4e376",
+    "text": "---StarPilot"
+   },
+   "after": "cb18769ff540ef1e",
+   "date": 1151876443037
+  },
+  {
+   "type": "edit",
+   "id": "a2ef79affb9412b8",
+   "item": {
+    "type": "markdown",
+    "id": "a2ef79affb9412b8",
+    "text": "> *Task management could mean all individuals are equal therefore all individuals have the ability add a task.  I may add a task because it needs to be done but I don�t have time at the moment, or I may not be the right individual to do it.  At some point it would be cool to have machine agents review the task list to determine what they can do.  I could envision machine agents adding to the list as well. --DavidSiegel  \n> * Our research ([[EIES Legacy]]) has shown that successfull groups have clear assignment of responsibilities with deliverables and timelines.  [[JimScarverToDo]] and [[JimScarverCalendar]] may be helpfull.  "
+   },
+   "date": 1152451507000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Discussion %%% */"
+  },
+  {
+   "type": "edit",
+   "id": "321c8de0ed44ca40",
+   "item": {
+    "type": "markdown",
+    "id": "321c8de0ed44ca40",
+    "text": "See Http://www.wikipedia.org/wiki/Command definition of command on wikipediea"
+   },
+   "date": 1152451507001
+  },
+  {
+   "type": "edit",
+   "id": "98dc34e8d386848d",
+   "item": {
+    "type": "markdown",
+    "id": "98dc34e8d386848d",
+    "text": "## Discussion"
+   },
+   "date": 1152451646000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "714893995df1fc74",
+   "item": {
+    "type": "markdown",
+    "id": "714893995df1fc74",
+    "text": "### Is the [[ToDo]] concept worth perusing in [[WikiWorld]]?"
+   },
+   "date": 1152451646001
+  },
+  {
+   "type": "edit",
+   "id": "309a51717c176003",
+   "item": {
+    "type": "markdown",
+    "id": "309a51717c176003",
+    "text": "#### Task management is needed, The [[ToDo]] concept alone is not enough."
+   },
+   "date": 1152451646002
+  },
+  {
+   "type": "edit",
+   "id": "5847b0e197fe3d66",
+   "item": {
+    "type": "markdown",
+    "id": "5847b0e197fe3d66",
+    "text": "- I Agree with this as well.  Maybe the [[ToDo]] concept can be a first step to task management.  --DavidSiegel"
+   },
+   "date": 1152451646003
+  },
+  {
+   "type": "edit",
+   "id": "caa2cae0e4fabc97",
+   "item": {
+    "type": "markdown",
+    "id": "caa2cae0e4fabc97",
+    "text": "What kind of Task management? That means a Visionary. You know, ProjectManagement. As a collaboration with all participants being equal, this means we all do what we want or think needs be done, doesn't it? ---StarPilot"
+   },
+   "date": 1152451646004
+  },
+  {
+   "type": "edit",
+   "id": "e789dceb37de8710",
+   "item": {
+    "type": "markdown",
+    "id": "e789dceb37de8710",
+    "text": "- Task management could mean all individuals are equal therefore all individuals have the ability add a task.  I may add a task because it needs to be done but I don�t have time at the moment, or I may not be the right individual to do it.  At some point it would be cool to have machine agents review the task list to determine what they can do.  I could envision machine agents adding to the list as well. --DavidSiegel\n- Our research ([[EIES Legacy]]) has shown that successfull groups have clear assignment of responsibilities with deliverables and timelines.  [[JimScarverToDo]] and [[JimScarverCalendar]] may be helpfull."
+   },
+   "date": 1152451646005
+  },
+  {
+   "type": "edit",
+   "id": "a2ef79affb9412b8",
+   "item": {
+    "type": "markdown",
+    "id": "a2ef79affb9412b8",
+    "text": "### Does a command in the context of [[WikiWorld]] require motivational statements or explanation statements?"
+   },
+   "date": 1152451646006
+  },
+  {
+   "type": "remove",
+   "id": "6bb60b104a6880a0",
+   "date": 1152451646007
+  },
+  {
+   "type": "remove",
+   "id": "3068172a66252329",
+   "date": 1152451646008
+  },
+  {
+   "type": "edit",
+   "id": "51ad3f870dec9574",
+   "item": {
+    "type": "markdown",
+    "id": "51ad3f870dec9574",
+    "text": "#### [[ToDo]] does not need either."
+   },
+   "date": 1152451646009
+  },
+  {
+   "type": "remove",
+   "id": "4c8977fb06280fba",
+   "date": 1152451646010
+  },
+  {
+   "type": "edit",
+   "id": "9e6871f718275840",
+   "item": {
+    "type": "markdown",
+    "id": "9e6871f718275840",
+    "text": "#### [[ToDo]] needs both."
+   },
+   "date": 1152451646011
+  },
+  {
+   "type": "remove",
+   "id": "4c35345dbd8a6500",
+   "date": 1152451646012
+  },
+  {
+   "type": "edit",
+   "id": "592189b65c726cdf",
+   "item": {
+    "type": "markdown",
+    "id": "592189b65c726cdf",
+    "text": "This is like a command to the [[WE]] by one of its agents.  The originating agent will be recorded by the current code base."
+   },
+   "date": 1152451870000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "remove",
+   "id": "3a7e37a0c6cc0fa3",
+   "date": 1152451870001
+  },
+  {
+   "type": "remove",
+   "id": "201befe3f80570a8",
+   "date": 1152451999000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "remove",
+   "id": "584dea5a0e12441c",
+   "date": 1152451999001
+  },
+  {
+   "type": "remove",
+   "id": "7ab3316bcf7bc224",
+   "date": 1152451999002
+  },
+  {
+   "type": "remove",
+   "id": "56ab8417c6261720",
+   "date": 1152451999003
+  },
+  {
+   "type": "remove",
+   "id": "cc2130394a4d5fbc",
+   "date": 1152451999004
+  },
+  {
+   "type": "remove",
+   "id": "714893995df1fc74",
+   "date": 1152451999005
+  },
+  {
+   "type": "remove",
+   "id": "309a51717c176003",
+   "date": 1152451999006
+  },
+  {
+   "type": "remove",
+   "id": "5847b0e197fe3d66",
+   "date": 1152451999007
+  },
+  {
+   "type": "remove",
+   "id": "caa2cae0e4fabc97",
+   "date": 1152451999008
+  },
+  {
+   "type": "remove",
+   "id": "e789dceb37de8710",
+   "date": 1152451999009
+  },
+  {
+   "type": "remove",
+   "id": "a2ef79affb9412b8",
+   "date": 1152451999010
+  },
+  {
+   "type": "remove",
+   "id": "321c8de0ed44ca40",
+   "date": 1152451999011
+  },
+  {
+   "type": "remove",
+   "id": "51ad3f870dec9574",
+   "date": 1152451999012
+  },
+  {
+   "type": "remove",
+   "id": "ac5f9b6b08a8c07e",
+   "date": 1152451999013
+  },
+  {
+   "type": "remove",
+   "id": "9e6871f718275840",
+   "date": 1152451999014
+  },
+  {
+   "type": "remove",
+   "id": "328b4012e0c40e3b",
+   "date": 1152451999015
+  },
+  {
+   "type": "remove",
+   "id": "ce582d5aeac51dd6",
+   "date": 1152451999016
+  },
+  {
+   "type": "remove",
+   "id": "854f4304e15360b8",
+   "date": 1152451999017
+  },
+  {
+   "type": "remove",
+   "id": "5f40a7a91454c70f",
+   "date": 1152451999018
+  },
+  {
+   "type": "remove",
+   "id": "d64bfbca5af694b8",
+   "date": 1152451999019
+  },
+  {
+   "type": "remove",
+   "id": "e650d433aa96e636",
+   "date": 1152451999020
+  },
+  {
+   "type": "remove",
+   "id": "b13d14b82fbec249",
+   "date": 1152451999021
+  },
+  {
+   "type": "remove",
+   "id": "d894206560906187",
+   "date": 1152451999022
+  },
+  {
+   "type": "remove",
+   "id": "e827c611eb800516",
+   "date": 1152451999023
+  },
+  {
+   "type": "remove",
+   "id": "cb18769ff540ef1e",
+   "date": 1152451999024
+  },
+  {
+   "type": "remove",
+   "id": "64523db199d4e376",
+   "date": 1152451999025
+  },
+  {
+   "type": "remove",
+   "id": "98dc34e8d386848d",
+   "date": 1152452073000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "9f928bbc20c086f1",
+   "item": {
+    "type": "markdown",
+    "id": "9f928bbc20c086f1",
+    "text": "{}"
+   },
+   "after": "592189b65c726cdf",
+   "date": 1152452740000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "remove",
+   "id": "9f928bbc20c086f1",
+   "date": 1152452795000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "f12a9b96d2a9ba38",
+   "item": {
+    "type": "markdown",
+    "id": "f12a9b96d2a9ba38",
+    "text": "Use: <b></b>"
+   },
+   "date": 1152453111000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "916887a32428afeb",
+   "item": {
+    "type": "markdown",
+    "id": "916887a32428afeb",
+    "text": "If you are on the edit-page:"
+   },
+   "after": "f12a9b96d2a9ba38",
+   "date": 1152453111001
+  },
+  {
+   "type": "add",
+   "id": "8ea057d2c69d9c88",
+   "item": {
+    "type": "markdown",
+    "id": "8ea057d2c69d9c88",
+    "text": "---"
+   },
+   "after": "592189b65c726cdf",
+   "date": 1152453279000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "9d17f00ea241ae85",
+   "item": {
+    "type": "markdown",
+    "id": "9d17f00ea241ae85",
+    "text": "Done How [[WE]] Get things done."
+   },
+   "date": 1152454091000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "9d17f00ea241ae85",
+   "item": {
+    "type": "markdown",
+    "id": "9d17f00ea241ae85",
+    "text": "Done"
+   },
+   "date": 1152454110000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "ccccf188142e7a1e",
+   "item": {
+    "type": "markdown",
+    "id": "ccccf188142e7a1e",
+    "text": "How [[WE]] Get things done."
+   },
+   "after": "9d17f00ea241ae85",
+   "date": 1152454110001
+  },
+  {
+   "type": "add",
+   "id": "d03053f1a0fbc1f6",
+   "item": {
+    "type": "markdown",
+    "id": "d03053f1a0fbc1f6",
+    "text": "KenSchry 11:30, 9 July 2006 (EDT) *On phpwiki, we had a plugin that did a full text search of all pages on the wiki for the phrase [[ToDo]], and returned the corresponding sentence after that instance. I do not know of a similar capability in [[MediaWiki]], though I think we will soon find out. The new [[ToDo]] tags are very nice! However, the system is useless if we don't have a good method of tracking."
+   },
+   "after": "8ea057d2c69d9c88",
+   "date": 1152459027000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "43dea1cf207e231c",
+   "item": {
+    "type": "markdown",
+    "id": "43dea1cf207e231c",
+    "text": "---"
+   },
+   "after": "d03053f1a0fbc1f6",
+   "date": 1152459027001
+  },
+  {
+   "type": "remove",
+   "id": "d03053f1a0fbc1f6",
+   "date": 1152531951000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "remove",
+   "id": "43dea1cf207e231c",
+   "date": 1152539246000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "c158fa48adb0f0be",
+   "item": {
+    "type": "markdown",
+    "id": "c158fa48adb0f0be",
+    "text": "It's now What links here. BackLinks is the old function that did this, under the prior Wiki software. --StarPilot 18:42, 10 July 2006 (EDT)"
+   },
+   "after": "8ea057d2c69d9c88",
+   "date": 1152571345000,
+   "author": "StarPilot",
+   "summary": "It's now \"What links here\""
+  },
+  {
+   "type": "remove",
+   "id": "c158fa48adb0f0be",
+   "date": 1152613261000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "028f384e8140baa2",
+   "item": {
+    "type": "markdown",
+    "id": "028f384e8140baa2",
+    "text": "List everything that needs to be done by clicking on the What links here button for this page or search for the key word *[[ToDo]]:*."
+   },
+   "date": 1152613321000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "ccccf188142e7a1e",
+   "item": {
+    "type": "markdown",
+    "id": "ccccf188142e7a1e",
+    "text": "Old page [[ToDo]] before Alle acted on this page How [[WE]] Get things done."
+   },
+   "date": 1152709035000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "ccccf188142e7a1e",
+   "item": {
+    "type": "markdown",
+    "id": "ccccf188142e7a1e",
+    "text": "Old page [[ToDo]] before Alle acted on this page"
+   },
+   "date": 1152709224000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "b21a6dde9ce9155a",
+   "item": {
+    "type": "markdown",
+    "id": "b21a6dde9ce9155a",
+    "text": "How [[WE]] Get things done."
+   },
+   "after": "ccccf188142e7a1e",
+   "date": 1152709224001
+  },
+  {
+   "type": "remove",
+   "id": "f12a9b96d2a9ba38",
+   "date": 1152709224002
+  },
+  {
+   "type": "remove",
+   "id": "916887a32428afeb",
+   "date": 1152709224003
+  },
+  {
+   "type": "add",
+   "id": "0d7e5529878fd6e3",
+   "item": {
+    "type": "markdown",
+    "id": "0d7e5529878fd6e3",
+    "text": "### Empty template"
+   },
+   "after": "8ea057d2c69d9c88",
+   "date": 1152709224004
+  },
+  {
+   "type": "add",
+   "id": "41764ee7146ea726",
+   "item": {
+    "type": "markdown",
+    "id": "41764ee7146ea726",
+    "text": "Use: <b></b>"
+   },
+   "after": "0d7e5529878fd6e3",
+   "date": 1152709224005
+  },
+  {
+   "type": "add",
+   "id": "ce2dc040fd801170",
+   "item": {
+    "type": "markdown",
+    "id": "ce2dc040fd801170",
+    "text": "If you are on the edit-page:"
+   },
+   "after": "41764ee7146ea726",
+   "date": 1152709224006
+  },
+  {
+   "type": "edit",
+   "id": "b21a6dde9ce9155a",
+   "item": {
+    "type": "markdown",
+    "id": "b21a6dde9ce9155a",
+    "text": "How [[WE]] get things done ([[Writing on WikiWorld]])."
+   },
+   "date": 1152709544000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "ccccf188142e7a1e",
+   "item": {
+    "type": "markdown",
+    "id": "ccccf188142e7a1e",
+    "text": "## Introduction"
+   },
+   "date": 1152710440000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "b21a6dde9ce9155a",
+   "item": {
+    "type": "markdown",
+    "id": "b21a6dde9ce9155a",
+    "text": "Before the conversion to [[MediaWiki]] (july 2006) we noticed an item as to do on the page itself. The page about this subject after the conversion you find here."
+   },
+   "date": 1152710440001
+  },
+  {
+   "type": "add",
+   "id": "40e9995a41afc3c6",
+   "item": {
+    "type": "markdown",
+    "id": "40e9995a41afc3c6",
+    "text": "The methode was to place the following on that page:"
+   },
+   "after": "b21a6dde9ce9155a",
+   "date": 1152710440002
+  },
+  {
+   "type": "edit",
+   "id": "028f384e8140baa2",
+   "item": {
+    "type": "markdown",
+    "id": "028f384e8140baa2",
+    "text": "One could get a list from everything that needs to be done by clicking on the Backlinks, now: What links here button for this page or search for the key word *[[ToDo]]:*."
+   },
+   "date": 1152710440003
+  },
+  {
+   "type": "add",
+   "id": "2a50cf5c0e477b1d",
+   "item": {
+    "type": "markdown",
+    "id": "2a50cf5c0e477b1d",
+    "text": "I suggest that we place our [[ToDo]]'s on a special [[ToDo]] page. By doing that it is more easy to order these [[ToDo]]'s, in time, urgency, likeness etc. Persons who are not active on a special page can see what needs to be done. Perhaps it is a trigger for them to act for that page."
+   },
+   "after": "592189b65c726cdf",
+   "date": 1152710440004
+  },
+  {
+   "type": "add",
+   "id": "605b943bf1fd4aa8",
+   "item": {
+    "type": "markdown",
+    "id": "605b943bf1fd4aa8",
+    "text": "For that reason I will place a link to this [[ToDo]] page on every page I am acting on. Here I will make a list of those pages."
+   },
+   "after": "2a50cf5c0e477b1d",
+   "date": 1152710440005
+  },
+  {
+   "type": "edit",
+   "id": "2a50cf5c0e477b1d",
+   "item": {
+    "type": "markdown",
+    "id": "2a50cf5c0e477b1d",
+    "text": "I  suggest that we place our [[ToDo]]'s on a special [[ToDo]] page. By doing that it is more easy to order these [[ToDo]]'s, in time, urgency, likeness etc. Persons who are not active on a special page can see what needs to be done. Perhaps it is a trigger for them to act for that page."
+   },
+   "date": 1152710549000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "c41455d6b93e9b1e",
+   "item": {
+    "type": "markdown",
+    "id": "c41455d6b93e9b1e",
+    "text": "### [[ActionsAgainstWikiAbusers]]"
+   },
+   "after": "8ea057d2c69d9c88",
+   "date": 1152712247000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Introduction */"
+  },
+  {
+   "type": "add",
+   "id": "c5c271190c523013",
+   "item": {
+    "type": "markdown",
+    "id": "c5c271190c523013",
+    "text": "### [[ToDo]]"
+   },
+   "after": "c41455d6b93e9b1e",
+   "date": 1152713159000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[ActionsAgainstWikiAbusers]] */"
+  },
+  {
+   "type": "add",
+   "id": "df2b833a00be9f23",
+   "item": {
+    "type": "markdown",
+    "id": "df2b833a00be9f23",
+    "text": "### Left SideBar"
+   },
+   "after": "c5c271190c523013",
+   "date": 1152713159001
+  },
+  {
+   "type": "add",
+   "id": "b7632deb98564057",
+   "item": {
+    "type": "markdown",
+    "id": "b7632deb98564057",
+    "text": "### [[AnimeWikiStart]]"
+   },
+   "after": "c41455d6b93e9b1e",
+   "date": 1152713347000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[ToDo]] */"
+  },
+  {
+   "type": "add",
+   "id": "caa6cbd57baa1bc9",
+   "item": {
+    "type": "markdown",
+    "id": "caa6cbd57baa1bc9",
+    "text": "1. [[ToDo]]: Fix the broken [[AnimeWiki]] links\n1. [[ToDo]]: \n1. [[ToDo]]: "
+   },
+   "after": "b7632deb98564057",
+   "date": 1152713464000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[AnimeWikiStart]] */"
+  },
+  {
+   "type": "remove",
+   "id": "caa6cbd57baa1bc9",
+   "date": 1152713487000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[AnimeWikiStart]] */"
+  },
+  {
+   "type": "add",
+   "id": "0d86577edd39e31d",
+   "item": {
+    "type": "markdown",
+    "id": "0d86577edd39e31d",
+    "text": "### HarvestChapel"
+   },
+   "after": "c41455d6b93e9b1e",
+   "date": 1152713730000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[AnimeWikiStart]] */"
+  },
+  {
+   "type": "add",
+   "id": "f89f6b28a7ca8d27",
+   "item": {
+    "type": "markdown",
+    "id": "f89f6b28a7ca8d27",
+    "text": "### [[NetworkTheory]]"
+   },
+   "after": "0d86577edd39e31d",
+   "date": 1152713953000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[AnimeWikiStart]] */"
+  },
+  {
+   "type": "edit",
+   "id": "b21a6dde9ce9155a",
+   "item": {
+    "type": "markdown",
+    "id": "b21a6dde9ce9155a",
+    "text": "Before the conversion to [[MediaWiki]] (july 2006) we noticed an item as to do on the page itself. The page about this subject as it was immediately after the conversion you find here."
+   },
+   "date": 1152713997000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Introduction */"
+  },
+  {
+   "type": "add",
+   "id": "eb045208c00a6041",
+   "item": {
+    "type": "markdown",
+    "id": "eb045208c00a6041",
+    "text": "### [[VirtualClassroom]]"
+   },
+   "after": "f89f6b28a7ca8d27",
+   "date": 1152714244000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[AnimeWikiStart]] */"
+  },
+  {
+   "type": "add",
+   "id": "39121e5b889c3fb8",
+   "item": {
+    "type": "markdown",
+    "id": "39121e5b889c3fb8",
+    "text": "### Pages to delete"
+   },
+   "after": "8ea057d2c69d9c88",
+   "date": 1152727390000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[ActionsAgainstWikiAbusers]] */"
+  },
+  {
+   "type": "add",
+   "id": "14ac2e1168dfad82",
+   "item": {
+    "type": "markdown",
+    "id": "14ac2e1168dfad82",
+    "text": "[[ToDo]]: Please delete this page!"
+   },
+   "after": "39121e5b889c3fb8",
+   "date": 1152727390001
+  },
+  {
+   "type": "add",
+   "id": "6986f7afc7b6a6ed",
+   "item": {
+    "type": "markdown",
+    "id": "6986f7afc7b6a6ed",
+    "text": "--"
+   },
+   "after": "14ac2e1168dfad82",
+   "date": 1152727390002
+  },
+  {
+   "type": "remove",
+   "id": "0d86577edd39e31d",
+   "date": 1152727413000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[HarvestChapel]] */"
+  },
+  {
+   "type": "remove",
+   "id": "14ac2e1168dfad82",
+   "date": 1152727437000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Pages to delete */"
+  },
+  {
+   "type": "remove",
+   "id": "6986f7afc7b6a6ed",
+   "date": 1152727437001
+  },
+  {
+   "type": "edit",
+   "id": "8ea057d2c69d9c88",
+   "item": {
+    "type": "markdown",
+    "id": "8ea057d2c69d9c88",
+    "text": "## Pages to delete"
+   },
+   "date": 1152828060000,
+   "author": "StarPilot",
+   "summary": "/* Introduction */ changing section levels"
+  },
+  {
+   "type": "edit",
+   "id": "39121e5b889c3fb8",
+   "item": {
+    "type": "markdown",
+    "id": "39121e5b889c3fb8",
+    "text": "## [[ActionsAgainstWikiAbusers]]"
+   },
+   "date": 1152828060001
+  },
+  {
+   "type": "edit",
+   "id": "c41455d6b93e9b1e",
+   "item": {
+    "type": "markdown",
+    "id": "c41455d6b93e9b1e",
+    "text": "## [[NetworkTheory]]"
+   },
+   "date": 1152828060002
+  },
+  {
+   "type": "edit",
+   "id": "f89f6b28a7ca8d27",
+   "item": {
+    "type": "markdown",
+    "id": "f89f6b28a7ca8d27",
+    "text": "## [[VirtualClassroom]]"
+   },
+   "date": 1152828060003
+  },
+  {
+   "type": "edit",
+   "id": "eb045208c00a6041",
+   "item": {
+    "type": "markdown",
+    "id": "eb045208c00a6041",
+    "text": "## [[AnimeWikiStart]]="
+   },
+   "date": 1152828060004
+  },
+  {
+   "type": "edit",
+   "id": "b7632deb98564057",
+   "item": {
+    "type": "markdown",
+    "id": "b7632deb98564057",
+    "text": "## [[ToDo]]"
+   },
+   "date": 1152828060005
+  },
+  {
+   "type": "edit",
+   "id": "c5c271190c523013",
+   "item": {
+    "type": "markdown",
+    "id": "c5c271190c523013",
+    "text": "## Left SideBar"
+   },
+   "date": 1152828060006
+  },
+  {
+   "type": "edit",
+   "id": "df2b833a00be9f23",
+   "item": {
+    "type": "markdown",
+    "id": "df2b833a00be9f23",
+    "text": "## Empty template"
+   },
+   "date": 1152828060007
+  },
+  {
+   "type": "remove",
+   "id": "0d7e5529878fd6e3",
+   "date": 1152828060008
+  },
+  {
+   "type": "edit",
+   "id": "eb045208c00a6041",
+   "item": {
+    "type": "markdown",
+    "id": "eb045208c00a6041",
+    "text": "## [[AnimeWikiStart]]"
+   },
+   "date": 1152828204000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "592189b65c726cdf",
+   "item": {
+    "type": "markdown",
+    "id": "592189b65c726cdf",
+    "text": "## Why is there a list here?"
+   },
+   "date": 1152828353000,
+   "author": "StarPilot",
+   "summary": "/* Introduction */ refactoring"
+  },
+  {
+   "type": "edit",
+   "id": "2a50cf5c0e477b1d",
+   "item": {
+    "type": "markdown",
+    "id": "2a50cf5c0e477b1d",
+    "text": "Some users are interested in listing prioritized To Dos. So, those beings have placed them here. What follows is that list."
+   },
+   "date": 1152828353001
+  },
+  {
+   "type": "remove",
+   "id": "605b943bf1fd4aa8",
+   "date": 1152828353002
+  },
+  {
+   "type": "edit",
+   "id": "8ea057d2c69d9c88",
+   "item": {
+    "type": "markdown",
+    "id": "8ea057d2c69d9c88",
+    "text": "### Pages to delete"
+   },
+   "date": 1152828535000,
+   "author": "StarPilot",
+   "summary": "Refactored"
+  },
+  {
+   "type": "edit",
+   "id": "39121e5b889c3fb8",
+   "item": {
+    "type": "markdown",
+    "id": "39121e5b889c3fb8",
+    "text": "### [[ActionsAgainstWikiAbusers]]"
+   },
+   "date": 1152828535001
+  },
+  {
+   "type": "edit",
+   "id": "c41455d6b93e9b1e",
+   "item": {
+    "type": "markdown",
+    "id": "c41455d6b93e9b1e",
+    "text": "### [[NetworkTheory]]"
+   },
+   "date": 1152828535002
+  },
+  {
+   "type": "edit",
+   "id": "f89f6b28a7ca8d27",
+   "item": {
+    "type": "markdown",
+    "id": "f89f6b28a7ca8d27",
+    "text": "### [[VirtualClassroom]]"
+   },
+   "date": 1152828535003
+  },
+  {
+   "type": "edit",
+   "id": "eb045208c00a6041",
+   "item": {
+    "type": "markdown",
+    "id": "eb045208c00a6041",
+    "text": "### [[AnimeWikiStart]]"
+   },
+   "date": 1152828535004
+  },
+  {
+   "type": "edit",
+   "id": "b7632deb98564057",
+   "item": {
+    "type": "markdown",
+    "id": "b7632deb98564057",
+    "text": "### Left SideBar"
+   },
+   "date": 1152828535005
+  },
+  {
+   "type": "remove",
+   "id": "c5c271190c523013",
+   "date": 1152828535006
+  },
+  {
+   "type": "edit",
+   "id": "41764ee7146ea726",
+   "item": {
+    "type": "markdown",
+    "id": "41764ee7146ea726",
+    "text": "This is a template some use to note To Dos. It's more complicated and time consuming then the simple [[ToDo]]: task. Some like it."
+   },
+   "date": 1152828535007
+  },
+  {
+   "type": "add",
+   "id": "97e88482f51c12cd",
+   "item": {
+    "type": "markdown",
+    "id": "97e88482f51c12cd",
+    "text": "To use it: <b></b>"
+   },
+   "after": "41764ee7146ea726",
+   "date": 1152828535008
+  },
+  {
+   "type": "edit",
+   "id": "9d17f00ea241ae85",
+   "item": {
+    "type": "markdown",
+    "id": "9d17f00ea241ae85",
+    "text": "## [[ToDo]]: How WE get things done."
+   },
+   "date": 1154202766000,
+   "author": "KenSchry",
+   "summary": "Updated Data on ToDo"
+  },
+  {
+   "type": "edit",
+   "id": "ccccf188142e7a1e",
+   "item": {
+    "type": "markdown",
+    "id": "ccccf188142e7a1e",
+    "text": "We have implemented a new task management solution, replacing the older method of FullTextSearching for [[ToDo]]. This allows for prioritizing tasks, and is very simple to implement. Please see the Help file for how to create a task. Current ToDoList is at Special:Tasks."
+   },
+   "date": 1154202766001
+  },
+  {
+   "type": "edit",
+   "id": "b21a6dde9ce9155a",
+   "item": {
+    "type": "markdown",
+    "id": "b21a6dde9ce9155a",
+    "text": "I am leaving this link until all older instances of [[ToDo]] are converted to &lt;tasks&gt;."
+   },
+   "date": 1154202766002
+  },
+  {
+   "type": "remove",
+   "id": "40e9995a41afc3c6",
+   "date": 1154202766003
+  },
+  {
+   "type": "remove",
+   "id": "ac177432eb5b884c",
+   "date": 1154202766004
+  },
+  {
+   "type": "remove",
+   "id": "028f384e8140baa2",
+   "date": 1154202766005
+  },
+  {
+   "type": "remove",
+   "id": "592189b65c726cdf",
+   "date": 1154202766006
+  },
+  {
+   "type": "remove",
+   "id": "2a50cf5c0e477b1d",
+   "date": 1154202766007
+  },
+  {
+   "type": "remove",
+   "id": "8ea057d2c69d9c88",
+   "date": 1154202766008
+  },
+  {
+   "type": "remove",
+   "id": "39121e5b889c3fb8",
+   "date": 1154202766009
+  },
+  {
+   "type": "remove",
+   "id": "c41455d6b93e9b1e",
+   "date": 1154202766010
+  },
+  {
+   "type": "remove",
+   "id": "f89f6b28a7ca8d27",
+   "date": 1154202766011
+  },
+  {
+   "type": "remove",
+   "id": "eb045208c00a6041",
+   "date": 1154202766012
+  },
+  {
+   "type": "remove",
+   "id": "b7632deb98564057",
+   "date": 1154202766013
+  },
+  {
+   "type": "remove",
+   "id": "df2b833a00be9f23",
+   "date": 1154202766014
+  },
+  {
+   "type": "remove",
+   "id": "41764ee7146ea726",
+   "date": 1154202766015
+  },
+  {
+   "type": "remove",
+   "id": "97e88482f51c12cd",
+   "date": 1154202766016
+  },
+  {
+   "type": "remove",
+   "id": "ce2dc040fd801170",
+   "date": 1154202766017
+  },
+  {
+   "type": "edit",
+   "id": "ccccf188142e7a1e",
+   "item": {
+    "type": "markdown",
+    "id": "ccccf188142e7a1e",
+    "text": "We have implemented a new task management solution, replacing the older method of FullTextSearching for [[ToDo]]. This allows for prioritizing tasks, and is very simple to implement."
+   },
+   "date": 1154205094000,
+   "author": "KenSchry",
+   "summary": "removing backlink"
+  },
+  {
+   "type": "edit",
+   "id": "b21a6dde9ce9155a",
+   "item": {
+    "type": "markdown",
+    "id": "b21a6dde9ce9155a",
+    "text": "Please see the Help file for how to create a task."
+   },
+   "date": 1154205094001
+  },
+  {
+   "type": "add",
+   "id": "03ac729690d5705d",
+   "item": {
+    "type": "markdown",
+    "id": "03ac729690d5705d",
+    "text": "Current ToDoList is at Special:Tasks."
+   },
+   "after": "b21a6dde9ce9155a",
+   "date": 1154205094002
+  }
+ ]
+}

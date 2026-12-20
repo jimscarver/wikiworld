@@ -1,0 +1,130 @@
+{
+ "title": "DearDiary.2002-12-24",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "4ef79567e96abf0f",
+   "text": "Got a nice present today, Michelle's first demo by James Http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.mp3. | [http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.zip http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.zip] Without You"
+  },
+  {
+   "type": "markdown",
+   "id": "b1ed64aeaf676c22",
+   "text": "I am biased, a proud pop, but it really is great, listen, you'll agree :) -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "a40c674b8739fc64",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2002-12-24",
+    "story": []
+   },
+   "date": 1151876423000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "4ef79567e96abf0f",
+   "item": {
+    "type": "markdown",
+    "id": "4ef79567e96abf0f",
+    "text": "Got a nice present today, Michelle's first demo by James [http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.mp3 http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.mp3]. | [http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.zip http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.zip] Without You"
+   },
+   "date": 1151876423001
+  },
+  {
+   "type": "add",
+   "id": "178a9b354eece70a",
+   "item": {
+    "type": "markdown",
+    "id": "178a9b354eece70a",
+    "text": "I am biased, a proud pop, but it really is great, listen, you'll agree :) -- [[JimScarver]]"
+   },
+   "after": "4ef79567e96abf0f",
+   "date": 1151876423002
+  },
+  {
+   "type": "edit",
+   "id": "4ef79567e96abf0f",
+   "item": {
+    "type": "markdown",
+    "id": "4ef79567e96abf0f",
+    "text": "Got a nice present today, Michelle's first demo by James Http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.mp3. | [http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.zip http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.zip] Without You"
+   },
+   "date": 1151969872000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "c6a57127c7527159",
+   "item": {
+    "type": "markdown",
+    "id": "c6a57127c7527159",
+    "text": "Categories: DearDiary"
+   },
+   "after": "178a9b354eece70a",
+   "date": 1151969872001
+  },
+  {
+   "type": "edit",
+   "id": "4ef79567e96abf0f",
+   "item": {
+    "type": "markdown",
+    "id": "4ef79567e96abf0f",
+    "text": "This site is gay.  Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160669860000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "178a9b354eece70a",
+   "date": 1160669860001
+  },
+  {
+   "type": "remove",
+   "id": "c6a57127c7527159",
+   "date": 1160669860002
+  },
+  {
+   "type": "edit",
+   "id": "4ef79567e96abf0f",
+   "item": {
+    "type": "markdown",
+    "id": "4ef79567e96abf0f",
+    "text": "Got a nice present today, Michelle's first demo by James Http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.mp3. | [http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.zip http://synergy.xanthusinc.com/~jim/michelle/WithoutYou.zip] Without You"
+   },
+   "date": 1160689768000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:KenSchry|KenSchry]]"
+  },
+  {
+   "type": "add",
+   "id": "b1ed64aeaf676c22",
+   "item": {
+    "type": "markdown",
+    "id": "b1ed64aeaf676c22",
+    "text": "I am biased, a proud pop, but it really is great, listen, you'll agree :) -- [[JimScarver]]"
+   },
+   "after": "4ef79567e96abf0f",
+   "date": 1160689768001
+  },
+  {
+   "type": "add",
+   "id": "a40c674b8739fc64",
+   "item": {
+    "type": "markdown",
+    "id": "a40c674b8739fc64",
+    "text": "Categories: DearDiary"
+   },
+   "after": "b1ed64aeaf676c22",
+   "date": 1160689768002
+  }
+ ]
+}

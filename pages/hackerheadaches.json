@@ -1,0 +1,240 @@
+{
+ "title": "HackerHeadaches",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "61e514692d7a16fe",
+   "text": "The [[EIES Legacy]] invited hacked since 1978, our first hacker, was connecting to random addresses on TelEnet, an international preinternet network, when we hit EIES, which unlike most systems of the day was friendly, is said \"Welcome, Name or number?\", he answered \"John\" which was his name, the system responded, \"access code?\", he typed something and the system responded, \"Access code is incorrect.  Type ? for help.\".  He typed \"?\" and was given an explanation of access codes, how they were assigned etc., and \"Often your initials are used for your initial access code.\"  He tried his initials, no go, \"ja\", \"jb\", Eurika====, he became John Boyde who had no used his account, The hacker chose choice 5 for the directory and found a user whose account had been established and unused for a long time, signed on using the initials and charnge the identity and screen name to his alias."
+  },
+  {
+   "type": "markdown",
+   "id": "df193c0fb46c3313",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "5ec78857af5aecc3",
+   "text": "Ever since then, it seems about every 9 months or so we have had hackers at our door.  Usually it meant shutting down development and rebuilding all our machines at a tremendous cost.  It was not fun.  They left Trojans in the system so once in they were in, without a full time system administrator there is no way of keeping them out indefinitely."
+  },
+  {
+   "type": "markdown",
+   "id": "d4587749e5926c8d",
+   "text": "Last week, we had a web service hack attack, exploiting \"holes\" cause by improper installation of public domain software they allowed hackers to infest their server use it for gateway over indosat for [[Islam]]ic messages on a secrete pirate IRC network they install on the server."
+  },
+  {
+   "type": "markdown",
+   "id": "cc2082c0b1547ac6",
+   "text": "If you use public domain tools on your web servers and are not a security expert, be sure to have a quality company like [[XanthusInc]] do a security audit for you so that your company is not culpable in the [[InformationWar]]====  [[XanthusInc]] offers Gigahertz security managed servers for as little as $300 per month."
+  },
+  {
+   "type": "markdown",
+   "id": "f5eeb9845a1b32e0",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "690628597d8134db",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "5884f1be08df04e2",
+   "text": "Are you endorsing broadening the scope of \"culpability\" or merely calling attention to the de-jure reality of it?"
+  },
+  {
+   "type": "markdown",
+   "id": "8086b0196bccd37a",
+   "text": "> **just calling attention to it.**  "
+  },
+  {
+   "type": "markdown",
+   "id": "156c1954190f585a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "1e2aa1cb4ac6c468",
+   "text": "You are lucky it was terrorists types and not the child porn traders. That's a common trick for any of the warez pirates and others who wish to remain out of site. Supposedly, organized crime of a less nihilistic nature is now also doing so for the money that can be made in the exchange of 'illicit' data, but that's just rumors buzzing around as far as I know."
+  },
+  {
+   "type": "markdown",
+   "id": "98ce4dcf7d830555",
+   "text": "Did you call in the FBI, or just rebuild your system? It does sound like something they would be interested in. The originating IPs, who and what being exchanged, etc."
+  },
+  {
+   "type": "markdown",
+   "id": "eb5e1770c2749049",
+   "text": "There are only a few major tips for most people computing on networks to stay as safe and secure as they can. They are: #) Never leave accounts and applications set to the defaults. #) Keep your system and applications up to date on patches. #) Scan everything, even safe looking attachments from friends."
+  },
+  {
+   "type": "markdown",
+   "id": "ab7d1b0818c8141f",
+   "text": "You stick to those 3 rules, you tend to stay safe. There are still lots of other gotchas, of course, but the average user shouldn't need them. Now, the average network administrator on the other hand... ;) ---StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "HackerHeadaches",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "61e514692d7a16fe",
+   "item": {
+    "type": "markdown",
+    "id": "61e514692d7a16fe",
+    "text": "The [[EIES Legacy]] invited hacked since 1978, our first hacker, was connecting to random addresses on TelEnet, an international preinternet network, when we hit EIES, which unlike most systems of the day was friendly, is said \"Welcome, Name or number?\", he answered \"John\" which was his name, the system responded, \"access code?\", he typed something and the system responded, \"Access code is incorrect.  Type ? for help.\".  He typed \"?\" and was given an explanation of access codes, how they were assigned etc., and \"Often your initials are used for your initial access code.\"  He tried his initials, no go, \"ja\", \"jb\", Eurika====, he became John Boyde who had no used his account, The hacker chose choice 5 for the directory and found a user whose account had been established and unused for a long time, signed on using the initials and charnge the identity and screen name to his alias."
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "df193c0fb46c3313",
+   "item": {
+    "type": "markdown",
+    "id": "df193c0fb46c3313",
+    "text": "## =="
+   },
+   "after": "61e514692d7a16fe",
+   "date": 1151876428002
+  },
+  {
+   "type": "add",
+   "id": "5ec78857af5aecc3",
+   "item": {
+    "type": "markdown",
+    "id": "5ec78857af5aecc3",
+    "text": "Ever since then, it seems about every 9 months or so we have had hackers at our door.  Usually it meant shutting down development and rebuilding all our machines at a tremendous cost.  It was not fun.  They left Trojans in the system so once in they were in, without a full time system administrator there is no way of keeping them out indefinitely."
+   },
+   "after": "df193c0fb46c3313",
+   "date": 1151876428003
+  },
+  {
+   "type": "add",
+   "id": "d4587749e5926c8d",
+   "item": {
+    "type": "markdown",
+    "id": "d4587749e5926c8d",
+    "text": "Last week, we had a web service hack attack, exploiting \"holes\" cause by improper installation of public domain software they allowed hackers to infest their server use it for gateway over indosat for [[Islam]]ic messages on a secrete pirate IRC network they install on the server."
+   },
+   "after": "5ec78857af5aecc3",
+   "date": 1151876428004
+  },
+  {
+   "type": "add",
+   "id": "cc2082c0b1547ac6",
+   "item": {
+    "type": "markdown",
+    "id": "cc2082c0b1547ac6",
+    "text": "If you use public domain tools on your web servers and are not a security expert, be sure to have a quality company like [[XanthusInc]] do a security audit for you so that your company is not culpable in the [[InformationWar]]====  [[XanthusInc]] offers Gigahertz security managed servers for as little as $300 per month."
+   },
+   "after": "d4587749e5926c8d",
+   "date": 1151876428005
+  },
+  {
+   "type": "add",
+   "id": "f5eeb9845a1b32e0",
+   "item": {
+    "type": "markdown",
+    "id": "f5eeb9845a1b32e0",
+    "text": "## =="
+   },
+   "after": "cc2082c0b1547ac6",
+   "date": 1151876428006
+  },
+  {
+   "type": "add",
+   "id": "690628597d8134db",
+   "item": {
+    "type": "markdown",
+    "id": "690628597d8134db",
+    "text": "---"
+   },
+   "after": "f5eeb9845a1b32e0",
+   "date": 1151876428007
+  },
+  {
+   "type": "add",
+   "id": "5884f1be08df04e2",
+   "item": {
+    "type": "markdown",
+    "id": "5884f1be08df04e2",
+    "text": "Are you endorsing broadening the scope of \"culpability\" or merely calling attention to the de-jure reality of it?"
+   },
+   "after": "690628597d8134db",
+   "date": 1151876428008
+  },
+  {
+   "type": "add",
+   "id": "8086b0196bccd37a",
+   "item": {
+    "type": "markdown",
+    "id": "8086b0196bccd37a",
+    "text": "> **just calling attention to it.**  "
+   },
+   "after": "5884f1be08df04e2",
+   "date": 1151876428009
+  },
+  {
+   "type": "add",
+   "id": "156c1954190f585a",
+   "item": {
+    "type": "markdown",
+    "id": "156c1954190f585a",
+    "text": "---"
+   },
+   "after": "8086b0196bccd37a",
+   "date": 1151876428010
+  },
+  {
+   "type": "add",
+   "id": "1e2aa1cb4ac6c468",
+   "item": {
+    "type": "markdown",
+    "id": "1e2aa1cb4ac6c468",
+    "text": "You are lucky it was terrorists types and not the child porn traders. That's a common trick for any of the warez pirates and others who wish to remain out of site. Supposedly, organized crime of a less nihilistic nature is now also doing so for the money that can be made in the exchange of 'illicit' data, but that's just rumors buzzing around as far as I know."
+   },
+   "after": "156c1954190f585a",
+   "date": 1151876428011
+  },
+  {
+   "type": "add",
+   "id": "98ce4dcf7d830555",
+   "item": {
+    "type": "markdown",
+    "id": "98ce4dcf7d830555",
+    "text": "Did you call in the FBI, or just rebuild your system? It does sound like something they would be interested in. The originating IPs, who and what being exchanged, etc."
+   },
+   "after": "1e2aa1cb4ac6c468",
+   "date": 1151876428012
+  },
+  {
+   "type": "add",
+   "id": "eb5e1770c2749049",
+   "item": {
+    "type": "markdown",
+    "id": "eb5e1770c2749049",
+    "text": "There are only a few major tips for most people computing on networks to stay as safe and secure as they can. They are: #) Never leave accounts and applications set to the defaults. #) Keep your system and applications up to date on patches. #) Scan everything, even safe looking attachments from friends."
+   },
+   "after": "98ce4dcf7d830555",
+   "date": 1151876428013
+  },
+  {
+   "type": "add",
+   "id": "ab7d1b0818c8141f",
+   "item": {
+    "type": "markdown",
+    "id": "ab7d1b0818c8141f",
+    "text": "You stick to those 3 rules, you tend to stay safe. There are still lots of other gotchas, of course, but the average user shouldn't need them. Now, the average network administrator on the other hand... ;) ---StarPilot"
+   },
+   "after": "eb5e1770c2749049",
+   "date": 1151876428014
+  }
+ ]
+}

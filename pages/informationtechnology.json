@@ -1,0 +1,96 @@
+{
+ "title": "InformationTechnology",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "87e21a2768d274a0",
+   "text": "Information technology is becoming a critical to most businesses in the emerging information age.  Email and the Internet are becoming as ubiquitous as telephone and snail mail.  Companies that can effectively merge new technologies into their business process gain efficiency that saves money while capitalizing on new channels for customer relationship management.  There are significant innovations in information technology about every two years.  The challenge facing most companies is evolving their legacy information systems into systems of the future cost effectively."
+  },
+  {
+   "type": "markdown",
+   "id": "0355772eb91fe5ee",
+   "text": "[[InformationTechnologyGaps]]"
+  },
+  {
+   "type": "markdown",
+   "id": "991c848ca57665a0",
+   "text": "[[EnterpriseResourcePlanning]] (ERP/SAP)"
+  },
+  {
+   "type": "markdown",
+   "id": "04e24d156d54eff3",
+   "text": "[[EnterpriseApplicationIntegration]]"
+  },
+  {
+   "type": "markdown",
+   "id": "246efd366aad8a10",
+   "text": "[[BusinessProcessSystems]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "InformationTechnology",
+    "story": []
+   },
+   "date": 1151876430000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "87e21a2768d274a0",
+   "item": {
+    "type": "markdown",
+    "id": "87e21a2768d274a0",
+    "text": "Information technology is becoming a critical to most businesses in the emerging information age.  Email and the Internet are becoming as ubiquitous as telephone and snail mail.  Companies that can effectively merge new technologies into their business process gain efficiency that saves money while capitalizing on new channels for customer relationship management.  There are significant innovations in information technology about every two years.  The challenge facing most companies is evolving their legacy information systems into systems of the future cost effectively."
+   },
+   "date": 1151876430001
+  },
+  {
+   "type": "add",
+   "id": "0355772eb91fe5ee",
+   "item": {
+    "type": "markdown",
+    "id": "0355772eb91fe5ee",
+    "text": "[[InformationTechnologyGaps]]"
+   },
+   "after": "87e21a2768d274a0",
+   "date": 1151876430002
+  },
+  {
+   "type": "add",
+   "id": "991c848ca57665a0",
+   "item": {
+    "type": "markdown",
+    "id": "991c848ca57665a0",
+    "text": "[[EnterpriseResourcePlanning]] (ERP/SAP)"
+   },
+   "after": "0355772eb91fe5ee",
+   "date": 1151876430003
+  },
+  {
+   "type": "add",
+   "id": "04e24d156d54eff3",
+   "item": {
+    "type": "markdown",
+    "id": "04e24d156d54eff3",
+    "text": "[[EnterpriseApplicationIntegration]]"
+   },
+   "after": "991c848ca57665a0",
+   "date": 1151876430004
+  },
+  {
+   "type": "add",
+   "id": "246efd366aad8a10",
+   "item": {
+    "type": "markdown",
+    "id": "246efd366aad8a10",
+    "text": "[[BusinessProcessSystems]]"
+   },
+   "after": "04e24d156d54eff3",
+   "date": 1151876430005
+  }
+ ]
+}

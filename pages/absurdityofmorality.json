@@ -1,0 +1,272 @@
+{
+ "title": "AbsurdityOfMorality",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3d22bea60785085a",
+   "text": "[[OutRadulous]] sent me something really interesting today..."
+  },
+  {
+   "type": "markdown",
+   "id": "a038060093d6b500",
+   "text": "... hitherto we have been permitted to seek beauty only in the morally good - a fact which sufficiently accounts for our having found so little of it and having had to seek about for imaginary beauties without backbone==== - As surely as the wicked enjoy a hundred kinds of happiness of which the virtuous have no inkling, so too they possess a hundred kinds of beauty; and many of them have not yet been discovered."
+  },
+  {
+   "type": "markdown",
+   "id": "86e78091ee7eca3e",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "5f44ceb7ea59850a",
+   "text": "from Nietzsche's Daybreak, s. 468, R.J. Hollingdale transl"
+  },
+  {
+   "type": "markdown",
+   "id": "ebecf6f96a35fc03",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d005f0482598e050",
+   "text": "When I'm good, I'm good, but when I am bad I am really really good===="
+  },
+  {
+   "type": "markdown",
+   "id": "0576bdd9c869d7a9",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "8ae51c5ade8f9724",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "959ac77368e50c27",
+   "text": "Nietzsche's arguments apply primaily to an archaic definition of goodness.  He is not speaking of subjecive goodness or creative goodness most assuredly.  He is speaking primarily of victorian religious goodness."
+  },
+  {
+   "type": "markdown",
+   "id": "82ffafa82d475f15",
+   "text": "Such morality is rather silly, tending to create a gap between personal morality and socially accepted morality, leading to the lure of the forbidden or taboo."
+  },
+  {
+   "type": "markdown",
+   "id": "38cde505f43c2ddf",
+   "text": "The idea that some set of moral standards can apply to, and demanded from, all humans is like enforsing unnatural behavior in natures animals."
+  },
+  {
+   "type": "markdown",
+   "id": "2eb217db8f726ca2",
+   "text": "Ones satisfaction and happiness ultimately becomes the legacy they leave, which grows from the love and respect they have earned in their life, which grows from the character they exhibit in their life."
+  },
+  {
+   "type": "markdown",
+   "id": "63de5bdc8af65cb1",
+   "text": "My own satisifaction comes from being a perfect asshole| ([[IamAnAsshole]]), lol....ug."
+  },
+  {
+   "type": "markdown",
+   "id": "e9c81122e0941565",
+   "text": "In any case, a persons sence of what is good and bad grows and changes as they grow.  What is bad today can be good tomorrow.  Subjective morality is is not absurb, it is just variable."
+  },
+  {
+   "type": "markdown",
+   "id": "334079f97c40a678",
+   "text": "Morality, or ethics, of a person are simple those behaiviors which they believe will lead to [[TheGoodLife]]."
+  },
+  {
+   "type": "markdown",
+   "id": "f9bc1e4b71ffd240",
+   "text": "There is an objective bases for some moral choices if we consider creation good and destruction bad."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AbsurdityOfMorality",
+    "story": []
+   },
+   "date": 1151876417000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3d22bea60785085a",
+   "item": {
+    "type": "markdown",
+    "id": "3d22bea60785085a",
+    "text": "[[OutRadulous]] sent me something really interesting today..."
+   },
+   "date": 1151876417001
+  },
+  {
+   "type": "add",
+   "id": "a038060093d6b500",
+   "item": {
+    "type": "markdown",
+    "id": "a038060093d6b500",
+    "text": "... hitherto we have been permitted to seek beauty only in the morally good - a fact which sufficiently accounts for our having found so little of it and having had to seek about for imaginary beauties without backbone==== - As surely as the wicked enjoy a hundred kinds of happiness of which the virtuous have no inkling, so too they possess a hundred kinds of beauty; and many of them have not yet been discovered."
+   },
+   "after": "3d22bea60785085a",
+   "date": 1151876417002
+  },
+  {
+   "type": "add",
+   "id": "86e78091ee7eca3e",
+   "item": {
+    "type": "markdown",
+    "id": "86e78091ee7eca3e",
+    "text": "## =="
+   },
+   "after": "a038060093d6b500",
+   "date": 1151876417003
+  },
+  {
+   "type": "add",
+   "id": "5f44ceb7ea59850a",
+   "item": {
+    "type": "markdown",
+    "id": "5f44ceb7ea59850a",
+    "text": "from Nietzsche's Daybreak, s. 468, R.J. Hollingdale transl"
+   },
+   "after": "86e78091ee7eca3e",
+   "date": 1151876417004
+  },
+  {
+   "type": "add",
+   "id": "ebecf6f96a35fc03",
+   "item": {
+    "type": "markdown",
+    "id": "ebecf6f96a35fc03",
+    "text": "---"
+   },
+   "after": "5f44ceb7ea59850a",
+   "date": 1151876417005
+  },
+  {
+   "type": "add",
+   "id": "d005f0482598e050",
+   "item": {
+    "type": "markdown",
+    "id": "d005f0482598e050",
+    "text": "When I'm good, I'm good, but when I am bad I am really really good===="
+   },
+   "after": "ebecf6f96a35fc03",
+   "date": 1151876417006
+  },
+  {
+   "type": "add",
+   "id": "0576bdd9c869d7a9",
+   "item": {
+    "type": "markdown",
+    "id": "0576bdd9c869d7a9",
+    "text": "## =="
+   },
+   "after": "d005f0482598e050",
+   "date": 1151876417007
+  },
+  {
+   "type": "add",
+   "id": "8ae51c5ade8f9724",
+   "item": {
+    "type": "markdown",
+    "id": "8ae51c5ade8f9724",
+    "text": "---"
+   },
+   "after": "0576bdd9c869d7a9",
+   "date": 1151876417008
+  },
+  {
+   "type": "add",
+   "id": "959ac77368e50c27",
+   "item": {
+    "type": "markdown",
+    "id": "959ac77368e50c27",
+    "text": "Nietzsche's arguments apply primaily to an archaic definition of goodness.  He is not speaking of subjecive goodness or creative goodness most assuredly.  He is speaking primarily of victorian religious goodness."
+   },
+   "after": "8ae51c5ade8f9724",
+   "date": 1151876417009
+  },
+  {
+   "type": "add",
+   "id": "82ffafa82d475f15",
+   "item": {
+    "type": "markdown",
+    "id": "82ffafa82d475f15",
+    "text": "Such morality is rather silly, tending to create a gap between personal morality and socially accepted morality, leading to the lure of the forbidden or taboo."
+   },
+   "after": "959ac77368e50c27",
+   "date": 1151876417010
+  },
+  {
+   "type": "add",
+   "id": "38cde505f43c2ddf",
+   "item": {
+    "type": "markdown",
+    "id": "38cde505f43c2ddf",
+    "text": "The idea that some set of moral standards can apply to, and demanded from, all humans is like enforsing unnatural behavior in natures animals."
+   },
+   "after": "82ffafa82d475f15",
+   "date": 1151876417011
+  },
+  {
+   "type": "add",
+   "id": "2eb217db8f726ca2",
+   "item": {
+    "type": "markdown",
+    "id": "2eb217db8f726ca2",
+    "text": "Ones satisfaction and happiness ultimately becomes the legacy they leave, which grows from the love and respect they have earned in their life, which grows from the character they exhibit in their life."
+   },
+   "after": "38cde505f43c2ddf",
+   "date": 1151876417012
+  },
+  {
+   "type": "add",
+   "id": "63de5bdc8af65cb1",
+   "item": {
+    "type": "markdown",
+    "id": "63de5bdc8af65cb1",
+    "text": "My own satisifaction comes from being a perfect asshole| ([[IamAnAsshole]]), lol....ug."
+   },
+   "after": "2eb217db8f726ca2",
+   "date": 1151876417013
+  },
+  {
+   "type": "add",
+   "id": "e9c81122e0941565",
+   "item": {
+    "type": "markdown",
+    "id": "e9c81122e0941565",
+    "text": "In any case, a persons sence of what is good and bad grows and changes as they grow.  What is bad today can be good tomorrow.  Subjective morality is is not absurb, it is just variable."
+   },
+   "after": "63de5bdc8af65cb1",
+   "date": 1151876417014
+  },
+  {
+   "type": "add",
+   "id": "334079f97c40a678",
+   "item": {
+    "type": "markdown",
+    "id": "334079f97c40a678",
+    "text": "Morality, or ethics, of a person are simple those behaiviors which they believe will lead to [[TheGoodLife]]."
+   },
+   "after": "e9c81122e0941565",
+   "date": 1151876417015
+  },
+  {
+   "type": "add",
+   "id": "f9bc1e4b71ffd240",
+   "item": {
+    "type": "markdown",
+    "id": "f9bc1e4b71ffd240",
+    "text": "There is an objective bases for some moral choices if we consider creation good and destruction bad."
+   },
+   "after": "334079f97c40a678",
+   "date": 1151876417016
+  }
+ ]
+}

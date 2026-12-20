@@ -1,0 +1,267 @@
+{
+ "title": "AnimeWikiAbanBuildEntrance",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "794268495988abb0",
+   "text": "You walk into the building and go to the central chamber."
+  },
+  {
+   "type": "markdown",
+   "id": "061533134a3bf819",
+   "text": "There you find many scientists and workmen hovering over what looks to you like a big laser."
+  },
+  {
+   "type": "markdown",
+   "id": "fe163db57a1f8760",
+   "text": "You are restrained to a piece of metal in the middle of the room and they point the laser at you."
+  },
+  {
+   "type": "markdown",
+   "id": "3e555b0bd1f257ab",
+   "text": "*Zap=========!*"
+  },
+  {
+   "type": "markdown",
+   "id": "74377840b6864a49",
+   "text": "#### ="
+  },
+  {
+   "type": "markdown",
+   "id": "51307613ec296f49",
+   "text": "[http://personal.inet.fi/atk/dncmrc/tesla1.jpg http://personal.inet.fi/atk/dncmrc/tesla1.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "898e2cbf48d3d4fb",
+   "text": "You're toast."
+  },
+  {
+   "type": "markdown",
+   "id": "5aadedad1668563f",
+   "text": "The End."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiAbanBuildEntrance",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "794268495988abb0",
+   "item": {
+    "type": "markdown",
+    "id": "794268495988abb0",
+    "text": "You walk into the building and go to the central chamber."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "061533134a3bf819",
+   "item": {
+    "type": "markdown",
+    "id": "061533134a3bf819",
+    "text": "There you find many scientists and workmen hovering over what looks to you like a big laser."
+   },
+   "after": "794268495988abb0",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "fe163db57a1f8760",
+   "item": {
+    "type": "markdown",
+    "id": "fe163db57a1f8760",
+    "text": "You are restrained to a piece of metal in the middle of the room and they point the laser at you."
+   },
+   "after": "061533134a3bf819",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "3b68d148db0eaacc",
+   "item": {
+    "type": "markdown",
+    "id": "3b68d148db0eaacc",
+    "text": "*Zap=========!*"
+   },
+   "after": "fe163db57a1f8760",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "802b07b21a3e33de",
+   "item": {
+    "type": "markdown",
+    "id": "802b07b21a3e33de",
+    "text": "#### ="
+   },
+   "after": "3b68d148db0eaacc",
+   "date": 1151876419005
+  },
+  {
+   "type": "add",
+   "id": "397ae1115a9a9578",
+   "item": {
+    "type": "markdown",
+    "id": "397ae1115a9a9578",
+    "text": "[http://personal.inet.fi/atk/dncmrc/tesla1.jpg http://personal.inet.fi/atk/dncmrc/tesla1.jpg]"
+   },
+   "after": "802b07b21a3e33de",
+   "date": 1151876419006
+  },
+  {
+   "type": "add",
+   "id": "351838b0f88fe1e9",
+   "item": {
+    "type": "markdown",
+    "id": "351838b0f88fe1e9",
+    "text": "You're toast."
+   },
+   "after": "397ae1115a9a9578",
+   "date": 1151876419007
+  },
+  {
+   "type": "add",
+   "id": "294365bcfa38b73b",
+   "item": {
+    "type": "markdown",
+    "id": "294365bcfa38b73b",
+    "text": "The End."
+   },
+   "after": "351838b0f88fe1e9",
+   "date": 1151876419008
+  },
+  {
+   "type": "edit",
+   "id": "061533134a3bf819",
+   "item": {
+    "type": "markdown",
+    "id": "061533134a3bf819",
+    "text": "You see [[JimScarver]] and KenSchry abusing children.  You kill them and free the children.  Hero.  The end."
+   },
+   "date": 1164060489000,
+   "author": "Ken Schry"
+  },
+  {
+   "type": "edit",
+   "id": "fe163db57a1f8760",
+   "item": {
+    "type": "markdown",
+    "id": "fe163db57a1f8760",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164060489001
+  },
+  {
+   "type": "remove",
+   "id": "3b68d148db0eaacc",
+   "date": 1164060489002
+  },
+  {
+   "type": "remove",
+   "id": "802b07b21a3e33de",
+   "date": 1164060489003
+  },
+  {
+   "type": "remove",
+   "id": "397ae1115a9a9578",
+   "date": 1164060489004
+  },
+  {
+   "type": "remove",
+   "id": "351838b0f88fe1e9",
+   "date": 1164060489005
+  },
+  {
+   "type": "remove",
+   "id": "294365bcfa38b73b",
+   "date": 1164060489006
+  },
+  {
+   "type": "edit",
+   "id": "061533134a3bf819",
+   "item": {
+    "type": "markdown",
+    "id": "061533134a3bf819",
+    "text": "There you find many scientists and workmen hovering over what looks to you like a big laser."
+   },
+   "date": 1164060669000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/Ken Schry|Ken Schry]] ([[User_talk:Ken Schry|Talk]]); changed back to last version by [[User:Admin|Admin]]"
+  },
+  {
+   "type": "edit",
+   "id": "fe163db57a1f8760",
+   "item": {
+    "type": "markdown",
+    "id": "fe163db57a1f8760",
+    "text": "You are restrained to a piece of metal in the middle of the room and they point the laser at you."
+   },
+   "date": 1164060669001
+  },
+  {
+   "type": "add",
+   "id": "3e555b0bd1f257ab",
+   "item": {
+    "type": "markdown",
+    "id": "3e555b0bd1f257ab",
+    "text": "*Zap=========!*"
+   },
+   "after": "fe163db57a1f8760",
+   "date": 1164060669002
+  },
+  {
+   "type": "add",
+   "id": "74377840b6864a49",
+   "item": {
+    "type": "markdown",
+    "id": "74377840b6864a49",
+    "text": "#### ="
+   },
+   "after": "3e555b0bd1f257ab",
+   "date": 1164060669003
+  },
+  {
+   "type": "add",
+   "id": "51307613ec296f49",
+   "item": {
+    "type": "markdown",
+    "id": "51307613ec296f49",
+    "text": "[http://personal.inet.fi/atk/dncmrc/tesla1.jpg http://personal.inet.fi/atk/dncmrc/tesla1.jpg]"
+   },
+   "after": "74377840b6864a49",
+   "date": 1164060669004
+  },
+  {
+   "type": "add",
+   "id": "898e2cbf48d3d4fb",
+   "item": {
+    "type": "markdown",
+    "id": "898e2cbf48d3d4fb",
+    "text": "You're toast."
+   },
+   "after": "51307613ec296f49",
+   "date": 1164060669005
+  },
+  {
+   "type": "add",
+   "id": "5aadedad1668563f",
+   "item": {
+    "type": "markdown",
+    "id": "5aadedad1668563f",
+    "text": "The End."
+   },
+   "after": "898e2cbf48d3d4fb",
+   "date": 1164060669006
+  }
+ ]
+}

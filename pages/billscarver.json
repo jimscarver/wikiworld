@@ -1,0 +1,798 @@
+{
+ "title": "BillScarver",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "578b2a8be3d7d365",
+   "text": "## Bill's Place"
+  },
+  {
+   "type": "markdown",
+   "id": "da602cd3be65d654",
+   "text": "[http://www.whitescarver.com/albums/VACA1108/DSC09909.thumb.jpg http://www.whitescarver.com/albums/VACA1108/DSC09909.thumb.jpg] [http://www.whitescarver.com/albums/album117/DSC_0019.sized.jpg Family] is my Name; Logistics is my Game. {[[Tommy]],Adam,and Bill [http://www.whitescarver.com/gallery/VACA1108 Thanksgiving] '08}"
+  },
+  {
+   "type": "markdown",
+   "id": "5219f79ebd49bb03",
+   "text": "[http://www.whitescarver.com/wiki/index.php/Phyllis%27_Place Phyllis] is my lover for the last 40 years and at least 40 to go."
+  },
+  {
+   "type": "markdown",
+   "id": "dfdc13dd29fe9343",
+   "text": "We have four grown children and eight grandchildren."
+  },
+  {
+   "type": "markdown",
+   "id": "0bfa349d678fc282",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c6ea77a7491fdf55",
+   "text": "Brother Jim ([[JimScarver]]) tells a [[Bill Story]]"
+  },
+  {
+   "type": "markdown",
+   "id": "7842f84f15dd3349",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "574792f764a06d13",
+   "text": "**[https://docs.google.com/document/edit?id=1GKfImM-cwK0NX0yxGzlUkzOLA-bDMZ4pnrXx8vBm_bM&hl=en Bill's Resume]**"
+  },
+  {
+   "type": "markdown",
+   "id": "66a2623ea3c52756",
+   "text": "[[Cover Letter William Whitescarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "e8ec20b55bee5846",
+   "text": "[http://scarvnet.com/RESUME/WWresCurrent.doc WWres] .doc format version(can be downloaded)"
+  },
+  {
+   "type": "markdown",
+   "id": "480f910b9c2c2c9b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "2c85a533f6875176",
+   "text": "## My Links"
+  },
+  {
+   "type": "markdown",
+   "id": "2addafd759f6d258",
+   "text": "[http://www.linkedin.com/in/billwhitescarver **LinkedIn**]"
+  },
+  {
+   "type": "markdown",
+   "id": "419891fe0bf67237",
+   "text": "[http://billscarver.myplaxo.com/ **Plaxo**]"
+  },
+  {
+   "type": "markdown",
+   "id": "08fcd3a7a48905f8",
+   "text": "[http://www.spoke.com/profiles/WilliamWhitescarver **Spoke**]"
+  },
+  {
+   "type": "markdown",
+   "id": "ab46c4a43f200128",
+   "text": "[http://www.facebook.com/people/Billy_Whitescarver/1072459758 **FaceBook**]"
+  },
+  {
+   "type": "markdown",
+   "id": "9783ab692df01bc6",
+   "text": "[http://www.myspace.com/billscarver **MySpace**]"
+  },
+  {
+   "type": "markdown",
+   "id": "2c61237ce43dd2e8",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d0929fea32b737a6",
+   "text": "Back to [[BillAndPhyl]]"
+  },
+  {
+   "type": "markdown",
+   "id": "7303771e776f0bc1",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0962a6700ec632c5",
+   "text": "[http://www.whitescarver.com/wiki/index.php/Whitescarver Home]"
+  },
+  {
+   "type": "markdown",
+   "id": "6516772e28f272b6",
+   "text": "[http://www.scarvnet.com/ **ScarvNet**]"
+  },
+  {
+   "type": "markdown",
+   "id": "a2fbdee69c0a9cd6",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c847ffd7ee9f6676",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0953822e2417de4a",
+   "text": "obsResLink ([[Bill's Resume]])"
+  },
+  {
+   "type": "markdown",
+   "id": "49deba282e35696a",
+   "text": "WikiRes ([[Bill's eResume]])"
+  },
+  {
+   "type": "markdown",
+   "id": "ab4ce7694aede3b2",
+   "text": "BP ([[BusinessPlans]])"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BillScarver",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "578b2a8be3d7d365",
+   "item": {
+    "type": "markdown",
+    "id": "578b2a8be3d7d365",
+    "text": "Describe [[BillScarver]] here."
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "0bfa349d678fc282",
+   "item": {
+    "type": "markdown",
+    "id": "0bfa349d678fc282",
+    "text": "---"
+   },
+   "after": "578b2a8be3d7d365",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "c6ea77a7491fdf55",
+   "item": {
+    "type": "markdown",
+    "id": "c6ea77a7491fdf55",
+    "text": "I gotta love him, what a great big brother to have, he thinks he treated me badly, but I know, he is the best.  He always gave me the bigger piece of cake (not always but you know).  He always looked our for me and tried to steer me from my wayward ways.  He put up with a lot of [[HammeringBill]]. -- [[JimScarver]]"
+   },
+   "after": "0bfa349d678fc282",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "480f910b9c2c2c9b",
+   "item": {
+    "type": "markdown",
+    "id": "480f910b9c2c2c9b",
+    "text": "---"
+   },
+   "after": "c6ea77a7491fdf55",
+   "date": 1151876420004
+  },
+  {
+   "type": "add",
+   "id": "2c85a533f6875176",
+   "item": {
+    "type": "markdown",
+    "id": "2c85a533f6875176",
+    "text": "I'll always remember a business trip I went on with him, we had a stop in San Fransisco and were flying on to Reno.  The temporature was dropping like a rock and the snow started.  Our plane headed down the runway in the driving snow.  I was looking out the window, (yeah, Bill let me have the window seat, what a guy) when the plane started to slide sideways on the icy snow.  We barely made it in the air before leaving the runway completely.  We were the last plane allowed to fly out that night, they closed the airport.  But the excitement was just beginning====  The rough ride of air pockets turned wild as we got over the rockys.  The plane was dropping and swinging so wildly I was getting really scared.  And then I started to turn green and was about to puke.  I timidly looked over at Bill to see how he was fairing.  He had a sly grin on his face which seemed a bit strange to me.  Then he looked over at me and the grin broke into a smile and he shouted out, Yippie!, Yahoo!, Yea Ha!, bringing laughter and relief to me and rest of the passengers.  His unbrideled enthusuasm was so contagious that it turned utter fear to the excitement of wild west bronco ride adventure.  Ya gotta love him. -- [[JimScarver]]"
+   },
+   "after": "480f910b9c2c2c9b",
+   "date": 1151876420005
+  },
+  {
+   "type": "add",
+   "id": "ab46c4a43f200128",
+   "item": {
+    "type": "markdown",
+    "id": "ab46c4a43f200128",
+    "text": "## =="
+   },
+   "after": "2c85a533f6875176",
+   "date": 1151876420006
+  },
+  {
+   "type": "add",
+   "id": "2c61237ce43dd2e8",
+   "item": {
+    "type": "markdown",
+    "id": "2c61237ce43dd2e8",
+    "text": "---"
+   },
+   "after": "ab46c4a43f200128",
+   "date": 1151876420007
+  },
+  {
+   "type": "add",
+   "id": "d0929fea32b737a6",
+   "item": {
+    "type": "markdown",
+    "id": "d0929fea32b737a6",
+    "text": "Can't do much better than that in a travel companion. -- [[LorraineLee]]"
+   },
+   "after": "2c61237ce43dd2e8",
+   "date": 1151876420008
+  },
+  {
+   "type": "edit",
+   "id": "578b2a8be3d7d365",
+   "item": {
+    "type": "markdown",
+    "id": "578b2a8be3d7d365",
+    "text": "## Bill's Place"
+   },
+   "date": 1240807230000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "5219f79ebd49bb03",
+   "item": {
+    "type": "markdown",
+    "id": "5219f79ebd49bb03",
+    "text": "Family is my name; Logistics is my Game. Phyllis is my lover for the last 40 years and at least 40 to go. We have four grown children and eight grandchildren."
+   },
+   "after": "578b2a8be3d7d365",
+   "date": 1240807230001
+  },
+  {
+   "type": "edit",
+   "id": "c6ea77a7491fdf55",
+   "item": {
+    "type": "markdown",
+    "id": "c6ea77a7491fdf55",
+    "text": "Brother Jim tells a [[Bill Story]]"
+   },
+   "date": 1240807230002
+  },
+  {
+   "type": "edit",
+   "id": "2c85a533f6875176",
+   "item": {
+    "type": "markdown",
+    "id": "2c85a533f6875176",
+    "text": "## My Links"
+   },
+   "date": 1240807230003
+  },
+  {
+   "type": "edit",
+   "id": "ab46c4a43f200128",
+   "item": {
+    "type": "markdown",
+    "id": "ab46c4a43f200128",
+    "text": "[http://www.facebook.com/people/Billy_Whitescarver/1072459758 **FaceBook**]"
+   },
+   "date": 1240807230004
+  },
+  {
+   "type": "add",
+   "id": "9783ab692df01bc6",
+   "item": {
+    "type": "markdown",
+    "id": "9783ab692df01bc6",
+    "text": "[http://www.myspace.com/billscarver **MySpace**]"
+   },
+   "after": "ab46c4a43f200128",
+   "date": 1240807230005
+  },
+  {
+   "type": "add",
+   "id": "092cd2e91d409857",
+   "item": {
+    "type": "markdown",
+    "id": "092cd2e91d409857",
+    "text": "[http://billscarver.myplaxo.com/ **Plaxo**]"
+   },
+   "after": "9783ab692df01bc6",
+   "date": 1240807230006
+  },
+  {
+   "type": "add",
+   "id": "135e253326da292a",
+   "item": {
+    "type": "markdown",
+    "id": "135e253326da292a",
+    "text": "[http://www.linkedin.com/in/billwhitescarver **LinkedIn**]"
+   },
+   "after": "092cd2e91d409857",
+   "date": 1240807230007
+  },
+  {
+   "type": "edit",
+   "id": "d0929fea32b737a6",
+   "item": {
+    "type": "markdown",
+    "id": "d0929fea32b737a6",
+    "text": "[[BillAndPhyl]]"
+   },
+   "date": 1240807230008
+  },
+  {
+   "type": "add",
+   "id": "da602cd3be65d654",
+   "item": {
+    "type": "markdown",
+    "id": "da602cd3be65d654",
+    "text": "[http://www.whitescarver.com/albums/VACA1108/DSC09909.thumb.jpg http://www.whitescarver.com/albums/VACA1108/DSC09909.thumb.jpg]"
+   },
+   "after": "578b2a8be3d7d365",
+   "date": 1240808461000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "7842f84f15dd3349",
+   "item": {
+    "type": "markdown",
+    "id": "7842f84f15dd3349",
+    "text": "---"
+   },
+   "after": "c6ea77a7491fdf55",
+   "date": 1241327611000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "574792f764a06d13",
+   "item": {
+    "type": "markdown",
+    "id": "574792f764a06d13",
+    "text": "**[[Bill's Resume]]** @ 2003"
+   },
+   "after": "7842f84f15dd3349",
+   "date": 1241327611001
+  },
+  {
+   "type": "edit",
+   "id": "c6ea77a7491fdf55",
+   "item": {
+    "type": "markdown",
+    "id": "c6ea77a7491fdf55",
+    "text": "Brother Jim ([[JimScarver]]) tells a [[Bill Story]]"
+   },
+   "date": 1241329096000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "574792f764a06d13",
+   "item": {
+    "type": "markdown",
+    "id": "574792f764a06d13",
+    "text": "**[[Bill's Resume]]**"
+   },
+   "date": 1250471308000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "5219f79ebd49bb03",
+   "item": {
+    "type": "markdown",
+    "id": "5219f79ebd49bb03",
+    "text": "Family is my name; Logistics is my Game."
+   },
+   "date": 1250471369000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "095b6613c5d980cc",
+   "item": {
+    "type": "markdown",
+    "id": "095b6613c5d980cc",
+    "text": "Phyllis is my lover for the last 40 years and at least 40 to go."
+   },
+   "after": "5219f79ebd49bb03",
+   "date": 1250471369001
+  },
+  {
+   "type": "add",
+   "id": "dfdc13dd29fe9343",
+   "item": {
+    "type": "markdown",
+    "id": "dfdc13dd29fe9343",
+    "text": "We have four grown children and eight grandchildren."
+   },
+   "after": "095b6613c5d980cc",
+   "date": 1250471369002
+  },
+  {
+   "type": "edit",
+   "id": "da602cd3be65d654",
+   "item": {
+    "type": "markdown",
+    "id": "da602cd3be65d654",
+    "text": "[http://www.whitescarver.com/albums/VACA1108/DSC09909.thumb.jpg http://www.whitescarver.com/albums/VACA1108/DSC09909.thumb.jpg] Family is my Name; Logistics is my Game. {[[Tommy]],Adam,and Bill [http://www.whitescarver.com/gallery/VACA1108 Thanksgiving] '08}"
+   },
+   "date": 1257776311000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "5219f79ebd49bb03",
+   "item": {
+    "type": "markdown",
+    "id": "5219f79ebd49bb03",
+    "text": "[http://www.whitescarver.com/wiki/index.php/Phyllis%27_Place Phyllis] is my lover for the last 40 years and at least 40 to go."
+   },
+   "date": 1257776311001
+  },
+  {
+   "type": "remove",
+   "id": "095b6613c5d980cc",
+   "date": 1257776311002
+  },
+  {
+   "type": "add",
+   "id": "66a2623ea3c52756",
+   "item": {
+    "type": "markdown",
+    "id": "66a2623ea3c52756",
+    "text": "[[Cover Letter William Whitescarver]]"
+   },
+   "after": "574792f764a06d13",
+   "date": 1257776311003
+  },
+  {
+   "type": "add",
+   "id": "e8ec20b55bee5846",
+   "item": {
+    "type": "markdown",
+    "id": "e8ec20b55bee5846",
+    "text": "[http://scarvnet.com/RESUME/WWres1109.doc WWres] .doc format version(can be downloaded)"
+   },
+   "after": "66a2623ea3c52756",
+   "date": 1257776311004
+  },
+  {
+   "type": "edit",
+   "id": "da602cd3be65d654",
+   "item": {
+    "type": "markdown",
+    "id": "da602cd3be65d654",
+    "text": "[http://www.whitescarver.com/albums/VACA1108/DSC09909.thumb.jpg http://www.whitescarver.com/albums/VACA1108/DSC09909.thumb.jpg] [http://www.whitescarver.com/albums/album117/DSC_0019.sized.jpg Family] is my Name; Logistics is my Game. {[[Tommy]],Adam,and Bill [http://www.whitescarver.com/gallery/VACA1108 Thanksgiving] '08}"
+   },
+   "date": 1257915247000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "2addafd759f6d258",
+   "item": {
+    "type": "markdown",
+    "id": "2addafd759f6d258",
+    "text": "[http://www.linkedin.com/in/billwhitescarver **LinkedIn**]"
+   },
+   "after": "2c85a533f6875176",
+   "date": 1258416680000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "419891fe0bf67237",
+   "item": {
+    "type": "markdown",
+    "id": "419891fe0bf67237",
+    "text": "[http://billscarver.myplaxo.com/ **Plaxo**]"
+   },
+   "after": "2addafd759f6d258",
+   "date": 1258416680001
+  },
+  {
+   "type": "remove",
+   "id": "092cd2e91d409857",
+   "date": 1258416680002
+  },
+  {
+   "type": "remove",
+   "id": "135e253326da292a",
+   "date": 1258416680003
+  },
+  {
+   "type": "add",
+   "id": "08fcd3a7a48905f8",
+   "item": {
+    "type": "markdown",
+    "id": "08fcd3a7a48905f8",
+    "text": "[http://www.spoke.com/profiles/WilliamWhitescarver **Spoke**]"
+   },
+   "after": "419891fe0bf67237",
+   "date": 1259869267000,
+   "author": "BillScarver",
+   "summary": "/* My Links */"
+  },
+  {
+   "type": "add",
+   "id": "49c62e3c77ade05e",
+   "item": {
+    "type": "markdown",
+    "id": "49c62e3c77ade05e",
+    "text": "."
+   },
+   "after": "d0929fea32b737a6",
+   "date": 1261260700000,
+   "author": "BillScarver",
+   "summary": "/* My Links */"
+  },
+  {
+   "type": "add",
+   "id": "803c5e444ff1ae03",
+   "item": {
+    "type": "markdown",
+    "id": "803c5e444ff1ae03",
+    "text": "[[BusinessPlans]]"
+   },
+   "after": "49c62e3c77ade05e",
+   "date": 1261260700001
+  },
+  {
+   "type": "edit",
+   "id": "d0929fea32b737a6",
+   "item": {
+    "type": "markdown",
+    "id": "d0929fea32b737a6",
+    "text": "Back to [[BillAndPhyl]]"
+   },
+   "date": 1261286977000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "7303771e776f0bc1",
+   "item": {
+    "type": "markdown",
+    "id": "7303771e776f0bc1",
+    "text": "---"
+   },
+   "after": "d0929fea32b737a6",
+   "date": 1261286977001
+  },
+  {
+   "type": "edit",
+   "id": "803c5e444ff1ae03",
+   "item": {
+    "type": "markdown",
+    "id": "803c5e444ff1ae03",
+    "text": "."
+   },
+   "date": 1261286977002
+  },
+  {
+   "type": "add",
+   "id": "7778e4d41b9e6baf",
+   "item": {
+    "type": "markdown",
+    "id": "7778e4d41b9e6baf",
+    "text": "."
+   },
+   "after": "803c5e444ff1ae03",
+   "date": 1261286977003
+  },
+  {
+   "type": "add",
+   "id": "32c43b9d58671a36",
+   "item": {
+    "type": "markdown",
+    "id": "32c43b9d58671a36",
+    "text": "."
+   },
+   "after": "7778e4d41b9e6baf",
+   "date": 1261286977004
+  },
+  {
+   "type": "add",
+   "id": "04316801c7cfbd06",
+   "item": {
+    "type": "markdown",
+    "id": "04316801c7cfbd06",
+    "text": "."
+   },
+   "after": "32c43b9d58671a36",
+   "date": 1261286977005
+  },
+  {
+   "type": "add",
+   "id": "e54f38bd96731b73",
+   "item": {
+    "type": "markdown",
+    "id": "e54f38bd96731b73",
+    "text": "[http://www.whitescarver.com/wiki/index.php/BusinessPlans .]"
+   },
+   "after": "04316801c7cfbd06",
+   "date": 1261286977006
+  },
+  {
+   "type": "remove",
+   "id": "49c62e3c77ade05e",
+   "date": 1261347933000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "remove",
+   "id": "803c5e444ff1ae03",
+   "date": 1261347933001
+  },
+  {
+   "type": "remove",
+   "id": "7778e4d41b9e6baf",
+   "date": 1261347933002
+  },
+  {
+   "type": "remove",
+   "id": "32c43b9d58671a36",
+   "date": 1261347933003
+  },
+  {
+   "type": "remove",
+   "id": "04316801c7cfbd06",
+   "date": 1261347933004
+  },
+  {
+   "type": "remove",
+   "id": "e54f38bd96731b73",
+   "date": 1261347933005
+  },
+  {
+   "type": "add",
+   "id": "ab4ce7694aede3b2",
+   "item": {
+    "type": "markdown",
+    "id": "ab4ce7694aede3b2",
+    "text": "BP ([[BusinessPlans]])"
+   },
+   "after": "7303771e776f0bc1",
+   "date": 1263417304000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "6516772e28f272b6",
+   "item": {
+    "type": "markdown",
+    "id": "6516772e28f272b6",
+    "text": "[http://www.scarvnet.com/ **ScarvNet**]"
+   },
+   "after": "7303771e776f0bc1",
+   "date": 1284261309000,
+   "author": "BillScarver",
+   "summary": "/* My Links */"
+  },
+  {
+   "type": "add",
+   "id": "c4aa24bf3ba2abe6",
+   "item": {
+    "type": "markdown",
+    "id": "c4aa24bf3ba2abe6",
+    "text": "**[[Bill's eResume]]**"
+   },
+   "after": "574792f764a06d13",
+   "date": 1285284365000,
+   "author": "BillScarver",
+   "summary": "/* Bill's Place */"
+  },
+  {
+   "type": "edit",
+   "id": "574792f764a06d13",
+   "item": {
+    "type": "markdown",
+    "id": "574792f764a06d13",
+    "text": "**[https://docs.google.com/leaf?id=1r2c9H9sg1WfcDygK-sr92Ss1MMUk68MWXU3F05CkO7Y&sort=name&layout=list&num=50 Bill's Resume]**"
+   },
+   "date": 1285383549000,
+   "author": "BillScarver",
+   "summary": "/* Bill's Place */"
+  },
+  {
+   "type": "remove",
+   "id": "c4aa24bf3ba2abe6",
+   "date": 1285383549001
+  },
+  {
+   "type": "add",
+   "id": "0953822e2417de4a",
+   "item": {
+    "type": "markdown",
+    "id": "0953822e2417de4a",
+    "text": "obsResLink ([[Bill's Resume]])"
+   },
+   "after": "6516772e28f272b6",
+   "date": 1285383878000,
+   "author": "BillScarver",
+   "summary": "/* My Links */"
+  },
+  {
+   "type": "add",
+   "id": "49deba282e35696a",
+   "item": {
+    "type": "markdown",
+    "id": "49deba282e35696a",
+    "text": "WikiRes ([[Bill's eResume]])"
+   },
+   "after": "0953822e2417de4a",
+   "date": 1285383878001
+  },
+  {
+   "type": "add",
+   "id": "0962a6700ec632c5",
+   "item": {
+    "type": "markdown",
+    "id": "0962a6700ec632c5",
+    "text": "[http://www.whitescarver.com/wiki/index.php/Whitescarver Home]"
+   },
+   "after": "7303771e776f0bc1",
+   "date": 1285386784000,
+   "author": "BillScarver",
+   "summary": "/* My Links */"
+  },
+  {
+   "type": "add",
+   "id": "a2fbdee69c0a9cd6",
+   "item": {
+    "type": "markdown",
+    "id": "a2fbdee69c0a9cd6",
+    "text": "---"
+   },
+   "after": "6516772e28f272b6",
+   "date": 1285387041000,
+   "author": "BillScarver",
+   "summary": "/* My Links */"
+  },
+  {
+   "type": "add",
+   "id": "c847ffd7ee9f6676",
+   "item": {
+    "type": "markdown",
+    "id": "c847ffd7ee9f6676",
+    "text": "---"
+   },
+   "after": "a2fbdee69c0a9cd6",
+   "date": 1285387041001
+  },
+  {
+   "type": "edit",
+   "id": "574792f764a06d13",
+   "item": {
+    "type": "markdown",
+    "id": "574792f764a06d13",
+    "text": "**[https://docs.google.com/document/edit?id=1GKfImM-cwK0NX0yxGzlUkzOLA-bDMZ4pnrXx8vBm_bM&hl=en Bill's Resume]**"
+   },
+   "date": 1285545998000,
+   "author": "BillScarver",
+   "summary": "/* Bill's Place */"
+  },
+  {
+   "type": "edit",
+   "id": "e8ec20b55bee5846",
+   "item": {
+    "type": "markdown",
+    "id": "e8ec20b55bee5846",
+    "text": "[http://scarvnet.com/RESUME/WWresCurrent.doc WWres] .doc format version(can be downloaded)"
+   },
+   "date": 1285545998001
+  }
+ ]
+}

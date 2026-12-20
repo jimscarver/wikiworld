@@ -1,0 +1,483 @@
+{
+ "title": "RelativeStateSpace",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "04e05805cc3fb576",
+   "text": "Quantum theory is quite consistent with relativity in many respects. The wave function of a system always travels at the speed of light. It allows us to predict the behavior of electro-dynamic systems. Einstein presented special relativity as a theory of electro dynamics where the nature of light determines everything else."
+  },
+  {
+   "type": "markdown",
+   "id": "59afe88b375aeaca",
+   "text": "Light, in essence represents the exchange of momentum between electrons or their equivalent, or in quantum state space, momentums propagating at light speed, ultimately transferring momentum from one system to another. This underlying mechanism mediates all momentum exchanges. When you push on something, the electron interactions exchange the momentum where the change in momentum defines the energy of the light (photon) in every case."
+  },
+  {
+   "type": "markdown",
+   "id": "3bcdfa17a346c7f4",
+   "text": "Quantum theory only considers the system from the point of view of a single clock, suggesting absolute time, and preferred clock, contrary to relativity. However, the indeterminacy of time direction in the quantum allows for the relative nature of time relativity exposes."
+  },
+  {
+   "type": "markdown",
+   "id": "b2291021d60f624d",
+   "text": "Quantum state is manifest as changes. An occupied state has been evacuated when it is perceived. The change of state defines distance at light speed manifesting spacetime. While state space represents potentially infinite local dimensions, only states that change are actually manifest, making actual spacetime dimension a subset of infinite spacetime dimension."
+  },
+  {
+   "type": "markdown",
+   "id": "9bc4edb2c0fc2581",
+   "text": "If the vacuum is only marginally less energy dense than matter, as proclaimed by Wheeler and others, then indeed all spacetime is manifest in the same manner, by quantum system exhibiting state space."
+  },
+  {
+   "type": "markdown",
+   "id": "698062b2ded43f04",
+   "text": "Spacetime actualized in this manner does not exhibit any fixed dimensional background coordinate system."
+  },
+  {
+   "type": "markdown",
+   "id": "f9fef5d34e832fff",
+   "text": "State space is nothing more than momentum in time and space, traveling at light speed. This includes dimensions that span our ordinary 3D plus internal local dimensions which manifest mass by delaying energy they receive as if the light travels further inside than the external dimension suggests would be possible. Relativity accounts for this phenomenon as a stretching of timespace due to mass. Quantum theory exposes how this extra dimensionality is manifest as orthogonal transformations in state space matrices. Momentum in state space accounts for the behavior of quantum systems to at least 24 decimal places. There is no room for relativity or other hidden influences. The quantum mechanical description must be complete, and include the effects of relativity or we would get different answers. Hidden variables (influences) have been excluded."
+  },
+  {
+   "type": "markdown",
+   "id": "05300342f0cdf8a5",
+   "text": "Quantum theory, today, does not consider the vacuum to be composed of ordinary energy. It is postulated as random. This forces us to paste on special relativity as something different than quantum theory when dealing with microcosmic systems as is done in Dirac's equations and QED. This is an area where modern quantum theory is incomplete.  It is claimed that gravity is not accounted for in quantum theory.  This is a logical contradiction.  Entropy in quantum systems, is ineviable.  The entropy of timespace discriminations can account for gravity.  This is the essence of modern theories of quantum gravity.  The mistake is to consider anything other than ordinary electro dynamics, as that has already been excluded."
+  },
+  {
+   "type": "markdown",
+   "id": "5a99a00759d647a5",
+   "text": "Spacetime is undistinguishable from dynamically actualized quantum state space as exhibited by the kinetic exchanges of momentum."
+  },
+  {
+   "type": "markdown",
+   "id": "2d3af74c5ff68514",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "646e9a895a724c5b",
+   "text": "If we consider the Hilbert state space (p,x,y,z,s,t)"
+  },
+  {
+   "type": "markdown",
+   "id": "18331bed6d0674af",
+   "text": "p = momentum = mass*velocity, momentum exchanges alone manifest mass and velocity in integer counts of Plank actions."
+  },
+  {
+   "type": "markdown",
+   "id": "1f4d38f94b03c683",
+   "text": "s=spin, a binary, relative value, manifesting independence in orientation, or not.  Independent relative binary orientations may share the same state with respect to position and momentum.."
+  },
+  {
+   "type": "markdown",
+   "id": "5cb635b19fef76fe",
+   "text": "t=time, the inverse of integer counts of aligned Plank actions, or energy e=h*f, f=1/t, t=e/f, t=x/c."
+  },
+  {
+   "type": "markdown",
+   "id": "508e21310a17d7ad",
+   "text": "x,y,z=position to a precision of integer counts of Plank actions x=t*c."
+  },
+  {
+   "type": "markdown",
+   "id": "69401c463ceb4bc0",
+   "text": "Momentum, and hence, the manifestation of mass and velocity, depend on relative motion.  We can define relative state as a mapping of momentum and position between the rest frames of the participants based on motion."
+  },
+  {
+   "type": "markdown",
+   "id": "181962bbfc9e8e69",
+   "text": "We can assume quantum state that is not occupied, it not manifest.  We only need consider the relative spate between the participants.  This is necessary as relative state space may manifest infinite dimensions (with infinite participants)."
+  },
+  {
+   "type": "markdown",
+   "id": "f840c5f3c4da9b11",
+   "text": "Discrete electron ballistics manifest momentum exchanges.  t'Hooft showed random samplings of these are consistent with quantum probabilities."
+  },
+  {
+   "type": "markdown",
+   "id": "039f086619c05b2e",
+   "text": "Electrons attempting to occupy and occupied state, reflect, otherwise they transmit, or propagate, as in the vacuum, instantiating time and space unchanged. (reflection is like doubling).  The implication that exclusion from common state is the only thing in quantum mechanics that manifests independent state suggests a simple ballistic interpretation if we allow quantum state to be dynamic, as its nature suggests it must be."
+  },
+  {
+   "type": "markdown",
+   "id": "08dcea38a6058607",
+   "text": "As Wheeler pointed out, matter is percentage wise, only marginally more dense than the vacuum.  Like the vacuum, matter consists of energy or propagating differences.  Most signals propagate through matter as easily as through the vacuum.  It is only the signals frequencies that an object is \"tuned\" to receive that are stopped.  The only thing that can stop the signal in quantum mechanics is the attempt to occupy and occupied state.  State may exist at each Plank length which accommodates differences changing at each unique energy (momentum) in plank units.  Excluding occupation of occupied states forces the manifestation of independent state.  That is the same mechanism that prevents objects from passing through each other. The total frequency of interaction of a mass is determined by its mass, f=m*c2/h.  In the quantum, this is how often it manifests state."
+  },
+  {
+   "type": "markdown",
+   "id": "84cb0b782664c90b",
+   "text": "The vacuum is composed of only low energy signals (only low momentum occupied states) such that the momentums of higher energy signals are never occupied and the higher energy signals are never impeded.  Mass seems solid because higher energy states are occupied forcing reflection of other masses and some signals. Xrays, for example, are high enough energy to pass through many objects without reflection due to the inability to proceed without occupying occupied energy levels.  Conversely masses, which posesses much higher energy, move though the vacuum a constant velocity unimpeded by it."
+  },
+  {
+   "type": "markdown",
+   "id": "2a7696755665a49a",
+   "text": "Relative state space allows us to selectively understand the interactions of selected participants and the effects (or non-effects) of the vacuum."
+  },
+  {
+   "type": "markdown",
+   "id": "a81aeded42c7d2ed",
+   "text": "See [[KineticQuantumClockwork]] [[QuerkCalculus]] [[EquivalencePrinciple]] [[DiscreteRelativity]] [[QuantumRelativity]]  [[ObjectiveInformationPhysics]]  [[WhitescarverModel]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RelativeStateSpace",
+    "story": []
+   },
+   "date": 1151876439000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "04e05805cc3fb576",
+   "item": {
+    "type": "markdown",
+    "id": "04e05805cc3fb576",
+    "text": "If we consider the Hilbert space (p,x,y,z,s,t)"
+   },
+   "date": 1151876439001
+  },
+  {
+   "type": "add",
+   "id": "59afe88b375aeaca",
+   "item": {
+    "type": "markdown",
+    "id": "59afe88b375aeaca",
+    "text": "p<code>momentum</code>mass*velocity, momentum exchanges alone manifest mass and velocity.in integer counts of Plank actions."
+   },
+   "after": "04e05805cc3fb576",
+   "date": 1151876439002
+  },
+  {
+   "type": "add",
+   "id": "1f4d38f94b03c683",
+   "item": {
+    "type": "markdown",
+    "id": "1f4d38f94b03c683",
+    "text": "s=spin, a binary, relative value, manifesting independence in orientation, or not.  Independent relative binary orientations may share the same state with respect to position and momentum.."
+   },
+   "after": "59afe88b375aeaca",
+   "date": 1151876439003
+  },
+  {
+   "type": "add",
+   "id": "5cb635b19fef76fe",
+   "item": {
+    "type": "markdown",
+    "id": "5cb635b19fef76fe",
+    "text": "t<code>time, the inverse of integer counts of aligned Plank actions, or energy e</code>h*f, f<code>1/t, t</code>e/f, t=x/c."
+   },
+   "after": "1f4d38f94b03c683",
+   "date": 1151876439004
+  },
+  {
+   "type": "add",
+   "id": "508e21310a17d7ad",
+   "item": {
+    "type": "markdown",
+    "id": "508e21310a17d7ad",
+    "text": "x,y,z<code>position to a precision of integer counts of Plank actions x</code>t*c."
+   },
+   "after": "5cb635b19fef76fe",
+   "date": 1151876439005
+  },
+  {
+   "type": "add",
+   "id": "69401c463ceb4bc0",
+   "item": {
+    "type": "markdown",
+    "id": "69401c463ceb4bc0",
+    "text": "Momentum, and hence, the manifestation of mass and velocity, depend on relative motion.  We can define relative state as a mapping of momentum and position between the rest frames of the participants based on motion."
+   },
+   "after": "508e21310a17d7ad",
+   "date": 1151876439006
+  },
+  {
+   "type": "add",
+   "id": "181962bbfc9e8e69",
+   "item": {
+    "type": "markdown",
+    "id": "181962bbfc9e8e69",
+    "text": "We can assume quantum state that is not occupied, it not manifest.  We only need consider the relative spate between the participants.  This is necessary as relative state space may manifest infinite dimensions (with infinite participants)."
+   },
+   "after": "69401c463ceb4bc0",
+   "date": 1151876439007
+  },
+  {
+   "type": "add",
+   "id": "f840c5f3c4da9b11",
+   "item": {
+    "type": "markdown",
+    "id": "f840c5f3c4da9b11",
+    "text": "Discrete electron ballistics manifest momentum exchanges.  t'Hooft showed random samplings of these are consistent with quantum probabilities."
+   },
+   "after": "181962bbfc9e8e69",
+   "date": 1151876439008
+  },
+  {
+   "type": "add",
+   "id": "039f086619c05b2e",
+   "item": {
+    "type": "markdown",
+    "id": "039f086619c05b2e",
+    "text": "Electrons attempting to occupy and occupied state, reflect, otherwise they transmit, or propagate, as in the vacuum, instantiating time and space unchanged. (reflection is like doubling).  The implication that exclusion from common state is the only thing in quantum mechanics that manifests independent state suggests a simple ballistic interpretation if we allow quantum state to be dynamic, as its nature suggests it must be."
+   },
+   "after": "f840c5f3c4da9b11",
+   "date": 1151876439009
+  },
+  {
+   "type": "add",
+   "id": "08dcea38a6058607",
+   "item": {
+    "type": "markdown",
+    "id": "08dcea38a6058607",
+    "text": "As Wheeler pointed out, matter is percentage wise, only marginally more dense than the vacuum.  Like the vacuum, matter consists of energy or propagating differences.  Most signals propagate through matter as easily as through the vacuum.  It is only the signals frequencies that an object is \"tuned\" to receive that are stopped.  The only thing that can stop the signal in quantum mechanics is the attempt to occupy and occupied state.  State may exist at each Plank length which accommodates differences changing at each unique energy (momentum) in plank units.  Excluding occupation of occupied states forces the manifestation of independent state.  That is the same mechanism that prevents objects from passing through each other. The total frequency of interaction of a mass is determined by its mass, f=m*c2/h.  In the quantum, this is how often it manifests state."
+   },
+   "after": "039f086619c05b2e",
+   "date": 1151876439010
+  },
+  {
+   "type": "add",
+   "id": "84cb0b782664c90b",
+   "item": {
+    "type": "markdown",
+    "id": "84cb0b782664c90b",
+    "text": "The vacuum is composed of only low energy signals (only low momentum occupied states) such that the momentums of higher energy signals are never occupied and the higher energy signals are never impeded.  Mass seems solid because higher energy states are occupied forcing reflection of other masses and some signals. Xrays, for example, are high enough energy to pass through many objects without reflection due to the inability to proceed without occupying occupied energy levels.  Conversely masses, which posesses much higher energy, move though the vacuum a constant velocity unimpeded by it."
+   },
+   "after": "08dcea38a6058607",
+   "date": 1151876439011
+  },
+  {
+   "type": "add",
+   "id": "2a7696755665a49a",
+   "item": {
+    "type": "markdown",
+    "id": "2a7696755665a49a",
+    "text": "Relative state space allows us to selectively understand the interactions of selected participants and the effects (or non-effects) of the vacuum."
+   },
+   "after": "84cb0b782664c90b",
+   "date": 1151876439012
+  },
+  {
+   "type": "add",
+   "id": "a81aeded42c7d2ed",
+   "item": {
+    "type": "markdown",
+    "id": "a81aeded42c7d2ed",
+    "text": "See [[DiscreteRelativity]] [[QuantumRelativity]]"
+   },
+   "after": "2a7696755665a49a",
+   "date": 1151876439013
+  },
+  {
+   "type": "edit",
+   "id": "04e05805cc3fb576",
+   "item": {
+    "type": "markdown",
+    "id": "04e05805cc3fb576",
+    "text": "Quantum theory is quite consistent with relativity in many respects. The wave function of a system always travels at the speed of light. It allows us to predict the behavior of electro-dynamic systems. Einstein presented special relativity as a theory of electro dynamics where the nature of light determines everything else."
+   },
+   "date": 1159523475000,
+   "author": "JimScarver",
+   "summary": "added intro essay"
+  },
+  {
+   "type": "edit",
+   "id": "59afe88b375aeaca",
+   "item": {
+    "type": "markdown",
+    "id": "59afe88b375aeaca",
+    "text": "Light, in essence represents the exchange of momentum between electrons or their equivalent, or in quantum state space, momentums propagating at light speed, ultimately transferring momentum from one system to another. This underlying mechanism mediates all momentum exchanges. When you push on something, the electron interactions exchange the momentum where the change in momentum defines the energy of the light (photon) in every case."
+   },
+   "date": 1159523475001
+  },
+  {
+   "type": "add",
+   "id": "3bcdfa17a346c7f4",
+   "item": {
+    "type": "markdown",
+    "id": "3bcdfa17a346c7f4",
+    "text": "Quantum theory only considers the system from the point of view of a single clock, suggesting absolute time, and preferred clock, contrary to relativity. However, the indeterminacy of time direction in the quantum allows for the relative nature of time relativity exposes."
+   },
+   "after": "59afe88b375aeaca",
+   "date": 1159523475002
+  },
+  {
+   "type": "add",
+   "id": "b2291021d60f624d",
+   "item": {
+    "type": "markdown",
+    "id": "b2291021d60f624d",
+    "text": "Quantum state is manifest as changes. An occupied state has been evacuated when it is perceived. The change of state defines distance at light speed manifesting spacetime. While state space represents potentially infinite local dimensions, only states that change are actually manifest, making actual spacetime dimension a subset of infinite spacetime dimension."
+   },
+   "after": "3bcdfa17a346c7f4",
+   "date": 1159523475003
+  },
+  {
+   "type": "add",
+   "id": "9bc4edb2c0fc2581",
+   "item": {
+    "type": "markdown",
+    "id": "9bc4edb2c0fc2581",
+    "text": "If the vacuum is only marginally less energy dense than matter, as proclaimed by Wheeler and others, then indeed all spacetime is manifest in the same manner, by quantum system exhibiting state space."
+   },
+   "after": "b2291021d60f624d",
+   "date": 1159523475004
+  },
+  {
+   "type": "add",
+   "id": "698062b2ded43f04",
+   "item": {
+    "type": "markdown",
+    "id": "698062b2ded43f04",
+    "text": "Spacetime actualized in this manner does not exhibit any fixed dimensional background coordinate system."
+   },
+   "after": "9bc4edb2c0fc2581",
+   "date": 1159523475005
+  },
+  {
+   "type": "add",
+   "id": "f9fef5d34e832fff",
+   "item": {
+    "type": "markdown",
+    "id": "f9fef5d34e832fff",
+    "text": "State space is nothing more than momentum in time and space, traveling at light speed. This includes dimensions that span our ordinary 3D plus internal local dimensions which manifest mass by delaying energy they receive as if the light travels further inside than the external dimension suggests would be possible. Relativity accounts for this phenomenon as a stretching of timespace due to mass. Quantum theory exposes how this extra dimensionality is manifest as orthogonal transformations in state space matrices. Momentum in state space accounts for the behavior of quantum systems to at least 24 decimal places. There is no room for relativity or other hidden influences. The quantum mechanical description must be complete, and include the effects of relativity or we would get different answers. Hidden variables (influences) have been excluded."
+   },
+   "after": "698062b2ded43f04",
+   "date": 1159523475006
+  },
+  {
+   "type": "add",
+   "id": "05300342f0cdf8a5",
+   "item": {
+    "type": "markdown",
+    "id": "05300342f0cdf8a5",
+    "text": "Quantum theory, today, does not consider the vacuum to be composed of ordinary energy. It is postulated as random. This forces us to paste on special relativity as something different that quantum theory when dealing with microcosmic systems as is done in Dirac's equations and QED. This is an area where modern quantum theory is incomplete."
+   },
+   "after": "f9fef5d34e832fff",
+   "date": 1159523475007
+  },
+  {
+   "type": "add",
+   "id": "5a99a00759d647a5",
+   "item": {
+    "type": "markdown",
+    "id": "5a99a00759d647a5",
+    "text": "Spacetime is undistinguishable from dynamically actualized quantum state space as exhibited by the kinetic exchanges of momentum."
+   },
+   "after": "05300342f0cdf8a5",
+   "date": 1159523475008
+  },
+  {
+   "type": "add",
+   "id": "2d3af74c5ff68514",
+   "item": {
+    "type": "markdown",
+    "id": "2d3af74c5ff68514",
+    "text": "---"
+   },
+   "after": "5a99a00759d647a5",
+   "date": 1159523475009
+  },
+  {
+   "type": "add",
+   "id": "646e9a895a724c5b",
+   "item": {
+    "type": "markdown",
+    "id": "646e9a895a724c5b",
+    "text": "If we consider the Hilbert state space (p,x,y,z,s,t)"
+   },
+   "after": "2d3af74c5ff68514",
+   "date": 1159523475010
+  },
+  {
+   "type": "add",
+   "id": "18331bed6d0674af",
+   "item": {
+    "type": "markdown",
+    "id": "18331bed6d0674af",
+    "text": "p = momentum = mass*velocity, momentum exchanges alone manifest mass and velocity in integer counts of Plank actions."
+   },
+   "after": "646e9a895a724c5b",
+   "date": 1159523475011
+  },
+  {
+   "type": "edit",
+   "id": "5cb635b19fef76fe",
+   "item": {
+    "type": "markdown",
+    "id": "5cb635b19fef76fe",
+    "text": "t=time, the inverse of integer counts of aligned Plank actions, or energy e=h*f, f=1/t, t=e/f, t=x/c."
+   },
+   "date": 1159523475012
+  },
+  {
+   "type": "edit",
+   "id": "508e21310a17d7ad",
+   "item": {
+    "type": "markdown",
+    "id": "508e21310a17d7ad",
+    "text": "x,y,z=position to a precision of integer counts of Plank actions x=t*c."
+   },
+   "date": 1159523475013
+  },
+  {
+   "type": "edit",
+   "id": "a81aeded42c7d2ed",
+   "item": {
+    "type": "markdown",
+    "id": "a81aeded42c7d2ed",
+    "text": "See [[DiscreteRelativity]] [[QuantumRelativity]]  [[ObjectiveInformationPhysics]]  [[WhitescarverModel]]"
+   },
+   "date": 1159523475014
+  },
+  {
+   "type": "edit",
+   "id": "05300342f0cdf8a5",
+   "item": {
+    "type": "markdown",
+    "id": "05300342f0cdf8a5",
+    "text": "Quantum theory, today, does not consider the vacuum to be composed of ordinary energy. It is postulated as random. This forces us to paste on special relativity as something different than quantum theory when dealing with microcosmic systems as is done in Dirac's equations and QED. This is an area where modern quantum theory is incomplete.  It is claimed that gravity is not accounted for in quantum theory.  This is a logical contradiction.  Entropy in quantum systems, is ineviable.  The entropy of timespace discriminations can account for gravity.  This is the essence of modern theories of quantum gravity.  The mistake is to consider anything other than ordinary electro dynamics, as that has already been excluded."
+   },
+   "date": 1159533291000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "edit",
+   "id": "a81aeded42c7d2ed",
+   "item": {
+    "type": "markdown",
+    "id": "a81aeded42c7d2ed",
+    "text": "See [[KineticQuantumClockwork]] [[DiscreteRelativity]] [[QuantumRelativity]]  [[ObjectiveInformationPhysics]]  [[WhitescarverModel]]"
+   },
+   "date": 1161560638000,
+   "author": "69.115.53.232",
+   "summary": "add link"
+  },
+  {
+   "type": "edit",
+   "id": "a81aeded42c7d2ed",
+   "item": {
+    "type": "markdown",
+    "id": "a81aeded42c7d2ed",
+    "text": "See [[KineticQuantumClockwork]] QuerkCaclulus [[EquivalencePrinciple]] [[DiscreteRelativity]] [[QuantumRelativity]]  [[ObjectiveInformationPhysics]]  [[WhitescarverModel]]"
+   },
+   "date": 1164299137000,
+   "author": "JimScarver",
+   "summary": "add links"
+  },
+  {
+   "type": "edit",
+   "id": "a81aeded42c7d2ed",
+   "item": {
+    "type": "markdown",
+    "id": "a81aeded42c7d2ed",
+    "text": "See [[KineticQuantumClockwork]] [[QuerkCalculus]] [[EquivalencePrinciple]] [[DiscreteRelativity]] [[QuantumRelativity]]  [[ObjectiveInformationPhysics]]  [[WhitescarverModel]]"
+   },
+   "date": 1164299214000,
+   "author": "JimScarver",
+   "summary": "fix link"
+  }
+ ]
+}

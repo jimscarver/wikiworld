@@ -1,0 +1,288 @@
+{
+ "title": "InformationTheory",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "4c1db46225d53f17",
+   "text": "Claude E. Shannon's, 1948 **A Mathematical Theory of Communication** is basis and substance of Information Theory."
+  },
+  {
+   "type": "markdown",
+   "id": "7509e7d755f1aa0d",
+   "text": "Shannon defined a **sender** and a **receiver** of a **signal** on a **channel**."
+  },
+  {
+   "type": "markdown",
+   "id": "a63c56c585c5fcf2",
+   "text": "Information is always a measure of the decrease of uncertainty at a receiver."
+  },
+  {
+   "type": "markdown",
+   "id": "f5836984ab833379",
+   "text": "Specifically, Shannon defined information as the reduction in the uncertainty of the receiver about the state of the sender."
+  },
+  {
+   "type": "markdown",
+   "id": "b4c022088c3f874f",
+   "text": "He showed that information can be measured in a discrete number of **bits**, defined as conditional probabilities of the truth value being true."
+  },
+  {
+   "type": "markdown",
+   "id": "36e0d33a732fa71f",
+   "text": "He formalized the information transfer on both a noiseless and noisy channel."
+  },
+  {
+   "type": "markdown",
+   "id": "dc473e1a2fed3dd2",
+   "text": "His result was equivalent to entropy (disorder, S) in thermodynamics and he called his information measure entropy.  Entropy is most often considered the loss of information yielding uncertainty.  An increase in certainty or order is considered negative entropy or increased information."
+  },
+  {
+   "type": "markdown",
+   "id": "37e3de339f62c010",
+   "text": "S = k log(W) is the entropy of a system with W possible states."
+  },
+  {
+   "type": "markdown",
+   "id": "d4e5d54d91fde70b",
+   "text": "[http://en.wikipedia.org/wiki/Entropy http://en.wikipedia.org/wiki/Entropy]"
+  },
+  {
+   "type": "markdown",
+   "id": "a3b554eb6d9734e8",
+   "text": "Information plus uncertainty equals one."
+  },
+  {
+   "type": "markdown",
+   "id": "0a457b5d1e9eecd3",
+   "text": "In general systems theory the entropy, or 2nd Law of the [[LawsOfThermodynamics]], says that the entropy of a system tends to increase.  This leads to Eurler's formula for heat dissapation, and Schodingder's equation of quantum possibilitieties, but in quantum systems the interactions are non-linear and completely elastic and fail to progress toward equalibia dispite this tendency."
+  },
+  {
+   "type": "markdown",
+   "id": "c6df0b7f10405402",
+   "text": "[http://cm.bell-labs.com/cm/ms/what/shannonday/paper.html http://cm.bell-labs.com/cm/ms/what/shannonday/paper.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "a549d4a6711f0762",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "35e67cccaf580b7b",
+   "text": "Universal information systems may be enumerated as the networks of sender-receivers logically transforming information with a delay."
+  },
+  {
+   "type": "markdown",
+   "id": "d168854bee929e45",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a1545e0279f4f628",
+   "text": "Is disinformation relevant to information theory?"
+  },
+  {
+   "type": "markdown",
+   "id": "a290f0b0c2f7a1c9",
+   "text": "[[InformationPhysics]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "InformationTheory",
+    "story": []
+   },
+   "date": 1151876430000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "4c1db46225d53f17",
+   "item": {
+    "type": "markdown",
+    "id": "4c1db46225d53f17",
+    "text": "Claude E. Shannon's, 1948 **A Mathematical Theory of Communication** is basis and substance of Information Theory."
+   },
+   "date": 1151876430001
+  },
+  {
+   "type": "add",
+   "id": "7509e7d755f1aa0d",
+   "item": {
+    "type": "markdown",
+    "id": "7509e7d755f1aa0d",
+    "text": "Shannon defined a **sender** and a **receiver** of a **signal** on a **channel**."
+   },
+   "after": "4c1db46225d53f17",
+   "date": 1151876430002
+  },
+  {
+   "type": "add",
+   "id": "a63c56c585c5fcf2",
+   "item": {
+    "type": "markdown",
+    "id": "a63c56c585c5fcf2",
+    "text": "Information is always a measure of the decrease of uncertainty at a receiver."
+   },
+   "after": "7509e7d755f1aa0d",
+   "date": 1151876430003
+  },
+  {
+   "type": "add",
+   "id": "f5836984ab833379",
+   "item": {
+    "type": "markdown",
+    "id": "f5836984ab833379",
+    "text": "Specifically, Shannon defined information as the reduction in the uncertainty of the receiver about the state of the sender."
+   },
+   "after": "a63c56c585c5fcf2",
+   "date": 1151876430004
+  },
+  {
+   "type": "add",
+   "id": "b4c022088c3f874f",
+   "item": {
+    "type": "markdown",
+    "id": "b4c022088c3f874f",
+    "text": "He showed that information can be measured in a discrete number of **bits**, defined as conditional probabilities of the truth value being true."
+   },
+   "after": "f5836984ab833379",
+   "date": 1151876430005
+  },
+  {
+   "type": "add",
+   "id": "36e0d33a732fa71f",
+   "item": {
+    "type": "markdown",
+    "id": "36e0d33a732fa71f",
+    "text": "He formalized the information transfer on both a noiseless and noisy channel."
+   },
+   "after": "b4c022088c3f874f",
+   "date": 1151876430006
+  },
+  {
+   "type": "add",
+   "id": "dc473e1a2fed3dd2",
+   "item": {
+    "type": "markdown",
+    "id": "dc473e1a2fed3dd2",
+    "text": "His result was equivalent to entropy (disorder, S) in thermodynamics and he called his information measure entropy.  Entropy is most often considered the loss of information yielding uncertainty.  An increase in certainty or order is considered negative entropy or increased information."
+   },
+   "after": "36e0d33a732fa71f",
+   "date": 1151876430007
+  },
+  {
+   "type": "add",
+   "id": "37e3de339f62c010",
+   "item": {
+    "type": "markdown",
+    "id": "37e3de339f62c010",
+    "text": "S = k log(W) is the entropy of a system with W possible states."
+   },
+   "after": "dc473e1a2fed3dd2",
+   "date": 1151876430008
+  },
+  {
+   "type": "add",
+   "id": "d4e5d54d91fde70b",
+   "item": {
+    "type": "markdown",
+    "id": "d4e5d54d91fde70b",
+    "text": "[http://en.wikipedia.org/wiki/Entropy http://en.wikipedia.org/wiki/Entropy]"
+   },
+   "after": "37e3de339f62c010",
+   "date": 1151876430009
+  },
+  {
+   "type": "add",
+   "id": "a3b554eb6d9734e8",
+   "item": {
+    "type": "markdown",
+    "id": "a3b554eb6d9734e8",
+    "text": "Information plus uncertainty equals one."
+   },
+   "after": "d4e5d54d91fde70b",
+   "date": 1151876430010
+  },
+  {
+   "type": "add",
+   "id": "0a457b5d1e9eecd3",
+   "item": {
+    "type": "markdown",
+    "id": "0a457b5d1e9eecd3",
+    "text": "In general systems theory the entropy, or 2nd Law of the [[LawsOfThermodynamics]], says that the entropy of a system tends to increase.  This leads to Eurler's formula for heat dissapation, and Schodingder's equation of quantum possibilitieties, but in quantum systems the interactions are non-linear and completely elastic and fail to progress toward equalibia dispite this tendency."
+   },
+   "after": "a3b554eb6d9734e8",
+   "date": 1151876430011
+  },
+  {
+   "type": "add",
+   "id": "c6df0b7f10405402",
+   "item": {
+    "type": "markdown",
+    "id": "c6df0b7f10405402",
+    "text": "[http://cm.bell-labs.com/cm/ms/what/shannonday/paper.html http://cm.bell-labs.com/cm/ms/what/shannonday/paper.html]"
+   },
+   "after": "0a457b5d1e9eecd3",
+   "date": 1151876430012
+  },
+  {
+   "type": "add",
+   "id": "a549d4a6711f0762",
+   "item": {
+    "type": "markdown",
+    "id": "a549d4a6711f0762",
+    "text": "---"
+   },
+   "after": "c6df0b7f10405402",
+   "date": 1151876430013
+  },
+  {
+   "type": "add",
+   "id": "35e67cccaf580b7b",
+   "item": {
+    "type": "markdown",
+    "id": "35e67cccaf580b7b",
+    "text": "Universal information systems may be enumerated as the networks of sender-receivers logically transforming information with a delay."
+   },
+   "after": "a549d4a6711f0762",
+   "date": 1151876430014
+  },
+  {
+   "type": "add",
+   "id": "d168854bee929e45",
+   "item": {
+    "type": "markdown",
+    "id": "d168854bee929e45",
+    "text": "---"
+   },
+   "after": "35e67cccaf580b7b",
+   "date": 1151876430015
+  },
+  {
+   "type": "add",
+   "id": "a1545e0279f4f628",
+   "item": {
+    "type": "markdown",
+    "id": "a1545e0279f4f628",
+    "text": "Is disinformation relevant to information theory?"
+   },
+   "after": "d168854bee929e45",
+   "date": 1151876430016
+  },
+  {
+   "type": "add",
+   "id": "a290f0b0c2f7a1c9",
+   "item": {
+    "type": "markdown",
+    "id": "a290f0b0c2f7a1c9",
+    "text": "[[InformationPhysics]]"
+   },
+   "after": "a1545e0279f4f628",
+   "date": 1151876430017
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "title": "PhylScarver",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0c6a97c4363e2270",
+   "text": "Phyllis moves to Va. To work in Division Human Resources Dept"
+  },
+  {
+   "type": "markdown",
+   "id": "165f37c3f741cfe8",
+   "text": "Phyllis? job is going quite well and it is so nice to live right across the street from [[HerOffice]].   She is pursuing her degree at University of Phoenix in order to follow up on the Professional of Human Resources Management Certification she earned last year.  She is a very busy lady!"
+  },
+  {
+   "type": "markdown",
+   "id": "4eb59669e3402284",
+   "text": "(UPDATE) Phyllis worked as an off-site Admin for a small (2500 associates) IT Gov't. Contractor (MRJ Technology Solutions) at University of Central Florida Business and Technology Center in Orlando from 1997 until they were acquired by Veridian (6700 associates).  She became the Human Resources Representative for Central Florida and Cape Canaveral Operations.  After earning a certification as PHR from The Society for Human Resource Management in April 2002, Phyllis was offered and accepted a position as Human Resources Specialist at Division Headquarters in Fairfax Va.  She moved into an apartment across the street from the office making it ready for Bill who would join her in September when Consolidated Freightways went out of business.  Veridian has since been purchased by General Dynamics (57,000 associates and growing)."
+  },
+  {
+   "type": "markdown",
+   "id": "2c56f0f26807f570",
+   "text": "BACK TO [[BillAndPhyl]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PhylScarver",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0c6a97c4363e2270",
+   "item": {
+    "type": "markdown",
+    "id": "0c6a97c4363e2270",
+    "text": "Phyllis moves to Va. To work in Division Human Resources Dept"
+   },
+   "date": 1151876437001
+  },
+  {
+   "type": "add",
+   "id": "165f37c3f741cfe8",
+   "item": {
+    "type": "markdown",
+    "id": "165f37c3f741cfe8",
+    "text": "Phyllis’ job is going quite well and it is so nice to live right across the street from [[HerOffice]].   She is pursuing her degree at University of Phoenix in order to follow up on the Professional of Human Resources Management Certification she earned last year.  She is a very busy lady===="
+   },
+   "after": "0c6a97c4363e2270",
+   "date": 1151876437002
+  },
+  {
+   "type": "add",
+   "id": "4eb59669e3402284",
+   "item": {
+    "type": "markdown",
+    "id": "4eb59669e3402284",
+    "text": "## =="
+   },
+   "after": "165f37c3f741cfe8",
+   "date": 1151876437003
+  },
+  {
+   "type": "add",
+   "id": "70c83e4ebe514ce3",
+   "item": {
+    "type": "markdown",
+    "id": "70c83e4ebe514ce3",
+    "text": "(UPDATE) Phyllis worked as an off-site Admin for a small (2500 associates) IT Gov’t. Contractor (MRJ Technology Solutions) at University of Central Florida Business and Technology Center in Orlando from 1997 until they were acquired by Veridian (6700 associates).  She became the Human Resources Representative for Central Florida and Cape Canaveral Operations.  After earning a certification as PHR from The Society for Human Resource Management in April 2002, Phyllis was offered and accepted a position as Human Resources Specialist at Division Headquarters in Fairfax Va.  She moved into an apartment across the street from the office making it ready for Bill who would join her in September when Consolidated Freightways went out of business.  Veridian has since been purchased by General Dynamics (57,000 associates and growing)."
+   },
+   "after": "4eb59669e3402284",
+   "date": 1151876437004
+  },
+  {
+   "type": "add",
+   "id": "2c56f0f26807f570",
+   "item": {
+    "type": "markdown",
+    "id": "2c56f0f26807f570",
+    "text": "BACK TO [[BillAndPhyl]]"
+   },
+   "after": "70c83e4ebe514ce3",
+   "date": 1151876437005
+  },
+  {
+   "type": "edit",
+   "id": "165f37c3f741cfe8",
+   "item": {
+    "type": "markdown",
+    "id": "165f37c3f741cfe8",
+    "text": "Phyllis? job is going quite well and it is so nice to live right across the street from [[HerOffice]].   She is pursuing her degree at University of Phoenix in order to follow up on the Professional of Human Resources Management Certification she earned last year.  She is a very busy lady!"
+   },
+   "date": 1153867083000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "4eb59669e3402284",
+   "item": {
+    "type": "markdown",
+    "id": "4eb59669e3402284",
+    "text": "(UPDATE) Phyllis worked as an off-site Admin for a small (2500 associates) IT Gov't. Contractor (MRJ Technology Solutions) at University of Central Florida Business and Technology Center in Orlando from 1997 until they were acquired by Veridian (6700 associates).  She became the Human Resources Representative for Central Florida and Cape Canaveral Operations.  After earning a certification as PHR from The Society for Human Resource Management in April 2002, Phyllis was offered and accepted a position as Human Resources Specialist at Division Headquarters in Fairfax Va.  She moved into an apartment across the street from the office making it ready for Bill who would join her in September when Consolidated Freightways went out of business.  Veridian has since been purchased by General Dynamics (57,000 associates and growing)."
+   },
+   "date": 1153867083001
+  },
+  {
+   "type": "remove",
+   "id": "70c83e4ebe514ce3",
+   "date": 1153867083002
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "title": "WhatIsAQuanta",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "01f65309d61f623c",
+   "text": "1. the basic unit of action, difference or change in the universe."
+  },
+  {
+   "type": "markdown",
+   "id": "046e2c2459e66898",
+   "text": "2. measurement that discriminates between 50% of possible universes."
+  },
+  {
+   "type": "markdown",
+   "id": "9c9f87b1cc92afd5",
+   "text": "3. a dimension (line segment) defining a locality of an arbitrary non zero size, relative to the observer."
+  },
+  {
+   "type": "markdown",
+   "id": "203ad29e4e67bbbd",
+   "text": "4. manifestation of an event."
+  },
+  {
+   "type": "markdown",
+   "id": "938e1a312a3fbfff",
+   "text": "5. a minimal differentiation from nothingness"
+  },
+  {
+   "type": "markdown",
+   "id": "ac87e27f956b4f00",
+   "text": "Let us assume there exists a quantum entity (5), we can say:"
+  },
+  {
+   "type": "markdown",
+   "id": "ebcebd61bc699624",
+   "text": "1. it has one variable or dimension internally."
+  },
+  {
+   "type": "markdown",
+   "id": "42efdb86e2769105",
+   "text": "2. it may have a second dimension externally relative to the observer."
+  },
+  {
+   "type": "markdown",
+   "id": "d10edcd1daa4dd8c",
+   "text": "We assume this quantum entity is equivalent to a neutrino pair, a.k.a. Neutrinium."
+  },
+  {
+   "type": "markdown",
+   "id": "607d6a277f5f1f5a",
+   "text": "The substance of our model universe is Neutrinium. Ordinarily the neutrino pair consists of neutrinos having opposite \"spin\". In order not to color our view of the dimensions nature it is better to call the opposite manifestations yin and yang instead of plus spin and minus spin. In any case, a particle and it's antiparticle add up to nothing."
+  },
+  {
+   "type": "markdown",
+   "id": "349192e58f043fde",
+   "text": "[[BinaryDifferentials]] unify quanta and Neutrinium."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WhatIsAQuanta",
+    "story": []
+   },
+   "date": 1151876445000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "01f65309d61f623c",
+   "item": {
+    "type": "markdown",
+    "id": "01f65309d61f623c",
+    "text": "1. the basic unit of action, difference or change in the universe."
+   },
+   "date": 1151876445001
+  },
+  {
+   "type": "add",
+   "id": "046e2c2459e66898",
+   "item": {
+    "type": "markdown",
+    "id": "046e2c2459e66898",
+    "text": "2. measurement that discriminates between 50% of possible universes."
+   },
+   "after": "01f65309d61f623c",
+   "date": 1151876445002
+  },
+  {
+   "type": "add",
+   "id": "9c9f87b1cc92afd5",
+   "item": {
+    "type": "markdown",
+    "id": "9c9f87b1cc92afd5",
+    "text": "3. a dimension (line segment) defining a locality of an arbitrary non zero size, relative to the observer."
+   },
+   "after": "046e2c2459e66898",
+   "date": 1151876445003
+  },
+  {
+   "type": "add",
+   "id": "203ad29e4e67bbbd",
+   "item": {
+    "type": "markdown",
+    "id": "203ad29e4e67bbbd",
+    "text": "4. manifestation of an event."
+   },
+   "after": "9c9f87b1cc92afd5",
+   "date": 1151876445004
+  },
+  {
+   "type": "add",
+   "id": "938e1a312a3fbfff",
+   "item": {
+    "type": "markdown",
+    "id": "938e1a312a3fbfff",
+    "text": "5. a minimal differentiation from nothingness"
+   },
+   "after": "203ad29e4e67bbbd",
+   "date": 1151876445005
+  },
+  {
+   "type": "add",
+   "id": "ac87e27f956b4f00",
+   "item": {
+    "type": "markdown",
+    "id": "ac87e27f956b4f00",
+    "text": "Let us assume there exists a quantum entity (5), we can say:"
+   },
+   "after": "938e1a312a3fbfff",
+   "date": 1151876445006
+  },
+  {
+   "type": "add",
+   "id": "ebcebd61bc699624",
+   "item": {
+    "type": "markdown",
+    "id": "ebcebd61bc699624",
+    "text": "1. it has one variable or dimension internally."
+   },
+   "after": "ac87e27f956b4f00",
+   "date": 1151876445007
+  },
+  {
+   "type": "add",
+   "id": "42efdb86e2769105",
+   "item": {
+    "type": "markdown",
+    "id": "42efdb86e2769105",
+    "text": "2. it may have a second dimension externally relative to the observer."
+   },
+   "after": "ebcebd61bc699624",
+   "date": 1151876445008
+  },
+  {
+   "type": "add",
+   "id": "d10edcd1daa4dd8c",
+   "item": {
+    "type": "markdown",
+    "id": "d10edcd1daa4dd8c",
+    "text": "We assume this quantum entity is equivalent to a neutrino pair, a.k.a. Neutrinium."
+   },
+   "after": "42efdb86e2769105",
+   "date": 1151876445009
+  },
+  {
+   "type": "add",
+   "id": "607d6a277f5f1f5a",
+   "item": {
+    "type": "markdown",
+    "id": "607d6a277f5f1f5a",
+    "text": "The substance of our model universe is Neutrinium. Ordinarily the neutrino pair consists of neutrinos having opposite \"spin\". In order not to color our view of the dimensions nature it is better to call the opposite manifestations yin and yang instead of plus spin and minus spin. In any case, a particle and it's antiparticle add up to nothing."
+   },
+   "after": "d10edcd1daa4dd8c",
+   "date": 1151876445010
+  },
+  {
+   "type": "add",
+   "id": "349192e58f043fde",
+   "item": {
+    "type": "markdown",
+    "id": "349192e58f043fde",
+    "text": "[[BinaryDifferentials]] unify quanta and Neutrinium."
+   },
+   "after": "607d6a277f5f1f5a",
+   "date": 1151876445011
+  }
+ ]
+}

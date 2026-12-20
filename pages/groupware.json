@@ -1,0 +1,448 @@
+{
+ "title": "GroupWare",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "262015e0b5453ef8",
+   "text": "[http://www.awakentech.com/AT/Awaken1.NSF/d4cbbb795713bdee882564640074729d/1aac0f50a95547878825667e0001a3c2====OpenDocument http://www.awakentech.com/AT/Awaken1.NSF/d4cbbb795713bdee882564640074729d/1aac0f50a95547878825667e0001a3c2====OpenDocument] Origin of groupware"
+  },
+  {
+   "type": "markdown",
+   "id": "84a70de384a73463",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "837d7af22bb862d6",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d770b7d43fad9261",
+   "text": "From: Groupwriting (groupwriting@totalise.co.uk) ====Subject: Challenges, Issues, and Problems with Groupware and CSCW"
+  },
+  {
+   "type": "markdown",
+   "id": "a16107425dcd25fd",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "3e8f898083b2fc42",
+   "text": "%%%Newsgroups: comp.groupware %%%Date: 2002-07-25 07:18:22 PST"
+  },
+  {
+   "type": "markdown",
+   "id": "6abcf0dcd8365eb3",
+   "text": "In 1994 Jonathon Grudin delivered a paper entitled"
+  },
+  {
+   "type": "markdown",
+   "id": "4c109bad7a94b82f",
+   "text": "Groupware and Social Dynamics: Eight Challenges for Developers. [http://www.ics.uci.edu/~grudin/Papers/CACM94/cacm94.html http://www.ics.uci.edu/~grudin/Papers/CACM94/cacm94.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "d71dd685ba83acc4",
+   "text": "This detailed problems associated with Computer Supported Cooperative Work and Groupware.  This is still today one of the most widely referenced works with Respect to CSCW and associated problems."
+  },
+  {
+   "type": "markdown",
+   "id": "bb4bcd0a0b04b7ed",
+   "text": "But, are all these issues still current or have any new ones emerged? I would be interested in hearing any new theories and kean to discuss."
+  },
+  {
+   "type": "markdown",
+   "id": "b174859444515dbe",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b4c8a6aea9a2ff03",
+   "text": "We investigated [[GroupWare]] issues since 1975 at NJIT, see [[EIES Legacy]]. The \"Murray\" and \"Roxanne\" links their include extensive references on work up to the present.  The paper you cite fails to mention our work directly, arg, but a number of the authors cited in it were part of the early EIES community."
+  },
+  {
+   "type": "markdown",
+   "id": "18866a94c5d04390",
+   "text": "I compiled some findings and key references at [[CollectiveIntelligence]]."
+  },
+  {
+   "type": "markdown",
+   "id": "4ea62f61af30d47f",
+   "text": "WorkFlow today is becoming largely ad hoc web based solutions. I call this Web Flow and Active Email.  My companies own task coordination system, [http://Xtask.Net http://Xtask.Net] is such a system."
+  },
+  {
+   "type": "markdown",
+   "id": "344cfc9b5b0f19ee",
+   "text": "The issues have not changed all that much.  The web is becoming the integration environment but we are still faced with independent applications poorly integrated with workflow.  There is no standard work flow methodology in the web."
+  },
+  {
+   "type": "markdown",
+   "id": "a11737f4cfe53057",
+   "text": "The promise of standard collaborating objects on the internet used by all your applications is the answer to this problem, but this may still be a decade or two away."
+  },
+  {
+   "type": "markdown",
+   "id": "c2c8c8d84b8a503b",
+   "text": "See [http://eies.njit.edu/~jim/ais97.html http://eies.njit.edu/~jim/ais97.html] and [[FirstClassObjectsOnTheWeb]]"
+  },
+  {
+   "type": "markdown",
+   "id": "de5c155534add7fe",
+   "text": "I am embarking on an approach that \"shortcuts\" the process and will allow the development of [[CollaborativeWebObjects]] in a collaborative authoring environment in anticipation of the emerging standards."
+  },
+  {
+   "type": "markdown",
+   "id": "bee09e02c00ce408",
+   "text": "[[WikiWiki]] is a low-tech web based free software for collaborative authoring (knowledge creation) available in many languages and versions.  It is easy to use and fosters equality of participation.  It is the easiest way I know of to share and publish ideas on the web.  All you need is a web browser and an idea."
+  },
+  {
+   "type": "markdown",
+   "id": "b39fee4e2211aaaf",
+   "text": "I want to extend [[WikiWiki]] to to be a full featured distributed collaborative system supporting ubiquidous collaborative computing for collaborative applications in an [[ObjectWiki]] development supporting Collaborating objects on the web. I am looking for collaborators in this Open Source development effort."
+  },
+  {
+   "type": "markdown",
+   "id": "aa55ed825bda67f3",
+   "text": "-- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "a2644458f4a747ca",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "20f833b78a7e7744",
+   "text": "It seems to me that the software continues to move towards this sort of thing. Web Services is a way to formalize a standard to allow businesses to better automate and interface their work processes, via intra- and inter-net."
+  },
+  {
+   "type": "markdown",
+   "id": "104be108a7dfe843",
+   "text": "And I believe that this is one of the primary drivers behind Microsoft's .Net strategy. I know there are others out there as well, but I expect Microsoft to really start marketing their .Net strongly in this sort of capability."
+  },
+  {
+   "type": "markdown",
+   "id": "91b52e42e96a2681",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "dd58d565d6e9b935",
+   "text": "I have a question/request .. Could anyone post a screenshot/layout of a typical EIES dialogue. The system is defunct now? New software moved into the sophisticated (commercially orientated) Groupware. But I am interested in researching the past influences to the modern conferencing systems. Can anyone add this to the Wiki."
+  },
+  {
+   "type": "markdown",
+   "id": "fa062a3a97899b5d",
+   "text": "Thanks"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "GroupWare",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "262015e0b5453ef8",
+   "item": {
+    "type": "markdown",
+    "id": "262015e0b5453ef8",
+    "text": "[http://www.awakentech.com/AT/Awaken1.NSF/d4cbbb795713bdee882564640074729d/1aac0f50a95547878825667e0001a3c2====OpenDocument http://www.awakentech.com/AT/Awaken1.NSF/d4cbbb795713bdee882564640074729d/1aac0f50a95547878825667e0001a3c2====OpenDocument] Origin of groupware"
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "84a70de384a73463",
+   "item": {
+    "type": "markdown",
+    "id": "84a70de384a73463",
+    "text": "## =="
+   },
+   "after": "262015e0b5453ef8",
+   "date": 1151876428002
+  },
+  {
+   "type": "add",
+   "id": "837d7af22bb862d6",
+   "item": {
+    "type": "markdown",
+    "id": "837d7af22bb862d6",
+    "text": "---"
+   },
+   "after": "84a70de384a73463",
+   "date": 1151876428003
+  },
+  {
+   "type": "add",
+   "id": "d770b7d43fad9261",
+   "item": {
+    "type": "markdown",
+    "id": "d770b7d43fad9261",
+    "text": "From: Groupwriting (groupwriting@totalise.co.uk) ====Subject: Challenges, Issues, and Problems with Groupware and CSCW"
+   },
+   "after": "837d7af22bb862d6",
+   "date": 1151876428004
+  },
+  {
+   "type": "add",
+   "id": "a16107425dcd25fd",
+   "item": {
+    "type": "markdown",
+    "id": "a16107425dcd25fd",
+    "text": "## =="
+   },
+   "after": "d770b7d43fad9261",
+   "date": 1151876428005
+  },
+  {
+   "type": "add",
+   "id": "3e8f898083b2fc42",
+   "item": {
+    "type": "markdown",
+    "id": "3e8f898083b2fc42",
+    "text": "%%%Newsgroups: comp.groupware %%%Date: 2002-07-25 07:18:22 PST"
+   },
+   "after": "a16107425dcd25fd",
+   "date": 1151876428006
+  },
+  {
+   "type": "add",
+   "id": "6abcf0dcd8365eb3",
+   "item": {
+    "type": "markdown",
+    "id": "6abcf0dcd8365eb3",
+    "text": "In 1994 Jonathon Grudin delivered a paper entitled"
+   },
+   "after": "3e8f898083b2fc42",
+   "date": 1151876428007
+  },
+  {
+   "type": "add",
+   "id": "4c109bad7a94b82f",
+   "item": {
+    "type": "markdown",
+    "id": "4c109bad7a94b82f",
+    "text": "Groupware and Social Dynamics: Eight Challenges for Developers. [http://www.ics.uci.edu/~grudin/Papers/CACM94/cacm94.html http://www.ics.uci.edu/~grudin/Papers/CACM94/cacm94.html]"
+   },
+   "after": "6abcf0dcd8365eb3",
+   "date": 1151876428008
+  },
+  {
+   "type": "add",
+   "id": "d71dd685ba83acc4",
+   "item": {
+    "type": "markdown",
+    "id": "d71dd685ba83acc4",
+    "text": "This detailed problems associated with Computer Supported Cooperative Work and Groupware.  This is still today one of the most widely referenced works with Respect to CSCW and associated problems."
+   },
+   "after": "4c109bad7a94b82f",
+   "date": 1151876428009
+  },
+  {
+   "type": "add",
+   "id": "bb4bcd0a0b04b7ed",
+   "item": {
+    "type": "markdown",
+    "id": "bb4bcd0a0b04b7ed",
+    "text": "But, are all these issues still current or have any new ones emerged? I would be interested in hearing any new theories and kean to discuss."
+   },
+   "after": "d71dd685ba83acc4",
+   "date": 1151876428010
+  },
+  {
+   "type": "add",
+   "id": "b174859444515dbe",
+   "item": {
+    "type": "markdown",
+    "id": "b174859444515dbe",
+    "text": "---"
+   },
+   "after": "bb4bcd0a0b04b7ed",
+   "date": 1151876428011
+  },
+  {
+   "type": "add",
+   "id": "b4c8a6aea9a2ff03",
+   "item": {
+    "type": "markdown",
+    "id": "b4c8a6aea9a2ff03",
+    "text": "We investigated [[GroupWare]] issues since 1975 at NJIT, see [[EIES Legacy]]. The \"Murray\" and \"Roxanne\" links their include extensive references on work up to the present.  The paper you cite fails to mention our work directly, arg, but a number of the authors cited in it were part of the early EIES community."
+   },
+   "after": "b174859444515dbe",
+   "date": 1151876428012
+  },
+  {
+   "type": "add",
+   "id": "18866a94c5d04390",
+   "item": {
+    "type": "markdown",
+    "id": "18866a94c5d04390",
+    "text": "I compiled some findings and key references at [[CollectiveIntelligence]]."
+   },
+   "after": "b4c8a6aea9a2ff03",
+   "date": 1151876428013
+  },
+  {
+   "type": "add",
+   "id": "4ea62f61af30d47f",
+   "item": {
+    "type": "markdown",
+    "id": "4ea62f61af30d47f",
+    "text": "WorkFlow today is becoming largely ad hoc web based solutions. I call this Web Flow and Active Email.  My companies own task coordination system, [http://Xtask.Net http://Xtask.Net] is such a system."
+   },
+   "after": "18866a94c5d04390",
+   "date": 1151876428014
+  },
+  {
+   "type": "add",
+   "id": "344cfc9b5b0f19ee",
+   "item": {
+    "type": "markdown",
+    "id": "344cfc9b5b0f19ee",
+    "text": "The issues have not changed all that much.  The web is becoming the integration environment but we are still faced with independent applications poorly integrated with workflow.  There is no standard work flow methodology in the web."
+   },
+   "after": "4ea62f61af30d47f",
+   "date": 1151876428015
+  },
+  {
+   "type": "add",
+   "id": "a11737f4cfe53057",
+   "item": {
+    "type": "markdown",
+    "id": "a11737f4cfe53057",
+    "text": "The promise of standard collaborating objects on the internet used by all your applications is the answer to this problem, but this may still be a decade or two away."
+   },
+   "after": "344cfc9b5b0f19ee",
+   "date": 1151876428016
+  },
+  {
+   "type": "add",
+   "id": "c2c8c8d84b8a503b",
+   "item": {
+    "type": "markdown",
+    "id": "c2c8c8d84b8a503b",
+    "text": "See [http://eies.njit.edu/~jim/ais97.html http://eies.njit.edu/~jim/ais97.html] and [[FirstClassObjectsOnTheWeb]]"
+   },
+   "after": "a11737f4cfe53057",
+   "date": 1151876428017
+  },
+  {
+   "type": "add",
+   "id": "de5c155534add7fe",
+   "item": {
+    "type": "markdown",
+    "id": "de5c155534add7fe",
+    "text": "I am embarking on an approach that \"shortcuts\" the process and will allow the development of [[CollaborativeWebObjects]] in a collaborative authoring environment in anticipation of the emerging standards."
+   },
+   "after": "c2c8c8d84b8a503b",
+   "date": 1151876428018
+  },
+  {
+   "type": "add",
+   "id": "bee09e02c00ce408",
+   "item": {
+    "type": "markdown",
+    "id": "bee09e02c00ce408",
+    "text": "[[WikiWiki]] is a low-tech web based free software for collaborative authoring (knowledge creation) available in many languages and versions.  It is easy to use and fosters equality of participation.  It is the easiest way I know of to share and publish ideas on the web.  All you need is a web browser and an idea."
+   },
+   "after": "de5c155534add7fe",
+   "date": 1151876428019
+  },
+  {
+   "type": "add",
+   "id": "b39fee4e2211aaaf",
+   "item": {
+    "type": "markdown",
+    "id": "b39fee4e2211aaaf",
+    "text": "I want to extend [[WikiWiki]] to to be a full featured distributed collaborative system supporting ubiquidous collaborative computing for collaborative applications in an [[ObjectWiki]] development supporting Collaborating objects on the web. I am looking for collaborators in this Open Source development effort."
+   },
+   "after": "bee09e02c00ce408",
+   "date": 1151876428020
+  },
+  {
+   "type": "add",
+   "id": "aa55ed825bda67f3",
+   "item": {
+    "type": "markdown",
+    "id": "aa55ed825bda67f3",
+    "text": "-- [[JimScarver]]"
+   },
+   "after": "b39fee4e2211aaaf",
+   "date": 1151876428021
+  },
+  {
+   "type": "add",
+   "id": "a2644458f4a747ca",
+   "item": {
+    "type": "markdown",
+    "id": "a2644458f4a747ca",
+    "text": "---"
+   },
+   "after": "aa55ed825bda67f3",
+   "date": 1151876428022
+  },
+  {
+   "type": "add",
+   "id": "20f833b78a7e7744",
+   "item": {
+    "type": "markdown",
+    "id": "20f833b78a7e7744",
+    "text": "It seems to me that the software continues to move towards this sort of thing. Web Services is a way to formalize a standard to allow businesses to better automate and interface their work processes, via intra- and inter-net."
+   },
+   "after": "a2644458f4a747ca",
+   "date": 1151876428023
+  },
+  {
+   "type": "add",
+   "id": "104be108a7dfe843",
+   "item": {
+    "type": "markdown",
+    "id": "104be108a7dfe843",
+    "text": "And I believe that this is one of the primary drivers behind Microsoft's .Net strategy. I know there are others out there as well, but I expect Microsoft to really start marketing their .Net strongly in this sort of capability."
+   },
+   "after": "20f833b78a7e7744",
+   "date": 1151876428024
+  },
+  {
+   "type": "add",
+   "id": "91b52e42e96a2681",
+   "item": {
+    "type": "markdown",
+    "id": "91b52e42e96a2681",
+    "text": "---StarPilot"
+   },
+   "after": "104be108a7dfe843",
+   "date": 1151876428025
+  },
+  {
+   "type": "add",
+   "id": "dd58d565d6e9b935",
+   "item": {
+    "type": "markdown",
+    "id": "dd58d565d6e9b935",
+    "text": "I have a question/request .. Could anyone post a screenshot/layout of a typical EIES dialogue. The system is defunct now? New software moved into the sophisticated (commercially orientated) Groupware. But I am interested in researching the past influences to the modern conferencing systems. Can anyone add this to the Wiki."
+   },
+   "after": "91b52e42e96a2681",
+   "date": 1151876428026
+  },
+  {
+   "type": "add",
+   "id": "fa062a3a97899b5d",
+   "item": {
+    "type": "markdown",
+    "id": "fa062a3a97899b5d",
+    "text": "Thanks"
+   },
+   "after": "dd58d565d6e9b935",
+   "date": 1151876428027
+  }
+ ]
+}

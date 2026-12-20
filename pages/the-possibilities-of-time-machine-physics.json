@@ -1,0 +1,233 @@
+{
+ "title": "The possibilities of Time Machine Physics",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2dd4fc8c6ec72c03",
+   "text": "## Ponderance"
+  },
+  {
+   "type": "markdown",
+   "id": "3ddef95540979643",
+   "text": "here's a problem, that i have sent a considerable amount of time thinking."
+  },
+  {
+   "type": "markdown",
+   "id": "ba76f68295e9b4bd",
+   "text": "If Two investment companies, have \"time machines\" that can look into the future and so that they can view their present investment strategies accordingly, who will make more money in the future, if their future cannot be changed from what they see?"
+  },
+  {
+   "type": "markdown",
+   "id": "eab81c7ccc326ff7",
+   "text": "## More Interesting Question"
+  },
+  {
+   "type": "markdown",
+   "id": "5b1fe01ab161a46b",
+   "text": "Here's a more interesting question."
+  },
+  {
+   "type": "markdown",
+   "id": "be5198c8efd3cbd2",
+   "text": "Suppose, you had to take a test. This test could be anything, from factoring an 1024-bit RSA number, to a simple 8-bit addition or even the SAT."
+  },
+  {
+   "type": "markdown",
+   "id": "318e1df60ee21205",
+   "text": "Now, if you had a time machine, and if you go into the future, and find out that you did not get a perfect score on the test, given that you also find out all the correct answers on the test and if you are allowed to use the answer sheet in your test, what does that tell you about the test?"
+  },
+  {
+   "type": "markdown",
+   "id": "95523460f5d505c2",
+   "text": "Does that mean that any error you make is not yours? Can computers/machines use 'time portals' to find creative solution to their problems?"
+  },
+  {
+   "type": "markdown",
+   "id": "a6117a4ecf66823f",
+   "text": "Is supreme intelligence equivalent to a \"perfect time machine\" ?"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "The possibilities of Time Machine Physics",
+    "story": []
+   },
+   "date": 1151876443000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3ddef95540979643",
+   "item": {
+    "type": "markdown",
+    "id": "3ddef95540979643",
+    "text": "here's a problem, that i have sent a considerable amount of time thinking."
+   },
+   "date": 1151876443001
+  },
+  {
+   "type": "add",
+   "id": "ba76f68295e9b4bd",
+   "item": {
+    "type": "code",
+    "id": "ba76f68295e9b4bd",
+    "text": " If Two investment companies, have \"time machines\""
+   },
+   "after": "3ddef95540979643",
+   "date": 1151876443002
+  },
+  {
+   "type": "add",
+   "id": "eab81c7ccc326ff7",
+   "item": {
+    "type": "markdown",
+    "id": "eab81c7ccc326ff7",
+    "text": "that can look into the future and so that they can their present investment straegies accordingly, who will make more money in the future, if their future cannot be changed from what they see?"
+   },
+   "after": "ba76f68295e9b4bd",
+   "date": 1151876443003
+  },
+  {
+   "type": "add",
+   "id": "5b1fe01ab161a46b",
+   "item": {
+    "type": "markdown",
+    "id": "5b1fe01ab161a46b",
+    "text": "Here's a more interesting question."
+   },
+   "after": "eab81c7ccc326ff7",
+   "date": 1151876443004
+  },
+  {
+   "type": "add",
+   "id": "be5198c8efd3cbd2",
+   "item": {
+    "type": "markdown",
+    "id": "be5198c8efd3cbd2",
+    "text": "> Suppose, you had to take a test. This test could be  "
+   },
+   "after": "5b1fe01ab161a46b",
+   "date": 1151876443005
+  },
+  {
+   "type": "add",
+   "id": "318e1df60ee21205",
+   "item": {
+    "type": "markdown",
+    "id": "318e1df60ee21205",
+    "text": "anything, from factoring an 1024-bit RSA number, to a simple 8-bit addition or even the SAT."
+   },
+   "after": "be5198c8efd3cbd2",
+   "date": 1151876443006
+  },
+  {
+   "type": "add",
+   "id": "5a9c71f74fbda15a",
+   "item": {
+    "type": "markdown",
+    "id": "5a9c71f74fbda15a",
+    "text": "> Now, if you had a time machine, and if you go into  "
+   },
+   "after": "318e1df60ee21205",
+   "date": 1151876443007
+  },
+  {
+   "type": "add",
+   "id": "ea226cf8bde0b93b",
+   "item": {
+    "type": "markdown",
+    "id": "ea226cf8bde0b93b",
+    "text": "the future, and find out that you did not get a perfect score on the test, given that you also find out all the correct answers on the test and if you are allowed to use the answer sheet in your test, what does that tell you about the test?"
+   },
+   "after": "5a9c71f74fbda15a",
+   "date": 1151876443008
+  },
+  {
+   "type": "add",
+   "id": "95523460f5d505c2",
+   "item": {
+    "type": "markdown",
+    "id": "95523460f5d505c2",
+    "text": "Does that mean that any error you make is not yours? Can computers/machines use 'time portals' to find creative solution to their problems?"
+   },
+   "after": "ea226cf8bde0b93b",
+   "date": 1151876443009
+  },
+  {
+   "type": "add",
+   "id": "a6117a4ecf66823f",
+   "item": {
+    "type": "markdown",
+    "id": "a6117a4ecf66823f",
+    "text": "Is supreme intelligence equivalent to a \"perfect time machine\" ?"
+   },
+   "after": "95523460f5d505c2",
+   "date": 1151876443010
+  },
+  {
+   "type": "add",
+   "id": "2dd4fc8c6ec72c03",
+   "item": {
+    "type": "markdown",
+    "id": "2dd4fc8c6ec72c03",
+    "text": "## Ponderance"
+   },
+   "date": 1153508113000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "ba76f68295e9b4bd",
+   "item": {
+    "type": "markdown",
+    "id": "ba76f68295e9b4bd",
+    "text": "If Two investment companies, have \"time machines\" that can look into the future and so that they can view their present investment strategies accordingly, who will make more money in the future, if their future cannot be changed from what they see?"
+   },
+   "date": 1153508113001
+  },
+  {
+   "type": "edit",
+   "id": "eab81c7ccc326ff7",
+   "item": {
+    "type": "markdown",
+    "id": "eab81c7ccc326ff7",
+    "text": "## More Interesting Question"
+   },
+   "date": 1153508113002
+  },
+  {
+   "type": "edit",
+   "id": "be5198c8efd3cbd2",
+   "item": {
+    "type": "markdown",
+    "id": "be5198c8efd3cbd2",
+    "text": "Suppose, you had to take a test. This test could be anything, from factoring an 1024-bit RSA number, to a simple 8-bit addition or even the SAT."
+   },
+   "date": 1153508113003
+  },
+  {
+   "type": "edit",
+   "id": "318e1df60ee21205",
+   "item": {
+    "type": "markdown",
+    "id": "318e1df60ee21205",
+    "text": "Now, if you had a time machine, and if you go into the future, and find out that you did not get a perfect score on the test, given that you also find out all the correct answers on the test and if you are allowed to use the answer sheet in your test, what does that tell you about the test?"
+   },
+   "date": 1153508113004
+  },
+  {
+   "type": "remove",
+   "id": "5a9c71f74fbda15a",
+   "date": 1153508113005
+  },
+  {
+   "type": "remove",
+   "id": "ea226cf8bde0b93b",
+   "date": 1153508113006
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "title": "DearDiary.2004-12-28",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "6b40fbf84219d011",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "5dec43f4a0570860",
+   "text": "[http://www.whitescarver.com/albums/41219/DSCN0655.sized.jpg http://www.whitescarver.com/albums/41219/DSCN0655.sized.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "ff2fa87369b500d7",
+   "text": "Been a good holliday so far, pics are being added in"
+  },
+  {
+   "type": "markdown",
+   "id": "335bd9995efa9b5b",
+   "text": "[http://www.whitescarver.com/gallery/Xmas04 http://www.whitescarver.com/gallery/Xmas04]"
+  },
+  {
+   "type": "markdown",
+   "id": "d16802318a138858",
+   "text": "Plus [http://www.whitescarver.com/gallery/EmeryXmas04 http://www.whitescarver.com/gallery/EmeryXmas04]"
+  },
+  {
+   "type": "markdown",
+   "id": "39d39fb4b5451896",
+   "text": "I got a new toy"
+  },
+  {
+   "type": "markdown",
+   "id": "55a0021a136fd32f",
+   "text": "[http://www.whitescarver.com/albums/Xmas04/DSCN0741.sized.jpg http://www.whitescarver.com/albums/Xmas04/DSCN0741.sized.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "ad751f6ae2fe3b5a",
+   "text": "An all in one MP3 player and Voice recorder and Memory stick"
+  },
+  {
+   "type": "markdown",
+   "id": "6c66eec2176ffc9c",
+   "text": "I put a bunch of my son's music on it from"
+  },
+  {
+   "type": "markdown",
+   "id": "41deb08f55f9f015",
+   "text": "[http://www.whitescarver.com/james/Disbanded/ http://www.whitescarver.com/james/Disbanded/] (most recent)"
+  },
+  {
+   "type": "markdown",
+   "id": "b6eefe6533f1e424",
+   "text": "and [http://www.whitescarver.com/james/pubMp3s/ http://www.whitescarver.com/james/pubMp3s/]"
+  },
+  {
+   "type": "markdown",
+   "id": "584a999a877637b7",
+   "text": "James wrote and performed (drums, guitar, etc.) and produced it.  He sings much of it too.  His wife Erin and my daughter Michelle sing the female voices."
+  },
+  {
+   "type": "markdown",
+   "id": "96f8d17deff79dab",
+   "text": "It is awesome stuff, great listening. I'll have to check our the rest of it..."
+  },
+  {
+   "type": "markdown",
+   "id": "d59d0722b5523e18",
+   "text": "I also put my programming tools on the thing so I can work more easily from foreign machines.  It is BIG fun.  They were on sale at Radioshack for $39.95.  You cant get them [http://www.radioshack.com/product.asp?catalog*name<code>CTLG&category*name</code>CTLG*007*007*002*000&product_id=42-8070 http://www.radioshack.com/product.asp?catalog*name<code>CTLG&category*name</code>CTLG*007*007*002*000&product_id=42-8070] online appearently, all sold out."
+  },
+  {
+   "type": "markdown",
+   "id": "6d42ba9253050b19",
+   "text": "--JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "0a3bdfc28377e4ff",
+   "text": "p.s. our rabbits have their own gallery now [http://www.whitescarver.com/gallery/DootsMom http://www.whitescarver.com/gallery/DootsMom]"
+  },
+  {
+   "type": "markdown",
+   "id": "ad454d37d5c4c3d6",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2004-12-28",
+    "story": []
+   },
+   "date": 1151876425000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "6b40fbf84219d011",
+   "item": {
+    "type": "markdown",
+    "id": "6b40fbf84219d011",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876425001
+  },
+  {
+   "type": "add",
+   "id": "5dec43f4a0570860",
+   "item": {
+    "type": "markdown",
+    "id": "5dec43f4a0570860",
+    "text": "[http://www.whitescarver.com/albums/41219/DSCN0655.sized.jpg http://www.whitescarver.com/albums/41219/DSCN0655.sized.jpg]"
+   },
+   "after": "6b40fbf84219d011",
+   "date": 1151876425002
+  },
+  {
+   "type": "add",
+   "id": "ff2fa87369b500d7",
+   "item": {
+    "type": "markdown",
+    "id": "ff2fa87369b500d7",
+    "text": "Been a good holliday so far, pics are being added in"
+   },
+   "after": "5dec43f4a0570860",
+   "date": 1151876425003
+  },
+  {
+   "type": "add",
+   "id": "335bd9995efa9b5b",
+   "item": {
+    "type": "markdown",
+    "id": "335bd9995efa9b5b",
+    "text": "[http://www.whitescarver.com/gallery/Xmas04 http://www.whitescarver.com/gallery/Xmas04]"
+   },
+   "after": "ff2fa87369b500d7",
+   "date": 1151876425004
+  },
+  {
+   "type": "add",
+   "id": "d16802318a138858",
+   "item": {
+    "type": "markdown",
+    "id": "d16802318a138858",
+    "text": "Plus [http://www.whitescarver.com/gallery/EmeryXmas04 http://www.whitescarver.com/gallery/EmeryXmas04]"
+   },
+   "after": "335bd9995efa9b5b",
+   "date": 1151876425005
+  },
+  {
+   "type": "add",
+   "id": "39d39fb4b5451896",
+   "item": {
+    "type": "markdown",
+    "id": "39d39fb4b5451896",
+    "text": "I got a new toy===="
+   },
+   "after": "d16802318a138858",
+   "date": 1151876425006
+  },
+  {
+   "type": "add",
+   "id": "f855f77cd4d6fc6a",
+   "item": {
+    "type": "markdown",
+    "id": "f855f77cd4d6fc6a",
+    "text": "## =="
+   },
+   "after": "39d39fb4b5451896",
+   "date": 1151876425007
+  },
+  {
+   "type": "add",
+   "id": "55a0021a136fd32f",
+   "item": {
+    "type": "markdown",
+    "id": "55a0021a136fd32f",
+    "text": "[http://www.whitescarver.com/albums/Xmas04/DSCN0741.sized.jpg http://www.whitescarver.com/albums/Xmas04/DSCN0741.sized.jpg]"
+   },
+   "after": "f855f77cd4d6fc6a",
+   "date": 1151876425008
+  },
+  {
+   "type": "add",
+   "id": "ad751f6ae2fe3b5a",
+   "item": {
+    "type": "markdown",
+    "id": "ad751f6ae2fe3b5a",
+    "text": "An all in one MP3 player and Voice recorder and Memory stick===="
+   },
+   "after": "55a0021a136fd32f",
+   "date": 1151876425009
+  },
+  {
+   "type": "add",
+   "id": "913dd4700445a3e3",
+   "item": {
+    "type": "markdown",
+    "id": "913dd4700445a3e3",
+    "text": "## =="
+   },
+   "after": "ad751f6ae2fe3b5a",
+   "date": 1151876425010
+  },
+  {
+   "type": "add",
+   "id": "6c66eec2176ffc9c",
+   "item": {
+    "type": "markdown",
+    "id": "6c66eec2176ffc9c",
+    "text": "I put a bunch of my son's music on it from"
+   },
+   "after": "913dd4700445a3e3",
+   "date": 1151876425011
+  },
+  {
+   "type": "add",
+   "id": "41deb08f55f9f015",
+   "item": {
+    "type": "markdown",
+    "id": "41deb08f55f9f015",
+    "text": "[http://www.whitescarver.com/james/Disbanded/ http://www.whitescarver.com/james/Disbanded/] (most recent)"
+   },
+   "after": "6c66eec2176ffc9c",
+   "date": 1151876425012
+  },
+  {
+   "type": "add",
+   "id": "b6eefe6533f1e424",
+   "item": {
+    "type": "markdown",
+    "id": "b6eefe6533f1e424",
+    "text": "and [http://www.whitescarver.com/james/pubMp3s/ http://www.whitescarver.com/james/pubMp3s/]"
+   },
+   "after": "41deb08f55f9f015",
+   "date": 1151876425013
+  },
+  {
+   "type": "add",
+   "id": "584a999a877637b7",
+   "item": {
+    "type": "markdown",
+    "id": "584a999a877637b7",
+    "text": "James wrote and performed (drums, guitar, etc.) and produced it.  He sings much of it too.  His wife Erin and my daughter Michelle sing the female voices."
+   },
+   "after": "b6eefe6533f1e424",
+   "date": 1151876425014
+  },
+  {
+   "type": "add",
+   "id": "96f8d17deff79dab",
+   "item": {
+    "type": "markdown",
+    "id": "96f8d17deff79dab",
+    "text": "It is awesome stuff, great listening====  I'll have to check our the rest of it..."
+   },
+   "after": "584a999a877637b7",
+   "date": 1151876425015
+  },
+  {
+   "type": "add",
+   "id": "e413731cd0bb8316",
+   "item": {
+    "type": "markdown",
+    "id": "e413731cd0bb8316",
+    "text": "## =="
+   },
+   "after": "96f8d17deff79dab",
+   "date": 1151876425016
+  },
+  {
+   "type": "add",
+   "id": "d59d0722b5523e18",
+   "item": {
+    "type": "markdown",
+    "id": "d59d0722b5523e18",
+    "text": "I also put my programming tools on the thing so I can work more easily from foreign machines.  It is BIG fun.  They were on sale at Radioshack for $39.95.  You cant get them [http://www.radioshack.com/product.asp?catalog*name<code>CTLG&category*name</code>CTLG*007*007*002*000&product_id=42-8070 http://www.radioshack.com/product.asp?catalog*name<code>CTLG&category*name</code>CTLG*007*007*002*000&product_id=42-8070] online appearently, all sold out."
+   },
+   "after": "e413731cd0bb8316",
+   "date": 1151876425017
+  },
+  {
+   "type": "add",
+   "id": "6d42ba9253050b19",
+   "item": {
+    "type": "markdown",
+    "id": "6d42ba9253050b19",
+    "text": "--JimScarver"
+   },
+   "after": "d59d0722b5523e18",
+   "date": 1151876425018
+  },
+  {
+   "type": "add",
+   "id": "0a3bdfc28377e4ff",
+   "item": {
+    "type": "markdown",
+    "id": "0a3bdfc28377e4ff",
+    "text": "p.s. our rabbits have their own gallery now [http://www.whitescarver.com/gallery/DootsMom http://www.whitescarver.com/gallery/DootsMom]"
+   },
+   "after": "6d42ba9253050b19",
+   "date": 1151876425019
+  },
+  {
+   "type": "edit",
+   "id": "39d39fb4b5451896",
+   "item": {
+    "type": "markdown",
+    "id": "39d39fb4b5451896",
+    "text": "I got a new toy"
+   },
+   "date": 1151975051000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "remove",
+   "id": "f855f77cd4d6fc6a",
+   "date": 1151975051001
+  },
+  {
+   "type": "edit",
+   "id": "ad751f6ae2fe3b5a",
+   "item": {
+    "type": "markdown",
+    "id": "ad751f6ae2fe3b5a",
+    "text": "An all in one MP3 player and Voice recorder and Memory stick"
+   },
+   "date": 1151975051002
+  },
+  {
+   "type": "remove",
+   "id": "913dd4700445a3e3",
+   "date": 1151975051003
+  },
+  {
+   "type": "edit",
+   "id": "96f8d17deff79dab",
+   "item": {
+    "type": "markdown",
+    "id": "96f8d17deff79dab",
+    "text": "It is awesome stuff, great listening. I'll have to check our the rest of it..."
+   },
+   "date": 1151975051004
+  },
+  {
+   "type": "remove",
+   "id": "e413731cd0bb8316",
+   "date": 1151975051005
+  },
+  {
+   "type": "add",
+   "id": "ad454d37d5c4c3d6",
+   "item": {
+    "type": "markdown",
+    "id": "ad454d37d5c4c3d6",
+    "text": "Categories: DearDiary"
+   },
+   "after": "0a3bdfc28377e4ff",
+   "date": 1151975051006
+  }
+ ]
+}

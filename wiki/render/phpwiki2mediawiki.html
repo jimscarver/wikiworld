@@ -1,0 +1,47 @@
+<p><a class="internal" href="#/phpwiki" data-slug="phpwiki">PhpWiki</a> is non standard and not well supported lately.  <a class="internal" href="#/wikiworld" data-slug="wikiworld">WikiWorld</a> moved to a Http://eies.org new server with Http://php.net php5.  Running <a class="internal" href="#/wikiworld" data-slug="wikiworld">WikiWorld</a> failed miserably using either the php4 version it was using or importing into the latest php5 version, so <a class="internal" href="#/we" data-slug="we">WE</a> decided it was time to convert to a more standard wiki, the one used by Http://wikipedia.org Wikipedia.</p>
+<p>We used shell and sed like this:</p>
+<p><a href="http://meta.wikimedia.org/wiki/Documentation:PhpWiki_conversion" target="_blank" rel="noopener nofollow">http://meta.wikimedia.org/wiki/Documentation:PhpWiki_conversion</a></p>
+<p>I enhanced it to encode bare <a class="internal" href="#/wikiword" data-slug="wikiword">WikiWord</a>s, %%% newlines, and <verbatim> markups</p>
+<pre><code> cat phpwikiconvert
+# typeset markup
+s/_\([^_]*\)_/&#x27;&#x27;\1&#x27;&#x27;/g  # italic -- OK
+s/\*\([^\*]*\)\*/&#x27;&#x27;&#x27;\1&#x27;&#x27;&#x27;/g  # boldface -- OK
+s!=\([^=]*\)=!&lt;code&gt;\1&lt;/code&gt;!g  # fixed-width -- OK
+
+# header markup -- OK
+s/!!!\(.*\)$/==\1==/g
+s/!!\(.*\)$/===\1===/g
+s/!\(.*\)$/====\1====/g
+
+# table markup (hopefully)
+s!\([^|][^|]*\)|!\1||!g
+s!^|!|-\n|!g  # convert row start -- OK
+s!.*plugin OldStyleTable.*!\{\|!  # convert table start -- mostly OK
+s!^?&gt;$!\|\}!  # convert table end -- mostly OK
+
+# link markup
+s!\[\(.*\)|\(http.*\)]![\2 \1]!g  # url format -- OK
+s!\[\(.*\)|\(.*\)\]![\2|\1]!g  # switch display and link text -- OK
+s!\[\([^]]*\)\]![[\1]]!g  # double bracketize -- OK
+s!\[\[\(http.*\)\]\]![\1]!g  # undo double-bracketing urls by above -- OK
+
+# redirects
+s!&lt;?plugin RedirectTo page=\(.*\)?&gt;!#REDIRECT [[\1]]!
+
+# quotes
+s!&quot;!\\&quot;!g
+
+# %%% newlines - jim
+s/!%%%/&lt;br&gt;/
+s/&lt;verbatim&gt;/&lt;pre&gt;/
+s!&lt;/vertatim&gt;!&lt;/ pre&gt;! # take out space b4 running - jim
+#wikiwords - jim - allowing numbers added afterwards
+s/^\([A-Z][a-z0-9][a-z0-9]*[A-Z][A-Za-z0-9]*\)/[[\1]]/
+s/ \([A-Z][a-z0-9][a-z0-9]*[A-Z][A-Za-z0-9]*\)/ [[\1]]/g</code></pre>
+<p>Files in the converted directory containing double back slashes got errors which I fixed by hand</p>
+<p>grep -l "\\\\" *  # will list any having double slashes</p>
+<p>Files orginally having space in the name were not loaded with spaces in the name so I updated the load script to fix that. <pre> for file in *; do title=<code>echo $file|sed 's!/!/!g;s|_| |g'|perl -n -e "print ucfirst;"</code> cat &lt;&lt;END | mysql -u <username> -p<password> <databasename> INSERT INTO page (page_id, page_namespace, page_title, page_counter, page_restrictions, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len) VALUES (NULL,0, "$title", 0,, 0, 1, RAND(), NOW() 0, 0, LENGTH("<code>cat $file</code>"));</p>
+<p>INSERT INTO text (old_id, old_text, old_flags) VALUES (NULL, "<code>cat $file</code>", "utf-8");</p>
+<p>INSERT INTO revision (rev_id, rev_page, rev_text_id, rev_comment, rev_minor_edit, rev_user, rev_user_text, rev_timestamp) SELECT NULL, page_id, LAST_INSERT_ID(),"PhpWikiMigration", 0, 1 ,"Admin", NOW() 0 FROM page WHERE page_title = "$title";</p>
+<p>UPDATE page,revision SET page.page_latest = LAST_INSERT_ID() WHERE page.page_id = revision.rev_page</p>
+<p class="history">4 revisions, 2006–2007, by JimScarver and 1 anonymous editor.</p>

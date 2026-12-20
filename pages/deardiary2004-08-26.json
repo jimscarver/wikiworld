@@ -1,0 +1,203 @@
+{
+ "title": "DearDiary.2004-08-26",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8128d91c1bfbf577",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "a27d2c76131a7f93",
+   "text": "Went to see SonicBoomfinger album release gig.  Awesome show"
+  },
+  {
+   "type": "markdown",
+   "id": "595184925e3b2281",
+   "text": "Thursday, August 26th Luna Lounge (177 Ludlow St., below Houston)"
+  },
+  {
+   "type": "markdown",
+   "id": "c280ebeb7b858c17",
+   "text": "[http://www.lunalounge.com/main.html http://www.lunalounge.com/main.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "b71eca3e3b223e38",
+   "text": "[http://SonicBoomfinger.com http://SonicBoomfinger.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "7d1b8e6a347fe06a",
+   "text": "[http://www.xanthus.net/jim/images/sonicboomfinger/040826%20008.jpg http://www.xanthus.net/jim/images/sonicboomfinger/040826%20008.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "1f8f9f6d6820c3a2",
+   "text": "[http://www.xanthus.net/jim/images/sonicboomfinger/thumbnails.html Pics]"
+  },
+  {
+   "type": "markdown",
+   "id": "3cca7b7807de7222",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2004-08-26",
+    "story": []
+   },
+   "date": 1151876425000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8128d91c1bfbf577",
+   "item": {
+    "type": "markdown",
+    "id": "8128d91c1bfbf577",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876425001
+  },
+  {
+   "type": "add",
+   "id": "a27d2c76131a7f93",
+   "item": {
+    "type": "markdown",
+    "id": "a27d2c76131a7f93",
+    "text": "Went to see SonicBoomfinger album release gig.  Awesome show===="
+   },
+   "after": "8128d91c1bfbf577",
+   "date": 1151876425002
+  },
+  {
+   "type": "add",
+   "id": "595184925e3b2281",
+   "item": {
+    "type": "markdown",
+    "id": "595184925e3b2281",
+    "text": "## =="
+   },
+   "after": "a27d2c76131a7f93",
+   "date": 1151876425003
+  },
+  {
+   "type": "add",
+   "id": "00298bcf09265218",
+   "item": {
+    "type": "markdown",
+    "id": "00298bcf09265218",
+    "text": "Thursday, August 26th %%%Luna Lounge (177 Ludlow St., below Houston)"
+   },
+   "after": "595184925e3b2281",
+   "date": 1151876425004
+  },
+  {
+   "type": "add",
+   "id": "c280ebeb7b858c17",
+   "item": {
+    "type": "markdown",
+    "id": "c280ebeb7b858c17",
+    "text": "[http://www.lunalounge.com/main.html http://www.lunalounge.com/main.html]"
+   },
+   "after": "00298bcf09265218",
+   "date": 1151876425005
+  },
+  {
+   "type": "add",
+   "id": "b71eca3e3b223e38",
+   "item": {
+    "type": "markdown",
+    "id": "b71eca3e3b223e38",
+    "text": "[http://SonicBoomfinger.com http://SonicBoomfinger.com]"
+   },
+   "after": "c280ebeb7b858c17",
+   "date": 1151876425006
+  },
+  {
+   "type": "add",
+   "id": "7d1b8e6a347fe06a",
+   "item": {
+    "type": "markdown",
+    "id": "7d1b8e6a347fe06a",
+    "text": "[http://www.xanthus.net/jim/images/sonicboomfinger/040826%20008.jpg http://www.xanthus.net/jim/images/sonicboomfinger/040826%20008.jpg]"
+   },
+   "after": "b71eca3e3b223e38",
+   "date": 1151876425007
+  },
+  {
+   "type": "add",
+   "id": "1f8f9f6d6820c3a2",
+   "item": {
+    "type": "markdown",
+    "id": "1f8f9f6d6820c3a2",
+    "text": "[http://www.xanthus.net/jim/images/sonicboomfinger/thumbnails.html http://www.xanthus.net/jim/images/sonicboomfinger/thumbnails.html] Pics"
+   },
+   "after": "7d1b8e6a347fe06a",
+   "date": 1151876425008
+  },
+  {
+   "type": "edit",
+   "id": "a27d2c76131a7f93",
+   "item": {
+    "type": "markdown",
+    "id": "a27d2c76131a7f93",
+    "text": "Went to see SonicBoomfinger album release gig.  Awesome show"
+   },
+   "date": 1151974559000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "595184925e3b2281",
+   "item": {
+    "type": "markdown",
+    "id": "595184925e3b2281",
+    "text": "Thursday, August 26th Luna Lounge (177 Ludlow St., below Houston)"
+   },
+   "date": 1151974559001
+  },
+  {
+   "type": "remove",
+   "id": "00298bcf09265218",
+   "date": 1151974559002
+  },
+  {
+   "type": "edit",
+   "id": "1f8f9f6d6820c3a2",
+   "item": {
+    "type": "markdown",
+    "id": "1f8f9f6d6820c3a2",
+    "text": "Http://www.xanthus.net/jim/images/sonicboomfinger/thumbnails.html Pics"
+   },
+   "date": 1151974559003
+  },
+  {
+   "type": "add",
+   "id": "3cca7b7807de7222",
+   "item": {
+    "type": "markdown",
+    "id": "3cca7b7807de7222",
+    "text": "Categories: DearDiary"
+   },
+   "after": "1f8f9f6d6820c3a2",
+   "date": 1151974559004
+  },
+  {
+   "type": "edit",
+   "id": "1f8f9f6d6820c3a2",
+   "item": {
+    "type": "markdown",
+    "id": "1f8f9f6d6820c3a2",
+    "text": "[http://www.xanthus.net/jim/images/sonicboomfinger/thumbnails.html Pics]"
+   },
+   "date": 1153867930000,
+   "author": "StarPilot",
+   "summary": "Format fix and making images inline"
+  }
+ ]
+}

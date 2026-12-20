@@ -1,0 +1,1259 @@
+{
+ "title": "EIES History",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "36b85a55905ef03e",
+   "text": "The Electronic Information Exchange System (EIES) has a long and rich history dating back to 1974 when Dr. Murray Turoff first came to NJIT from the President's Office of Emergency Preparedness (OEP). There he had developed the first computer conferencing system, EMISARY, for crises management and strategic planning. He brought to NJIT the dream of developing and evaluating Computer Mediated Communication technology to facilitate group decisions so that groups might act with their [[CollectiveIntelligence]] instead of the lowest common denominator. EIES was developed at NJIT's Computerized Conferencing and Communication Center (CCCC), where the current EIES work continues. With funding from the National Science Foundation, the original EIES utility was on-line in 1976. Dr. Starr Roxanne Hiltz, then a sociologist at Upsala College, led the controlled experimentation of on-line groups as the tools were developed to provide custom interfaces for each experiment and the various applications of the field trial groups. EIES innovated many interface concepts to promote usability and support end user tailoring. Since then thousands of individuals and hundreds of groups have utilized the original EIES and the new distributed Smalltalk based EIES (sometimes referred to as [[EIES2]]). Members included futurists such as Alvin and Heidi Toffler and Stewart Brand. It was the basis for many later systems including Parti and The Well. The old centralized version of EIES ran at capacity for over a decade and evolved to include hundreds of interfaces and thousands of commands. Miserable response time and a now out of date character interface demanded that a new distributed EIES be developed."
+  },
+  {
+   "type": "markdown",
+   "id": "f9c6b172de035937",
+   "text": "[http://www.whitescarver.com/albums/CCCC2005/DSCN1802.sized.jpg http://www.whitescarver.com/albums/CCCC2005/DSCN1802.sized.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "8d6a4941645b3bf7",
+   "text": "EIES has been used for tasks ranging from Project Management to Electronic Marketplaces to Group Decision Support. Participants in the early evaluation of the technology included 3M, Digital Equipment Corporation, Exxon, IBM, Xerox, NASA, U.S. Army, U.S. Department of Commerce, IEEE and the American Productivity Center. CCCC's work in Computer Mediated Conferencing has resulted in numerous books, reports, and hundreds of professional publications dedicated to advancing the state of the art. CCCC continues to run an EIES utility at NJIT to provide organizations with the most up to date conferencing tools available. The Center's main objective is to develop new software and technology to research group communication applications."
+  },
+  {
+   "type": "markdown",
+   "id": "12e3a615b8b2d410",
+   "text": "Roxanne Hiltz brought the concept of a classroom without walls to the CCCC. With funding from the Annenberg/CPB Project, the Virtual Classroom (VC) was developed. Continued funding is being provided by the Sloan Foundation. In 1984, the New Jersey Office of Telecommunications and Information Services (OTIS) requested and funded the development of an enhanced EIES. With this funding, and funding from IBM and the New Jersey Commission on Science and Technology, NJIT began building the second generation EIES. Much of the dream of the new EIES with multimedia communications in a graphical interface is just beginning to be realized now. The new interface, uses the technology of the World Wide Web (WWW)."
+  },
+  {
+   "type": "markdown",
+   "id": "2ddea864c4502419",
+   "text": "## EIES and the World Wide Web"
+  },
+  {
+   "type": "markdown",
+   "id": "d101cbbfcd5c5eb9",
+   "text": "WWW is an international collaboration dedicated to providing access to all information sources from all the computer networks in the world via the Internet. CCCC at NJIT joined forces with the WWW community in 1991. CCCC proposed extending the WWW concept to include general interface capabilities to integrate active information sources, in particular, the group communication environment. The SGML interface and forms concept designed at CCCC in 1984 to support the group communication environment has been embraced by the WWW community and CCCC was the first to offer group communication facilities integrated with the WWW. At the same time, CCCC developed, and made available free of charge, a screen mode browser for the WWW. At NJIT, CCCC has provided public access to WWW since 1992. CCCC demonstrated how simple scripts could interface on-line UNIX manuals, mail archives, calculators, phone books and other information sources to WWW and shared these with the WWW community. NJIT is proud of CCCC's role in helping to create an explosion of information on the World Wide Web."
+  },
+  {
+   "type": "markdown",
+   "id": "4f47dd686d94b78f",
+   "text": "## EIES and the Mosaic Multimedia Interface"
+  },
+  {
+   "type": "markdown",
+   "id": "2704b5fc6d12ca85",
+   "text": "The National Center for Supercomputing Applications (NCSA), at the University of Illinois, known for quality implementation of tools for the InterNet also joined the World Wide Web effort, and embraced the CCCC philosophy of extending the general interface capabilities of WWW. NCSA had developed a hypermedia browser, Mosaic, which ran on PCs with Windows, MACs, and X-Windows platforms. Mosaic fulfilled the dream of a simple one button interface that provides access to vast information resources including graphics, video, and audio. All EIES communications and database facilities were compatible with WWW and Mosaic. In addition, the Mosaic interface enabled EIES users to directly access hundreds of other sources of information without leaving the EIES Mosaic client. Although the EIES services were still available in a text based, text only interface, some EIES users planned on moving to the new Mosaic multimedia interface. Users of IBM PCs and compatibles should should be running Windows 3.1 on a 386 at 33 MHZ or higher. MAC users should use a high end Mac running 7.0 or higher."
+  },
+  {
+   "type": "markdown",
+   "id": "6e5319c9cdffc871",
+   "text": "The EIES interface via Mosaic was only available at the time in a test mode. The full release version was available to EIES users by March 1995."
+  },
+  {
+   "type": "markdown",
+   "id": "6c23225a15f63e93",
+   "text": "NJIT's nearly 20 years of research and development of group systems and leadership in integrating computer-mediated communications and the World Wide Web can provided an Information Garden where EIES users collaborated on a variety of issues while creating a hypermedia knowledge base to support total quality management in a variety of areas."
+  },
+  {
+   "type": "markdown",
+   "id": "7eb1c6955653e433",
+   "text": "## EIES Hardware Chronology"
+  },
+  {
+   "type": "markdown",
+   "id": "0d51855eabb3810f",
+   "text": "*1988*: Four Systems - three Hewlett Packard (HP) 835's and one HP 825. Operational System supporting EIES: Two HP 835's, each configured with a 4 mip processor, 24 mbyte Main Memory, and 1 gigabyte disk capacity. Total number of simultaneous EIES users without degradation is 10. Development System: One HP 835 configured with a 4 mip processor, 24 mbyte Main Memory and 1 gigabyte of disk capacity. An additional HP 825 configured with a 2 mip processor, 16 mbyte Main Memory and 500 megabytes of disk."
+  },
+  {
+   "type": "markdown",
+   "id": "3799736a7a1c83a2",
+   "text": "Operations and Development are on two physically separate systems. The Operational EIES is on the pair of HP 835's. The distributed nature of EIES design enables these two computers to act as one system with one computer serving as the database server and the other computer serving as the client server. EIES system response is in the 10 second time range with 10 or more users on line. Development is isolated on the remaining 835 and the 825."
+  },
+  {
+   "type": "markdown",
+   "id": "16fbc916c4fb0ff6",
+   "text": "*July 1992*: Sun Sparc Station 2 installed. Machine capacity: 25 mip, 32 mbyte Main Memory, 600 mbytes of disk. Both the client and database software of a not-for-profit organization are installed on this single system. The maximum number of users is increased and the system is dedicated to supporting this client. Total number of simultaneous users without degradation is 15. System response is in the 3 second time range. Other users remain on the HP computers."
+  },
+  {
+   "type": "markdown",
+   "id": "1f3c38569df679e6",
+   "text": "*July 1993*: Sun Sparc Server 10 installed. Machine capacity: 220 mip, 128 mbyte Main Memory, 6 gigabyte disk capacity. This represents a major increase in computing power for EIES. (The new EIES is the fastest single system on campus by all measures). The operational EIES client system is migrated to the new system. Both the HP operational system and the Sun Sparc 2 are approaching capacity limits. In order to minimize the impact on EIES users, the database systems for all EIES users are moved to the new machine. Once the database is successfully running on the new machine, direct dial access is moved to the new system. System response is in the 1 second time frame. Normal usage climbs to over 20 simultaneous users without any noticeable degradation in system response. Development and EIES operations share the same machine while almost nightly quality checks and EIES system improvements are accomplished."
+  },
+  {
+   "type": "markdown",
+   "id": "e52e6078bdae7ff8",
+   "text": "*March 1994*: Commercial clients moved to the Sun Sparc Server 10 All EIES operational users are moved to the larger and faster EIES system. System Response for all users drops to the 1 second time range."
+  },
+  {
+   "type": "markdown",
+   "id": "003f56a5b90b1e76",
+   "text": "*April 1994*: Development moved to Sun Sparc 2 System The Sun Sparc Server 10 is dedicated to EIES operational environment. The Development system is moved to the Sun Sparc 2 system. EIES is now in a fully developed and physically separated operational environment. Development no longer will impact operations and a formal sign-off process for new EIES releases is in full operation."
+  },
+  {
+   "type": "markdown",
+   "id": "94c22adc1e760fc5",
+   "text": "*May 1994*: Sun Sparc Server 10 Upgrade NJIT Computer Operations has tracking system usage and predicts system performance problems could occur in the June/July time frame. Based upon increased usage by NJIT clients, the Sun 10 System memory is doubled to maintain the 1 second response time. Machine capacity is: 220 mips, 280 mbyte Main Memory, 9 gigabyte disk capacity. Total number of simultaneous EIES users without system impact is increased to 80."
+  },
+  {
+   "type": "markdown",
+   "id": "c8ad7be7047efaa3",
+   "text": "## Production EIES"
+  },
+  {
+   "type": "markdown",
+   "id": "35757a41858dedfa",
+   "text": "The EIES system has traditionally been an experimental environment; a platform for the ongoing development of computer mediated communications and decision support. In this environment, CCCC has maintained a position as one of the leaders in the field. However, the experimental environment is not suitable for reliable communications especially for users outside the academic community. To address this concern, CCCC began the transition of EIES into a true production environment in 1993 for all clients and commercial users in particular. CCCC has produced a separate and distinct production EIES. Several iterations of testing and quality assurance have been conducted to isolate EIES users from the eccentricities of the experimental environment. CCCC is also working to provide better documentation and assistance to all users. The first and foremost among these improvement goals is 100% availability and reliability."
+  },
+  {
+   "type": "markdown",
+   "id": "fd41af4ef99efb45",
+   "text": "To attain these goals CCCC has made major changes in EIES and the CCCC organization:"
+  },
+  {
+   "type": "markdown",
+   "id": "e7978b00291ea760",
+   "text": "A distinct production control process has been implemented. Production is managed by the university's administrative computing personnel to assure sound, round the clock, system support."
+  },
+  {
+   "type": "markdown",
+   "id": "34fec0c2cdde587f",
+   "text": "A Computer Systems Manager has been assigned to all EIES systems to assure the reliability of the operating system of the computer on which EIES applications run."
+  },
+  {
+   "type": "markdown",
+   "id": "631a90438c2018c0",
+   "text": "EIES computer resources have been expanded to provide the speed and capacity necessary for the response required by corporate clients."
+  },
+  {
+   "type": "markdown",
+   "id": "f1dc00453fd828c1",
+   "text": "Forty-eight high speed (14,400 baud) modems are currently installed with 48 more (28,800 baud) to be added by Fall 1995, the NJIT InterNet connection provides access at T1 speed (1.5 megabyte per second) and ADP AutoNet service has been added providing local, direct dial capability in most major metropolitan areas to improve access to EIES."
+  },
+  {
+   "type": "markdown",
+   "id": "b27f6e0589246b14",
+   "text": "The CCCC programming staff has been increased to include a Documentation Specialist with experience in maintenance, documentation, and support of public information services."
+  },
+  {
+   "type": "markdown",
+   "id": "dbb95badd8112c0b",
+   "text": "A two-tier customer support plan is being implemented. If the first level staff can't resolve a customer's problems, the problem is assigned immediately to second level support. The second level support is a team consisting of the Account Administrator, Documentation Specialist, Computer Systems Manager, Telecommunications Analyst and Senior EIES Software Developer."
+  },
+  {
+   "type": "markdown",
+   "id": "e9e7c673b58a5784",
+   "text": "An additional staff member was added and dedicated strictly to first level customer support and maintain user interface software."
+  },
+  {
+   "type": "markdown",
+   "id": "58026947ff8c3e95",
+   "text": "[http://www.whitescarver.com/albums/CCCC2005/DSCN1805.sized.jpg http://www.whitescarver.com/albums/CCCC2005/DSCN1805.sized.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "e9fdf9ad99cb3943",
+   "text": "30 year CCCC reunion. [http://www.whitescarver.com/gallery/CCCC2005 more pics]"
+  },
+  {
+   "type": "markdown",
+   "id": "bf2c14c877233b6c",
+   "text": "[[EIES Legacy]]"
+  },
+  {
+   "type": "markdown",
+   "id": "4e3702f88bf970c4",
+   "text": "[[EIES2]]"
+  },
+  {
+   "type": "markdown",
+   "id": "036ea01ec92af269",
+   "text": "[http://www.njit.edu/v2/CCCC/eies/ Former CCCC Site on NJIT]"
+  },
+  {
+   "type": "markdown",
+   "id": "5f6d32d612867b1c",
+   "text": "[http://history.eies.org EIES History Wiki]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "EIES History",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "36b85a55905ef03e",
+   "item": {
+    "type": "markdown",
+    "id": "36b85a55905ef03e",
+    "text": "The Electronic Information Exchange System (EIES) has a long and rich history dating back to 1974 when Dr. Murray Turoff first came to NJIT from the President's Office of Emergency Preparedness (OEP). There he had developed the first computer conferencing system, EMISARY, for crises management and strategic planning. He brought to NJIT the dream of developing and evaluating Computer Mediated Communication technology to facilitate group decisions so that groups might act with their [[CollectiveIntelligence]] instead of the lowest common denominator. EIES was developed at NJIT's Computerized Conferencing and Communication Center (CCCC), where the current EIES work continues. With funding from the National Science Foundation, the original EIES utility was on-line in 1976. Dr. Starr Roxanne Hiltz, then a sociologist at Upsala College, led the controlled experimentation of on-line groups as the tools were developed to provide custom interfaces for each experiment and the various applications of the field trial groups. EIES innovated many interface concepts to promote usability and support end user tailoring. Since then thousands of individuals and hundreds of groups have utilized the original EIES and the new distributed Smalltalk based EIES (sometimes referred to as [[EIES2]]). Members included futurists such as Alvin and Heidi Toffler and Stewart Brand. It was the basis for many later systems including Parti and The Well. The old centralized version of EIES ran at capacity for over a decade and evolved to include hundreds of interfaces and thousands of commands. Miserable response time and a now out of date character interface demanded that a new distributed EIES be developed."
+   },
+   "date": 1151876426001
+  },
+  {
+   "type": "add",
+   "id": "66699a6686e883f0",
+   "item": {
+    "type": "markdown",
+    "id": "66699a6686e883f0",
+    "text": "[http://www.whitescarver.com/albums/CCCC2005/DSCN1802.sized.jpg http://www.whitescarver.com/albums/CCCC2005/DSCN1802.sized.jpg]"
+   },
+   "after": "36b85a55905ef03e",
+   "date": 1151876426002
+  },
+  {
+   "type": "add",
+   "id": "66c2550ef2c89333",
+   "item": {
+    "type": "markdown",
+    "id": "66c2550ef2c89333",
+    "text": "EIES has been used for tasks ranging from Project Management to Electronic Marketplaces to Group Decision Support. Participants in the early evaluation of the technology included 3M, Digital Equipment Corporation, Exxon, IBM, Xerox, NASA, U.S. Army, U.S. Department of Commerce, IEEE and the American Productivity Center. CCCC's work in Computer Mediated Conferencing has resulted in numerous books, reports, and hundreds of professional publications dedicated to advancing the state of the art. CCCC continues to run an EIES utility at NJIT to provide organizations with the most up to date conferencing tools available. The Center's main objective is to develop new software and technology to research group communication applications."
+   },
+   "after": "66699a6686e883f0",
+   "date": 1151876426003
+  },
+  {
+   "type": "add",
+   "id": "b3662fa30804e22b",
+   "item": {
+    "type": "markdown",
+    "id": "b3662fa30804e22b",
+    "text": "Roxanne Hiltz brought the concept of a classroom without walls to the CCCC. With funding from the Annenberg/CPB Project, the Virtual Classroom ® (VC) was developed. Continued funding is being provided by the Sloan Foundation. In 1984, the New Jersey Office of Telecommunications and Information Services (OTIS) requested and funded the development of an enhanced EIES. With this funding, and funding from IBM and the New Jersey Commission on Science and Technology, NJIT began building the second generation EIES. Much of the dream of the new EIES with multimedia communications in a graphical interface is just beginning to be realized now. The new interface, uses the technology of the World Wide Web (WWW)."
+   },
+   "after": "66c2550ef2c89333",
+   "date": 1151876426004
+  },
+  {
+   "type": "add",
+   "id": "88e5550a38b44d7a",
+   "item": {
+    "type": "markdown",
+    "id": "88e5550a38b44d7a",
+    "text": "====EIES and the World Wide Web"
+   },
+   "after": "b3662fa30804e22b",
+   "date": 1151876426005
+  },
+  {
+   "type": "add",
+   "id": "de856b69bff3b717",
+   "item": {
+    "type": "markdown",
+    "id": "de856b69bff3b717",
+    "text": "## =="
+   },
+   "after": "88e5550a38b44d7a",
+   "date": 1151876426006
+  },
+  {
+   "type": "add",
+   "id": "be08d41ff8f1d1f3",
+   "item": {
+    "type": "markdown",
+    "id": "be08d41ff8f1d1f3",
+    "text": "WWW is an international collaboration dedicated to providing access to all information sources from all the computer networks in the world via the Internet. CCCC at NJIT joined forces with the WWW community in 1991. CCCC proposed extending the WWW concept to include general interface capabilities to integrate active information sources, in particular, the group communication environment. The SGML interface and forms concept designed at CCCC in 1984 to support the group communication environment has been embraced by the WWW community and CCCC was the first to offer group communication facilities integrated with the WWW. At the same time, CCCC developed, and made available free of charge, a screen mode browser for the WWW. At NJIT, CCCC has provided public access to WWW since 1992. CCCC demonstrated how simple scripts could interface on-line UNIX manuals, mail archives, calculators, phone books and other information sources to WWW and shared these with the WWW community. NJIT is proud of CCCC's role in helping to create an explosion of information on the World Wide Web."
+   },
+   "after": "de856b69bff3b717",
+   "date": 1151876426007
+  },
+  {
+   "type": "add",
+   "id": "94be07977c9892e0",
+   "item": {
+    "type": "markdown",
+    "id": "94be07977c9892e0",
+    "text": "====EIES and the Mosaic Multimedia Interface"
+   },
+   "after": "be08d41ff8f1d1f3",
+   "date": 1151876426008
+  },
+  {
+   "type": "add",
+   "id": "42b7c490dff0d3d6",
+   "item": {
+    "type": "markdown",
+    "id": "42b7c490dff0d3d6",
+    "text": "## =="
+   },
+   "after": "94be07977c9892e0",
+   "date": 1151876426009
+  },
+  {
+   "type": "add",
+   "id": "f3a2f14863fa4d77",
+   "item": {
+    "type": "markdown",
+    "id": "f3a2f14863fa4d77",
+    "text": "The National Center for Supercomputing Applications (NCSA), at the University of Illinois, known for quality implementation of tools for the InterNet also joined the World Wide Web effort, and embraced the CCCC philosophy of extending the general interface capabilities of WWW. NCSA had developed a hypermedia browser, Mosaic, which ran on PCs with Windows, MACs, and X-Windows platforms. Mosaic fulfilled the dream of a simple one button interface that provides access to vast information resources including graphics, video, and audio. All EIES communications and database facilities were compatible with WWW and Mosaic. In addition, the Mosaic interface enabled EIES users to directly access hundreds of other sources of information without leaving the EIES Mosaic client. Although the EIES services were still available in a text based, text only interface, some EIES users planned on moving to the new Mosaic multimedia interface. Users of IBM PCs and compatibles should should be running Windows 3.1 on a 386 at 33 MHZ or higher. MAC users should use a high end Mac running 7.0 or higher."
+   },
+   "after": "42b7c490dff0d3d6",
+   "date": 1151876426010
+  },
+  {
+   "type": "add",
+   "id": "b027d30de6ed1d5b",
+   "item": {
+    "type": "markdown",
+    "id": "b027d30de6ed1d5b",
+    "text": "The EIES interface via Mosaic was only available at the time in a test mode. The full release version was available to EIES users by March 1995."
+   },
+   "after": "f3a2f14863fa4d77",
+   "date": 1151876426011
+  },
+  {
+   "type": "add",
+   "id": "5ee64774fb163d57",
+   "item": {
+    "type": "markdown",
+    "id": "5ee64774fb163d57",
+    "text": "NJIT's nearly 20 years of research and development of group systems and leadership in integrating computer-mediated communications and the World Wide Web can provided an Information Garden where EIES users collaborated on a variety of issues while creating a hypermedia knowledge base to support total quality management in a variety of areas."
+   },
+   "after": "b027d30de6ed1d5b",
+   "date": 1151876426012
+  },
+  {
+   "type": "add",
+   "id": "3152a93d8c2f4767",
+   "item": {
+    "type": "markdown",
+    "id": "3152a93d8c2f4767",
+    "text": "====EIES Hardware Chronology"
+   },
+   "after": "5ee64774fb163d57",
+   "date": 1151876426013
+  },
+  {
+   "type": "add",
+   "id": "4606d3c908971bf5",
+   "item": {
+    "type": "markdown",
+    "id": "4606d3c908971bf5",
+    "text": "## =="
+   },
+   "after": "3152a93d8c2f4767",
+   "date": 1151876426014
+  },
+  {
+   "type": "add",
+   "id": "e0be7aa238d75c59",
+   "item": {
+    "type": "markdown",
+    "id": "e0be7aa238d75c59",
+    "text": "*1988*: Four Systems - three Hewlett Packard (HP) 835's and one HP 825. Operational System supporting EIES: Two HP 835's, each configured with a 4 mip processor, 24 mbyte Main Memory, and 1 gigabyte disk capacity. Total number of simultaneous EIES users without degradation is 10. Development System: One HP 835 configured with a 4 mip processor, 24 mbyte Main Memory and 1 gigabyte of disk capacity. An additional HP 825 configured with a 2 mip processor, 16 mbyte Main Memory and 500 megabytes of disk."
+   },
+   "after": "4606d3c908971bf5",
+   "date": 1151876426015
+  },
+  {
+   "type": "add",
+   "id": "b690aef4f3a865c3",
+   "item": {
+    "type": "markdown",
+    "id": "b690aef4f3a865c3",
+    "text": "Operations and Development are on two physically separate systems. The Operational EIES is on the pair of HP 835's. The distributed nature of EIES design enables these two computers to act as one system with one computer serving as the database server and the other computer serving as the client server. EIES system response is in the 10 second time range with 10 or more users on line. Development is isolated on the remaining 835 and the 825."
+   },
+   "after": "e0be7aa238d75c59",
+   "date": 1151876426016
+  },
+  {
+   "type": "add",
+   "id": "aa0f90d4ba122d2a",
+   "item": {
+    "type": "markdown",
+    "id": "aa0f90d4ba122d2a",
+    "text": "*July 1992*: Sun Sparc Station 2 installed. Machine capacity: 25 mip, 32 mbyte Main Memory, 600 mbytes of disk. Both the client and database software of a not-for-profit organization are installed on this single system. The maximum number of users is increased and the system is dedicated to supporting this client. Total number of simultaneous users without degradation is 15. System response is in the 3 second time range. Other users remain on the HP computers."
+   },
+   "after": "b690aef4f3a865c3",
+   "date": 1151876426017
+  },
+  {
+   "type": "add",
+   "id": "f6ae02edeb1a61e3",
+   "item": {
+    "type": "markdown",
+    "id": "f6ae02edeb1a61e3",
+    "text": "*July 1993*: Sun Sparc Server 10 installed. Machine capacity: 220 mip, 128 mbyte Main Memory, 6 gigabyte disk capacity. This represents a major increase in computing power for EIES. (The new EIES is the fastest single system on campus by all measures). The operational EIES client system is migrated to the new system. Both the HP operational system and the Sun Sparc 2 are approaching capacity limits. In order to minimize the impact on EIES users, the database systems for all EIES users are moved to the new machine. Once the database is successfully running on the new machine, direct dial access is moved to the new system. System response is in the 1 second time frame. Normal usage climbs to over 20 simultaneous users without any noticeable degradation in system response. Development and EIES operations share the same machine while almost nightly quality checks and EIES system improvements are accomplished."
+   },
+   "after": "aa0f90d4ba122d2a",
+   "date": 1151876426018
+  },
+  {
+   "type": "add",
+   "id": "0219527f7fa14513",
+   "item": {
+    "type": "markdown",
+    "id": "0219527f7fa14513",
+    "text": "*March 1994*: Commercial clients moved to the Sun Sparc Server 10 All EIES operational users are moved to the larger and faster EIES system. System Response for all users drops to the 1 second time range."
+   },
+   "after": "f6ae02edeb1a61e3",
+   "date": 1151876426019
+  },
+  {
+   "type": "add",
+   "id": "b6db89f9698dcc2c",
+   "item": {
+    "type": "markdown",
+    "id": "b6db89f9698dcc2c",
+    "text": "*April 1994*: Development moved to Sun Sparc 2 System The Sun Sparc Server 10 is dedicated to EIES operational environment. The Development system is moved to the Sun Sparc 2 system. EIES is now in a fully developed and physically separated operational environment. Development no longer will impact operations and a formal sign-off process for new EIES releases is in full operation."
+   },
+   "after": "0219527f7fa14513",
+   "date": 1151876426020
+  },
+  {
+   "type": "add",
+   "id": "2bccd6e520826a55",
+   "item": {
+    "type": "markdown",
+    "id": "2bccd6e520826a55",
+    "text": "*May 1994*: Sun Sparc Server 10 Upgrade NJIT Computer Operations has tracking system usage and predicts system performance problems could occur in the June/July time frame. Based upon increased usage by NJIT clients, the Sun 10 System memory is doubled to maintain the 1 second response time. Machine capacity is: 220 mips, 280 mbyte Main Memory, 9 gigabyte disk capacity. Total number of simultaneous EIES users without system impact is increased to 80."
+   },
+   "after": "b6db89f9698dcc2c",
+   "date": 1151876426021
+  },
+  {
+   "type": "add",
+   "id": "9b0d9803a99f45df",
+   "item": {
+    "type": "markdown",
+    "id": "9b0d9803a99f45df",
+    "text": "====Production EIES"
+   },
+   "after": "2bccd6e520826a55",
+   "date": 1151876426022
+  },
+  {
+   "type": "add",
+   "id": "549f0b27649488c2",
+   "item": {
+    "type": "markdown",
+    "id": "549f0b27649488c2",
+    "text": "## =="
+   },
+   "after": "9b0d9803a99f45df",
+   "date": 1151876426023
+  },
+  {
+   "type": "add",
+   "id": "148d7561d721ce1d",
+   "item": {
+    "type": "markdown",
+    "id": "148d7561d721ce1d",
+    "text": "The EIES system has traditionally been an experimental environment; a platform for the ongoing development of computer mediated communications and decision support. In this environment, CCCC has maintained a position as one of the leaders in the field. However, the experimental environment is not suitable for reliable communications especially for users outside the academic community. To address this concern, CCCC began the transition of EIES into a true production environment in 1993 for all clients and commercial users in particular. CCCC has produced a separate and distinct production EIES. Several iterations of testing and quality assurance have been conducted to isolate EIES users from the eccentricities of the experimental environment. CCCC is also working to provide better documentation and assistance to all users. The first and foremost among these improvement goals is 100% availability and reliability."
+   },
+   "after": "549f0b27649488c2",
+   "date": 1151876426024
+  },
+  {
+   "type": "add",
+   "id": "d649d3e1bdbcf9e5",
+   "item": {
+    "type": "markdown",
+    "id": "d649d3e1bdbcf9e5",
+    "text": "To attain these goals CCCC has made major changes in EIES and the CCCC organization:"
+   },
+   "after": "148d7561d721ce1d",
+   "date": 1151876426025
+  },
+  {
+   "type": "add",
+   "id": "b4e8f44d1aceab73",
+   "item": {
+    "type": "markdown",
+    "id": "b4e8f44d1aceab73",
+    "text": "A distinct production control process has been implemented. Production is managed by the university's administrative computing personnel to assure sound, round the clock, system support."
+   },
+   "after": "d649d3e1bdbcf9e5",
+   "date": 1151876426026
+  },
+  {
+   "type": "add",
+   "id": "4f4876e7f09d795c",
+   "item": {
+    "type": "markdown",
+    "id": "4f4876e7f09d795c",
+    "text": "A Computer Systems Manager has been assigned to all EIES systems to assure the reliability of the operating system of the computer on which EIES applications run."
+   },
+   "after": "b4e8f44d1aceab73",
+   "date": 1151876426027
+  },
+  {
+   "type": "add",
+   "id": "158fb59b82870d04",
+   "item": {
+    "type": "markdown",
+    "id": "158fb59b82870d04",
+    "text": "EIES computer resources have been expanded to provide the speed and capacity necessary for the response required by corporate clients."
+   },
+   "after": "4f4876e7f09d795c",
+   "date": 1151876426028
+  },
+  {
+   "type": "add",
+   "id": "58e339e4f2ee8041",
+   "item": {
+    "type": "markdown",
+    "id": "58e339e4f2ee8041",
+    "text": "Forty-eight high speed (14,400 baud) modems are currently installed with 48 more (28,800 baud) to be added by Fall 1995, the NJIT InterNet connection provides access at T1 speed (1.5 megabyte per second) and ADP AutoNet service has been added providing local, direct dial capability in most major metropolitan areas to improve access to EIES."
+   },
+   "after": "158fb59b82870d04",
+   "date": 1151876426029
+  },
+  {
+   "type": "add",
+   "id": "46241303abefd025",
+   "item": {
+    "type": "markdown",
+    "id": "46241303abefd025",
+    "text": "The CCCC programming staff has been increased to include a Documentation Specialist with experience in maintenance, documentation, and support of public information services."
+   },
+   "after": "58e339e4f2ee8041",
+   "date": 1151876426030
+  },
+  {
+   "type": "add",
+   "id": "fa95e9f65a151ead",
+   "item": {
+    "type": "markdown",
+    "id": "fa95e9f65a151ead",
+    "text": "A two-tier customer support plan is being implemented. If the first level staff can't resolve a customer's problems, the problem is assigned immediately to second level support. The second level support is a team consisting of the Account Administrator, Documentation Specialist, Computer Systems Manager, Telecommunications Analyst and Senior EIES Software Developer."
+   },
+   "after": "46241303abefd025",
+   "date": 1151876426031
+  },
+  {
+   "type": "add",
+   "id": "b1c8861157b88ce1",
+   "item": {
+    "type": "markdown",
+    "id": "b1c8861157b88ce1",
+    "text": "An additional staff member was added and dedicated strictly to first level customer support and maintain user interface software."
+   },
+   "after": "fa95e9f65a151ead",
+   "date": 1151876426032
+  },
+  {
+   "type": "add",
+   "id": "f231a4e2ddd5d09a",
+   "item": {
+    "type": "markdown",
+    "id": "f231a4e2ddd5d09a",
+    "text": "[http://www.whitescarver.com/albums/CCCC2005/DSCN1805.sized.jpg http://www.whitescarver.com/albums/CCCC2005/DSCN1805.sized.jpg]"
+   },
+   "after": "b1c8861157b88ce1",
+   "date": 1151876426033
+  },
+  {
+   "type": "add",
+   "id": "1a337ae64a258927",
+   "item": {
+    "type": "markdown",
+    "id": "1a337ae64a258927",
+    "text": "30 year CCCC reunion. [http://www.whitescarver.com/gallery/CCCC2005 http://www.whitescarver.com/gallery/CCCC2005] more pics"
+   },
+   "after": "f231a4e2ddd5d09a",
+   "date": 1151876426034
+  },
+  {
+   "type": "add",
+   "id": "749521d25d357cde",
+   "item": {
+    "type": "markdown",
+    "id": "749521d25d357cde",
+    "text": "[[EIES Legacy]]"
+   },
+   "after": "1a337ae64a258927",
+   "date": 1151876426035
+  },
+  {
+   "type": "add",
+   "id": "82ca0eea66ddcd85",
+   "item": {
+    "type": "markdown",
+    "id": "82ca0eea66ddcd85",
+    "text": "[[EIES2]]"
+   },
+   "after": "749521d25d357cde",
+   "date": 1151876426036
+  },
+  {
+   "type": "add",
+   "id": "e44cc78275cb5fb0",
+   "item": {
+    "type": "markdown",
+    "id": "e44cc78275cb5fb0",
+    "text": "[http://www.njit.edu/v2/CCCC/eies/ http://www.njit.edu/v2/CCCC/eies/]"
+   },
+   "after": "82ca0eea66ddcd85",
+   "date": 1151876426037
+  },
+  {
+   "type": "edit",
+   "id": "b3662fa30804e22b",
+   "item": {
+    "type": "markdown",
+    "id": "b3662fa30804e22b",
+    "text": "Roxanne Hiltz brought the concept of a classroom without walls to the CCCC. With funding from the Annenberg/CPB Project, the Virtual Classroom � (VC) was developed. Continued funding is being provided by the Sloan Foundation. In 1984, the New Jersey Office of Telecommunications and Information Services (OTIS) requested and funded the development of an enhanced EIES. With this funding, and funding from IBM and the New Jersey Commission on Science and Technology, NJIT began building the second generation EIES. Much of the dream of the new EIES with multimedia communications in a graphical interface is just beginning to be realized now. The new interface, uses the technology of the World Wide Web (WWW)."
+   },
+   "date": 1152023817000,
+   "author": "69.248.22.65"
+  },
+  {
+   "type": "edit",
+   "id": "1a337ae64a258927",
+   "item": {
+    "type": "markdown",
+    "id": "1a337ae64a258927",
+    "text": "30 year CCCC reunion. [http://www.whitescarver.com/gallery/CCCC2005 more pics]"
+   },
+   "date": 1152023817001
+  },
+  {
+   "type": "edit",
+   "id": "b3662fa30804e22b",
+   "item": {
+    "type": "markdown",
+    "id": "b3662fa30804e22b",
+    "text": "Roxanne Hiltz brought the concept of a classroom without walls to the CCCC. With funding from the Annenberg/CPB Project, the Virtual Classroom (VC) was developed. Continued funding is being provided by the Sloan Foundation. In 1984, the New Jersey Office of Telecommunications and Information Services (OTIS) requested and funded the development of an enhanced EIES. With this funding, and funding from IBM and the New Jersey Commission on Science and Technology, NJIT began building the second generation EIES. Much of the dream of the new EIES with multimedia communications in a graphical interface is just beginning to be realized now. The new interface, uses the technology of the World Wide Web (WWW)."
+   },
+   "date": 1152023892000,
+   "author": "69.248.22.65"
+  },
+  {
+   "type": "edit",
+   "id": "88e5550a38b44d7a",
+   "item": {
+    "type": "markdown",
+    "id": "88e5550a38b44d7a",
+    "text": "## EIES and the World Wide Web"
+   },
+   "date": 1152023892001
+  },
+  {
+   "type": "remove",
+   "id": "de856b69bff3b717",
+   "date": 1152023892002
+  },
+  {
+   "type": "edit",
+   "id": "94be07977c9892e0",
+   "item": {
+    "type": "markdown",
+    "id": "94be07977c9892e0",
+    "text": "## EIES and the Mosaic Multimedia Interface"
+   },
+   "date": 1152023892003
+  },
+  {
+   "type": "remove",
+   "id": "42b7c490dff0d3d6",
+   "date": 1152023892004
+  },
+  {
+   "type": "edit",
+   "id": "3152a93d8c2f4767",
+   "item": {
+    "type": "markdown",
+    "id": "3152a93d8c2f4767",
+    "text": "## EIES Hardware Chronology"
+   },
+   "date": 1152023892005
+  },
+  {
+   "type": "remove",
+   "id": "4606d3c908971bf5",
+   "date": 1152023892006
+  },
+  {
+   "type": "edit",
+   "id": "9b0d9803a99f45df",
+   "item": {
+    "type": "markdown",
+    "id": "9b0d9803a99f45df",
+    "text": "## Production EIES"
+   },
+   "date": 1152023892007
+  },
+  {
+   "type": "remove",
+   "id": "549f0b27649488c2",
+   "date": 1152023892008
+  },
+  {
+   "type": "edit",
+   "id": "e44cc78275cb5fb0",
+   "item": {
+    "type": "markdown",
+    "id": "e44cc78275cb5fb0",
+    "text": "[http://www.njit.edu/v2/CCCC/eies/ Former CCCC Site on NJIT]"
+   },
+   "date": 1152188269000,
+   "author": "KenSchry",
+   "summary": "fixing pictures and links"
+  },
+  {
+   "type": "add",
+   "id": "617e973de4e9473d",
+   "item": {
+    "type": "markdown",
+    "id": "617e973de4e9473d",
+    "text": "[http://history.eies.org EIES History Wiki]"
+   },
+   "after": "e44cc78275cb5fb0",
+   "date": 1152188269001
+  },
+  {
+   "type": "edit",
+   "id": "36b85a55905ef03e",
+   "item": {
+    "type": "markdown",
+    "id": "36b85a55905ef03e",
+    "text": "**OLD MCDONALD HAD A FARM.  EIEIO.  AND ON THAT FARM HE HAD SOME......** (image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164058060000,
+   "author": "Ken Schry"
+  },
+  {
+   "type": "remove",
+   "id": "66699a6686e883f0",
+   "date": 1164058060001
+  },
+  {
+   "type": "remove",
+   "id": "66c2550ef2c89333",
+   "date": 1164058060002
+  },
+  {
+   "type": "remove",
+   "id": "b3662fa30804e22b",
+   "date": 1164058060003
+  },
+  {
+   "type": "remove",
+   "id": "88e5550a38b44d7a",
+   "date": 1164058060004
+  },
+  {
+   "type": "remove",
+   "id": "be08d41ff8f1d1f3",
+   "date": 1164058060005
+  },
+  {
+   "type": "remove",
+   "id": "94be07977c9892e0",
+   "date": 1164058060006
+  },
+  {
+   "type": "remove",
+   "id": "f3a2f14863fa4d77",
+   "date": 1164058060007
+  },
+  {
+   "type": "remove",
+   "id": "b027d30de6ed1d5b",
+   "date": 1164058060008
+  },
+  {
+   "type": "remove",
+   "id": "5ee64774fb163d57",
+   "date": 1164058060009
+  },
+  {
+   "type": "remove",
+   "id": "3152a93d8c2f4767",
+   "date": 1164058060010
+  },
+  {
+   "type": "remove",
+   "id": "e0be7aa238d75c59",
+   "date": 1164058060011
+  },
+  {
+   "type": "remove",
+   "id": "b690aef4f3a865c3",
+   "date": 1164058060012
+  },
+  {
+   "type": "remove",
+   "id": "aa0f90d4ba122d2a",
+   "date": 1164058060013
+  },
+  {
+   "type": "remove",
+   "id": "f6ae02edeb1a61e3",
+   "date": 1164058060014
+  },
+  {
+   "type": "remove",
+   "id": "0219527f7fa14513",
+   "date": 1164058060015
+  },
+  {
+   "type": "remove",
+   "id": "b6db89f9698dcc2c",
+   "date": 1164058060016
+  },
+  {
+   "type": "remove",
+   "id": "2bccd6e520826a55",
+   "date": 1164058060017
+  },
+  {
+   "type": "remove",
+   "id": "9b0d9803a99f45df",
+   "date": 1164058060018
+  },
+  {
+   "type": "remove",
+   "id": "148d7561d721ce1d",
+   "date": 1164058060019
+  },
+  {
+   "type": "remove",
+   "id": "d649d3e1bdbcf9e5",
+   "date": 1164058060020
+  },
+  {
+   "type": "remove",
+   "id": "b4e8f44d1aceab73",
+   "date": 1164058060021
+  },
+  {
+   "type": "remove",
+   "id": "4f4876e7f09d795c",
+   "date": 1164058060022
+  },
+  {
+   "type": "remove",
+   "id": "158fb59b82870d04",
+   "date": 1164058060023
+  },
+  {
+   "type": "remove",
+   "id": "58e339e4f2ee8041",
+   "date": 1164058060024
+  },
+  {
+   "type": "remove",
+   "id": "46241303abefd025",
+   "date": 1164058060025
+  },
+  {
+   "type": "remove",
+   "id": "fa95e9f65a151ead",
+   "date": 1164058060026
+  },
+  {
+   "type": "remove",
+   "id": "b1c8861157b88ce1",
+   "date": 1164058060027
+  },
+  {
+   "type": "remove",
+   "id": "f231a4e2ddd5d09a",
+   "date": 1164058060028
+  },
+  {
+   "type": "remove",
+   "id": "1a337ae64a258927",
+   "date": 1164058060029
+  },
+  {
+   "type": "remove",
+   "id": "749521d25d357cde",
+   "date": 1164058060030
+  },
+  {
+   "type": "remove",
+   "id": "82ca0eea66ddcd85",
+   "date": 1164058060031
+  },
+  {
+   "type": "remove",
+   "id": "e44cc78275cb5fb0",
+   "date": 1164058060032
+  },
+  {
+   "type": "remove",
+   "id": "617e973de4e9473d",
+   "date": 1164058060033
+  },
+  {
+   "type": "edit",
+   "id": "36b85a55905ef03e",
+   "item": {
+    "type": "markdown",
+    "id": "36b85a55905ef03e",
+    "text": "The Electronic Information Exchange System (EIES) has a long and rich history dating back to 1974 when Dr. Murray Turoff first came to NJIT from the President's Office of Emergency Preparedness (OEP). There he had developed the first computer conferencing system, EMISARY, for crises management and strategic planning. He brought to NJIT the dream of developing and evaluating Computer Mediated Communication technology to facilitate group decisions so that groups might act with their [[CollectiveIntelligence]] instead of the lowest common denominator. EIES was developed at NJIT's Computerized Conferencing and Communication Center (CCCC), where the current EIES work continues. With funding from the National Science Foundation, the original EIES utility was on-line in 1976. Dr. Starr Roxanne Hiltz, then a sociologist at Upsala College, led the controlled experimentation of on-line groups as the tools were developed to provide custom interfaces for each experiment and the various applications of the field trial groups. EIES innovated many interface concepts to promote usability and support end user tailoring. Since then thousands of individuals and hundreds of groups have utilized the original EIES and the new distributed Smalltalk based EIES (sometimes referred to as [[EIES2]]). Members included futurists such as Alvin and Heidi Toffler and Stewart Brand. It was the basis for many later systems including Parti and The Well. The old centralized version of EIES ran at capacity for over a decade and evolved to include hundreds of interfaces and thousands of commands. Miserable response time and a now out of date character interface demanded that a new distributed EIES be developed."
+   },
+   "date": 1164061497000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/Ken Schry|Ken Schry]] ([[User_talk:Ken Schry|Talk]]); changed back to last version by [[User:KenSchry|KenSchry]]"
+  },
+  {
+   "type": "add",
+   "id": "f9c6b172de035937",
+   "item": {
+    "type": "markdown",
+    "id": "f9c6b172de035937",
+    "text": "[http://www.whitescarver.com/albums/CCCC2005/DSCN1802.sized.jpg http://www.whitescarver.com/albums/CCCC2005/DSCN1802.sized.jpg]"
+   },
+   "after": "36b85a55905ef03e",
+   "date": 1164061497001
+  },
+  {
+   "type": "add",
+   "id": "8d6a4941645b3bf7",
+   "item": {
+    "type": "markdown",
+    "id": "8d6a4941645b3bf7",
+    "text": "EIES has been used for tasks ranging from Project Management to Electronic Marketplaces to Group Decision Support. Participants in the early evaluation of the technology included 3M, Digital Equipment Corporation, Exxon, IBM, Xerox, NASA, U.S. Army, U.S. Department of Commerce, IEEE and the American Productivity Center. CCCC's work in Computer Mediated Conferencing has resulted in numerous books, reports, and hundreds of professional publications dedicated to advancing the state of the art. CCCC continues to run an EIES utility at NJIT to provide organizations with the most up to date conferencing tools available. The Center's main objective is to develop new software and technology to research group communication applications."
+   },
+   "after": "f9c6b172de035937",
+   "date": 1164061497002
+  },
+  {
+   "type": "add",
+   "id": "12e3a615b8b2d410",
+   "item": {
+    "type": "markdown",
+    "id": "12e3a615b8b2d410",
+    "text": "Roxanne Hiltz brought the concept of a classroom without walls to the CCCC. With funding from the Annenberg/CPB Project, the Virtual Classroom (VC) was developed. Continued funding is being provided by the Sloan Foundation. In 1984, the New Jersey Office of Telecommunications and Information Services (OTIS) requested and funded the development of an enhanced EIES. With this funding, and funding from IBM and the New Jersey Commission on Science and Technology, NJIT began building the second generation EIES. Much of the dream of the new EIES with multimedia communications in a graphical interface is just beginning to be realized now. The new interface, uses the technology of the World Wide Web (WWW)."
+   },
+   "after": "8d6a4941645b3bf7",
+   "date": 1164061497003
+  },
+  {
+   "type": "add",
+   "id": "2ddea864c4502419",
+   "item": {
+    "type": "markdown",
+    "id": "2ddea864c4502419",
+    "text": "## EIES and the World Wide Web"
+   },
+   "after": "12e3a615b8b2d410",
+   "date": 1164061497004
+  },
+  {
+   "type": "add",
+   "id": "d101cbbfcd5c5eb9",
+   "item": {
+    "type": "markdown",
+    "id": "d101cbbfcd5c5eb9",
+    "text": "WWW is an international collaboration dedicated to providing access to all information sources from all the computer networks in the world via the Internet. CCCC at NJIT joined forces with the WWW community in 1991. CCCC proposed extending the WWW concept to include general interface capabilities to integrate active information sources, in particular, the group communication environment. The SGML interface and forms concept designed at CCCC in 1984 to support the group communication environment has been embraced by the WWW community and CCCC was the first to offer group communication facilities integrated with the WWW. At the same time, CCCC developed, and made available free of charge, a screen mode browser for the WWW. At NJIT, CCCC has provided public access to WWW since 1992. CCCC demonstrated how simple scripts could interface on-line UNIX manuals, mail archives, calculators, phone books and other information sources to WWW and shared these with the WWW community. NJIT is proud of CCCC's role in helping to create an explosion of information on the World Wide Web."
+   },
+   "after": "2ddea864c4502419",
+   "date": 1164061497005
+  },
+  {
+   "type": "add",
+   "id": "4f47dd686d94b78f",
+   "item": {
+    "type": "markdown",
+    "id": "4f47dd686d94b78f",
+    "text": "## EIES and the Mosaic Multimedia Interface"
+   },
+   "after": "d101cbbfcd5c5eb9",
+   "date": 1164061497006
+  },
+  {
+   "type": "add",
+   "id": "2704b5fc6d12ca85",
+   "item": {
+    "type": "markdown",
+    "id": "2704b5fc6d12ca85",
+    "text": "The National Center for Supercomputing Applications (NCSA), at the University of Illinois, known for quality implementation of tools for the InterNet also joined the World Wide Web effort, and embraced the CCCC philosophy of extending the general interface capabilities of WWW. NCSA had developed a hypermedia browser, Mosaic, which ran on PCs with Windows, MACs, and X-Windows platforms. Mosaic fulfilled the dream of a simple one button interface that provides access to vast information resources including graphics, video, and audio. All EIES communications and database facilities were compatible with WWW and Mosaic. In addition, the Mosaic interface enabled EIES users to directly access hundreds of other sources of information without leaving the EIES Mosaic client. Although the EIES services were still available in a text based, text only interface, some EIES users planned on moving to the new Mosaic multimedia interface. Users of IBM PCs and compatibles should should be running Windows 3.1 on a 386 at 33 MHZ or higher. MAC users should use a high end Mac running 7.0 or higher."
+   },
+   "after": "4f47dd686d94b78f",
+   "date": 1164061497007
+  },
+  {
+   "type": "add",
+   "id": "6e5319c9cdffc871",
+   "item": {
+    "type": "markdown",
+    "id": "6e5319c9cdffc871",
+    "text": "The EIES interface via Mosaic was only available at the time in a test mode. The full release version was available to EIES users by March 1995."
+   },
+   "after": "2704b5fc6d12ca85",
+   "date": 1164061497008
+  },
+  {
+   "type": "add",
+   "id": "6c23225a15f63e93",
+   "item": {
+    "type": "markdown",
+    "id": "6c23225a15f63e93",
+    "text": "NJIT's nearly 20 years of research and development of group systems and leadership in integrating computer-mediated communications and the World Wide Web can provided an Information Garden where EIES users collaborated on a variety of issues while creating a hypermedia knowledge base to support total quality management in a variety of areas."
+   },
+   "after": "6e5319c9cdffc871",
+   "date": 1164061497009
+  },
+  {
+   "type": "add",
+   "id": "7eb1c6955653e433",
+   "item": {
+    "type": "markdown",
+    "id": "7eb1c6955653e433",
+    "text": "## EIES Hardware Chronology"
+   },
+   "after": "6c23225a15f63e93",
+   "date": 1164061497010
+  },
+  {
+   "type": "add",
+   "id": "0d51855eabb3810f",
+   "item": {
+    "type": "markdown",
+    "id": "0d51855eabb3810f",
+    "text": "*1988*: Four Systems - three Hewlett Packard (HP) 835's and one HP 825. Operational System supporting EIES: Two HP 835's, each configured with a 4 mip processor, 24 mbyte Main Memory, and 1 gigabyte disk capacity. Total number of simultaneous EIES users without degradation is 10. Development System: One HP 835 configured with a 4 mip processor, 24 mbyte Main Memory and 1 gigabyte of disk capacity. An additional HP 825 configured with a 2 mip processor, 16 mbyte Main Memory and 500 megabytes of disk."
+   },
+   "after": "7eb1c6955653e433",
+   "date": 1164061497011
+  },
+  {
+   "type": "add",
+   "id": "3799736a7a1c83a2",
+   "item": {
+    "type": "markdown",
+    "id": "3799736a7a1c83a2",
+    "text": "Operations and Development are on two physically separate systems. The Operational EIES is on the pair of HP 835's. The distributed nature of EIES design enables these two computers to act as one system with one computer serving as the database server and the other computer serving as the client server. EIES system response is in the 10 second time range with 10 or more users on line. Development is isolated on the remaining 835 and the 825."
+   },
+   "after": "0d51855eabb3810f",
+   "date": 1164061497012
+  },
+  {
+   "type": "add",
+   "id": "16fbc916c4fb0ff6",
+   "item": {
+    "type": "markdown",
+    "id": "16fbc916c4fb0ff6",
+    "text": "*July 1992*: Sun Sparc Station 2 installed. Machine capacity: 25 mip, 32 mbyte Main Memory, 600 mbytes of disk. Both the client and database software of a not-for-profit organization are installed on this single system. The maximum number of users is increased and the system is dedicated to supporting this client. Total number of simultaneous users without degradation is 15. System response is in the 3 second time range. Other users remain on the HP computers."
+   },
+   "after": "3799736a7a1c83a2",
+   "date": 1164061497013
+  },
+  {
+   "type": "add",
+   "id": "1f3c38569df679e6",
+   "item": {
+    "type": "markdown",
+    "id": "1f3c38569df679e6",
+    "text": "*July 1993*: Sun Sparc Server 10 installed. Machine capacity: 220 mip, 128 mbyte Main Memory, 6 gigabyte disk capacity. This represents a major increase in computing power for EIES. (The new EIES is the fastest single system on campus by all measures). The operational EIES client system is migrated to the new system. Both the HP operational system and the Sun Sparc 2 are approaching capacity limits. In order to minimize the impact on EIES users, the database systems for all EIES users are moved to the new machine. Once the database is successfully running on the new machine, direct dial access is moved to the new system. System response is in the 1 second time frame. Normal usage climbs to over 20 simultaneous users without any noticeable degradation in system response. Development and EIES operations share the same machine while almost nightly quality checks and EIES system improvements are accomplished."
+   },
+   "after": "16fbc916c4fb0ff6",
+   "date": 1164061497014
+  },
+  {
+   "type": "add",
+   "id": "e52e6078bdae7ff8",
+   "item": {
+    "type": "markdown",
+    "id": "e52e6078bdae7ff8",
+    "text": "*March 1994*: Commercial clients moved to the Sun Sparc Server 10 All EIES operational users are moved to the larger and faster EIES system. System Response for all users drops to the 1 second time range."
+   },
+   "after": "1f3c38569df679e6",
+   "date": 1164061497015
+  },
+  {
+   "type": "add",
+   "id": "003f56a5b90b1e76",
+   "item": {
+    "type": "markdown",
+    "id": "003f56a5b90b1e76",
+    "text": "*April 1994*: Development moved to Sun Sparc 2 System The Sun Sparc Server 10 is dedicated to EIES operational environment. The Development system is moved to the Sun Sparc 2 system. EIES is now in a fully developed and physically separated operational environment. Development no longer will impact operations and a formal sign-off process for new EIES releases is in full operation."
+   },
+   "after": "e52e6078bdae7ff8",
+   "date": 1164061497016
+  },
+  {
+   "type": "add",
+   "id": "94c22adc1e760fc5",
+   "item": {
+    "type": "markdown",
+    "id": "94c22adc1e760fc5",
+    "text": "*May 1994*: Sun Sparc Server 10 Upgrade NJIT Computer Operations has tracking system usage and predicts system performance problems could occur in the June/July time frame. Based upon increased usage by NJIT clients, the Sun 10 System memory is doubled to maintain the 1 second response time. Machine capacity is: 220 mips, 280 mbyte Main Memory, 9 gigabyte disk capacity. Total number of simultaneous EIES users without system impact is increased to 80."
+   },
+   "after": "003f56a5b90b1e76",
+   "date": 1164061497017
+  },
+  {
+   "type": "add",
+   "id": "c8ad7be7047efaa3",
+   "item": {
+    "type": "markdown",
+    "id": "c8ad7be7047efaa3",
+    "text": "## Production EIES"
+   },
+   "after": "94c22adc1e760fc5",
+   "date": 1164061497018
+  },
+  {
+   "type": "add",
+   "id": "35757a41858dedfa",
+   "item": {
+    "type": "markdown",
+    "id": "35757a41858dedfa",
+    "text": "The EIES system has traditionally been an experimental environment; a platform for the ongoing development of computer mediated communications and decision support. In this environment, CCCC has maintained a position as one of the leaders in the field. However, the experimental environment is not suitable for reliable communications especially for users outside the academic community. To address this concern, CCCC began the transition of EIES into a true production environment in 1993 for all clients and commercial users in particular. CCCC has produced a separate and distinct production EIES. Several iterations of testing and quality assurance have been conducted to isolate EIES users from the eccentricities of the experimental environment. CCCC is also working to provide better documentation and assistance to all users. The first and foremost among these improvement goals is 100% availability and reliability."
+   },
+   "after": "c8ad7be7047efaa3",
+   "date": 1164061497019
+  },
+  {
+   "type": "add",
+   "id": "fd41af4ef99efb45",
+   "item": {
+    "type": "markdown",
+    "id": "fd41af4ef99efb45",
+    "text": "To attain these goals CCCC has made major changes in EIES and the CCCC organization:"
+   },
+   "after": "35757a41858dedfa",
+   "date": 1164061497020
+  },
+  {
+   "type": "add",
+   "id": "e7978b00291ea760",
+   "item": {
+    "type": "markdown",
+    "id": "e7978b00291ea760",
+    "text": "A distinct production control process has been implemented. Production is managed by the university's administrative computing personnel to assure sound, round the clock, system support."
+   },
+   "after": "fd41af4ef99efb45",
+   "date": 1164061497021
+  },
+  {
+   "type": "add",
+   "id": "34fec0c2cdde587f",
+   "item": {
+    "type": "markdown",
+    "id": "34fec0c2cdde587f",
+    "text": "A Computer Systems Manager has been assigned to all EIES systems to assure the reliability of the operating system of the computer on which EIES applications run."
+   },
+   "after": "e7978b00291ea760",
+   "date": 1164061497022
+  },
+  {
+   "type": "add",
+   "id": "631a90438c2018c0",
+   "item": {
+    "type": "markdown",
+    "id": "631a90438c2018c0",
+    "text": "EIES computer resources have been expanded to provide the speed and capacity necessary for the response required by corporate clients."
+   },
+   "after": "34fec0c2cdde587f",
+   "date": 1164061497023
+  },
+  {
+   "type": "add",
+   "id": "f1dc00453fd828c1",
+   "item": {
+    "type": "markdown",
+    "id": "f1dc00453fd828c1",
+    "text": "Forty-eight high speed (14,400 baud) modems are currently installed with 48 more (28,800 baud) to be added by Fall 1995, the NJIT InterNet connection provides access at T1 speed (1.5 megabyte per second) and ADP AutoNet service has been added providing local, direct dial capability in most major metropolitan areas to improve access to EIES."
+   },
+   "after": "631a90438c2018c0",
+   "date": 1164061497024
+  },
+  {
+   "type": "add",
+   "id": "b27f6e0589246b14",
+   "item": {
+    "type": "markdown",
+    "id": "b27f6e0589246b14",
+    "text": "The CCCC programming staff has been increased to include a Documentation Specialist with experience in maintenance, documentation, and support of public information services."
+   },
+   "after": "f1dc00453fd828c1",
+   "date": 1164061497025
+  },
+  {
+   "type": "add",
+   "id": "dbb95badd8112c0b",
+   "item": {
+    "type": "markdown",
+    "id": "dbb95badd8112c0b",
+    "text": "A two-tier customer support plan is being implemented. If the first level staff can't resolve a customer's problems, the problem is assigned immediately to second level support. The second level support is a team consisting of the Account Administrator, Documentation Specialist, Computer Systems Manager, Telecommunications Analyst and Senior EIES Software Developer."
+   },
+   "after": "b27f6e0589246b14",
+   "date": 1164061497026
+  },
+  {
+   "type": "add",
+   "id": "e9e7c673b58a5784",
+   "item": {
+    "type": "markdown",
+    "id": "e9e7c673b58a5784",
+    "text": "An additional staff member was added and dedicated strictly to first level customer support and maintain user interface software."
+   },
+   "after": "dbb95badd8112c0b",
+   "date": 1164061497027
+  },
+  {
+   "type": "add",
+   "id": "58026947ff8c3e95",
+   "item": {
+    "type": "markdown",
+    "id": "58026947ff8c3e95",
+    "text": "[http://www.whitescarver.com/albums/CCCC2005/DSCN1805.sized.jpg http://www.whitescarver.com/albums/CCCC2005/DSCN1805.sized.jpg]"
+   },
+   "after": "e9e7c673b58a5784",
+   "date": 1164061497028
+  },
+  {
+   "type": "add",
+   "id": "e9fdf9ad99cb3943",
+   "item": {
+    "type": "markdown",
+    "id": "e9fdf9ad99cb3943",
+    "text": "30 year CCCC reunion. [http://www.whitescarver.com/gallery/CCCC2005 more pics]"
+   },
+   "after": "58026947ff8c3e95",
+   "date": 1164061497029
+  },
+  {
+   "type": "add",
+   "id": "bf2c14c877233b6c",
+   "item": {
+    "type": "markdown",
+    "id": "bf2c14c877233b6c",
+    "text": "[[EIES Legacy]]"
+   },
+   "after": "e9fdf9ad99cb3943",
+   "date": 1164061497030
+  },
+  {
+   "type": "add",
+   "id": "4e3702f88bf970c4",
+   "item": {
+    "type": "markdown",
+    "id": "4e3702f88bf970c4",
+    "text": "[[EIES2]]"
+   },
+   "after": "bf2c14c877233b6c",
+   "date": 1164061497031
+  },
+  {
+   "type": "add",
+   "id": "036ea01ec92af269",
+   "item": {
+    "type": "markdown",
+    "id": "036ea01ec92af269",
+    "text": "[http://www.njit.edu/v2/CCCC/eies/ Former CCCC Site on NJIT]"
+   },
+   "after": "4e3702f88bf970c4",
+   "date": 1164061497032
+  },
+  {
+   "type": "add",
+   "id": "5f6d32d612867b1c",
+   "item": {
+    "type": "markdown",
+    "id": "5f6d32d612867b1c",
+    "text": "[http://history.eies.org EIES History Wiki]"
+   },
+   "after": "036ea01ec92af269",
+   "date": 1164061497033
+  }
+ ]
+}

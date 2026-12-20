@@ -1,0 +1,958 @@
+{
+ "title": "DearDiary.2006-07-14",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ee46267537dd86de",
+   "text": "## Dear Diary"
+  },
+  {
+   "type": "markdown",
+   "id": "00b6f4bd8ea54504",
+   "text": "[[JimScarver]] 08:58, 15 July 2006 (EDT) [[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "8e0879977db74691",
+   "text": "I am overwhelmed with excitement over the rebirth of [[WikiWorld]] as a [[MediaWiki]], the spurt of activity here, the needful magically being done, and the new kindred spirit which has joined."
+  },
+  {
+   "type": "markdown",
+   "id": "e0a51354b1812c3b",
+   "text": "I feel totally lost in the new structure as I am clueless as to how we should apply it.  Change is painful but necessary."
+  },
+  {
+   "type": "markdown",
+   "id": "56796a9f679aa674",
+   "text": "I have been very quiet here through my alternating times of unemployment frantically seeking employment and consulting gigs frantically meeting deliverables.  Though much of the time my voice has been active in [http://groups.yahoo.com/group/InfoPhysics http://groups.yahoo.com/group/InfoPhysics] but it has been silenced even there lately.  Truth has power only when its time has come.  All that has continued is my life in images at [http://whitescarver.com/gallery http://whitescarver.com/gallery] and a new collaboration zone [http://del.icio.us/jimscarver http://del.icio.us/jimscarver]"
+  },
+  {
+   "type": "markdown",
+   "id": "132a3b13ab53580b",
+   "text": "We were up to 55 rabbits at [http://lesLapins.org http://lesLapins.org] now down to 45 I think.  Too much work still for my honey in serving the least of God's children.  She hates people but loves animals.  Nobody but me could live with her it seems.  Not sure how anyone could live with me :-p"
+  },
+  {
+   "type": "markdown",
+   "id": "02aebe7f39469f6a",
+   "text": "I left stuff for Star on Alli's talk page but he didn't see it.  I like [[WE (from I and You to WE)]] better than [[WE]].  I am conemplating how we employ [[ConsensusByDefault]].  We need to add timing constraints it seems.  Without a delay element it becomes DictatorshipByDefault or TyrannyOfTheIndividual.  We also need, I think, a norm for putting objections in context, to be resolved later by third parties before changing stuff rather than on a discussion page.  While we might hope to obey the [[SocialContract]] unilaterally, we lack the wisdom individually to do so.  I know this is not the place for such talk, but am too confused by change to know where to put anything.  PainIsGood.  No pain, no gain.  There is no blooming without pruning."
+  },
+  {
+   "type": "markdown",
+   "id": "4053537cc3ead697",
+   "text": "[[JimScarver]] 09:11, 15 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "c95cfe5767186087",
+   "text": "## Star's Reply"
+  },
+  {
+   "type": "markdown",
+   "id": "ca8211e42ad98fb8",
+   "text": "[[JimScarver]], *we* have the [[WikiWorldCourt]] for our major disagreements. I don't think the dispute has reached that state. I actually considered taking a poll to see if it had, but since their is currently only the 4 of us active ATM (you, me, Ken, Alle), I didn't see a real need. The only dispute I have with him is over what I see as the loss of signal, and with you weighing in, I think you've effectively put a stop to it, as you are our BenignDictator."
+  },
+  {
+   "type": "markdown",
+   "id": "10ebd9c455efeab3",
+   "text": "If you like the alternative page better then the new [[WE]], then fix the [[WE]]. I liked our *original* [[WE]] better then either, although the new one is \"Alle approved\". He didn't like all of our sideline talk on the [[WE]] page, and clipped out half of it (but strangely didn't move the \"How I Know\" sidebar off the page). I simply refactored the page to the new Consensus. If you disagree, you know the drill--- [[ConsensusByDefault]]! Go fix it. Although I thought you'd like my version. Other then it being you know... organized. ;)"
+  },
+  {
+   "type": "markdown",
+   "id": "67d912d92c137eb1",
+   "text": "[[ConsensusByDefault]] isn't a dictatorship. It's a simple time delayed dialog leading to synthesis. It's a message, proprogating into the future for an unknown amount of time. Eventually, it is recieved by an unknown amount of parties. One of those future recievers will then emit a signal in response. There can be no dictatorship, because all can recieve the signal and all can respond with their own signal. A chain of signals may be lost to entropy now and then, but it still isn't a dictatorship. No one person at this Wiki can get their way. Well, no one but you, since you pay the bills. ;-)"
+  },
+  {
+   "type": "markdown",
+   "id": "1feef0ec92e56dc4",
+   "text": "Did you really say \"Tyranny of the Individual\"? LOL! Now, that's funny. Why is everything a Tyranny of some kind?"
+  },
+  {
+   "type": "markdown",
+   "id": "3080e4be17ef5501",
+   "text": "Glad to see you back! Good luck with the steady employment!"
+  },
+  {
+   "type": "markdown",
+   "id": "6b3a9c74e535b21f",
+   "text": "---StarPilot 17:00, 17 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "35e8f2b1d10c5a45",
+   "text": "## Jim's Answer? [[JimScarver]] 11:13, 22 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "361f17e11d570f00",
+   "text": "I feel like answering each issue in place within your reply.  This was our practice, but it has issues."
+  },
+  {
+   "type": "markdown",
+   "id": "4732b5205bf459e6",
+   "text": "This is what Alle objects to, and he has a valid point.  Our discussion quickly became so interrupted by dialog with so many threads that the network of interactions exposed linearly without time global ordering became unintelligable."
+  },
+  {
+   "type": "markdown",
+   "id": "4c79e0ef749cbdf1",
+   "text": "Yet sometimes, adding \"notes/questions\" in context is desirable.  But when the issue is finished by the default of becomming stale after some period, it is probably better to move it to a discussion page."
+  },
+  {
+   "type": "markdown",
+   "id": "7e35c0d503e4ee4c",
+   "text": "Other issues are when to put stuff at the top or move stuff to the bottom.  We want current information, summaries and news at the top, stale information, and stuff marginally on topic either down low on the page or moved elsewhere."
+  },
+  {
+   "type": "markdown",
+   "id": "053eb6e426277ecf",
+   "text": "Most ad-hoc stuff needs no \"done\" information.  Only tasks which are projects or steps in projects need more tracking."
+  },
+  {
+   "type": "markdown",
+   "id": "ef15f04909fd272c",
+   "text": "Yes, this discussion does not belong here......"
+  },
+  {
+   "type": "markdown",
+   "id": "0638afb4f7c9a09f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "ade47feb11644635",
+   "text": "## WE Definition"
+  },
+  {
+   "type": "markdown",
+   "id": "c036996d94b8b23a",
+   "text": "[[WE]] choose to be part of a [[CollectiveIntelligence]] here at [[WikiWorld]] and through all our connections everywhere."
+  },
+  {
+   "type": "markdown",
+   "id": "89bf1301afbfa31c",
+   "text": "## How WE Become"
+  },
+  {
+   "type": "markdown",
+   "id": "3fa08a0534e437e2",
+   "text": "[[WE]] are emerging [[CollectiveIntelligence]], different from what WE were. Growth requires that we recognize how what may have been right at one time to believe is changing in the evolution of civilization and what truths we are losing that continue to be relevant in the emerging new civilization."
+  },
+  {
+   "type": "markdown",
+   "id": "4a3dc920be6f98ce",
+   "text": "## Why WE Become"
+  },
+  {
+   "type": "markdown",
+   "id": "79a0370d34a96239",
+   "text": "[[WE]] are a multi-national collaboration applying our shared principles, reason and resources toward a better tommorow of sustained growth and populating the ([[Talk:Populating the Marsfrontier]]) [[MarsFrontier]], the galaxy and beyond, such that we may live [[TheGoodLife]] in our own way."
+  },
+  {
+   "type": "markdown",
+   "id": "0830fc9b1ea841dc",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b44881b75d6da992",
+   "text": "I suppose the idea the WE is just everyone is cool because we are all part of the collective intelligence whether we choose to or not.  But WE, in the sence I use it, are WE to the extent we are in the act of choosing to act as a collective intelligence rather than as individuals.  We are \"I\" when we act as individuals.  Alle and are each using it differently."
+  },
+  {
+   "type": "markdown",
+   "id": "a0e9ec4ae176e693",
+   "text": "I guess as the philosopher KingOfWikiWorld I use WE in the royal sence of speaking for the people.  Using \"I\" as Alle had suggested would be interpreted ambiguously.  Using WE meaning everybody adds no value and is unneeded.  WE should be defined unambiguously."
+  },
+  {
+   "type": "markdown",
+   "id": "6948a1082a45bf82",
+   "text": "I think I add the above to the top of the new WE page.  I added the consepts you contributed to some extent but your presentation is indeed simpler to understand.  I is just not rigorous enough for my taste."
+  },
+  {
+   "type": "markdown",
+   "id": "0b17a2076da24088",
+   "text": "## [[WE]] is a multiply defined term"
+  },
+  {
+   "type": "markdown",
+   "id": "80c97d5d73b39ea8",
+   "text": "The problem is that *we* use [[WE]] in several levels. The [[WE]] that is, the ideal [[WE]], and the *we* that are here trying to uplift and change it to the ideal [[WE]]. You swap mostly between the latter two in your writing, but you occasionally reference the original. Indeed, its in my foggy memory that you are the one to first use it in the original and second fashion, and that's what galvanized my understanding that there is 3 *we*s here. [[WE]], [[WE]], [[WE]]! It sometimes take some puzzling to know which of the three you mean, but we try. ;-) I don't think we will be able to make it dis-ambigious though. We is just too common a pronoun."
+  },
+  {
+   "type": "markdown",
+   "id": "77dff4a4c67425ed",
+   "text": "You've always used the King Of [[WikiWorld]] any group including you. often, you are a group of one. But hey, it's still a group. At least in your own mind."
+  },
+  {
+   "type": "markdown",
+   "id": "6558b85aab0b319e",
+   "text": "I disagree about \"stale on bottom\" approach. It would mean we should reverse our dialog order, and that sounds suspiciously like work. Since this is all volunteer effort, that means it will eventually fall in disfavor of the easier (lazier) way, I think. If a page needs refactoring, then go refactor it. That's [[ConsensusByDefault]]. Heck, that's what Alle was doing--- trying to learn the information and refactoring the material as he was going. I was complaing because it seems that he was often obscuring the signal further, rather then clarifying/distilling it."
+  },
+  {
+   "type": "markdown",
+   "id": "7fe5f63227520a2b",
+   "text": "As for your replies, you can go ahead and reply in place, if you really want to. But the lesson I've learn from our longer exchanges is to break my reply out, and the one I'd like you to take away from the change of Wiki software is that in reply notations often lose their definition in changes to software. I've done my best to guess which levels were by whom on the longer pages I've been updating to [[MediaWiki]] format, but its hard to know if I really got it correct. I suppose I should track down the WayBack Machine and see if it has old versions of [[WikiWorld]] on it to check their formating. Humm... and idea for the future, I suppose."
+  },
+  {
+   "type": "markdown",
+   "id": "7bf909fff4179a4a",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "8e577025fe6f052f",
+   "text": "[[JimScarver]] 13:37, 29 July 2006 (EDT) The old [[WikiWorld]] was still running the last I checked at [http://eies.net http://eies.net]"
+  },
+  {
+   "type": "markdown",
+   "id": "cc09b8d49a23c095",
+   "text": "## WRONG CamelBreath"
+  },
+  {
+   "type": "markdown",
+   "id": "7c3566152151282b",
+   "text": "Entertaining but wrong :-p We are all wrong.  Everything is wrong.  Everybody is wrong."
+  },
+  {
+   "type": "markdown",
+   "id": "cef392155fde3cb4",
+   "text": "I am excited that answers are emerging and we are all leaning and changing."
+  },
+  {
+   "type": "markdown",
+   "id": "5b5ed47cd70b8288",
+   "text": "Nobody has the answers.  Each issue presents a thesis and an antithesis, both wrong.  The synthesis of the thesis and antithesis is the HelgianDilectic and synthesis of knowledge."
+  },
+  {
+   "type": "markdown",
+   "id": "f0b0ee3dcc372448",
+   "text": "I am a very slow thinker.  But in time answers come, when their time comes.  Answers are begged by thesis and antithesis and synthesis comes when they holders of those views are able to transend the problem."
+  },
+  {
+   "type": "markdown",
+   "id": "87bba39cade47b14",
+   "text": "The direction is becoming clearer, hopefully I'll enter more soon and it may be self evident enough such that WE all agree.  You may have guessed it includes quotes in articles signed below and discussions signed with timestamps above."
+  },
+  {
+   "type": "markdown",
+   "id": "4f3bb2c3ad868a6f",
+   "text": "The issue of discussion ordering is not resolved, but what do you want, I am slow... or perhaps I should say WE are slow too."
+  },
+  {
+   "type": "markdown",
+   "id": "9429c3f914ebf19a",
+   "text": "I updated [[WE]] and [[KISS]]."
+  },
+  {
+   "type": "code",
+   "id": "79e2df16ba03cd8d",
+   "text": "-- JimScarver"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2006-07-14",
+    "story": []
+   },
+   "date": 1152968296000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "00b6f4bd8ea54504",
+   "item": {
+    "type": "markdown",
+    "id": "00b6f4bd8ea54504",
+    "text": "[[JimScarver]] 08:58, 15 July 2006 (EDT)"
+   },
+   "date": 1152968296001
+  },
+  {
+   "type": "add",
+   "id": "5f4406ff333ef47b",
+   "item": {
+    "type": "markdown",
+    "id": "5f4406ff333ef47b",
+    "text": "I am overwhelmed with excitement over the rebirth of [[[WikiWorld]] as a [[MediaWiki]], the spurt of activity here, the needful magically being done, and the new kindred spirit which has joined."
+   },
+   "after": "00b6f4bd8ea54504",
+   "date": 1152968296002
+  },
+  {
+   "type": "add",
+   "id": "e0a51354b1812c3b",
+   "item": {
+    "type": "markdown",
+    "id": "e0a51354b1812c3b",
+    "text": "I feel totally lost in the new structure as I am clueless as to how we should apply it.  Change is painful but necessary."
+   },
+   "after": "5f4406ff333ef47b",
+   "date": 1152968296003
+  },
+  {
+   "type": "add",
+   "id": "56796a9f679aa674",
+   "item": {
+    "type": "markdown",
+    "id": "56796a9f679aa674",
+    "text": "I have been very quiet here through my alternating times of unemployment frantically seeking employment and consulting gigs frantically meeting deliverables.  Though much of the time my voice has been active in [http://groups.yahoo.com/group/InfoPhysics http://groups.yahoo.com/group/InfoPhysics] but it has been silenced even there lately.  Truth has power only when its time has come.  All that has continued is my life in images at [http://whitescarver.com/gallery http://whitescarver.com/gallery] and a new collaboration zone [http://del.icio.us/jimscarver http://del.icio.us/jimscarver]"
+   },
+   "after": "e0a51354b1812c3b",
+   "date": 1152968296004
+  },
+  {
+   "type": "add",
+   "id": "132a3b13ab53580b",
+   "item": {
+    "type": "markdown",
+    "id": "132a3b13ab53580b",
+    "text": "We were up to 55 rabbits at [http://lesLapins.org http://lesLapins.org] now down to 45 I think.  Too much work still for my honey in serving the least of God's children.  She hates people but loves amimals.  Nobody but me could live with her it seems.  Not sure how anyone could live with me :-p"
+   },
+   "after": "56796a9f679aa674",
+   "date": 1152968296005
+  },
+  {
+   "type": "add",
+   "id": "02aebe7f39469f6a",
+   "item": {
+    "type": "markdown",
+    "id": "02aebe7f39469f6a",
+    "text": "I left stuff for Star on Alli's talk page but he didn't see it.  I like [[WE (from I and You to WE)]] better than [[WE]].  I am conemplating how we employ [[ConsensusByDefault]].  We need to add timing constraints it seems.  Without a delay element it becomes DictatorshipByDefault or TyrannyOfTheIndividual.  While we might hope to obey the [[SocialContract]] unilaterally, we lack the wisdom individually to do so.  I know this is not the place for such this but am too confused by change to know where to put anything.  PainIsGood.  No pain, no gain.  There is no blooming without pruning."
+   },
+   "after": "132a3b13ab53580b",
+   "date": 1152968296006
+  },
+  {
+   "type": "edit",
+   "id": "5f4406ff333ef47b",
+   "item": {
+    "type": "markdown",
+    "id": "5f4406ff333ef47b",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1152969086000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "8e0879977db74691",
+   "item": {
+    "type": "markdown",
+    "id": "8e0879977db74691",
+    "text": "I am overwhelmed with excitement over the rebirth of [[WikiWorld]] as a [[MediaWiki]], the spurt of activity here, the needful magically being done, and the new kindred spirit which has joined."
+   },
+   "after": "5f4406ff333ef47b",
+   "date": 1152969086001
+  },
+  {
+   "type": "edit",
+   "id": "02aebe7f39469f6a",
+   "item": {
+    "type": "markdown",
+    "id": "02aebe7f39469f6a",
+    "text": "I left stuff for Star on Alli's talk page but he didn't see it.  I like [[WE (from I and You to WE)]] better than [[WE]].  I am conemplating how we employ [[ConsensusByDefault]].  We need to add timing constraints it seems.  Without a delay element it becomes DictatorshipByDefault or TyrannyOfTheIndividual.  We also need, I think, a norm for butting objections in context, to be resulved later by third parties before changing stuff rather than on a discussion page.  While we might hope to obey the [[SocialContract]] unilaterally, we lack the wisdom individually to do so.  I know this is not the place for such talk, but am too confused by change to know where to put anything.  PainIsGood.  No pain, no gain.  There is no blooming without pruning."
+   },
+   "date": 1152969086002
+  },
+  {
+   "type": "add",
+   "id": "4053537cc3ead697",
+   "item": {
+    "type": "markdown",
+    "id": "4053537cc3ead697",
+    "text": "[[JimScarver]] 09:11, 15 July 2006 (EDT)"
+   },
+   "after": "02aebe7f39469f6a",
+   "date": 1152969086003
+  },
+  {
+   "type": "edit",
+   "id": "02aebe7f39469f6a",
+   "item": {
+    "type": "markdown",
+    "id": "02aebe7f39469f6a",
+    "text": "I left stuff for Star on Alli's talk page but he didn't see it.  I like [[WE (from I and You to WE)]] better than [[WE]].  I am conemplating how we employ [[ConsensusByDefault]].  We need to add timing constraints it seems.  Without a delay element it becomes DictatorshipByDefault or TyrannyOfTheIndividual.  We also need, I think, a norm for putting objections in context, to be resolved later by third parties before changing stuff rather than on a discussion page.  While we might hope to obey the [[SocialContract]] unilaterally, we lack the wisdom individually to do so.  I know this is not the place for such talk, but am too confused by change to know where to put anything.  PainIsGood.  No pain, no gain.  There is no blooming without pruning."
+   },
+   "date": 1152969280000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "edit",
+   "id": "132a3b13ab53580b",
+   "item": {
+    "type": "markdown",
+    "id": "132a3b13ab53580b",
+    "text": "We were up to 55 rabbits at [http://lesLapins.org http://lesLapins.org] now down to 45 I think.  Too much work still for my honey in serving the least of God's children.  She hates people but loves animals.  Nobody but me could live with her it seems.  Not sure how anyone could live with me :-p"
+   },
+   "date": 1153168682000,
+   "author": "StarPilot",
+   "summary": "Spelling fix"
+  },
+  {
+   "type": "add",
+   "id": "ee46267537dd86de",
+   "item": {
+    "type": "markdown",
+    "id": "ee46267537dd86de",
+    "text": "## Dear Diary"
+   },
+   "date": 1153170037000,
+   "author": "StarPilot",
+   "summary": "Reply to Jim"
+  },
+  {
+   "type": "add",
+   "id": "c95cfe5767186087",
+   "item": {
+    "type": "markdown",
+    "id": "c95cfe5767186087",
+    "text": "## Star's Reply"
+   },
+   "after": "4053537cc3ead697",
+   "date": 1153170037001
+  },
+  {
+   "type": "add",
+   "id": "ca8211e42ad98fb8",
+   "item": {
+    "type": "markdown",
+    "id": "ca8211e42ad98fb8",
+    "text": "[[JimScarver]], *we* have the [[WikiWorldCourt]] for our major disagreements. I don't think the dispute has reached that state. I actually considered taking a poll to see if it had, but since their is currently only the 4 of us active ATM (you, me, Ken, Alle), I didn't see a real need. The only dispute I have with him is over what I see as the loss of signal, and with you weighing in, I think you've effectively put a stop to it, as you are our BenignDictator."
+   },
+   "after": "c95cfe5767186087",
+   "date": 1153170037002
+  },
+  {
+   "type": "add",
+   "id": "10ebd9c455efeab3",
+   "item": {
+    "type": "markdown",
+    "id": "10ebd9c455efeab3",
+    "text": "If you like the alternative page better then the new [[WE]], then fix the [[WE]]. I liked our *original* [[WE]] better then either, although the new one is \"Alle approved\". He didn't like all of our sideline talk on the [[WE]] page, and clipped out half of it (but strangely didn't move the \"How I Know\" sidebar off the page). I simply refactored the page to the new Consensus. If you disagree, you know the drill--- [[ConsensusByDefault]]! Go fix it. Although I thought you'd like my version. Other then it being you know... organized. ;)"
+   },
+   "after": "ca8211e42ad98fb8",
+   "date": 1153170037003
+  },
+  {
+   "type": "add",
+   "id": "67d912d92c137eb1",
+   "item": {
+    "type": "markdown",
+    "id": "67d912d92c137eb1",
+    "text": "[[ConsensusByDefault]] isn't a dictatorship. It's a simple time delayed dialog leading to synthesis. It's a message, proprogating into the future for an unknown amount of time. Eventually, it is recieved by an unknown amount of parties. One of those future recievers will then emit a signal in response. There can be no dictatorship, because all can recieve the signal and all can respond with their own signal. A chain of signals may be lost to entropy now and then, but it still isn't a dictatorship. No one person at this Wiki can get their way. Well, no one but you, since you pay the bills. ;-)"
+   },
+   "after": "10ebd9c455efeab3",
+   "date": 1153170037004
+  },
+  {
+   "type": "add",
+   "id": "1feef0ec92e56dc4",
+   "item": {
+    "type": "markdown",
+    "id": "1feef0ec92e56dc4",
+    "text": "Did you really say \"Tyranny of the Individual\"? LOL! Now, that's funny. Why is everything a Tyranny of some kind?"
+   },
+   "after": "67d912d92c137eb1",
+   "date": 1153170037005
+  },
+  {
+   "type": "add",
+   "id": "3080e4be17ef5501",
+   "item": {
+    "type": "markdown",
+    "id": "3080e4be17ef5501",
+    "text": "Glad to see you back! Good luck with the steady employment!"
+   },
+   "after": "1feef0ec92e56dc4",
+   "date": 1153170037006
+  },
+  {
+   "type": "add",
+   "id": "6b3a9c74e535b21f",
+   "item": {
+    "type": "markdown",
+    "id": "6b3a9c74e535b21f",
+    "text": "---StarPilot 17:00, 17 July 2006 (EDT)"
+   },
+   "after": "3080e4be17ef5501",
+   "date": 1153170037007
+  },
+  {
+   "type": "edit",
+   "id": "00b6f4bd8ea54504",
+   "item": {
+    "type": "markdown",
+    "id": "00b6f4bd8ea54504",
+    "text": "[[JimScarver]] 08:58, 15 July 2006 (EDT) [[DearDiary]],"
+   },
+   "date": 1153581230000,
+   "author": "JimScarver",
+   "summary": "reply, norms,  [[WE]]"
+  },
+  {
+   "type": "remove",
+   "id": "5f4406ff333ef47b",
+   "date": 1153581230001
+  },
+  {
+   "type": "add",
+   "id": "35e8f2b1d10c5a45",
+   "item": {
+    "type": "markdown",
+    "id": "35e8f2b1d10c5a45",
+    "text": "## Jim's Answer? [[JimScarver]] 11:13, 22 July 2006 (EDT)"
+   },
+   "after": "6b3a9c74e535b21f",
+   "date": 1153581230002
+  },
+  {
+   "type": "add",
+   "id": "361f17e11d570f00",
+   "item": {
+    "type": "markdown",
+    "id": "361f17e11d570f00",
+    "text": "I feel like answering each issue in place within your reply.  This was our practice, but it has issues."
+   },
+   "after": "35e8f2b1d10c5a45",
+   "date": 1153581230003
+  },
+  {
+   "type": "add",
+   "id": "a6474c86648d2768",
+   "item": {
+    "type": "markdown",
+    "id": "a6474c86648d2768",
+    "text": "This is what I meant by raising issues \"in context\" in an article well in advance of going to [[WikiWorldCourt]]."
+   },
+   "after": "361f17e11d570f00",
+   "date": 1153581230004
+  },
+  {
+   "type": "add",
+   "id": "4732b5205bf459e6",
+   "item": {
+    "type": "markdown",
+    "id": "4732b5205bf459e6",
+    "text": "This is what Alli objects to, and he has a valid point.  Our discussion quickly became so interrupted by dialog with so many threads that the network of interactions exposed linearly without time global ordering became unintelligable."
+   },
+   "after": "a6474c86648d2768",
+   "date": 1153581230005
+  },
+  {
+   "type": "add",
+   "id": "4c79e0ef749cbdf1",
+   "item": {
+    "type": "markdown",
+    "id": "4c79e0ef749cbdf1",
+    "text": "Yet sometimes, adding \"notes/questions\" in context is desirable.  But when the issue is finished by the default of becomming stale after some period, it is probably better to move it to a discussion page."
+   },
+   "after": "4732b5205bf459e6",
+   "date": 1153581230006
+  },
+  {
+   "type": "add",
+   "id": "7e35c0d503e4ee4c",
+   "item": {
+    "type": "markdown",
+    "id": "7e35c0d503e4ee4c",
+    "text": "Other issues are when to put stuff at the top or move stuff to the bottom.  We want current information, summaries and news at the top, stale information, and stuff marginally on topic either down low on the page or moved elsewhere."
+   },
+   "after": "4c79e0ef749cbdf1",
+   "date": 1153581230007
+  },
+  {
+   "type": "add",
+   "id": "4c16aef463a05b88",
+   "item": {
+    "type": "markdown",
+    "id": "4c16aef463a05b88",
+    "text": "[[ToDo]]: I'm lost in the [[ToDo]] discussion but was thinking about introjecting issues and question in context with [[ToDo]]'s such that the one answering decides where to answer having seen the issue in context, relivant or not.  [[JimScarver]] 11:13, 22 July 2006 (EDT)"
+   },
+   "after": "7e35c0d503e4ee4c",
+   "date": 1153581230008
+  },
+  {
+   "type": "add",
+   "id": "053eb6e426277ecf",
+   "item": {
+    "type": "markdown",
+    "id": "053eb6e426277ecf",
+    "text": "Most ad-hoc stuff needs no \"done\" information.  Only tasks which are projects or steps in projects need more tracking."
+   },
+   "after": "4c16aef463a05b88",
+   "date": 1153581230009
+  },
+  {
+   "type": "add",
+   "id": "ef15f04909fd272c",
+   "item": {
+    "type": "markdown",
+    "id": "ef15f04909fd272c",
+    "text": "Yes, this discussion does not belong here......"
+   },
+   "after": "053eb6e426277ecf",
+   "date": 1153581230010
+  },
+  {
+   "type": "add",
+   "id": "0638afb4f7c9a09f",
+   "item": {
+    "type": "markdown",
+    "id": "0638afb4f7c9a09f",
+    "text": "---"
+   },
+   "after": "ef15f04909fd272c",
+   "date": 1153581230011
+  },
+  {
+   "type": "add",
+   "id": "ade47feb11644635",
+   "item": {
+    "type": "markdown",
+    "id": "ade47feb11644635",
+    "text": "## WE Definition"
+   },
+   "after": "0638afb4f7c9a09f",
+   "date": 1153581230012
+  },
+  {
+   "type": "add",
+   "id": "c036996d94b8b23a",
+   "item": {
+    "type": "markdown",
+    "id": "c036996d94b8b23a",
+    "text": "[[WE]] choose to be part of a [[CollectiveIntelligence]] here at [[WikiWorld]] and through all our connections everywhere."
+   },
+   "after": "ade47feb11644635",
+   "date": 1153581230013
+  },
+  {
+   "type": "add",
+   "id": "89bf1301afbfa31c",
+   "item": {
+    "type": "markdown",
+    "id": "89bf1301afbfa31c",
+    "text": "## How WE Become"
+   },
+   "after": "c036996d94b8b23a",
+   "date": 1153581230014
+  },
+  {
+   "type": "add",
+   "id": "3fa08a0534e437e2",
+   "item": {
+    "type": "markdown",
+    "id": "3fa08a0534e437e2",
+    "text": "[[WE]] are emerging [[CollectiveIntelligence]], different from what WE were. Growth requires that we recognize how what may have been right at one time to believe is changing in the evolution of civilization and what truths we are losing that continue to be relevant in the emerging new civilization."
+   },
+   "after": "89bf1301afbfa31c",
+   "date": 1153581230015
+  },
+  {
+   "type": "add",
+   "id": "4a3dc920be6f98ce",
+   "item": {
+    "type": "markdown",
+    "id": "4a3dc920be6f98ce",
+    "text": "## Why WE Become"
+   },
+   "after": "3fa08a0534e437e2",
+   "date": 1153581230016
+  },
+  {
+   "type": "add",
+   "id": "79a0370d34a96239",
+   "item": {
+    "type": "markdown",
+    "id": "79a0370d34a96239",
+    "text": "[[WE]] are a multi-national collaboration applying our shared principles, reason and resources toward a better tommorow of sustained growth and populating the ([[Talk:Populating the Marsfrontier]]) [[MarsFrontier]], the galaxy and beyond."
+   },
+   "after": "4a3dc920be6f98ce",
+   "date": 1153581230017
+  },
+  {
+   "type": "add",
+   "id": "0830fc9b1ea841dc",
+   "item": {
+    "type": "markdown",
+    "id": "0830fc9b1ea841dc",
+    "text": "---"
+   },
+   "after": "79a0370d34a96239",
+   "date": 1153581230018
+  },
+  {
+   "type": "add",
+   "id": "b44881b75d6da992",
+   "item": {
+    "type": "markdown",
+    "id": "b44881b75d6da992",
+    "text": "I suppose the idea the WE is just everyone is cool because we are all part of the collective intelligence whether we choose to or not.  But WE, in the sence I use it, are WE to the extent we are in the act of choosing to act as a collective intelligence rather than as individuals.  We are \"I\" when we act as individuals.  Alle and are each using it differently."
+   },
+   "after": "0830fc9b1ea841dc",
+   "date": 1153581230019
+  },
+  {
+   "type": "add",
+   "id": "a0e9ec4ae176e693",
+   "item": {
+    "type": "markdown",
+    "id": "a0e9ec4ae176e693",
+    "text": "I guess as the philosopher KingOfWikiWorld I use WE in the royal sence of speaking for the people.  Using \"I\" as Alle had suggested would be interpreted ambiguously.  Using WE meaning everybody adds no value and is unneeded.  WE should be defined unambiguously."
+   },
+   "after": "b44881b75d6da992",
+   "date": 1153581230020
+  },
+  {
+   "type": "edit",
+   "id": "79a0370d34a96239",
+   "item": {
+    "type": "markdown",
+    "id": "79a0370d34a96239",
+    "text": "[[WE]] are a multi-national collaboration applying our shared principles, reason and resources toward a better tommorow of sustained growth and populating the ([[Talk:Populating the Marsfrontier]]) [[MarsFrontier]], the galaxy and beyond, such that we may live [[TheGoodLife]] in our own way."
+   },
+   "date": 1153581913000,
+   "author": "JimScarver",
+   "summary": "finished it..."
+  },
+  {
+   "type": "add",
+   "id": "6948a1082a45bf82",
+   "item": {
+    "type": "markdown",
+    "id": "6948a1082a45bf82",
+    "text": "I think I add the above to the top of the new WE page.  I added the consepts you contributed to some extent but your presentation is indeed simpler to understand.  I is just not rigorous enough for my taste."
+   },
+   "after": "a0e9ec4ae176e693",
+   "date": 1153581913001
+  },
+  {
+   "type": "add",
+   "id": "0b17a2076da24088",
+   "item": {
+    "type": "markdown",
+    "id": "0b17a2076da24088",
+    "text": "## [[WE]] is a multiply reused"
+   },
+   "after": "6948a1082a45bf82",
+   "date": 1153776932000,
+   "author": "StarPilot",
+   "summary": "Reply to Jim"
+  },
+  {
+   "type": "add",
+   "id": "80c97d5d73b39ea8",
+   "item": {
+    "type": "markdown",
+    "id": "80c97d5d73b39ea8",
+    "text": "The problem is that *we* use [[WE]] in several levels. The [[WE]] that is, the ideal [[WE]], and the *we* that are here trying to uplift and change it to the ideal [[WE]]. You swap mostly between the latter two in your writing, but you occasionally reference the original. Indeed, its in my foggy memory that you are the one to first use it in the original and second fashion, and that's what galvanized my understanding that there is 3 *we*s here. [[WE]], [[WE]], [[WE]]! It sometimes take some puzzling to know which of the three you mean, but we try. ;-) I don't think we will be able to make it dis-ambigious though. We is just too common a pronoun."
+   },
+   "after": "0b17a2076da24088",
+   "date": 1153776932001
+  },
+  {
+   "type": "add",
+   "id": "77dff4a4c67425ed",
+   "item": {
+    "type": "markdown",
+    "id": "77dff4a4c67425ed",
+    "text": "You've always used the King Of [[WikiWorld]] any group including you. often, you are a group of one. But hey, it's still a group. At least in your own mind."
+   },
+   "after": "80c97d5d73b39ea8",
+   "date": 1153776932002
+  },
+  {
+   "type": "add",
+   "id": "6558b85aab0b319e",
+   "item": {
+    "type": "markdown",
+    "id": "6558b85aab0b319e",
+    "text": "I disagree about \"stale on bottom\" approach. It would mean we should reverse our dialog order, and that sounds suspiciously like work. Since this is all volunteer effort, that means it will eventually fall in disfavor of the easier (lazier) way, I think. If a page needs refactoring, then go refactor it. That's [[ConsensusByDefault]]. Heck, that's what Alle was doing--- trying to learn the information and refactoring the material as he was going. I was complaing because it seems that he was often obscuring the signal further, rather then clarifying/distilling it."
+   },
+   "after": "77dff4a4c67425ed",
+   "date": 1153776932003
+  },
+  {
+   "type": "add",
+   "id": "7fe5f63227520a2b",
+   "item": {
+    "type": "markdown",
+    "id": "7fe5f63227520a2b",
+    "text": "As for your replies, you can go ahead and reply in place, if you really want to. But the lesson I've learn from our longer exchanges is to break my reply out, and the one I'd like you to take away from the change of Wiki software is that in reply notations often lose their definition in changes to software. I've done my best to guess which levels were by whom on the longer pages I've been updating to [[MediaWiki]] format, but its hard to know if I really got it correct. I suppose I should track down the WayBack Machine and see if it has old versions of [[WikiWorld]] on it to check their formating. Humm... and idea for the future, I suppose."
+   },
+   "after": "6558b85aab0b319e",
+   "date": 1153776932004
+  },
+  {
+   "type": "add",
+   "id": "7bf909fff4179a4a",
+   "item": {
+    "type": "markdown",
+    "id": "7bf909fff4179a4a",
+    "text": "---StarPilot"
+   },
+   "after": "7fe5f63227520a2b",
+   "date": 1153776932005
+  },
+  {
+   "type": "edit",
+   "id": "0b17a2076da24088",
+   "item": {
+    "type": "markdown",
+    "id": "0b17a2076da24088",
+    "text": "## [[WE]] is a multiply defined term"
+   },
+   "date": 1153776967000,
+   "author": "StarPilot",
+   "summary": "/* [[WE]] is a multiply reused */ Section rename"
+  },
+  {
+   "type": "add",
+   "id": "8e577025fe6f052f",
+   "item": {
+    "type": "markdown",
+    "id": "8e577025fe6f052f",
+    "text": "The old [[WikiWorld]] was still running the last I checked at [http://eies.net http://eies.net]"
+   },
+   "after": "7bf909fff4179a4a",
+   "date": 1154165222000,
+   "author": "JimScarver",
+   "summary": "The old WikiWorld was still running the last I checked at http://eies.net"
+  },
+  {
+   "type": "edit",
+   "id": "8e577025fe6f052f",
+   "item": {
+    "type": "markdown",
+    "id": "8e577025fe6f052f",
+    "text": "[[JimScarver]] 13:37, 29 July 2006 (EDT) The old [[WikiWorld]] was still running the last I checked at [http://eies.net http://eies.net]"
+   },
+   "date": 1154194664000,
+   "author": "JimScarver",
+   "summary": "no answers yet"
+  },
+  {
+   "type": "add",
+   "id": "cc09b8d49a23c095",
+   "item": {
+    "type": "markdown",
+    "id": "cc09b8d49a23c095",
+    "text": "## WRONG CamelBreath"
+   },
+   "after": "8e577025fe6f052f",
+   "date": 1154194664001
+  },
+  {
+   "type": "add",
+   "id": "7c3566152151282b",
+   "item": {
+    "type": "markdown",
+    "id": "7c3566152151282b",
+    "text": "Entertaining but wrong :-p We are all wrong.  Everything is wrong.  Everybody is wrong."
+   },
+   "after": "cc09b8d49a23c095",
+   "date": 1154194664002
+  },
+  {
+   "type": "add",
+   "id": "cef392155fde3cb4",
+   "item": {
+    "type": "markdown",
+    "id": "cef392155fde3cb4",
+    "text": "I am excited that answers are emerging and we are all leaning and changing."
+   },
+   "after": "7c3566152151282b",
+   "date": 1154194664003
+  },
+  {
+   "type": "add",
+   "id": "5b5ed47cd70b8288",
+   "item": {
+    "type": "markdown",
+    "id": "5b5ed47cd70b8288",
+    "text": "Nobody has the answers.  Each issue presents a thesis and an antithesis, both wrong.  The synthesis of the thesis and antithesis is the HelgianDilectic and synthesis of knowledge."
+   },
+   "after": "cef392155fde3cb4",
+   "date": 1154194664004
+  },
+  {
+   "type": "add",
+   "id": "f0b0ee3dcc372448",
+   "item": {
+    "type": "markdown",
+    "id": "f0b0ee3dcc372448",
+    "text": "I am a very slow thinker.  But in time answers come, when their time comes.  Answers are begged by thesis and antithesis and synthesis comes when they holders of those views are able to transend the problem."
+   },
+   "after": "5b5ed47cd70b8288",
+   "date": 1154194664005
+  },
+  {
+   "type": "add",
+   "id": "87bba39cade47b14",
+   "item": {
+    "type": "markdown",
+    "id": "87bba39cade47b14",
+    "text": "The direction is becoming clearer, hopefully I'll enter more soon and it may be self evident enough such that WE all agree.  You may have guessed it includes quotes in articles signed below and discussions signed with timestamps above."
+   },
+   "after": "f0b0ee3dcc372448",
+   "date": 1154194664006
+  },
+  {
+   "type": "add",
+   "id": "4f3bb2c3ad868a6f",
+   "item": {
+    "type": "markdown",
+    "id": "4f3bb2c3ad868a6f",
+    "text": "The issue of discussion ordering is not resolved, but what do you want, I am slow... or perhaps I should say WE are slow too."
+   },
+   "after": "87bba39cade47b14",
+   "date": 1154194664007
+  },
+  {
+   "type": "add",
+   "id": "9429c3f914ebf19a",
+   "item": {
+    "type": "markdown",
+    "id": "9429c3f914ebf19a",
+    "text": "I updated [[WE]] and [[KISS]]."
+   },
+   "after": "4f3bb2c3ad868a6f",
+   "date": 1154194664008
+  },
+  {
+   "type": "add",
+   "id": "79e2df16ba03cd8d",
+   "item": {
+    "type": "code",
+    "id": "79e2df16ba03cd8d",
+    "text": "-- JimScarver"
+   },
+   "after": "9429c3f914ebf19a",
+   "date": 1154194664009
+  },
+  {
+   "type": "remove",
+   "id": "a6474c86648d2768",
+   "date": 1154200877000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Jim's Answer? [[User:JimScarver|JimScarver]] 11:13, 22 July 2006 (EDT) */"
+  },
+  {
+   "type": "edit",
+   "id": "4732b5205bf459e6",
+   "item": {
+    "type": "markdown",
+    "id": "4732b5205bf459e6",
+    "text": "This is what Alle objects to, and he has a valid point.  Our discussion quickly became so interrupted by dialog with so many threads that the network of interactions exposed linearly without time global ordering became unintelligable."
+   },
+   "date": 1154204318000,
+   "author": "KenSchry",
+   "summary": "/* Jim's Answer? [[User:JimScarver|JimScarver]] 11:13, 22 July 2006 (EDT) */"
+  },
+  {
+   "type": "remove",
+   "id": "4c16aef463a05b88",
+   "date": 1154204318001
+  }
+ ]
+}

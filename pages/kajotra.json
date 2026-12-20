@@ -1,0 +1,352 @@
+{
+ "title": "KaJoTra",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b7eb7a1f76fe60ab",
+   "text": "An acronym for [[JohnScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "3a7ade14dfe908e4",
+   "text": "[[StopSpamNow]] -Peace at last with new spam filters."
+  },
+  {
+   "type": "markdown",
+   "id": "175c9677f287c8c8",
+   "text": "WirelessNow -Wires are obsolete."
+  },
+  {
+   "type": "markdown",
+   "id": "7086979c50500de1",
+   "text": "HumaneInterfaceRevolution -Key boards and Monitors are obsolete."
+  },
+  {
+   "type": "markdown",
+   "id": "593e0355dd22d112",
+   "text": "CollectiveConscious -Dose not exist, but it really does, and you cant prove it by its own logic, because the proof hides recursively."
+  },
+  {
+   "type": "markdown",
+   "id": "c0924e6d2696cb7b",
+   "text": "[[RecursiveReasoning]] - The solutions lie with in the problems properties of creation. How was the problem created in the first place. Well maybe there never was a problem."
+  },
+  {
+   "type": "markdown",
+   "id": "750282d5d4a48f88",
+   "text": "[[TheLogicIsWrong]] - Why do we live in such ill-logic."
+  },
+  {
+   "type": "markdown",
+   "id": "82328110842ce02c",
+   "text": "My \"Free\" Ware"
+  },
+  {
+   "type": "markdown",
+   "id": "845c7fde2e666d75",
+   "text": "The cannot live without freeware==== These have saved my ass."
+  },
+  {
+   "type": "markdown",
+   "id": "635a26d834a880a0",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "6feda28ba4c40e84",
+   "text": "- ZoneAlarm - www.zonelabs.com\n- Sypbot search and destroy - www.safer-networking.org - not so stable on W2k but it works.\n- AntiVir 6 -  www.free-av.com - anti virus that is free free free.\n- Odi's DOS tools for long file names www.odi.ch/prog/lfn/index.php"
+  },
+  {
+   "type": "markdown",
+   "id": "e0a3348953632452",
+   "text": "The very cool and free===="
+  },
+  {
+   "type": "markdown",
+   "id": "d215a0920a5596f1",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "a69becd62e770295",
+   "text": "- aida32 - www.aida32.hu - Network autiting and reporting tool. Has command line switches.\n- zipgenius - www.zipgenius.it - a free zipping tool. Note: Winzip is better but its not free.\n- cutePDF - www.acrosoftware.com  - a PDF printer that uses and includes ghostscript - Acrobat readable.\n- Irfanview - www.irfanview.com - Has command line switches. It can hide in batch mode."
+  },
+  {
+   "type": "markdown",
+   "id": "158e26f6adf0cf8b",
+   "text": "Other sites that can save your ass."
+  },
+  {
+   "type": "markdown",
+   "id": "b3b68aba1a893997",
+   "text": "- www.bootdisk.com\n- www.startdisk.com\n- www.nu2.nu"
+  },
+  {
+   "type": "markdown",
+   "id": "ed277091ce89e6c1",
+   "text": "Also, don't forget www.simtel.com but it throws popups at you now."
+  },
+  {
+   "type": "markdown",
+   "id": "63cfa78a9dd83434",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e7e73136c80b15ff",
+   "text": "I run SpyBotS&D on both Windows 2K Pro and Windows XP. I have had ZERO problems with it. Whenever I install it on a new machine of mine, I go and donate another $5 to the author via [[PayPal]]. Although **recently**, I ran into an odd problem. The mirror for updates was down, and so SpyBotS&D **looked** as if it was frozen dead. Swapping out the mirror setting for it to a live one fixed that situation. Oh well... network calls on Windows will often look up on you, regardless of what you put in for a time out maximum."
+  },
+  {
+   "type": "markdown",
+   "id": "3511d31be75a3009",
+   "text": "I am surprised you do not have PFE (Programmer's File Editor) listed. The author's site is hard to find, but the program itself is available from most major download sites. It's saved my bacon quite a few times. Great Freeware."
+  },
+  {
+   "type": "markdown",
+   "id": "dbf60e4bad3d7109",
+   "text": "---StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "KaJoTra",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "b7eb7a1f76fe60ab",
+   "item": {
+    "type": "markdown",
+    "id": "b7eb7a1f76fe60ab",
+    "text": "An acronym for [[JohnScarver]]"
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "3a7ade14dfe908e4",
+   "item": {
+    "type": "markdown",
+    "id": "3a7ade14dfe908e4",
+    "text": "[[StopSpamNow]] -Peace at last with new spam filters."
+   },
+   "after": "b7eb7a1f76fe60ab",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "175c9677f287c8c8",
+   "item": {
+    "type": "markdown",
+    "id": "175c9677f287c8c8",
+    "text": "WirelessNow -Wires are obsolete."
+   },
+   "after": "3a7ade14dfe908e4",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "7086979c50500de1",
+   "item": {
+    "type": "markdown",
+    "id": "7086979c50500de1",
+    "text": "HumaneInterfaceRevolution -Key boards and Monitors are obsolete."
+   },
+   "after": "175c9677f287c8c8",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "593e0355dd22d112",
+   "item": {
+    "type": "markdown",
+    "id": "593e0355dd22d112",
+    "text": "CollectiveConscious -Dose not exist, but it really does, and you cant prove it by its own logic, because the proof hides recursively."
+   },
+   "after": "7086979c50500de1",
+   "date": 1151876433005
+  },
+  {
+   "type": "add",
+   "id": "c0924e6d2696cb7b",
+   "item": {
+    "type": "markdown",
+    "id": "c0924e6d2696cb7b",
+    "text": "[[RecursiveReasoning]] - The solutions lie with in the problems properties of creation. How was the problem created in the first place. Well maybe there never was a problem."
+   },
+   "after": "593e0355dd22d112",
+   "date": 1151876433006
+  },
+  {
+   "type": "add",
+   "id": "750282d5d4a48f88",
+   "item": {
+    "type": "markdown",
+    "id": "750282d5d4a48f88",
+    "text": "[[TheLogicIsWrong]] - Why do we live in such ill-logic."
+   },
+   "after": "c0924e6d2696cb7b",
+   "date": 1151876433007
+  },
+  {
+   "type": "add",
+   "id": "82328110842ce02c",
+   "item": {
+    "type": "markdown",
+    "id": "82328110842ce02c",
+    "text": "My \"Free\" Ware"
+   },
+   "after": "750282d5d4a48f88",
+   "date": 1151876433008
+  },
+  {
+   "type": "add",
+   "id": "845c7fde2e666d75",
+   "item": {
+    "type": "markdown",
+    "id": "845c7fde2e666d75",
+    "text": "The cannot live without freeware==== These have saved my ass."
+   },
+   "after": "82328110842ce02c",
+   "date": 1151876433009
+  },
+  {
+   "type": "add",
+   "id": "635a26d834a880a0",
+   "item": {
+    "type": "markdown",
+    "id": "635a26d834a880a0",
+    "text": "## =="
+   },
+   "after": "845c7fde2e666d75",
+   "date": 1151876433010
+  },
+  {
+   "type": "add",
+   "id": "6feda28ba4c40e84",
+   "item": {
+    "type": "markdown",
+    "id": "6feda28ba4c40e84",
+    "text": "- ZoneAlarm - www.zonelabs.com\n- Sypbot search and destroy - www.safer-networking.org - not so stable on W2k but it works.\n- AntiVir 6 -  www.free-av.com - anti virus that is free free free.\n- Odi's DOS tools for long file names www.odi.ch/prog/lfn/index.php"
+   },
+   "after": "635a26d834a880a0",
+   "date": 1151876433011
+  },
+  {
+   "type": "add",
+   "id": "e0a3348953632452",
+   "item": {
+    "type": "markdown",
+    "id": "e0a3348953632452",
+    "text": "The very cool and free===="
+   },
+   "after": "6feda28ba4c40e84",
+   "date": 1151876433012
+  },
+  {
+   "type": "add",
+   "id": "d215a0920a5596f1",
+   "item": {
+    "type": "markdown",
+    "id": "d215a0920a5596f1",
+    "text": "## =="
+   },
+   "after": "e0a3348953632452",
+   "date": 1151876433013
+  },
+  {
+   "type": "add",
+   "id": "a69becd62e770295",
+   "item": {
+    "type": "markdown",
+    "id": "a69becd62e770295",
+    "text": "- aida32 - www.aida32.hu - Network autiting and reporting tool. Has command line switches.\n- zipgenius - www.zipgenius.it - a free zipping tool. Note: Winzip is better but its not free.\n- cutePDF - www.acrosoftware.com  - a PDF printer that uses and includes ghostscript - Acrobat readable.\n- Irfanview - www.irfanview.com - Has command line switches. It can hide in batch mode."
+   },
+   "after": "d215a0920a5596f1",
+   "date": 1151876433014
+  },
+  {
+   "type": "add",
+   "id": "158e26f6adf0cf8b",
+   "item": {
+    "type": "markdown",
+    "id": "158e26f6adf0cf8b",
+    "text": "Other sites that can save your ass."
+   },
+   "after": "a69becd62e770295",
+   "date": 1151876433015
+  },
+  {
+   "type": "add",
+   "id": "b3b68aba1a893997",
+   "item": {
+    "type": "markdown",
+    "id": "b3b68aba1a893997",
+    "text": "- www.bootdisk.com\n- www.startdisk.com\n- www.nu2.nu"
+   },
+   "after": "158e26f6adf0cf8b",
+   "date": 1151876433016
+  },
+  {
+   "type": "add",
+   "id": "ed277091ce89e6c1",
+   "item": {
+    "type": "markdown",
+    "id": "ed277091ce89e6c1",
+    "text": "Also, don't forget www.simtel.com but it throws popups at you now."
+   },
+   "after": "b3b68aba1a893997",
+   "date": 1151876433017
+  },
+  {
+   "type": "add",
+   "id": "63cfa78a9dd83434",
+   "item": {
+    "type": "markdown",
+    "id": "63cfa78a9dd83434",
+    "text": "---"
+   },
+   "after": "ed277091ce89e6c1",
+   "date": 1151876433018
+  },
+  {
+   "type": "add",
+   "id": "e7e73136c80b15ff",
+   "item": {
+    "type": "markdown",
+    "id": "e7e73136c80b15ff",
+    "text": "I run SpyBotS&D on both Windows 2K Pro and Windows XP. I have had ZERO problems with it. Whenever I install it on a new machine of mine, I go and donate another $5 to the author via [[PayPal]]. Although **recently**, I ran into an odd problem. The mirror for updates was down, and so SpyBotS&D **looked** as if it was frozen dead. Swapping out the mirror setting for it to a live one fixed that situation. Oh well... network calls on Windows will often look up on you, regardless of what you put in for a time out maximum."
+   },
+   "after": "63cfa78a9dd83434",
+   "date": 1151876433019
+  },
+  {
+   "type": "add",
+   "id": "3511d31be75a3009",
+   "item": {
+    "type": "markdown",
+    "id": "3511d31be75a3009",
+    "text": "I am surprised you do not have PFE (Programmer's File Editor) listed. The author's site is hard to find, but the program itself is available from most major download sites. It's saved my bacon quite a few times. Great Freeware."
+   },
+   "after": "e7e73136c80b15ff",
+   "date": 1151876433020
+  },
+  {
+   "type": "add",
+   "id": "dbf60e4bad3d7109",
+   "item": {
+    "type": "markdown",
+    "id": "dbf60e4bad3d7109",
+    "text": "---StarPilot"
+   },
+   "after": "3511d31be75a3009",
+   "date": 1151876433021
+  }
+ ]
+}

@@ -1,0 +1,736 @@
+{
+ "title": "Truth",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "53148df96463c601",
+   "text": "==== Mathematical Truth"
+  },
+  {
+   "type": "markdown",
+   "id": "8f07fbac1c0537fa",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "664e1c0e9cf8ae83",
+   "text": "Truth in mathematics is absolute.  Given a set of axioms, determine statement that are true and statements that are false.  A major exception arises in [[ClassicalLogic]] occurs when proof by induction is applied and decidability has not been shown.  And even this realm of absolute truth is subject to the [[LawOfExceptions]]. ==== Scientific Truth"
+  },
+  {
+   "type": "markdown",
+   "id": "941c32fe194d6b9e",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "be7664d5d078e4fb",
+   "text": "Scientific truth is based on measurement.  It makes statements that are objective because they can be tested by experiment. ==== Popular Scientific Truth"
+  },
+  {
+   "type": "markdown",
+   "id": "28206b9201bdd7a9",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ad63ef56c9616d63",
+   "text": "What people believe is scientific Truth rarely corresponds to real Science."
+  },
+  {
+   "type": "markdown",
+   "id": "850fe2910d09024d",
+   "text": "==== Personal Truth"
+  },
+  {
+   "type": "markdown",
+   "id": "de5c536f78d065a5",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "a919d58341e48ac7",
+   "text": "Subjective truths are merely beliefs objectively.  subjectively, however, these Truth are consistent with our life's experience and constitute the most powerful truths. ==== [[GroupThink]]"
+  },
+  {
+   "type": "markdown",
+   "id": "383bcbe6b6eff078",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "db9fcda8cef766c8",
+   "text": "[[GroupThink]] is the lowest common denominator of shared Personal Truth. ==== Spiritual Truth"
+  },
+  {
+   "type": "markdown",
+   "id": "8da40d685e424a32",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "936552feba6f226f",
+   "text": "Spiritual Truth is highest level of shared Personal Truth.  It includes group hysteria and religion.  It may involve animals as well as humans as it manifests common perception or feeling in the world of ideas rather than the concrete. I feel more with God in the presences of animals than with humans. - anonymous"
+  },
+  {
+   "type": "markdown",
+   "id": "8dfefc530b05cadf",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "83bac851f8b18bbe",
+   "text": "The Nature of Truth (originally from [http://informationphysics.com/InformationPhysics.html http://informationphysics.com/InformationPhysics.html] )"
+  },
+  {
+   "type": "markdown",
+   "id": "487ae8eb0ef5ee52",
+   "text": "Truth with a capital “T” has become a religious issue independent of science.  The following discussion is intended to distinguish the various meanings of Truth from its objective usage in this paper and its relationship to truth-values in information physics.  It is not intended as a sermon but it is hoped that this will help to demystify Truth as it applies to knowledge."
+  },
+  {
+   "type": "markdown",
+   "id": "1cee5d643ba53d85",
+   "text": "The history of Truth in western thought has a sworded past.  It is what I call the “Truth Wars” in which all scientists are, in principle, crusaders.  For early Man, truth was simple, it was what the gods wanted it to be and everybody thought they knew what that was."
+  },
+  {
+   "type": "markdown",
+   "id": "f3c43e5d0609b0c8",
+   "text": "The first real heretic was Socrates who taught that we don’t know what we think we know.  He chose death over agreement that Man has any real knowledge of the nature of God.  People hate to be told they don’t know what they think they know.  It is no wonder he was put to death."
+  },
+  {
+   "type": "markdown",
+   "id": "fc96cdb57aa11869",
+   "text": "His student Plato applied the critical thinking of Socrates to define classical logic, as we know it.  Truth, according to Plato, by God given axiom, has a value of True or False, and there exists in Nature no third alternative."
+  },
+  {
+   "type": "markdown",
+   "id": "ad59cd80e203bb3e",
+   "text": "Plato’s student Aristotle applied this “Law of the excluded middle” to all aspects of how the physical world behaves.  And his philosophy ruled through the dark ages."
+  },
+  {
+   "type": "markdown",
+   "id": "92636e0c406c264f",
+   "text": "Aristotle had proclaimed that surely a heavier body would fall faster than a light body. But along came another heretic.  Galileo reasoned that if you attach a light body to a heavy body with a thread there was a contradiction.  The system of the two bodies would be heavier than either alone and fall faster, but the drag of the lighter body should make them fall slower, so, he reasoned, all bodies must fall at the same speed.  But no one would believe him, after all Aristotle’s reasoning was impeccable and unquestioned.  So Galileo fudged some experiments to prove his point spawning Science, as we know it.  Truth, again, became whatever God wants it to be, but it is measurable by experiment."
+  },
+  {
+   "type": "markdown",
+   "id": "37821e5e162a9e42",
+   "text": "Newton resurrected Plato’s logic demonstrating that with mathematics assisted by experimental results we could explain everything in the universe exactly.   Plato was absolved, and absolute Platonic Truth reigned through the age of reason."
+  },
+  {
+   "type": "markdown",
+   "id": "33e143853e4705de",
+   "text": "Experiments in the late nineteenth century began to cast doubts on the accuracy of Newton’s model.  Then early last century Einstein noticed a slight problem.  It had been determined by experiment that light had a finite speed. Einstein reasoned that if you could exceed the speed of light you would turn cause and effect topsy-turvy.  For Einstein this was absolutely absurd and clearly the universe could not work this way.  It must be impossible to get someplace before you arrive.  It was apparent that Newton’s truths had limited context.  But Einstein himself resurrected logic by creating a mathimagical extrapolation between Newton’s physics and the world of relativity.  He postulated that Plato’s Truth lived on in the mathematical realm where there is no preferred observer."
+  },
+  {
+   "type": "markdown",
+   "id": "9252925ff764dff9",
+   "text": "Just as Hilbert was proclaiming the impending triumph of rationalism in science the next attack on the nature of truth came as a rebellion from within mathematics itself.  Godel showed that no complete logical system is self-consistent.  Paradox in complete systems is unavoidable.  Turing, father of computation theory, who invented the Universal Computing Machine that could solve any problem ran into a related problem, not all problems are solvable."
+  },
+  {
+   "type": "markdown",
+   "id": "de30b1f28720acb5",
+   "text": "The computer I am typing on along with the Internet it is connected to, by equivalence to a Turing machine, is a complete logical system.  This alone is sufficient reason to presume that the universe itself must be a complete logical system.  There for, by Godel’s theorem, the universe is not self consistent."
+  },
+  {
+   "type": "markdown",
+   "id": "e2a9baba6de75665",
+   "text": "Can it really be true that the universe itself does not abhor absurdity?  Godel and then Turing contradicted Plato’s law of the excluded middle by showing that not all questions are answerable, yet most philosophers in the early twenty-first century either remain in a state of denial, or have simply abandoned the quest for true objectivity.  By Godel’s theorem it is clear, that all truth is relative to logical context."
+  },
+  {
+   "type": "markdown",
+   "id": "57f66ec5277540d7",
+   "text": "By Godel’s theorem the consistent system of the un-preferred observer that Einstein imagined does not exist in mathematics, or the universe.  By extension Aristotle-ian axioms of mathematics, including Plato’s logic and even number theory are all ultimately arbitrary."
+  },
+  {
+   "type": "markdown",
+   "id": "bc681139cb6b684c",
+   "text": "Godel’s theorem demands that Science revisits all proofs by induction and prove decidability first, and that Science address the relative nature of truth."
+  },
+  {
+   "type": "markdown",
+   "id": "ea614eafbfc08b3c",
+   "text": "Any scientist shivers at the though of relative truth, it seems counter to everything Science stands for.  Yet defining a consistent logical context for truths is not a bad thing, it just requires that we reformulate all of physics in terms of a logical window, or window of observation.  This restores objectivity to Science.  It is really no big deal that not all problems are solvable.  The important thing to science is that any real problems can be solved if you limit the logical context of the problem.  Knowledge and objectivity is gained by answering the problem in as many consistent contexts as you can."
+  },
+  {
+   "type": "markdown",
+   "id": "29c6249cf1dbba73",
+   "text": "In 1955, Shannon ignoring the law of the excluded middle redefined truth as a conditional probability.  In Shannon’s model we receive bits (truth values) of information about the state of some logical system and each bit reduces our uncertainty about the state of the system by one half.  This view of truth leads naturally to an information systems model of the universe."
+  },
+  {
+   "type": "markdown",
+   "id": "32a1f0604d94debe",
+   "text": "If we are to say we truly understand something, we must explore the various relevant contexts where it may be true, false, probably true, probably false, undecidable, incomputable, incomprehensible, irrelevant or however Truth chooses to manifest itself. The bottom line is that Man cannot dictate the nature of objective truth, as scientists we must discover how truth is manifest."
+  },
+  {
+   "type": "markdown",
+   "id": "cea9bbe178c7a00b",
+   "text": "In eastern thought there is no parallel to Platonic reasoning.  Ancient Indian writings convey a model of causality that seems to mirror quantum causality.  Perhaps the quantum is not nearly so strange as Platonic thinking might lead us to believe."
+  },
+  {
+   "type": "markdown",
+   "id": "8ffc9df3155a73dc",
+   "text": "In the information systems model, bits simply represent alternatives.  One is generally considered true and zero false.  This assignment however is an arbitrary one.  Bits distinguish between alternatives, hot or cold, up or down or true or false. The Truth of a bit of information does not have a value of zero or one; it is the correct value of the bit based on the alternatives it represents.  In information physics the Truth of a bit is not its value per se, it is how the bit is manifest."
+  },
+  {
+   "type": "markdown",
+   "id": "63f9a0585c3bb534",
+   "text": "Role of Mathematics"
+  },
+  {
+   "type": "markdown",
+   "id": "beef1228410bbee2",
+   "text": "Science is a slave to experiment not mathematics.  But even though the basic axioms of arithmetic are not God given, they are immensely useful.  It would be folly underestimate the power of mathematics."
+  },
+  {
+   "type": "markdown",
+   "id": "460df0b9fff9c9a2",
+   "text": "When I first read Einstein's proof of special relativity I was certain it must be a mathematical trick. He took Newton's equation for energy in a physical system and equated it with Maxwell's equation for the energy of light waves, after some basic simplifications, presto==== -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "3f5ee9eb379ed495",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "c34d49a7b1230205",
+   "text": "e=mc^2"
+  },
+  {
+   "type": "markdown",
+   "id": "839eba5bf9efea3f",
+   "text": "But guess what, the bomb exploded. I thought then, and still do, that he must have had some intuition about the relationship of matter and energy in order to do what he did without thinking it absurd. The fact remains that any high school algebra student could easily have derived the relationship if they simply believed in the mathematics."
+  },
+  {
+   "type": "markdown",
+   "id": "076893ed3499d43a",
+   "text": "Since Newton invented calculus to solve the equations of motion we have seen many new and different mathematical systems developed to help explain new phenomenon in nature.  It should be clear by now that nature is not going to oblige us by following our mathematics of choice."
+  },
+  {
+   "type": "markdown",
+   "id": "1746500ea61cb8f4",
+   "text": "In the information systems model we must be prepared to consider all possible mathematical systems and model the mathematics exhibited my nature what ever it happens to be.  We will find analogues to established mathematical disciplines no doubt, but they can only be derived once the unrestricted underlying logical structure has been identified."
+  },
+  {
+   "type": "markdown",
+   "id": "92ca305a67a205b2",
+   "text": "For information physicists it may be prudent to spend less time playing with numbers, as defined by Man, and more time looking at the nature of logical systems which correspond to nature as defined by God."
+  },
+  {
+   "type": "markdown",
+   "id": "a60650347a82a47b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c0910688a40e405b",
+   "text": "[[ClassicalLogic]], [[StatisticalThinking]], [[InformationPhysics]], [[WhoIsGod]], [[SeaOfLies]], [[PopularScience]], [[PositiveTruth]], [[NegativeTruth]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Truth",
+    "story": []
+   },
+   "date": 1151876443000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "53148df96463c601",
+   "item": {
+    "type": "markdown",
+    "id": "53148df96463c601",
+    "text": "==== Mathematical Truth"
+   },
+   "date": 1151876443001
+  },
+  {
+   "type": "add",
+   "id": "8f07fbac1c0537fa",
+   "item": {
+    "type": "markdown",
+    "id": "8f07fbac1c0537fa",
+    "text": "## =="
+   },
+   "after": "53148df96463c601",
+   "date": 1151876443002
+  },
+  {
+   "type": "add",
+   "id": "664e1c0e9cf8ae83",
+   "item": {
+    "type": "markdown",
+    "id": "664e1c0e9cf8ae83",
+    "text": "Truth in mathematics is absolute.  Given a set of axioms, determine statement that are true and statements that are false.  A major exception arises in [[ClassicalLogic]] occurs when proof by induction is applied and decidability has not been shown.  And even this realm of absolute truth is subject to the [[LawOfExceptions]]. ==== Scientific Truth"
+   },
+   "after": "8f07fbac1c0537fa",
+   "date": 1151876443003
+  },
+  {
+   "type": "add",
+   "id": "941c32fe194d6b9e",
+   "item": {
+    "type": "markdown",
+    "id": "941c32fe194d6b9e",
+    "text": "## =="
+   },
+   "after": "664e1c0e9cf8ae83",
+   "date": 1151876443004
+  },
+  {
+   "type": "add",
+   "id": "be7664d5d078e4fb",
+   "item": {
+    "type": "markdown",
+    "id": "be7664d5d078e4fb",
+    "text": "Scientific truth is based on measurement.  It makes statements that are objective because they can be tested by experiment. ==== Popular Scientific Truth"
+   },
+   "after": "941c32fe194d6b9e",
+   "date": 1151876443005
+  },
+  {
+   "type": "add",
+   "id": "28206b9201bdd7a9",
+   "item": {
+    "type": "markdown",
+    "id": "28206b9201bdd7a9",
+    "text": "## =="
+   },
+   "after": "be7664d5d078e4fb",
+   "date": 1151876443006
+  },
+  {
+   "type": "add",
+   "id": "ad63ef56c9616d63",
+   "item": {
+    "type": "markdown",
+    "id": "ad63ef56c9616d63",
+    "text": "What people believe is scientific Truth rarely corresponds to real Science."
+   },
+   "after": "28206b9201bdd7a9",
+   "date": 1151876443007
+  },
+  {
+   "type": "add",
+   "id": "850fe2910d09024d",
+   "item": {
+    "type": "markdown",
+    "id": "850fe2910d09024d",
+    "text": "==== Personal Truth"
+   },
+   "after": "ad63ef56c9616d63",
+   "date": 1151876443008
+  },
+  {
+   "type": "add",
+   "id": "de5c536f78d065a5",
+   "item": {
+    "type": "markdown",
+    "id": "de5c536f78d065a5",
+    "text": "## =="
+   },
+   "after": "850fe2910d09024d",
+   "date": 1151876443009
+  },
+  {
+   "type": "add",
+   "id": "a919d58341e48ac7",
+   "item": {
+    "type": "markdown",
+    "id": "a919d58341e48ac7",
+    "text": "Subjective truths are merely beliefs objectively.  subjectively, however, these Truth are consistent with our life's experience and constitute the most powerful truths. ==== [[GroupThink]]"
+   },
+   "after": "de5c536f78d065a5",
+   "date": 1151876443010
+  },
+  {
+   "type": "add",
+   "id": "383bcbe6b6eff078",
+   "item": {
+    "type": "markdown",
+    "id": "383bcbe6b6eff078",
+    "text": "## =="
+   },
+   "after": "a919d58341e48ac7",
+   "date": 1151876443011
+  },
+  {
+   "type": "add",
+   "id": "db9fcda8cef766c8",
+   "item": {
+    "type": "markdown",
+    "id": "db9fcda8cef766c8",
+    "text": "[[GroupThink]] is the lowest common denominator of shared Personal Truth. ==== Spiritual Truth"
+   },
+   "after": "383bcbe6b6eff078",
+   "date": 1151876443012
+  },
+  {
+   "type": "add",
+   "id": "8da40d685e424a32",
+   "item": {
+    "type": "markdown",
+    "id": "8da40d685e424a32",
+    "text": "## =="
+   },
+   "after": "db9fcda8cef766c8",
+   "date": 1151876443013
+  },
+  {
+   "type": "add",
+   "id": "936552feba6f226f",
+   "item": {
+    "type": "markdown",
+    "id": "936552feba6f226f",
+    "text": "Spiritual Truth is highest level of shared Personal Truth.  It includes group hysteria and religion.  It may involve animals as well as humans as it manifests common perception or feeling in the world of ideas rather than the concrete. I feel more with God in the presences of animals than with humans. - anonymous"
+   },
+   "after": "8da40d685e424a32",
+   "date": 1151876443014
+  },
+  {
+   "type": "add",
+   "id": "8dfefc530b05cadf",
+   "item": {
+    "type": "markdown",
+    "id": "8dfefc530b05cadf",
+    "text": "---"
+   },
+   "after": "936552feba6f226f",
+   "date": 1151876443015
+  },
+  {
+   "type": "add",
+   "id": "83bac851f8b18bbe",
+   "item": {
+    "type": "markdown",
+    "id": "83bac851f8b18bbe",
+    "text": "The Nature of Truth (originally from [http://informationphysics.com/InformationPhysics.html http://informationphysics.com/InformationPhysics.html] )"
+   },
+   "after": "8dfefc530b05cadf",
+   "date": 1151876443016
+  },
+  {
+   "type": "add",
+   "id": "487ae8eb0ef5ee52",
+   "item": {
+    "type": "markdown",
+    "id": "487ae8eb0ef5ee52",
+    "text": "Truth with a capital “T” has become a religious issue independent of science.  The following discussion is intended to distinguish the various meanings of Truth from its objective usage in this paper and its relationship to truth-values in information physics.  It is not intended as a sermon but it is hoped that this will help to demystify Truth as it applies to knowledge."
+   },
+   "after": "83bac851f8b18bbe",
+   "date": 1151876443017
+  },
+  {
+   "type": "add",
+   "id": "1cee5d643ba53d85",
+   "item": {
+    "type": "markdown",
+    "id": "1cee5d643ba53d85",
+    "text": "The history of Truth in western thought has a sworded past.  It is what I call the “Truth Wars” in which all scientists are, in principle, crusaders.  For early Man, truth was simple, it was what the gods wanted it to be and everybody thought they knew what that was."
+   },
+   "after": "487ae8eb0ef5ee52",
+   "date": 1151876443018
+  },
+  {
+   "type": "add",
+   "id": "f3c43e5d0609b0c8",
+   "item": {
+    "type": "markdown",
+    "id": "f3c43e5d0609b0c8",
+    "text": "The first real heretic was Socrates who taught that we don’t know what we think we know.  He chose death over agreement that Man has any real knowledge of the nature of God.  People hate to be told they don’t know what they think they know.  It is no wonder he was put to death."
+   },
+   "after": "1cee5d643ba53d85",
+   "date": 1151876443019
+  },
+  {
+   "type": "add",
+   "id": "fc96cdb57aa11869",
+   "item": {
+    "type": "markdown",
+    "id": "fc96cdb57aa11869",
+    "text": "His student Plato applied the critical thinking of Socrates to define classical logic, as we know it.  Truth, according to Plato, by God given axiom, has a value of True or False, and there exists in Nature no third alternative."
+   },
+   "after": "f3c43e5d0609b0c8",
+   "date": 1151876443020
+  },
+  {
+   "type": "add",
+   "id": "ad59cd80e203bb3e",
+   "item": {
+    "type": "markdown",
+    "id": "ad59cd80e203bb3e",
+    "text": "Plato’s student Aristotle applied this “Law of the excluded middle” to all aspects of how the physical world behaves.  And his philosophy ruled through the dark ages."
+   },
+   "after": "fc96cdb57aa11869",
+   "date": 1151876443021
+  },
+  {
+   "type": "add",
+   "id": "92636e0c406c264f",
+   "item": {
+    "type": "markdown",
+    "id": "92636e0c406c264f",
+    "text": "Aristotle had proclaimed that surely a heavier body would fall faster than a light body. But along came another heretic.  Galileo reasoned that if you attach a light body to a heavy body with a thread there was a contradiction.  The system of the two bodies would be heavier than either alone and fall faster, but the drag of the lighter body should make them fall slower, so, he reasoned, all bodies must fall at the same speed.  But no one would believe him, after all Aristotle’s reasoning was impeccable and unquestioned.  So Galileo fudged some experiments to prove his point spawning Science, as we know it.  Truth, again, became whatever God wants it to be, but it is measurable by experiment."
+   },
+   "after": "ad59cd80e203bb3e",
+   "date": 1151876443022
+  },
+  {
+   "type": "add",
+   "id": "37821e5e162a9e42",
+   "item": {
+    "type": "markdown",
+    "id": "37821e5e162a9e42",
+    "text": "Newton resurrected Plato’s logic demonstrating that with mathematics assisted by experimental results we could explain everything in the universe exactly.   Plato was absolved, and absolute Platonic Truth reigned through the age of reason."
+   },
+   "after": "92636e0c406c264f",
+   "date": 1151876443023
+  },
+  {
+   "type": "add",
+   "id": "33e143853e4705de",
+   "item": {
+    "type": "markdown",
+    "id": "33e143853e4705de",
+    "text": "Experiments in the late nineteenth century began to cast doubts on the accuracy of Newton’s model.  Then early last century Einstein noticed a slight problem.  It had been determined by experiment that light had a finite speed. Einstein reasoned that if you could exceed the speed of light you would turn cause and effect topsy-turvy.  For Einstein this was absolutely absurd and clearly the universe could not work this way.  It must be impossible to get someplace before you arrive.  It was apparent that Newton’s truths had limited context.  But Einstein himself resurrected logic by creating a mathimagical extrapolation between Newton’s physics and the world of relativity.  He postulated that Plato’s Truth lived on in the mathematical realm where there is no preferred observer."
+   },
+   "after": "37821e5e162a9e42",
+   "date": 1151876443024
+  },
+  {
+   "type": "add",
+   "id": "9252925ff764dff9",
+   "item": {
+    "type": "markdown",
+    "id": "9252925ff764dff9",
+    "text": "Just as Hilbert was proclaiming the impending triumph of rationalism in science the next attack on the nature of truth came as a rebellion from within mathematics itself.  Godel showed that no complete logical system is self-consistent.  Paradox in complete systems is unavoidable.  Turing, father of computation theory, who invented the Universal Computing Machine that could solve any problem ran into a related problem, not all problems are solvable."
+   },
+   "after": "33e143853e4705de",
+   "date": 1151876443025
+  },
+  {
+   "type": "add",
+   "id": "de30b1f28720acb5",
+   "item": {
+    "type": "markdown",
+    "id": "de30b1f28720acb5",
+    "text": "The computer I am typing on along with the Internet it is connected to, by equivalence to a Turing machine, is a complete logical system.  This alone is sufficient reason to presume that the universe itself must be a complete logical system.  There for, by Godel’s theorem, the universe is not self consistent."
+   },
+   "after": "9252925ff764dff9",
+   "date": 1151876443026
+  },
+  {
+   "type": "add",
+   "id": "e2a9baba6de75665",
+   "item": {
+    "type": "markdown",
+    "id": "e2a9baba6de75665",
+    "text": "Can it really be true that the universe itself does not abhor absurdity?  Godel and then Turing contradicted Plato’s law of the excluded middle by showing that not all questions are answerable, yet most philosophers in the early twenty-first century either remain in a state of denial, or have simply abandoned the quest for true objectivity.  By Godel’s theorem it is clear, that all truth is relative to logical context."
+   },
+   "after": "de30b1f28720acb5",
+   "date": 1151876443027
+  },
+  {
+   "type": "add",
+   "id": "57f66ec5277540d7",
+   "item": {
+    "type": "markdown",
+    "id": "57f66ec5277540d7",
+    "text": "By Godel’s theorem the consistent system of the un-preferred observer that Einstein imagined does not exist in mathematics, or the universe.  By extension Aristotle-ian axioms of mathematics, including Plato’s logic and even number theory are all ultimately arbitrary."
+   },
+   "after": "e2a9baba6de75665",
+   "date": 1151876443028
+  },
+  {
+   "type": "add",
+   "id": "bc681139cb6b684c",
+   "item": {
+    "type": "markdown",
+    "id": "bc681139cb6b684c",
+    "text": "Godel’s theorem demands that Science revisits all proofs by induction and prove decidability first, and that Science address the relative nature of truth."
+   },
+   "after": "57f66ec5277540d7",
+   "date": 1151876443029
+  },
+  {
+   "type": "add",
+   "id": "ea614eafbfc08b3c",
+   "item": {
+    "type": "markdown",
+    "id": "ea614eafbfc08b3c",
+    "text": "Any scientist shivers at the though of relative truth, it seems counter to everything Science stands for.  Yet defining a consistent logical context for truths is not a bad thing, it just requires that we reformulate all of physics in terms of a logical window, or window of observation.  This restores objectivity to Science.  It is really no big deal that not all problems are solvable.  The important thing to science is that any real problems can be solved if you limit the logical context of the problem.  Knowledge and objectivity is gained by answering the problem in as many consistent contexts as you can."
+   },
+   "after": "bc681139cb6b684c",
+   "date": 1151876443030
+  },
+  {
+   "type": "add",
+   "id": "29c6249cf1dbba73",
+   "item": {
+    "type": "markdown",
+    "id": "29c6249cf1dbba73",
+    "text": "In 1955, Shannon ignoring the law of the excluded middle redefined truth as a conditional probability.  In Shannon’s model we receive bits (truth values) of information about the state of some logical system and each bit reduces our uncertainty about the state of the system by one half.  This view of truth leads naturally to an information systems model of the universe."
+   },
+   "after": "ea614eafbfc08b3c",
+   "date": 1151876443031
+  },
+  {
+   "type": "add",
+   "id": "32a1f0604d94debe",
+   "item": {
+    "type": "markdown",
+    "id": "32a1f0604d94debe",
+    "text": "If we are to say we truly understand something, we must explore the various relevant contexts where it may be true, false, probably true, probably false, undecidable, incomputable, incomprehensible, irrelevant or however Truth chooses to manifest itself. The bottom line is that Man cannot dictate the nature of objective truth, as scientists we must discover how truth is manifest."
+   },
+   "after": "29c6249cf1dbba73",
+   "date": 1151876443032
+  },
+  {
+   "type": "add",
+   "id": "cea9bbe178c7a00b",
+   "item": {
+    "type": "markdown",
+    "id": "cea9bbe178c7a00b",
+    "text": "In eastern thought there is no parallel to Platonic reasoning.  Ancient Indian writings convey a model of causality that seems to mirror quantum causality.  Perhaps the quantum is not nearly so strange as Platonic thinking might lead us to believe."
+   },
+   "after": "32a1f0604d94debe",
+   "date": 1151876443033
+  },
+  {
+   "type": "add",
+   "id": "8ffc9df3155a73dc",
+   "item": {
+    "type": "markdown",
+    "id": "8ffc9df3155a73dc",
+    "text": "In the information systems model, bits simply represent alternatives.  One is generally considered true and zero false.  This assignment however is an arbitrary one.  Bits distinguish between alternatives, hot or cold, up or down or true or false. The Truth of a bit of information does not have a value of zero or one; it is the correct value of the bit based on the alternatives it represents.  In information physics the Truth of a bit is not its value per se, it is how the bit is manifest."
+   },
+   "after": "cea9bbe178c7a00b",
+   "date": 1151876443034
+  },
+  {
+   "type": "add",
+   "id": "63f9a0585c3bb534",
+   "item": {
+    "type": "markdown",
+    "id": "63f9a0585c3bb534",
+    "text": "Role of Mathematics"
+   },
+   "after": "8ffc9df3155a73dc",
+   "date": 1151876443035
+  },
+  {
+   "type": "add",
+   "id": "beef1228410bbee2",
+   "item": {
+    "type": "markdown",
+    "id": "beef1228410bbee2",
+    "text": "Science is a slave to experiment not mathematics.  But even though the basic axioms of arithmetic are not God given, they are immensely useful.  It would be folly underestimate the power of mathematics."
+   },
+   "after": "63f9a0585c3bb534",
+   "date": 1151876443036
+  },
+  {
+   "type": "add",
+   "id": "460df0b9fff9c9a2",
+   "item": {
+    "type": "markdown",
+    "id": "460df0b9fff9c9a2",
+    "text": "When I first read Einstein's proof of special relativity I was certain it must be a mathematical trick. He took Newton's equation for energy in a physical system and equated it with Maxwell's equation for the energy of light waves, after some basic simplifications, presto==== -- [[JimScarver]]"
+   },
+   "after": "beef1228410bbee2",
+   "date": 1151876443037
+  },
+  {
+   "type": "add",
+   "id": "3f5ee9eb379ed495",
+   "item": {
+    "type": "markdown",
+    "id": "3f5ee9eb379ed495",
+    "text": "## =="
+   },
+   "after": "460df0b9fff9c9a2",
+   "date": 1151876443038
+  },
+  {
+   "type": "add",
+   "id": "c34d49a7b1230205",
+   "item": {
+    "type": "markdown",
+    "id": "c34d49a7b1230205",
+    "text": "e=mc^2"
+   },
+   "after": "3f5ee9eb379ed495",
+   "date": 1151876443039
+  },
+  {
+   "type": "add",
+   "id": "839eba5bf9efea3f",
+   "item": {
+    "type": "markdown",
+    "id": "839eba5bf9efea3f",
+    "text": "But guess what, the bomb exploded. I thought then, and still do, that he must have had some intuition about the relationship of matter and energy in order to do what he did without thinking it absurd. The fact remains that any high school algebra student could easily have derived the relationship if they simply believed in the mathematics."
+   },
+   "after": "c34d49a7b1230205",
+   "date": 1151876443040
+  },
+  {
+   "type": "add",
+   "id": "076893ed3499d43a",
+   "item": {
+    "type": "markdown",
+    "id": "076893ed3499d43a",
+    "text": "Since Newton invented calculus to solve the equations of motion we have seen many new and different mathematical systems developed to help explain new phenomenon in nature.  It should be clear by now that nature is not going to oblige us by following our mathematics of choice."
+   },
+   "after": "839eba5bf9efea3f",
+   "date": 1151876443041
+  },
+  {
+   "type": "add",
+   "id": "1746500ea61cb8f4",
+   "item": {
+    "type": "markdown",
+    "id": "1746500ea61cb8f4",
+    "text": "In the information systems model we must be prepared to consider all possible mathematical systems and model the mathematics exhibited my nature what ever it happens to be.  We will find analogues to established mathematical disciplines no doubt, but they can only be derived once the unrestricted underlying logical structure has been identified."
+   },
+   "after": "076893ed3499d43a",
+   "date": 1151876443042
+  },
+  {
+   "type": "add",
+   "id": "92ca305a67a205b2",
+   "item": {
+    "type": "markdown",
+    "id": "92ca305a67a205b2",
+    "text": "For information physicists it may be prudent to spend less time playing with numbers, as defined by Man, and more time looking at the nature of logical systems which correspond to nature as defined by God."
+   },
+   "after": "1746500ea61cb8f4",
+   "date": 1151876443043
+  },
+  {
+   "type": "add",
+   "id": "a60650347a82a47b",
+   "item": {
+    "type": "markdown",
+    "id": "a60650347a82a47b",
+    "text": "---"
+   },
+   "after": "92ca305a67a205b2",
+   "date": 1151876443044
+  },
+  {
+   "type": "add",
+   "id": "c0910688a40e405b",
+   "item": {
+    "type": "markdown",
+    "id": "c0910688a40e405b",
+    "text": "[[ClassicalLogic]], [[StatisticalThinking]], [[InformationPhysics]], [[WhoIsGod]], [[SeaOfLies]], [[PopularScience]], [[PositiveTruth]], [[NegativeTruth]]."
+   },
+   "after": "a60650347a82a47b",
+   "date": 1151876443045
+  }
+ ]
+}

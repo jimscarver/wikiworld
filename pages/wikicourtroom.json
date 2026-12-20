@@ -1,0 +1,221 @@
+{
+ "title": "WikiCourtroom",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "73fdb778956a7a39",
+   "text": "Who needs Judge Judy? Got a complaint? Settle it here at Wiki court.  All rulings are final until overturned.  We have concensus by default unless a vote is called for.  This courtroom is for general issues.  [[WikiWorld]] issues should be brought to [[WikiWorldCourt]].  Objective criteria for a decision should be employed whenever possible.  If you are angry and want to blow off some steam, please take it to [[WikiWorldFlaming]]."
+  },
+  {
+   "type": "markdown",
+   "id": "ef6b71eecf089213",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "660ee4eeacd8b459",
+   "text": "your complaint here...."
+  },
+  {
+   "type": "markdown",
+   "id": "25567372d0d4a8ea",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "598b02039bbdb701",
+   "text": "> Archived Cases:  \n> [[4chanDeletionTrial]]  \n> [[ConcensusByDefaultOnTrial]]  \n> [[4chanOnTrial]]  "
+  },
+  {
+   "type": "markdown",
+   "id": "a25f4ecb3e319688",
+   "text": "Categories: WikiCourtroom"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiCourtroom",
+    "story": []
+   },
+   "date": 1151876446000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "73fdb778956a7a39",
+   "item": {
+    "type": "markdown",
+    "id": "73fdb778956a7a39",
+    "text": "Who needs Judge Judy? Got a complaint? Settle it here at Wiki court.  All rulings are final until overturned.  We have concensus by default unless a vote is called for.  This courtroom is for general issues.  [[WikiWorld]] issues should be brought to [[WikiWorldCourt]].  Objective criteria for a decision should be employed whenever possible.  If you are angry and want to blow off some steam, please take it to [[WikiWorldFlaming]]."
+   },
+   "date": 1151876446001
+  },
+  {
+   "type": "add",
+   "id": "ef6b71eecf089213",
+   "item": {
+    "type": "markdown",
+    "id": "ef6b71eecf089213",
+    "text": "---"
+   },
+   "after": "73fdb778956a7a39",
+   "date": 1151876446002
+  },
+  {
+   "type": "add",
+   "id": "660ee4eeacd8b459",
+   "item": {
+    "type": "markdown",
+    "id": "660ee4eeacd8b459",
+    "text": "your complaint here...."
+   },
+   "after": "ef6b71eecf089213",
+   "date": 1151876446003
+  },
+  {
+   "type": "add",
+   "id": "25567372d0d4a8ea",
+   "item": {
+    "type": "markdown",
+    "id": "25567372d0d4a8ea",
+    "text": "---"
+   },
+   "after": "660ee4eeacd8b459",
+   "date": 1151876446004
+  },
+  {
+   "type": "add",
+   "id": "598b02039bbdb701",
+   "item": {
+    "type": "markdown",
+    "id": "598b02039bbdb701",
+    "text": "====ConcensusByDefaultOnTrial"
+   },
+   "after": "25567372d0d4a8ea",
+   "date": 1151876446005
+  },
+  {
+   "type": "add",
+   "id": "a25f4ecb3e319688",
+   "item": {
+    "type": "markdown",
+    "id": "a25f4ecb3e319688",
+    "text": "## =="
+   },
+   "after": "598b02039bbdb701",
+   "date": 1151876446006
+  },
+  {
+   "type": "add",
+   "id": "07e627891e4071e6",
+   "item": {
+    "type": "markdown",
+    "id": "07e627891e4071e6",
+    "text": "====[[4chanOnTrial]]"
+   },
+   "after": "a25f4ecb3e319688",
+   "date": 1151876446007
+  },
+  {
+   "type": "add",
+   "id": "075c8ea439e33e2a",
+   "item": {
+    "type": "markdown",
+    "id": "075c8ea439e33e2a",
+    "text": "## =="
+   },
+   "after": "07e627891e4071e6",
+   "date": 1151876446008
+  },
+  {
+   "type": "add",
+   "id": "289b9f61d69cb80c",
+   "item": {
+    "type": "markdown",
+    "id": "289b9f61d69cb80c",
+    "text": "---"
+   },
+   "after": "075c8ea439e33e2a",
+   "date": 1151876446009
+  },
+  {
+   "type": "add",
+   "id": "d2c72ad3012a3c1e",
+   "item": {
+    "type": "markdown",
+    "id": "d2c72ad3012a3c1e",
+    "text": "CategoryWikiCourtroom"
+   },
+   "after": "289b9f61d69cb80c",
+   "date": 1151876446010
+  },
+  {
+   "type": "edit",
+   "id": "598b02039bbdb701",
+   "item": {
+    "type": "markdown",
+    "id": "598b02039bbdb701",
+    "text": "> [[ConcensusByDefaultOnTrial]]  \n> [[4chanOnTrial]]  "
+   },
+   "date": 1152069504000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "a25f4ecb3e319688",
+   "item": {
+    "type": "markdown",
+    "id": "a25f4ecb3e319688",
+    "text": "Categories: WikiCourtroom"
+   },
+   "date": 1152069504001
+  },
+  {
+   "type": "remove",
+   "id": "07e627891e4071e6",
+   "date": 1152069504002
+  },
+  {
+   "type": "remove",
+   "id": "075c8ea439e33e2a",
+   "date": 1152069504003
+  },
+  {
+   "type": "remove",
+   "id": "289b9f61d69cb80c",
+   "date": 1152069504004
+  },
+  {
+   "type": "remove",
+   "id": "d2c72ad3012a3c1e",
+   "date": 1152069504005
+  },
+  {
+   "type": "edit",
+   "id": "598b02039bbdb701",
+   "item": {
+    "type": "markdown",
+    "id": "598b02039bbdb701",
+    "text": "> Current Case: [[4chanDeletionTrial]]  \n> [[ConcensusByDefaultOnTrial]]  \n> [[4chanOnTrial]]  "
+   },
+   "date": 1154004509000,
+   "author": "KenSchry",
+   "summary": "adding new case"
+  },
+  {
+   "type": "edit",
+   "id": "598b02039bbdb701",
+   "item": {
+    "type": "markdown",
+    "id": "598b02039bbdb701",
+    "text": "> Archived Cases:  \n> [[4chanDeletionTrial]]  \n> [[ConcensusByDefaultOnTrial]]  \n> [[4chanOnTrial]]  "
+   },
+   "date": 1156464497000,
+   "author": "KenSchry",
+   "summary": "removing case status"
+  }
+ ]
+}

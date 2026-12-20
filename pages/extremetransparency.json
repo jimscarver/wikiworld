@@ -1,0 +1,64 @@
+{
+ "title": "ExtremeTransparency",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1bc5de33a35d0859",
+   "text": "Extreme data processing capability is not a sufficient condition for extreme transparency. Transparency in the Brinian or \"mirror shades\" sense is antidemocratic and is not extreme transparency; rather it is extreme [[InformationAsymmetry]]."
+  },
+  {
+   "type": "markdown",
+   "id": "61f5ef9872295eb1",
+   "text": "A strong and well-maintained public domain is definitely a necessary condition for extreme transparency."
+  },
+  {
+   "type": "markdown",
+   "id": "129e7c7376415920",
+   "text": "Information may not want to be free, but that can't stop you from volunteering it| ([[VolunteerInformation]])."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ExtremeTransparency",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1bc5de33a35d0859",
+   "item": {
+    "type": "markdown",
+    "id": "1bc5de33a35d0859",
+    "text": "Extreme data processing capability is not a sufficient condition for extreme transparency. Transparency in the Brinian or \"mirror shades\" sense is antidemocratic and is not extreme transparency; rather it is extreme [[InformationAsymmetry]]."
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "61f5ef9872295eb1",
+   "item": {
+    "type": "markdown",
+    "id": "61f5ef9872295eb1",
+    "text": "A strong and well-maintained public domain is definitely a necessary condition for extreme transparency."
+   },
+   "after": "1bc5de33a35d0859",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "129e7c7376415920",
+   "item": {
+    "type": "markdown",
+    "id": "129e7c7376415920",
+    "text": "Information may not want to be free, but that can't stop you from volunteering it| ([[VolunteerInformation]])."
+   },
+   "after": "61f5ef9872295eb1",
+   "date": 1151876427003
+  }
+ ]
+}

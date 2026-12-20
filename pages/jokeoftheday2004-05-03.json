@@ -1,0 +1,480 @@
+{
+ "title": "JokeOfTheDay.2004-05-03",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "635e921817ea09f4",
+   "text": "[[JokeOfTheDay]]"
+  },
+  {
+   "type": "markdown",
+   "id": "1d73e9354596a70a",
+   "text": "WORLD'S EASIEST QUIZ (Passing requires 4 correct answers)"
+  },
+  {
+   "type": "markdown",
+   "id": "5b5c62412cf31f8f",
+   "text": "1. ) How long did the Hundred Years War last?\n1. ) Which country makes Panama hats?\n1. ) From which animal do we get catgut?\n1. ) In which month do Russians celebrate the October Revolution?\n1. ) What is a camel's hair brush made of?\n1. ) The Canary Islands in the Pacific are named after what animal?\n1. ) What was King George VI's first name?\n1. ) What color is a purple finch?\n1. ) Where are Chinese gooseberries from?\n1. ) What is the color of the black box in a commercial airplane?"
+  },
+  {
+   "type": "code",
+   "id": "823328322cde78ea",
+   "text": "All done? Check your answers below===="
+  },
+  {
+   "type": "markdown",
+   "id": "ff7602861783fa58",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "902e0e3095623eeb",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "31ac8597e70d18bc",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "7bdccff422b678ca",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "497af167bc81a547",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "97361281adf4e30d",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "aee7dbbb2d2dbc07",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "89afa31a387b5f72",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "f19f1597524b2c77",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "fa10985d6dabd4b1",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "aeae319cf0151234",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "b0123a7d240a30a1",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "14df8a4cd6871687",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "0751e0ce06dcfe01",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "0c35e4c802b4b29f",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "869ebe82988446e0",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "833ef19051791fee",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "4060f3ca77546c79",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "acfce12442fb21c5",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "c5075bbf234a0b2d",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "ecae308755c2b50b",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "6bd40299a52f55ab",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "b2655a35d5c0a517",
+   "text": "> ."
+  },
+  {
+   "type": "markdown",
+   "id": "b3aaba5d2c0ab812",
+   "text": ". ANSWERS TO THE QUIZ"
+  },
+  {
+   "type": "markdown",
+   "id": "80ac4f9d2b3e2201",
+   "text": "> 1) How long did the Hundred Years War last?  \n> *116 years  \n> 2) Which country makes Panama hats?  \n> *Ecuador  \n> 3) From which animal do we get cat gut?  \n> *Sheep and Horses  \n> 4) In which month do Russians celebrate the October Revolution?  \n> *November  \n> 5) What is a camel's hair brush made of?  \n> *Squirrel fur  \n> 6) The Canary Islands in the Pacific are named after what animal?  \n> * Dogs  \n> 7) What was King George VI's first name?  \n> *Albert  \n> 8) What color is a purple finch?  \n> *Crimson  \n> 9) Where are Chinese gooseberries from?  \n> *New Zealand  \n> 10) What is the color of the black box in a commercial airplane?  \n> *Orange, of course.  "
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2004-05-03",
+    "story": []
+   },
+   "date": 1151876432000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "635e921817ea09f4",
+   "item": {
+    "type": "markdown",
+    "id": "635e921817ea09f4",
+    "text": "[[JokeOfTheDay]]"
+   },
+   "date": 1151876432001
+  },
+  {
+   "type": "add",
+   "id": "1d73e9354596a70a",
+   "item": {
+    "type": "markdown",
+    "id": "1d73e9354596a70a",
+    "text": "WORLD'S EASIEST QUIZ (Passing requires 4 correct answers)"
+   },
+   "after": "635e921817ea09f4",
+   "date": 1151876432002
+  },
+  {
+   "type": "add",
+   "id": "5b5c62412cf31f8f",
+   "item": {
+    "type": "markdown",
+    "id": "5b5c62412cf31f8f",
+    "text": "1. ) How long did the Hundred Years War last?\n1. ) Which country makes Panama hats?\n1. ) From which animal do we get catgut?\n1. ) In which month do Russians celebrate the October Revolution?\n1. ) What is a camel's hair brush made of?\n1. ) The Canary Islands in the Pacific are named after what animal?\n1. ) What was King George VI's first name?\n1. ) What color is a purple finch?\n1. ) Where are Chinese gooseberries from?\n1. ) What is the color of the black box in a commercial airplane?"
+   },
+   "after": "1d73e9354596a70a",
+   "date": 1151876432003
+  },
+  {
+   "type": "add",
+   "id": "823328322cde78ea",
+   "item": {
+    "type": "code",
+    "id": "823328322cde78ea",
+    "text": "All done? Check your answers below===="
+   },
+   "after": "5b5c62412cf31f8f",
+   "date": 1151876432004
+  },
+  {
+   "type": "add",
+   "id": "ff7602861783fa58",
+   "item": {
+    "type": "markdown",
+    "id": "ff7602861783fa58",
+    "text": "## =="
+   },
+   "after": "823328322cde78ea",
+   "date": 1151876432005
+  },
+  {
+   "type": "add",
+   "id": "902e0e3095623eeb",
+   "item": {
+    "type": "markdown",
+    "id": "902e0e3095623eeb",
+    "text": "> ."
+   },
+   "after": "ff7602861783fa58",
+   "date": 1151876432006
+  },
+  {
+   "type": "add",
+   "id": "31ac8597e70d18bc",
+   "item": {
+    "type": "markdown",
+    "id": "31ac8597e70d18bc",
+    "text": "> ."
+   },
+   "after": "902e0e3095623eeb",
+   "date": 1151876432007
+  },
+  {
+   "type": "add",
+   "id": "7bdccff422b678ca",
+   "item": {
+    "type": "markdown",
+    "id": "7bdccff422b678ca",
+    "text": "> ."
+   },
+   "after": "31ac8597e70d18bc",
+   "date": 1151876432008
+  },
+  {
+   "type": "add",
+   "id": "497af167bc81a547",
+   "item": {
+    "type": "markdown",
+    "id": "497af167bc81a547",
+    "text": "> ."
+   },
+   "after": "7bdccff422b678ca",
+   "date": 1151876432009
+  },
+  {
+   "type": "add",
+   "id": "97361281adf4e30d",
+   "item": {
+    "type": "markdown",
+    "id": "97361281adf4e30d",
+    "text": "> ."
+   },
+   "after": "497af167bc81a547",
+   "date": 1151876432010
+  },
+  {
+   "type": "add",
+   "id": "aee7dbbb2d2dbc07",
+   "item": {
+    "type": "markdown",
+    "id": "aee7dbbb2d2dbc07",
+    "text": "> ."
+   },
+   "after": "97361281adf4e30d",
+   "date": 1151876432011
+  },
+  {
+   "type": "add",
+   "id": "89afa31a387b5f72",
+   "item": {
+    "type": "markdown",
+    "id": "89afa31a387b5f72",
+    "text": "> ."
+   },
+   "after": "aee7dbbb2d2dbc07",
+   "date": 1151876432012
+  },
+  {
+   "type": "add",
+   "id": "f19f1597524b2c77",
+   "item": {
+    "type": "markdown",
+    "id": "f19f1597524b2c77",
+    "text": "> ."
+   },
+   "after": "89afa31a387b5f72",
+   "date": 1151876432013
+  },
+  {
+   "type": "add",
+   "id": "fa10985d6dabd4b1",
+   "item": {
+    "type": "markdown",
+    "id": "fa10985d6dabd4b1",
+    "text": "> ."
+   },
+   "after": "f19f1597524b2c77",
+   "date": 1151876432014
+  },
+  {
+   "type": "add",
+   "id": "aeae319cf0151234",
+   "item": {
+    "type": "markdown",
+    "id": "aeae319cf0151234",
+    "text": "> ."
+   },
+   "after": "fa10985d6dabd4b1",
+   "date": 1151876432015
+  },
+  {
+   "type": "add",
+   "id": "b0123a7d240a30a1",
+   "item": {
+    "type": "markdown",
+    "id": "b0123a7d240a30a1",
+    "text": "> ."
+   },
+   "after": "aeae319cf0151234",
+   "date": 1151876432016
+  },
+  {
+   "type": "add",
+   "id": "14df8a4cd6871687",
+   "item": {
+    "type": "markdown",
+    "id": "14df8a4cd6871687",
+    "text": "> ."
+   },
+   "after": "b0123a7d240a30a1",
+   "date": 1151876432017
+  },
+  {
+   "type": "add",
+   "id": "0751e0ce06dcfe01",
+   "item": {
+    "type": "markdown",
+    "id": "0751e0ce06dcfe01",
+    "text": "> ."
+   },
+   "after": "14df8a4cd6871687",
+   "date": 1151876432018
+  },
+  {
+   "type": "add",
+   "id": "0c35e4c802b4b29f",
+   "item": {
+    "type": "markdown",
+    "id": "0c35e4c802b4b29f",
+    "text": "> ."
+   },
+   "after": "0751e0ce06dcfe01",
+   "date": 1151876432019
+  },
+  {
+   "type": "add",
+   "id": "869ebe82988446e0",
+   "item": {
+    "type": "markdown",
+    "id": "869ebe82988446e0",
+    "text": "> ."
+   },
+   "after": "0c35e4c802b4b29f",
+   "date": 1151876432020
+  },
+  {
+   "type": "add",
+   "id": "833ef19051791fee",
+   "item": {
+    "type": "markdown",
+    "id": "833ef19051791fee",
+    "text": "> ."
+   },
+   "after": "869ebe82988446e0",
+   "date": 1151876432021
+  },
+  {
+   "type": "add",
+   "id": "4060f3ca77546c79",
+   "item": {
+    "type": "markdown",
+    "id": "4060f3ca77546c79",
+    "text": "> ."
+   },
+   "after": "833ef19051791fee",
+   "date": 1151876432022
+  },
+  {
+   "type": "add",
+   "id": "acfce12442fb21c5",
+   "item": {
+    "type": "markdown",
+    "id": "acfce12442fb21c5",
+    "text": "> ."
+   },
+   "after": "4060f3ca77546c79",
+   "date": 1151876432023
+  },
+  {
+   "type": "add",
+   "id": "c5075bbf234a0b2d",
+   "item": {
+    "type": "markdown",
+    "id": "c5075bbf234a0b2d",
+    "text": "> ."
+   },
+   "after": "acfce12442fb21c5",
+   "date": 1151876432024
+  },
+  {
+   "type": "add",
+   "id": "ecae308755c2b50b",
+   "item": {
+    "type": "markdown",
+    "id": "ecae308755c2b50b",
+    "text": "> ."
+   },
+   "after": "c5075bbf234a0b2d",
+   "date": 1151876432025
+  },
+  {
+   "type": "add",
+   "id": "6bd40299a52f55ab",
+   "item": {
+    "type": "markdown",
+    "id": "6bd40299a52f55ab",
+    "text": "> ."
+   },
+   "after": "ecae308755c2b50b",
+   "date": 1151876432026
+  },
+  {
+   "type": "add",
+   "id": "b2655a35d5c0a517",
+   "item": {
+    "type": "markdown",
+    "id": "b2655a35d5c0a517",
+    "text": "> ."
+   },
+   "after": "6bd40299a52f55ab",
+   "date": 1151876432027
+  },
+  {
+   "type": "add",
+   "id": "b3aaba5d2c0ab812",
+   "item": {
+    "type": "markdown",
+    "id": "b3aaba5d2c0ab812",
+    "text": ". ANSWERS TO THE QUIZ"
+   },
+   "after": "b2655a35d5c0a517",
+   "date": 1151876432028
+  },
+  {
+   "type": "add",
+   "id": "80ac4f9d2b3e2201",
+   "item": {
+    "type": "markdown",
+    "id": "80ac4f9d2b3e2201",
+    "text": "> 1) How long did the Hundred Years War last?  \n> *116 years  \n> 2) Which country makes Panama hats?  \n> *Ecuador  \n> 3) From which animal do we get cat gut?  \n> *Sheep and Horses  \n> 4) In which month do Russians celebrate the October Revolution?  \n> *November  \n> 5) What is a camel's hair brush made of?  \n> *Squirrel fur  \n> 6) The Canary Islands in the Pacific are named after what animal?  \n> * Dogs  \n> 7) What was King George VI's first name?  \n> *Albert  \n> 8) What color is a purple finch?  \n> *Crimson  \n> 9) Where are Chinese gooseberries from?  \n> *New Zealand  \n> 10) What is the color of the black box in a commercial airplane?  \n> *Orange, of course.  "
+   },
+   "after": "b3aaba5d2c0ab812",
+   "date": 1151876432029
+  }
+ ]
+}

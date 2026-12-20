@@ -1,0 +1,214 @@
+{
+ "title": "JokeOfTheDay.2007-07-12",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9b0132019710481e",
+   "text": "[[JokeOfTheDay]],"
+  },
+  {
+   "type": "markdown",
+   "id": "d6acd98b53af79c8",
+   "text": "I recently picked a new primary care doctor. After   two visits and exhaustive lab tests, he said I was doing \"fairly well\" for   my age.  A little concerned about that comment, I couldn't resist asking him, \"Do you think I'll live to be 100?\""
+  },
+  {
+   "type": "markdown",
+   "id": "eea467407fc03b88",
+   "text": "He asked, \"Do you smoke   tobacco, or drink beer or wine?\""
+  },
+  {
+   "type": "markdown",
+   "id": "03ec9c4d912fa78a",
+   "text": "\"Oh no,\" I replied. \"I'm not doing drugs, either!\""
+  },
+  {
+   "type": "markdown",
+   "id": "7f9f85d7ed30c294",
+   "text": "Then he asked, \"Do you eat rib-eye steaks and barbecued ribs?\"  I said,"
+  },
+  {
+   "type": "markdown",
+   "id": "ac7f986ee09b9f74",
+   "text": "\"No, my former doctor said that all red meat is very unhealthy!\""
+  },
+  {
+   "type": "markdown",
+   "id": "0326b3a0a226a89f",
+   "text": "\"Do you spend a lot of time in the sun, like tennis, sailing, hiking, or bicycling?\""
+  },
+  {
+   "type": "markdown",
+   "id": "01ce4e1f9342c0b3",
+   "text": "\"No, I don't,\" I said."
+  },
+  {
+   "type": "markdown",
+   "id": "b0fe71bc70d96631",
+   "text": "He asked,   \"Do you gamble, drive fast cars, or have a lot of sex?\""
+  },
+  {
+   "type": "markdown",
+   "id": "eda6786b222dd3c5",
+   "text": "\"No,\" I said."
+  },
+  {
+   "type": "markdown",
+   "id": "caaccea872f05a44",
+   "text": "He looked at me and said, \"Then, why do you even give a shit?\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2007-07-12",
+    "story": []
+   },
+   "date": 1184265820000,
+   "author": "JimScarver",
+   "summary": "WILL I LIVE TO SEE 100?"
+  },
+  {
+   "type": "add",
+   "id": "d6acd98b53af79c8",
+   "item": {
+    "type": "markdown",
+    "id": "d6acd98b53af79c8",
+    "text": "I recently picked a new primary care doctor. After   two visits and exhaustive lab tests, he said I was doing \"fairly well\" for   my age.  A little concerned about that comment, I couldn't resist asking him, \"Do you think I'll live to be 100?\""
+   },
+   "date": 1184265820001
+  },
+  {
+   "type": "add",
+   "id": "eea467407fc03b88",
+   "item": {
+    "type": "markdown",
+    "id": "eea467407fc03b88",
+    "text": "He asked, \"Do you smoke   tobacco, or drink beer or wine?\" \"Oh no,\" I replied. \"I'm not doing drugs, either!\"Then he asked, \"Do you eat rib-eye steaks and barbecued ribs?\"  I said, \"No, my former doctor said that all red meat is very unhealthy!\"\"Do you spend a lot of time in the sun, like tennis, sailing, hiking, or bicycling?\" \"No, I don't,\" I said."
+   },
+   "after": "d6acd98b53af79c8",
+   "date": 1184265820002
+  },
+  {
+   "type": "add",
+   "id": "03ec9c4d912fa78a",
+   "item": {
+    "type": "markdown",
+    "id": "03ec9c4d912fa78a",
+    "text": "He asked,   \"Do you gamble, drive fast cars, or have a lot of sex?\" \"No,\" I said."
+   },
+   "after": "eea467407fc03b88",
+   "date": 1184265820003
+  },
+  {
+   "type": "add",
+   "id": "caaccea872f05a44",
+   "item": {
+    "type": "markdown",
+    "id": "caaccea872f05a44",
+    "text": "He looked at me and said, \"Then, why do you even give a shit?\""
+   },
+   "after": "03ec9c4d912fa78a",
+   "date": 1184265820004
+  },
+  {
+   "type": "edit",
+   "id": "eea467407fc03b88",
+   "item": {
+    "type": "markdown",
+    "id": "eea467407fc03b88",
+    "text": "He asked, \"Do you smoke   tobacco, or drink beer or wine?\""
+   },
+   "date": 1184265932000,
+   "author": "JimScarver",
+   "summary": "WILL I LIVE TO SEE 100?"
+  },
+  {
+   "type": "edit",
+   "id": "03ec9c4d912fa78a",
+   "item": {
+    "type": "markdown",
+    "id": "03ec9c4d912fa78a",
+    "text": "\"Oh no,\" I replied. \"I'm not doing drugs, either!\""
+   },
+   "date": 1184265932001
+  },
+  {
+   "type": "add",
+   "id": "7f9f85d7ed30c294",
+   "item": {
+    "type": "markdown",
+    "id": "7f9f85d7ed30c294",
+    "text": "Then he asked, \"Do you eat rib-eye steaks and barbecued ribs?\"  I said,"
+   },
+   "after": "03ec9c4d912fa78a",
+   "date": 1184265932002
+  },
+  {
+   "type": "add",
+   "id": "ac7f986ee09b9f74",
+   "item": {
+    "type": "markdown",
+    "id": "ac7f986ee09b9f74",
+    "text": "\"No, my former doctor said that all red meat is very unhealthy!\""
+   },
+   "after": "7f9f85d7ed30c294",
+   "date": 1184265932003
+  },
+  {
+   "type": "add",
+   "id": "0326b3a0a226a89f",
+   "item": {
+    "type": "markdown",
+    "id": "0326b3a0a226a89f",
+    "text": "\"Do you spend a lot of time in the sun, like tennis, sailing, hiking, or bicycling?\""
+   },
+   "after": "ac7f986ee09b9f74",
+   "date": 1184265932004
+  },
+  {
+   "type": "add",
+   "id": "01ce4e1f9342c0b3",
+   "item": {
+    "type": "markdown",
+    "id": "01ce4e1f9342c0b3",
+    "text": "\"No, I don't,\" I said."
+   },
+   "after": "0326b3a0a226a89f",
+   "date": 1184265932005
+  },
+  {
+   "type": "add",
+   "id": "b0fe71bc70d96631",
+   "item": {
+    "type": "markdown",
+    "id": "b0fe71bc70d96631",
+    "text": "He asked,   \"Do you gamble, drive fast cars, or have a lot of sex?\""
+   },
+   "after": "01ce4e1f9342c0b3",
+   "date": 1184265932006
+  },
+  {
+   "type": "add",
+   "id": "eda6786b222dd3c5",
+   "item": {
+    "type": "markdown",
+    "id": "eda6786b222dd3c5",
+    "text": "\"No,\" I said."
+   },
+   "after": "b0fe71bc70d96631",
+   "date": 1184265932007
+  },
+  {
+   "type": "add",
+   "id": "9b0132019710481e",
+   "item": {
+    "type": "markdown",
+    "id": "9b0132019710481e",
+    "text": "[[JokeOfTheDay]],"
+   },
+   "date": 1184331697000,
+   "author": "JimScarver"
+  }
+ ]
+}

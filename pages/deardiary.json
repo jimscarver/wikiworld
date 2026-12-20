@@ -1,0 +1,192 @@
+{
+ "title": "DearDiary",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "556e20d4137c92fb",
+   "text": "This is the diary of [[WE]] :)"
+  },
+  {
+   "type": "markdown",
+   "id": "4afc4b3b05c3599f",
+   "text": "Add your thoughts of the day, or comment (dates in *italics* have content)."
+  },
+  {
+   "type": "markdown",
+   "id": "c6d9da85e6c2e510",
+   "text": "<calendar>name=DearDiary view=year format=%name.%year-%m-%d</calendar>"
+  },
+  {
+   "type": "markdown",
+   "id": "90605fa85384e4f9",
+   "text": "<calendar>name=DearDiary view=year date=\"-1 year\" format=%name.%year-%m-%d</calendar>"
+  },
+  {
+   "type": "markdown",
+   "id": "281acecc18b1b176",
+   "text": "<calendar>name=DearDiary view=year date=\"-2 year\" format=%name.%year-%m-%d</calendar>"
+  },
+  {
+   "type": "markdown",
+   "id": "a1af9ff33c992521",
+   "text": "<calendar>name=DearDiary view=year date=\"-3 year\" format=%name.%year-%m-%d</calendar>"
+  },
+  {
+   "type": "markdown",
+   "id": "77d283789c45d98e",
+   "text": "<calendar>name=DearDiary view=year date=\"-4 year\" format=%name.%year-%m-%d</calendar>"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary",
+    "story": []
+   },
+   "date": 1151876423000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "556e20d4137c92fb",
+   "item": {
+    "type": "markdown",
+    "id": "556e20d4137c92fb",
+    "text": "This is the diary of [[WE]] :)"
+   },
+   "date": 1151876423001
+  },
+  {
+   "type": "add",
+   "id": "4afc4b3b05c3599f",
+   "item": {
+    "type": "markdown",
+    "id": "4afc4b3b05c3599f",
+    "text": "Add your thoughts of the day, or comment (dates in *italics* have content)."
+   },
+   "after": "556e20d4137c92fb",
+   "date": 1151876423002
+  },
+  {
+   "type": "add",
+   "id": "c6d9da85e6c2e510",
+   "item": {
+    "type": "markdown",
+    "id": "c6d9da85e6c2e510",
+    "text": "<?plugin Calendar?>"
+   },
+   "after": "4afc4b3b05c3599f",
+   "date": 1151876423003
+  },
+  {
+   "type": "edit",
+   "id": "c6d9da85e6c2e510",
+   "item": {
+    "type": "markdown",
+    "id": "c6d9da85e6c2e510",
+    "text": "<calendar>name=DearDiary view=year format=%name.%year-%month-%day</calendar>"
+   },
+   "date": 1152928397000,
+   "author": "KenSchry",
+   "summary": "calendar update"
+  },
+  {
+   "type": "add",
+   "id": "90605fa85384e4f9",
+   "item": {
+    "type": "markdown",
+    "id": "90605fa85384e4f9",
+    "text": "<calendar>name=DearDiary view=year date=\"-1 year\" format=%name.%year-%month-%day</calendar>"
+   },
+   "after": "c6d9da85e6c2e510",
+   "date": 1152928397001
+  },
+  {
+   "type": "add",
+   "id": "281acecc18b1b176",
+   "item": {
+    "type": "markdown",
+    "id": "281acecc18b1b176",
+    "text": "<calendar>name=DearDiary view=year date=\"-2 year\" format=%name.%year-%month-%day</calendar>"
+   },
+   "after": "90605fa85384e4f9",
+   "date": 1152928397002
+  },
+  {
+   "type": "add",
+   "id": "a1af9ff33c992521",
+   "item": {
+    "type": "markdown",
+    "id": "a1af9ff33c992521",
+    "text": "<calendar>name=DearDiary view=year date=\"-3 year\" format=%name.%year-%month-%day</calendar>"
+   },
+   "after": "281acecc18b1b176",
+   "date": 1152928397003
+  },
+  {
+   "type": "add",
+   "id": "77d283789c45d98e",
+   "item": {
+    "type": "markdown",
+    "id": "77d283789c45d98e",
+    "text": "<calendar>name=DearDiary view=year date=\"-4 year\" format=%name.%year-%month-%day</calendar>"
+   },
+   "after": "a1af9ff33c992521",
+   "date": 1152928397004
+  },
+  {
+   "type": "edit",
+   "id": "90605fa85384e4f9",
+   "item": {
+    "type": "markdown",
+    "id": "90605fa85384e4f9",
+    "text": "<calendar>name=DearDiary view=year date=\"-1 year\" format=%name.%year-%m-%d</calendar>"
+   },
+   "date": 1152928946000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "edit",
+   "id": "281acecc18b1b176",
+   "item": {
+    "type": "markdown",
+    "id": "281acecc18b1b176",
+    "text": "<calendar>name=DearDiary view=year date=\"-2 year\" format=%name.%year-%m-%d</calendar>"
+   },
+   "date": 1152928946001
+  },
+  {
+   "type": "edit",
+   "id": "a1af9ff33c992521",
+   "item": {
+    "type": "markdown",
+    "id": "a1af9ff33c992521",
+    "text": "<calendar>name=DearDiary view=year date=\"-3 year\" format=%name.%year-%m-%d</calendar>"
+   },
+   "date": 1152928946002
+  },
+  {
+   "type": "edit",
+   "id": "77d283789c45d98e",
+   "item": {
+    "type": "markdown",
+    "id": "77d283789c45d98e",
+    "text": "<calendar>name=DearDiary view=year date=\"-4 year\" format=%name.%year-%m-%d</calendar>"
+   },
+   "date": 1152928946003
+  },
+  {
+   "type": "edit",
+   "id": "c6d9da85e6c2e510",
+   "item": {
+    "type": "markdown",
+    "id": "c6d9da85e6c2e510",
+    "text": "<calendar>name=DearDiary view=year format=%name.%year-%m-%d</calendar>"
+   },
+   "date": 1152928993000,
+   "author": "JimScarver"
+  }
+ ]
+}

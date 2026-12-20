@@ -1,0 +1,656 @@
+{
+ "title": "WikiObjects",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "844c74dc6e7fa0c4",
+   "text": "I propose a collaboration and [http://c2.com/cgi/wiki?OpenSource http://c2.com/cgi/wiki?OpenSource] effort to standardize and implement collaboration objects as an extention of [[WikiWiki]] and a bases for [[ObjectWiki]].  This is a continuation of the [[EIES Legacy]] and a step in creating a general purpose [[CollaborativeHypermedia]] system. See [http://synergy.xanthusinc.com/%7Ejim/eies/ais97.html OpenSource] and the presentation slides, [http://synergy.xanthusinc.com/%7Ejim/eies/ais97 http://synergy.xanthusinc.com/%7Ejim/eies/ais97] for some background on my thoughts on collaborative systems. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "6b018732657c75ef",
+   "text": "Someday we will have [[FirstClassObjectsOnTheWeb]], in the mean time, how about wiki objects?  We can gateway to web objects once they are available and not have to wait-- not to mention that Wiki can be an easy and fun way for ubiquidous collaborative knowledge object synthesis."
+  },
+  {
+   "type": "markdown",
+   "id": "163f401c91a676d3",
+   "text": "It employs the notions of * semi-structured text ([[ThomasMalone]]), * active text, * interface languages, * content addressability, and * collaborative objects."
+  },
+  {
+   "type": "markdown",
+   "id": "bddfc37b00659ece",
+   "text": "to keep this text a proposal, i moved comments to: [[WikiObjectComments]] -- [[ClemensFischer]]"
+  },
+  {
+   "type": "markdown",
+   "id": "2086ab042eae9b50",
+   "text": "Below we have tried to define a syntax that * minimizes complexity in the wiki tradition extending [[WikiReference]] * allows ordinary wiki items and their contents to be treated as objects * maximizing power and * flexibility. * See [[CollaborativeWebObjects]], [[ObjectWiki]]"
+  },
+  {
+   "type": "markdown",
+   "id": "296fed2c14bd6bcf",
+   "text": "SmallTalk is a simple but general [[LanguageOfObjects]] we can borrow from in defining the language [[ObjectWiki]],  we can call the language [[WikiTalk]]."
+  },
+  {
+   "type": "markdown",
+   "id": "c0180ad6e3463802",
+   "text": "It is difficult to keep this page up to date as we are still inventing the language and experimenting with simplifications in our use cases and filling in holes as we go along.  See [[WikiTalk]], [[WikiReference]], [[WikiObjectUses]]."
+  },
+  {
+   "type": "markdown",
+   "id": "8d01d4a1cd3bc11b",
+   "text": "We don't have to impliment [[ObjectWiki]] before writing in it.  Let us begin."
+  },
+  {
+   "type": "markdown",
+   "id": "f667dc7b4ff2201a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "63de82031d67c9a8",
+   "text": "name: proposed wiki semi-structured text rules version 0.5"
+  },
+  {
+   "type": "markdown",
+   "id": "e762b5a3fce51a9c",
+   "text": "nameFormat:  [[WikiName]]:WikiWord.component...  e.g. this component can be globally addressed as [[WikiWorld]]:WikiObjects.nameFormat or simply [[WikiObjects]].nameFormat within the local wiki, or just nameFormat in this page."
+  },
+  {
+   "type": "markdown",
+   "id": "4768831bc07879dc",
+   "text": "====nameScope:"
+  },
+  {
+   "type": "markdown",
+   "id": "f5465cc8ef2cd536",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "c69d1b0d9b96f432",
+   "text": "A name followed by a colon introduces a named component.  Text on the same line indicates  the name applies to the text on that line only (see list exception).  End of line after a name indicates that the name applies until the next name (at the same level) is introduced or the section end indicated by a horizontal rule (----).  The name of a section is the value of the element name: in that section if introduced."
+  },
+  {
+   "type": "markdown",
+   "id": "859690c0bbd0dc43",
+   "text": "lists: are created by using wiki numbered or bullet list formats, by labels that are repeated more than once, or by ambiguous references. * components may be addressed by number or name with # being the number of elements. * the most recently introduced name, even if one line format is used applies to wiki lists. * names: can be used to address list elements as well * lists in object references use parentesis ([[WikiWorld]]:WikiObjects.(nameScope,lists.names) * numbering starts at one, zero can be used to give the element introducing the list or the initial unnamed part of the text item. * ranges: 1--5 references the first to the fifth"
+  },
+  {
+   "type": "markdown",
+   "id": "d88ad9989fa10ee1",
+   "text": "====Text Element Components:"
+  },
+  {
+   "type": "markdown",
+   "id": "67b41f52eed2ab05",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ef109fde96624404",
+   "text": "- p1s1w1 references paragraph one, sentence one, word one\n- ranges: p2--p5 references the second to the fifth paragraph\n- sections: s5.p3 references the third paragraph in the fifth section (as separated by horizontal rules(----).\n- headings (with blanks removed?) can be used as references to their content."
+  },
+  {
+   "type": "markdown",
+   "id": "c0831260b535419a",
+   "text": "contentElementAddressing: * <code></code>pattern - componant is identicle to pattern * =pattern - component is like the pattern using unix file globbing characters * =~~pattern - component is like the pattern using perl regular expressions * =%pattern - component is like the pattern using SQL patterns * ~~<code></code>value, ~~<code>pattern, ~~</code>~~pattern, ~~=%pattern - not like the pattern * ranges: pattern--pattern"
+  },
+  {
+   "type": "markdown",
+   "id": "cba9b472fe4ed120",
+   "text": "quoting:  names and patterens may be quoted to include special charaters, |\" protects a quote in quotes, | represents the backslash, other unix/c sytle escaps may be used in quoted strings, e.g. 255"
+  },
+  {
+   "type": "markdown",
+   "id": "721aa5efe037e7f7",
+   "text": "====operations: braces are shown instead of brackets due to phpWiki bug)"
+  },
+  {
+   "type": "markdown",
+   "id": "cdf22242dd2189a7",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ee9d3f91e05e9262",
+   "text": "- link: {display||reference} use wiki link syntax (left bracket, display value, virticle bar, link value, right bracket)  If the display part is empty the link part is evaluated but no link is shown in normal page view.  If the link part os empty the display part is evaluated and displayed but not linked.\n- fetch: {objectReference||privs}.fetch or objectReference? within a reference\n- assign: {objectReference||value||privs}.store\n- perform: {objectReference||arguments and environment initialization list||privs}.do\n- insert: {objectReference||value||privs}.before or .after\n- delete: {objectReference||privs}.delete\n- input: {objectReference||class:<code>aTemplate format:</code>aFormat}.input\n- trigger: {eventReference}.trigger (built in will include create and update events)\n- catch: {eventReferenence||stuff to do}.catch"
+  },
+  {
+   "type": "markdown",
+   "id": "04d2ee6f75d5bb6e",
+   "text": "====events:"
+  },
+  {
+   "type": "markdown",
+   "id": "23b2e76af909717b",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "76d284af0e3cb1cb",
+   "text": "- date/time\n- access\n- update\n- meta info update\n- new\n- any specific operation on any oject or class"
+  },
+  {
+   "type": "markdown",
+   "id": "670e513dcf33e72d",
+   "text": "====language Support:"
+  },
+  {
+   "type": "markdown",
+   "id": "b033ef697d5aa243",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "51b25c1821ee2fa7",
+   "text": "- minimal built in functionality\n- http web services"
+  },
+  {
+   "type": "markdown",
+   "id": "447d515814b9ea6c",
+   "text": "*** querystring *** formdata *'* SOAP (WikiObject analog) * (blanks in component names are discouraged as they are not valid or must be protected in names in most languages.) * the intent is to support any language, notably Smalltalk, Java, Javascript, Scheme, Prolog, Python and Unix Shell.  (Perl and PHP are likely when native to the wiki) * special laguage objects will execute the code via web service. * languageObject {code} executes code with the readers priveliges (nobody if not logged in). * my.languageObject {code} executes code with the code owners priveliges. ====flow and program control:"
+  },
+  {
+   "type": "markdown",
+   "id": "85efd5b4afccd75f",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "939443eaa4a18acf",
+   "text": "WikiObject analog of SMIL (simple multimedia interface lanuage) and WSFL (web services flow languag) * serial and parollell presentaion/evaluation * conditionals * repetition"
+  },
+  {
+   "type": "markdown",
+   "id": "a95c148adfea00ef",
+   "text": "====submission and delivery:"
+  },
+  {
+   "type": "markdown",
+   "id": "fc82df9ece52812b",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "8e502aa1fd319501",
+   "text": "(to be defined, the list processing capabilities enable this functionality directly but an email gateway/interface would be desirable)"
+  },
+  {
+   "type": "markdown",
+   "id": "72bca875d06f7336",
+   "text": "====roles and permissions:"
+  },
+  {
+   "type": "markdown",
+   "id": "893a677e4eb53e5b",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "74699029b29caf5f",
+   "text": "(to be defined similar to LDAP/X500, the list processing capabilities enable management of this functionality which must be enforsed by the software)"
+  },
+  {
+   "type": "markdown",
+   "id": "edcdfb9a23b1ea0a",
+   "text": "implicite components: if not explicite, components are searched in this order. # body: visible text # header: rfc822 values plus initial header fields if item stars with a header lable (headed fields should not normally be displayed) # classes: list of inherited components (technically part of header?)"
+  },
+  {
+   "type": "markdown",
+   "id": "611228f78c8089a8",
+   "text": "See also: [[ObjectWiki]] [[ObjectWikiClassroom]] [[ObjectWikiDesignLab]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiObjects",
+    "story": []
+   },
+   "date": 1152004759000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "844c74dc6e7fa0c4",
+   "item": {
+    "type": "markdown",
+    "id": "844c74dc6e7fa0c4",
+    "text": "I propose a collaboration and [http://c2.com/cgi/wiki?OpenSource http://c2.com/cgi/wiki?OpenSource] effort to standardize and implement collaboration objects as an extention of [[WikiWiki]] and a bases for [[ObjectWiki]].  This is a continuation of the [[EIES Legacy]] and a step in creating a general purpose [[CollaborativeHypermedia]] system. See [http://synergy.xanthusinc.com/%7Ejim/eies/ais97.html OpenSource] and the presentation slides, [http://synergy.xanthusinc.com/%7Ejim/eies/ais97 http://synergy.xanthusinc.com/%7Ejim/eies/ais97] for some background on my thoughts on collaborative systems. -- [[JimScarver]]"
+   },
+   "date": 1152004759001
+  },
+  {
+   "type": "add",
+   "id": "6b018732657c75ef",
+   "item": {
+    "type": "markdown",
+    "id": "6b018732657c75ef",
+    "text": "Someday we will have [[FirstClassObjectsOnTheWeb]], in the mean time, how about wiki objects?  We can gateway to web objects once they are available and not have to wait-- not to mention that Wiki can be an easy and fun way for ubiquidous collaborative knowledge object synthesis."
+   },
+   "after": "844c74dc6e7fa0c4",
+   "date": 1152004759002
+  },
+  {
+   "type": "add",
+   "id": "163f401c91a676d3",
+   "item": {
+    "type": "markdown",
+    "id": "163f401c91a676d3",
+    "text": "It employs the notions of * semi-structured text ([[ThomasMalone]]), * active text, * interface languages, * content addressability, and * collaborative objects."
+   },
+   "after": "6b018732657c75ef",
+   "date": 1152004759003
+  },
+  {
+   "type": "add",
+   "id": "bddfc37b00659ece",
+   "item": {
+    "type": "markdown",
+    "id": "bddfc37b00659ece",
+    "text": "to keep this text a proposal, i moved comments to: [[WikiObjectComments]] -- [[ClemensFischer]]"
+   },
+   "after": "163f401c91a676d3",
+   "date": 1152004759004
+  },
+  {
+   "type": "add",
+   "id": "2086ab042eae9b50",
+   "item": {
+    "type": "markdown",
+    "id": "2086ab042eae9b50",
+    "text": "Below we have tried to define a syntax that * minimizes complexity in the wiki tradition extending [[WikiReference]] * allows ordinary wiki items and their contents to be treated as objects * maximizing power and * flexibility. * See [[CollaborativeWebObjects]], [[ObjectWiki]]"
+   },
+   "after": "bddfc37b00659ece",
+   "date": 1152004759005
+  },
+  {
+   "type": "add",
+   "id": "296fed2c14bd6bcf",
+   "item": {
+    "type": "markdown",
+    "id": "296fed2c14bd6bcf",
+    "text": "SmallTalk is a simple but general [[LanguageOfObjects]] we can borrow from in defining the language [[ObjectWiki]],  we can call the language [[WikiTalk]]."
+   },
+   "after": "2086ab042eae9b50",
+   "date": 1152004759006
+  },
+  {
+   "type": "add",
+   "id": "c0180ad6e3463802",
+   "item": {
+    "type": "markdown",
+    "id": "c0180ad6e3463802",
+    "text": "It is difficult to keep this page up to date as we are still inventing the language and experimenting with simplifications in our use cases and filling in holes as we go along.  See [[WikiTalk]], [[WikiReference]], [[WikiObjectUses]]."
+   },
+   "after": "296fed2c14bd6bcf",
+   "date": 1152004759007
+  },
+  {
+   "type": "add",
+   "id": "8d01d4a1cd3bc11b",
+   "item": {
+    "type": "markdown",
+    "id": "8d01d4a1cd3bc11b",
+    "text": "We don't have to impliment [[ObjectWiki]] before writing in it.  Let us begin."
+   },
+   "after": "c0180ad6e3463802",
+   "date": 1152004759008
+  },
+  {
+   "type": "add",
+   "id": "f667dc7b4ff2201a",
+   "item": {
+    "type": "markdown",
+    "id": "f667dc7b4ff2201a",
+    "text": "---"
+   },
+   "after": "8d01d4a1cd3bc11b",
+   "date": 1152004759009
+  },
+  {
+   "type": "add",
+   "id": "63de82031d67c9a8",
+   "item": {
+    "type": "markdown",
+    "id": "63de82031d67c9a8",
+    "text": "name: proposed wiki semi-structured text rules version 0.5"
+   },
+   "after": "f667dc7b4ff2201a",
+   "date": 1152004759010
+  },
+  {
+   "type": "add",
+   "id": "e762b5a3fce51a9c",
+   "item": {
+    "type": "markdown",
+    "id": "e762b5a3fce51a9c",
+    "text": "nameFormat:  [[WikiName]]:WikiWord.component...  e.g. this component can be globally addressed as [[WikiWorld]]:WikiObjects.nameFormat or simply [[WikiObjects]].nameFormat within the local wiki, or just nameFormat in this page."
+   },
+   "after": "63de82031d67c9a8",
+   "date": 1152004759011
+  },
+  {
+   "type": "add",
+   "id": "4768831bc07879dc",
+   "item": {
+    "type": "markdown",
+    "id": "4768831bc07879dc",
+    "text": "====nameScope:"
+   },
+   "after": "e762b5a3fce51a9c",
+   "date": 1152004759012
+  },
+  {
+   "type": "add",
+   "id": "f5465cc8ef2cd536",
+   "item": {
+    "type": "markdown",
+    "id": "f5465cc8ef2cd536",
+    "text": "## =="
+   },
+   "after": "4768831bc07879dc",
+   "date": 1152004759013
+  },
+  {
+   "type": "add",
+   "id": "c69d1b0d9b96f432",
+   "item": {
+    "type": "markdown",
+    "id": "c69d1b0d9b96f432",
+    "text": "A name followed by a colon introduces a named component.  Text on the same line indicates  the name applies to the text on that line only (see list exception).  End of line after a name indicates that the name applies until the next name (at the same level) is introduced or the section end indicated by a horizontal rule (----).  The name of a section is the value of the element name: in that section if introduced."
+   },
+   "after": "f5465cc8ef2cd536",
+   "date": 1152004759014
+  },
+  {
+   "type": "add",
+   "id": "859690c0bbd0dc43",
+   "item": {
+    "type": "markdown",
+    "id": "859690c0bbd0dc43",
+    "text": "lists: are created by using wiki numbered or bullet list formats, by labels that are repeated more than once, or by ambiguous references. * components may be addressed by number or name with # being the number of elements. * the most recently introduced name, even if one line format is used applies to wiki lists. * names: can be used to address list elements as well * lists in object references use parentesis ([[WikiWorld]]:WikiObjects.(nameScope,lists.names) * numbering starts at one, zero can be used to give the element introducing the list or the initial unnamed part of the text item. * ranges: 1--5 references the first to the fifth"
+   },
+   "after": "c69d1b0d9b96f432",
+   "date": 1152004759015
+  },
+  {
+   "type": "add",
+   "id": "d88ad9989fa10ee1",
+   "item": {
+    "type": "markdown",
+    "id": "d88ad9989fa10ee1",
+    "text": "====Text Element Components:"
+   },
+   "after": "859690c0bbd0dc43",
+   "date": 1152004759016
+  },
+  {
+   "type": "add",
+   "id": "67b41f52eed2ab05",
+   "item": {
+    "type": "markdown",
+    "id": "67b41f52eed2ab05",
+    "text": "## =="
+   },
+   "after": "d88ad9989fa10ee1",
+   "date": 1152004759017
+  },
+  {
+   "type": "add",
+   "id": "ef109fde96624404",
+   "item": {
+    "type": "markdown",
+    "id": "ef109fde96624404",
+    "text": "- p1s1w1 references paragraph one, sentence one, word one\n- ranges: p2--p5 references the second to the fifth paragraph\n- sections: s5.p3 references the third paragraph in the fifth section (as separated by horizontal rules(----).\n- headings (with blanks removed?) can be used as references to their content."
+   },
+   "after": "67b41f52eed2ab05",
+   "date": 1152004759018
+  },
+  {
+   "type": "add",
+   "id": "c0831260b535419a",
+   "item": {
+    "type": "markdown",
+    "id": "c0831260b535419a",
+    "text": "contentElementAddressing: * <code></code>pattern - componant is identicle to pattern * =pattern - component is like the pattern using unix file globbing characters * =~~pattern - component is like the pattern using perl regular expressions * =%pattern - component is like the pattern using SQL patterns * ~~<code></code>value, ~~<code>pattern, ~~</code>~~pattern, ~~=%pattern - not like the pattern * ranges: pattern--pattern"
+   },
+   "after": "ef109fde96624404",
+   "date": 1152004759019
+  },
+  {
+   "type": "add",
+   "id": "cba9b472fe4ed120",
+   "item": {
+    "type": "markdown",
+    "id": "cba9b472fe4ed120",
+    "text": "quoting:  names and patterens may be quoted to include special charaters, |\" protects a quote in quotes, | represents the backslash, other unix/c sytle escaps may be used in quoted strings, e.g. 255"
+   },
+   "after": "c0831260b535419a",
+   "date": 1152004759020
+  },
+  {
+   "type": "add",
+   "id": "721aa5efe037e7f7",
+   "item": {
+    "type": "markdown",
+    "id": "721aa5efe037e7f7",
+    "text": "====operations: braces are shown instead of brackets due to phpWiki bug)"
+   },
+   "after": "cba9b472fe4ed120",
+   "date": 1152004759021
+  },
+  {
+   "type": "add",
+   "id": "cdf22242dd2189a7",
+   "item": {
+    "type": "markdown",
+    "id": "cdf22242dd2189a7",
+    "text": "## =="
+   },
+   "after": "721aa5efe037e7f7",
+   "date": 1152004759022
+  },
+  {
+   "type": "add",
+   "id": "ee9d3f91e05e9262",
+   "item": {
+    "type": "markdown",
+    "id": "ee9d3f91e05e9262",
+    "text": "- link: {display||reference} use wiki link syntax (left bracket, display value, virticle bar, link value, right bracket)  If the display part is empty the link part is evaluated but no link is shown in normal page view.  If the link part os empty the display part is evaluated and displayed but not linked.\n- fetch: {objectReference||privs}.fetch or objectReference? within a reference\n- assign: {objectReference||value||privs}.store\n- perform: {objectReference||arguments and environment initialization list||privs}.do\n- insert: {objectReference||value||privs}.before or .after\n- delete: {objectReference||privs}.delete\n- input: {objectReference||class:<code>aTemplate format:</code>aFormat}.input\n- trigger: {eventReference}.trigger (built in will include create and update events)\n- catch: {eventReferenence||stuff to do}.catch"
+   },
+   "after": "cdf22242dd2189a7",
+   "date": 1152004759023
+  },
+  {
+   "type": "add",
+   "id": "04d2ee6f75d5bb6e",
+   "item": {
+    "type": "markdown",
+    "id": "04d2ee6f75d5bb6e",
+    "text": "====events:"
+   },
+   "after": "ee9d3f91e05e9262",
+   "date": 1152004759024
+  },
+  {
+   "type": "add",
+   "id": "23b2e76af909717b",
+   "item": {
+    "type": "markdown",
+    "id": "23b2e76af909717b",
+    "text": "## =="
+   },
+   "after": "04d2ee6f75d5bb6e",
+   "date": 1152004759025
+  },
+  {
+   "type": "add",
+   "id": "76d284af0e3cb1cb",
+   "item": {
+    "type": "markdown",
+    "id": "76d284af0e3cb1cb",
+    "text": "- date/time\n- access\n- update\n- meta info update\n- new\n- any specific operation on any oject or class"
+   },
+   "after": "23b2e76af909717b",
+   "date": 1152004759026
+  },
+  {
+   "type": "add",
+   "id": "670e513dcf33e72d",
+   "item": {
+    "type": "markdown",
+    "id": "670e513dcf33e72d",
+    "text": "====language Support:"
+   },
+   "after": "76d284af0e3cb1cb",
+   "date": 1152004759027
+  },
+  {
+   "type": "add",
+   "id": "b033ef697d5aa243",
+   "item": {
+    "type": "markdown",
+    "id": "b033ef697d5aa243",
+    "text": "## =="
+   },
+   "after": "670e513dcf33e72d",
+   "date": 1152004759028
+  },
+  {
+   "type": "add",
+   "id": "51b25c1821ee2fa7",
+   "item": {
+    "type": "markdown",
+    "id": "51b25c1821ee2fa7",
+    "text": "- minimal built in functionality\n- http web services"
+   },
+   "after": "b033ef697d5aa243",
+   "date": 1152004759029
+  },
+  {
+   "type": "add",
+   "id": "447d515814b9ea6c",
+   "item": {
+    "type": "markdown",
+    "id": "447d515814b9ea6c",
+    "text": "*** querystring *** formdata *'* SOAP (WikiObject analog) * (blanks in component names are discouraged as they are not valid or must be protected in names in most languages.) * the intent is to support any language, notably Smalltalk, Java, Javascript, Scheme, Prolog, Python and Unix Shell.  (Perl and PHP are likely when native to the wiki) * special laguage objects will execute the code via web service. * languageObject {code} executes code with the readers priveliges (nobody if not logged in). * my.languageObject {code} executes code with the code owners priveliges. ====flow and program control:"
+   },
+   "after": "51b25c1821ee2fa7",
+   "date": 1152004759030
+  },
+  {
+   "type": "add",
+   "id": "85efd5b4afccd75f",
+   "item": {
+    "type": "markdown",
+    "id": "85efd5b4afccd75f",
+    "text": "## =="
+   },
+   "after": "447d515814b9ea6c",
+   "date": 1152004759031
+  },
+  {
+   "type": "add",
+   "id": "939443eaa4a18acf",
+   "item": {
+    "type": "markdown",
+    "id": "939443eaa4a18acf",
+    "text": "WikiObject analog of SMIL (simple multimedia interface lanuage) and WSFL (web services flow languag) * serial and parollell presentaion/evaluation * conditionals * repetition"
+   },
+   "after": "85efd5b4afccd75f",
+   "date": 1152004759032
+  },
+  {
+   "type": "add",
+   "id": "a95c148adfea00ef",
+   "item": {
+    "type": "markdown",
+    "id": "a95c148adfea00ef",
+    "text": "====submission and delivery:"
+   },
+   "after": "939443eaa4a18acf",
+   "date": 1152004759033
+  },
+  {
+   "type": "add",
+   "id": "fc82df9ece52812b",
+   "item": {
+    "type": "markdown",
+    "id": "fc82df9ece52812b",
+    "text": "## =="
+   },
+   "after": "a95c148adfea00ef",
+   "date": 1152004759034
+  },
+  {
+   "type": "add",
+   "id": "8e502aa1fd319501",
+   "item": {
+    "type": "markdown",
+    "id": "8e502aa1fd319501",
+    "text": "(to be defined, the list processing capabilities enable this functionality directly but an email gateway/interface would be desirable)"
+   },
+   "after": "fc82df9ece52812b",
+   "date": 1152004759035
+  },
+  {
+   "type": "add",
+   "id": "72bca875d06f7336",
+   "item": {
+    "type": "markdown",
+    "id": "72bca875d06f7336",
+    "text": "====roles and permissions:"
+   },
+   "after": "8e502aa1fd319501",
+   "date": 1152004759036
+  },
+  {
+   "type": "add",
+   "id": "893a677e4eb53e5b",
+   "item": {
+    "type": "markdown",
+    "id": "893a677e4eb53e5b",
+    "text": "## =="
+   },
+   "after": "72bca875d06f7336",
+   "date": 1152004759037
+  },
+  {
+   "type": "add",
+   "id": "74699029b29caf5f",
+   "item": {
+    "type": "markdown",
+    "id": "74699029b29caf5f",
+    "text": "(to be defined similar to LDAP/X500, the list processing capabilities enable management of this functionality which must be enforsed by the software)"
+   },
+   "after": "893a677e4eb53e5b",
+   "date": 1152004759038
+  },
+  {
+   "type": "add",
+   "id": "edcdfb9a23b1ea0a",
+   "item": {
+    "type": "markdown",
+    "id": "edcdfb9a23b1ea0a",
+    "text": "implicite components: if not explicite, components are searched in this order. # body: visible text # header: rfc822 values plus initial header fields if item stars with a header lable (headed fields should not normally be displayed) # classes: list of inherited components (technically part of header?)"
+   },
+   "after": "74699029b29caf5f",
+   "date": 1152004759039
+  },
+  {
+   "type": "add",
+   "id": "611228f78c8089a8",
+   "item": {
+    "type": "markdown",
+    "id": "611228f78c8089a8",
+    "text": "See also: [[ObjectWiki]] [[ObjectWikiClassroom]] [[ObjectWikiDesignLab]]"
+   },
+   "after": "edcdfb9a23b1ea0a",
+   "date": 1152004759040
+  }
+ ]
+}

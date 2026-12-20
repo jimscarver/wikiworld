@@ -1,0 +1,32 @@
+{
+ "title": "PubWanAbstractionLayer",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "de07c6af1b51236e",
+   "text": "One use for this would be implementation of the \"descriptor\" \"class\" outlined elsewhere in [[WikiWorld]].  It is abstract in that it incorporates \"knowledge\" rather than empirical data.  This \"knowledge\" would come from a special group of volunteers I like to think of as \"taxonomers\".  Thse volunteers would maintain a tree-like(?) structure of \"is a\" relationships between \"descriptors\".  This would include cataloguing of examples of \"branded\" descriptors (see \"GenDesc\"), as well as gendesc's as instances of other (more \"general\" or perhaps more \"generic\") gendesc's."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PubWanAbstractionLayer",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "de07c6af1b51236e",
+   "item": {
+    "type": "markdown",
+    "id": "de07c6af1b51236e",
+    "text": "One use for this would be implementation of the \"descriptor\" \"class\" outlined elsewhere in [[WikiWorld]].  It is abstract in that it incorporates \"knowledge\" rather than empirical data.  This \"knowledge\" would come from a special group of volunteers I like to think of as \"taxonomers\".  Thse volunteers would maintain a tree-like(?) structure of \"is a\" relationships between \"descriptors\".  This would include cataloguing of examples of \"branded\" descriptors (see \"GenDesc\"), as well as gendesc's as instances of other (more \"general\" or perhaps more \"generic\") gendesc's."
+   },
+   "date": 1151876437001
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "title": "Dads 80th",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "bb0ebb86777dea00",
+   "text": "[http://www.whitescarver.com/gallery/album123 http://www.whitescarver.com/gallery/album123]"
+  },
+  {
+   "type": "markdown",
+   "id": "9d4dbf2110cb3c23",
+   "text": "Back to [[WhitescarverEvents]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Dads 80th",
+    "story": []
+   },
+   "date": 1239501906000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "bb0ebb86777dea00",
+   "item": {
+    "type": "markdown",
+    "id": "bb0ebb86777dea00",
+    "text": "[http://www.whitescarver.com/gallery/album123 http://www.whitescarver.com/gallery/album123]"
+   },
+   "date": 1239501906001
+  },
+  {
+   "type": "add",
+   "id": "9d4dbf2110cb3c23",
+   "item": {
+    "type": "markdown",
+    "id": "9d4dbf2110cb3c23",
+    "text": "Back to [[WhitescarverEvents]]"
+   },
+   "after": "bb0ebb86777dea00",
+   "date": 1239504807000,
+   "author": "BillScarver"
+  }
+ ]
+}

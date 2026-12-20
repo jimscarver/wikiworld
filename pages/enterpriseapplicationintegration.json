@@ -1,0 +1,96 @@
+{
+ "title": "EnterpriseApplicationIntegration",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "acbbcee086e5f92a",
+   "text": "Business critical areas require specialized \"point applications\" that support a companies market advantages.  Connecting the various aspects from supply, sales, fulfillment, and accounting as trtransparentlys possible creates effective [[BusinessProcessSystems]]."
+  },
+  {
+   "type": "markdown",
+   "id": "7daf22bb585a1f15",
+   "text": "Open source tools, standards and [[WebServices]] provide the means to get your applications working together and evolve in the rapidly changing world of [[InformationTechnology]]."
+  },
+  {
+   "type": "markdown",
+   "id": "05c948f2c9a3a6f8",
+   "text": "See [[InformationTechnology]], [[EnterpriseResourcePlanning]]"
+  },
+  {
+   "type": "markdown",
+   "id": "4880e0f484ba87fc",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d2dce13ee3792e2c",
+   "text": "[[XanthusInc]] does IT."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "EnterpriseApplicationIntegration",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "acbbcee086e5f92a",
+   "item": {
+    "type": "markdown",
+    "id": "acbbcee086e5f92a",
+    "text": "Business critical areas require specialized \"point applications\" that support a companies market advantages.  Connecting the various aspects from supply, sales, fulfillment, and accounting as trtransparentlys possible creates effective [[BusinessProcessSystems]]."
+   },
+   "date": 1151876426001
+  },
+  {
+   "type": "add",
+   "id": "7daf22bb585a1f15",
+   "item": {
+    "type": "markdown",
+    "id": "7daf22bb585a1f15",
+    "text": "Open source tools, standards and [[WebServices]] provide the means to get your applications working together and evolve in the rapidly changing world of [[InformationTechnology]]."
+   },
+   "after": "acbbcee086e5f92a",
+   "date": 1151876426002
+  },
+  {
+   "type": "add",
+   "id": "05c948f2c9a3a6f8",
+   "item": {
+    "type": "markdown",
+    "id": "05c948f2c9a3a6f8",
+    "text": "See [[InformationTechnology]], [[EnterpriseResourcePlanning]]"
+   },
+   "after": "7daf22bb585a1f15",
+   "date": 1151876426003
+  },
+  {
+   "type": "add",
+   "id": "4880e0f484ba87fc",
+   "item": {
+    "type": "markdown",
+    "id": "4880e0f484ba87fc",
+    "text": "---"
+   },
+   "after": "05c948f2c9a3a6f8",
+   "date": 1151876426004
+  },
+  {
+   "type": "add",
+   "id": "d2dce13ee3792e2c",
+   "item": {
+    "type": "markdown",
+    "id": "d2dce13ee3792e2c",
+    "text": "[[XanthusInc]] does IT."
+   },
+   "after": "4880e0f484ba87fc",
+   "date": 1151876426005
+  }
+ ]
+}

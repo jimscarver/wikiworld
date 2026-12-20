@@ -1,0 +1,282 @@
+{
+ "title": "DaddyJokes",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1710844746bf30fd",
+   "text": "Describe [[DaddyJokes]] here."
+  },
+  {
+   "type": "markdown",
+   "id": "18a213112e7b110b",
+   "text": "I guess there may be such a thing as \"Mom Jokes\", but I haven't seen one.  I am well-known (with my kids) for telling \"Daddy Jokes\", which is the exact terminology that my kids came up with on their own years ago.  A \"Daddy Joke\" is anything that is based on old corny jokes or knowledge or experience you gain from a life that is longer than your kids ... in other words, almost anything a dad says that he intends to be funny is a \"Daddy Joke\".   \"Daddy Jokes\" always make your kids groan.  If your kid doesn't groan, it doesn't qualify as a Daddy Joke.  Daddy Jokes are \"scored\" by the intensity and duration and number of groans.  The more excrutiating the groan(s), the higher the score.  The funny thing is that my 17 year old son is now constantly acting out or telling what he considers to be Daddy Jokes with his friends.  He usually doesn't realize he has done it until it is out of his mouth.  Now, that is the REAL score!"
+  },
+  {
+   "type": "markdown",
+   "id": "c5387abb23d66899",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8a0d5c015bfaa84c",
+   "text": "Hey Nick, I'll bet my daddy jokes are worse than your daddy jokes! Hey kids!  You remember any really bad ones?  [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "1065156c4c0dbb07",
+   "text": "- I got two fortunes in my cookie.  How fortunate!\n- When asked if he would be around that day, [[JimScarver]] says \"I'm not A round, I'm a square!\"\n- Why settle for six pack abbs when you can have a whole keg?"
+  },
+  {
+   "type": "markdown",
+   "id": "7ebb08bfeb090d58",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4af5ae9223901481",
+   "text": "We extend our sympathies to the daughter of PaulDube, but even he does okay sometimes. * I spilled spot remover on my dog and haven't seen Spot since. * I'm in shape, round is a shape."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DaddyJokes",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1710844746bf30fd",
+   "item": {
+    "type": "markdown",
+    "id": "1710844746bf30fd",
+    "text": "Describe [[DaddyJokes]] here."
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "18a213112e7b110b",
+   "item": {
+    "type": "markdown",
+    "id": "18a213112e7b110b",
+    "text": "I guess there may be such a thing as \"Mom Jokes\", but I haven't seen one.  I am well-known (with my kids) for telling \"Daddy Jokes\", which is the exact terminology that my kids came up with on their own years ago.  A \"Daddy Joke\" is anything that is based on old corny jokes or knowledge or experience you gain from a life that is longer than your kids ... in other words, almost anything a dad says that he intends to be funny is a \"Daddy Joke\".   \"Daddy Jokes\" always make your kids groan.  If your kid doesn't groan, it doesn't qualify as a Daddy Joke.  Daddy Jokes are \"scored\" by the intensity and duration and number of groans.  The more excrutiating the groan(s), the higher the score.  The funny thing is that my 17 year old son is now constantly acting out or telling what he considers to be Daddy Jokes with his friends.  He usually doesn't realize he has done it until it is out of his mouth.  Now, that is the REAL score===="
+   },
+   "after": "1710844746bf30fd",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "8ebfb950a486720b",
+   "item": {
+    "type": "markdown",
+    "id": "8ebfb950a486720b",
+    "text": "## =="
+   },
+   "after": "18a213112e7b110b",
+   "date": 1151876422003
+  },
+  {
+   "type": "add",
+   "id": "c5387abb23d66899",
+   "item": {
+    "type": "markdown",
+    "id": "c5387abb23d66899",
+    "text": "---"
+   },
+   "after": "8ebfb950a486720b",
+   "date": 1151876422004
+  },
+  {
+   "type": "add",
+   "id": "8a0d5c015bfaa84c",
+   "item": {
+    "type": "markdown",
+    "id": "8a0d5c015bfaa84c",
+    "text": "Hey Nick, I'll bet my daddy jokes are worse than your daddy jokes====  Hey kids!  You remember any really bad ones?  [[JimScarver]]"
+   },
+   "after": "c5387abb23d66899",
+   "date": 1151876422005
+  },
+  {
+   "type": "add",
+   "id": "1065156c4c0dbb07",
+   "item": {
+    "type": "markdown",
+    "id": "1065156c4c0dbb07",
+    "text": "## =="
+   },
+   "after": "8a0d5c015bfaa84c",
+   "date": 1151876422006
+  },
+  {
+   "type": "add",
+   "id": "fc237a1631dc8a16",
+   "item": {
+    "type": "markdown",
+    "id": "fc237a1631dc8a16",
+    "text": "- I got two fortunes in my cookie.  How fortunate===="
+   },
+   "after": "1065156c4c0dbb07",
+   "date": 1151876422007
+  },
+  {
+   "type": "add",
+   "id": "54fa6f3966d38f98",
+   "item": {
+    "type": "markdown",
+    "id": "54fa6f3966d38f98",
+    "text": "## =="
+   },
+   "after": "fc237a1631dc8a16",
+   "date": 1151876422008
+  },
+  {
+   "type": "add",
+   "id": "f02cce51186e78dc",
+   "item": {
+    "type": "markdown",
+    "id": "f02cce51186e78dc",
+    "text": "- When asked if he would be around that day, [[JimScarver]] says \"I'm not A round, I'm a square====\""
+   },
+   "after": "54fa6f3966d38f98",
+   "date": 1151876422009
+  },
+  {
+   "type": "add",
+   "id": "3d1d75585f872e5d",
+   "item": {
+    "type": "markdown",
+    "id": "3d1d75585f872e5d",
+    "text": "## =="
+   },
+   "after": "f02cce51186e78dc",
+   "date": 1151876422010
+  },
+  {
+   "type": "add",
+   "id": "18f8eb01f79fa821",
+   "item": {
+    "type": "markdown",
+    "id": "18f8eb01f79fa821",
+    "text": "- Why settle for six pack abbs when you can have a whole keg===="
+   },
+   "after": "3d1d75585f872e5d",
+   "date": 1151876422011
+  },
+  {
+   "type": "add",
+   "id": "24179712bcdb500f",
+   "item": {
+    "type": "markdown",
+    "id": "24179712bcdb500f",
+    "text": "## =="
+   },
+   "after": "18f8eb01f79fa821",
+   "date": 1151876422012
+  },
+  {
+   "type": "add",
+   "id": "7ebb08bfeb090d58",
+   "item": {
+    "type": "markdown",
+    "id": "7ebb08bfeb090d58",
+    "text": "---"
+   },
+   "after": "24179712bcdb500f",
+   "date": 1151876422013
+  },
+  {
+   "type": "add",
+   "id": "4af5ae9223901481",
+   "item": {
+    "type": "markdown",
+    "id": "4af5ae9223901481",
+    "text": "We extend our simpathies to the daughter of PaulDube, but even he does okay sometimes. *  I spilled spot remover on my dog and haven't seen Spot since. * I'm in shape, round is a shape."
+   },
+   "after": "7ebb08bfeb090d58",
+   "date": 1151876422014
+  },
+  {
+   "type": "edit",
+   "id": "18a213112e7b110b",
+   "item": {
+    "type": "markdown",
+    "id": "18a213112e7b110b",
+    "text": "I guess there may be such a thing as \"Mom Jokes\", but I haven't seen one.  I am well-known (with my kids) for telling \"Daddy Jokes\", which is the exact terminology that my kids came up with on their own years ago.  A \"Daddy Joke\" is anything that is based on old corny jokes or knowledge or experience you gain from a life that is longer than your kids ... in other words, almost anything a dad says that he intends to be funny is a \"Daddy Joke\".   \"Daddy Jokes\" always make your kids groan.  If your kid doesn't groan, it doesn't qualify as a Daddy Joke.  Daddy Jokes are \"scored\" by the intensity and duration and number of groans.  The more excrutiating the groan(s), the higher the score.  The funny thing is that my 17 year old son is now constantly acting out or telling what he considers to be Daddy Jokes with his friends.  He usually doesn't realize he has done it until it is out of his mouth.  Now, that is the REAL score!"
+   },
+   "date": 1153781479000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "8ebfb950a486720b",
+   "date": 1153781479001
+  },
+  {
+   "type": "edit",
+   "id": "8a0d5c015bfaa84c",
+   "item": {
+    "type": "markdown",
+    "id": "8a0d5c015bfaa84c",
+    "text": "Hey Nick, I'll bet my daddy jokes are worse than your daddy jokes! Hey kids!  You remember any really bad ones?  [[JimScarver]]"
+   },
+   "date": 1153781479002
+  },
+  {
+   "type": "edit",
+   "id": "1065156c4c0dbb07",
+   "item": {
+    "type": "markdown",
+    "id": "1065156c4c0dbb07",
+    "text": "- I got two fortunes in my cookie.  How fortunate!\n- When asked if he would be around that day, [[JimScarver]] says \"I'm not A round, I'm a square!\"\n- Why settle for six pack abbs when you can have a whole keg?"
+   },
+   "date": 1153781479003
+  },
+  {
+   "type": "remove",
+   "id": "fc237a1631dc8a16",
+   "date": 1153781479004
+  },
+  {
+   "type": "remove",
+   "id": "54fa6f3966d38f98",
+   "date": 1153781479005
+  },
+  {
+   "type": "remove",
+   "id": "f02cce51186e78dc",
+   "date": 1153781479006
+  },
+  {
+   "type": "remove",
+   "id": "3d1d75585f872e5d",
+   "date": 1153781479007
+  },
+  {
+   "type": "remove",
+   "id": "18f8eb01f79fa821",
+   "date": 1153781479008
+  },
+  {
+   "type": "remove",
+   "id": "24179712bcdb500f",
+   "date": 1153781479009
+  },
+  {
+   "type": "edit",
+   "id": "4af5ae9223901481",
+   "item": {
+    "type": "markdown",
+    "id": "4af5ae9223901481",
+    "text": "We extend our sympathies to the daughter of PaulDube, but even he does okay sometimes. * I spilled spot remover on my dog and haven't seen Spot since. * I'm in shape, round is a shape."
+   },
+   "date": 1153781479010
+  }
+ ]
+}

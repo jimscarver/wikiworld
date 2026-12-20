@@ -1,0 +1,2125 @@
+{
+ "title": "Talk:Communication norms",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8483a5704348e723",
+   "text": "## What refinements does [[Communication norms]] need?"
+  },
+  {
+   "type": "markdown",
+   "id": "b60f8688f45ce661",
+   "text": "It either needs to be created, or this page needs to be deleted."
+  },
+  {
+   "type": "markdown",
+   "id": "67375d1895ecdf85",
+   "text": "## What sections are under intense debate?"
+  },
+  {
+   "type": "markdown",
+   "id": "7251e614f4e7d301",
+   "text": "These sections may need to have a new page made, to allow a [[ConsensusByDefault]] to form."
+  },
+  {
+   "type": "markdown",
+   "id": "8a342288f5008e29",
+   "text": "**[[WikiWorld]]'s default is standard serial conversaion**\n> [[JimScarver]] says to follow the norms, so he and others can follow the dialog."
+  },
+  {
+   "type": "markdown",
+   "id": "5d82ab7f47a3814a",
+   "text": "**Other intense issues here**\n> Add in your other issues here"
+  },
+  {
+   "type": "markdown",
+   "id": "11c90d95f51e3e79",
+   "text": "## To Do"
+  },
+  {
+   "type": "markdown",
+   "id": "85bb9280eab2818b",
+   "text": "<tasks> [3] Create an actual article explaining that [[WikiWorld]] prefers a standard serial system whenever possible, as the aim of the site is to enable new users to follow a conversation and follow the synthesis of knowledge or consensus. This also allows them to file a counter-claim and re-examine the consensus. Note: this page might not be needed, as [[Writing on WikiWorld]] should probably cover the subject itself."
+  },
+  {
+   "type": "markdown",
+   "id": "3a4834c6bd490863",
+   "text": "[3] Delete this page. Not needed. The conversation about communication systems and norms moved to Alle's User Talk. While User talk pages are highly volatile, the info itself is currently retrievable (until irretrivable loss of DB or change of Wiki software). </tasks>"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:Communication norms",
+    "story": []
+   },
+   "date": 1152698715000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "8483a5704348e723",
+   "item": {
+    "type": "markdown",
+    "id": "8483a5704348e723",
+    "text": "### The discussion system of Alle"
+   },
+   "date": 1152698972000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "05b5a2b64bc2793b",
+   "item": {
+    "type": "markdown",
+    "id": "05b5a2b64bc2793b",
+    "text": "BTW, you guys are about to lose me permantently. Three different discussions got broken apart and moved around, making them near impossible to follow. If this becomes norm for this new [[WikiWorld]], it won't be worth my time to come here, and then I'll stop participating. And I know I won't be able to turn on other people to it, as it's too far from communication norms to be followed by the majority of humanity."
+   },
+   "after": "8483a5704348e723",
+   "date": 1152699011000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "3a4d82b1f0842f5f",
+   "item": {
+    "type": "markdown",
+    "id": "3a4d82b1f0842f5f",
+    "text": "#### Alle van Meeteren 06:20, 12 July 2006 (EDT)"
+   },
+   "after": "8483a5704348e723",
+   "date": 1152699609000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "b8f8c5d24e2d87a1",
+   "item": {
+    "type": "markdown",
+    "id": "b8f8c5d24e2d87a1",
+    "text": "StarPilot,"
+   },
+   "after": "3a4d82b1f0842f5f",
+   "date": 1152699609001
+  },
+  {
+   "type": "add",
+   "id": "24cfcd6234ee6110",
+   "item": {
+    "type": "markdown",
+    "id": "24cfcd6234ee6110",
+    "text": "I think the experience you had with the my moving around of discussions is part of our learning proces. It is a break with existing norms, sure, but are the existing norms the right norms for our dialog? We do not have a dialog IRL here. IRL it is impossible to follow the discussion with a continued amplyfying of the survey of the discussion. The IRL-dialog can only go from the start till the end. Our dialog  is not fixed by time."
+   },
+   "after": "b8f8c5d24e2d87a1",
+   "date": 1152699609002
+  },
+  {
+   "type": "add",
+   "id": "68a0ee569bf559e4",
+   "item": {
+    "type": "markdown",
+    "id": "68a0ee569bf559e4",
+    "text": "#### StarPilot 12:31, 11 July 2006 (EDT)"
+   },
+   "after": "24cfcd6234ee6110",
+   "date": 1152699609003
+  },
+  {
+   "type": "add",
+   "id": "9d05983af26453c0",
+   "item": {
+    "type": "markdown",
+    "id": "9d05983af26453c0",
+    "text": "## We are fixed by time"
+   },
+   "after": "05b5a2b64bc2793b",
+   "date": 1152724696000,
+   "author": "StarPilot",
+   "summary": "We are fixed by time"
+  },
+  {
+   "type": "add",
+   "id": "3e674e19fe3eedc5",
+   "item": {
+    "type": "markdown",
+    "id": "3e674e19fe3eedc5",
+    "text": "You are incorrect. We are fixed by time. Every time I make an addition, that's a signal I send forward in time. You recieve it, whether the next second or the next week, and then you respond by making your own reply. That's a signal that proprogates forward."
+   },
+   "after": "9d05983af26453c0",
+   "date": 1152724696001
+  },
+  {
+   "type": "add",
+   "id": "a4eca199af8495ec",
+   "item": {
+    "type": "markdown",
+    "id": "a4eca199af8495ec",
+    "text": "Anyone else that is interested in the conversation needs to recieve the signals in their original order, if they are to be able to logically follow along. The reason is simple: That's normal. A dialog is an ordered sequence, not an unordered or reversed order sequence. When people transcribe an oral speech or debate and prepare it for others to read, they don't start at the end and work their way backward."
+   },
+   "after": "3e674e19fe3eedc5",
+   "date": 1152724696002
+  },
+  {
+   "type": "add",
+   "id": "1745f9670a2dcf56",
+   "item": {
+    "type": "markdown",
+    "id": "1745f9670a2dcf56",
+    "text": "By changing the order, you are changing the context of the discussion. This results in a loss of context. For instance, you've been repeatily wrong or introduced errors in your refactoring of pages to your own format. Loss of signal is bad. Stating \"Well, people can go back in the history and...\" is a false lead. People that come along, including ourselves in the years to come, won't examine the history. Indeed, we've lost a fair bit of history, with the change of this web site's software from its old PhP software to the current [[MediaWiki]] software. In 3 or 4 years, when its upgraded again, that history will most likely be lost again. Total information loss at that point."
+   },
+   "after": "a4eca199af8495ec",
+   "date": 1152724696003
+  },
+  {
+   "type": "add",
+   "id": "3dd30a79e06a89fa",
+   "item": {
+    "type": "markdown",
+    "id": "3dd30a79e06a89fa",
+    "text": "If you cannot follow social norms, you are in effect excluding the majority of people from ever being able to participate in this venture. That's the complete and total opposite to all that [[WikiWorld]] is dedicated to. Furthermore, your summaries are false, error prone, and misleading. But a new explorer here isn't liable to figure that out for a long while, if ever. After all, if you cliff note a book for someone, why should they ever read the full text? But in not reading the full text, they'll miss the larger breath of most of the articles that have significant exchanges on them. As I've said elsewhere, most of [[WikiWorld]]'s concepts and explanations lie in that interchange of dialog. People just won't get that, if [[WikiWorld]] is re-written using your new system."
+   },
+   "after": "1745f9670a2dcf56",
+   "date": 1152724696004
+  },
+  {
+   "type": "add",
+   "id": "c60eed6d94ed4602",
+   "item": {
+    "type": "markdown",
+    "id": "c60eed6d94ed4602",
+    "text": "I don't mind experiments and trying something new, but I am Professional Human Engineer. That is, I'm paid to know and understand what it is people do. That knowledge base I've built up makes it clear that your system will not have the same results as sticking to the norm. It will result in less participation, and less learning. [[WikiWorld]] is after more participation and more learning. Ergo, I believe your system takes us in the wrong direction."
+   },
+   "after": "3dd30a79e06a89fa",
+   "date": 1152724696005
+  },
+  {
+   "type": "add",
+   "id": "2cb71dbbc2300fcb",
+   "item": {
+    "type": "markdown",
+    "id": "2cb71dbbc2300fcb",
+    "text": "I *believe* I understand what it is you are trying to do, but we are losing too much signal in the effort to summarize, and put the most current info first (something your system is failing to do). There's a saying in software development--- don't keep reinventing the wheel, especially if you keep making the wheels square."
+   },
+   "after": "c60eed6d94ed4602",
+   "date": 1152724696006
+  },
+  {
+   "type": "add",
+   "id": "702947761699337b",
+   "item": {
+    "type": "markdown",
+    "id": "702947761699337b",
+    "text": "--StarPilot 13:18, 12 July 2006 (EDT)"
+   },
+   "after": "2cb71dbbc2300fcb",
+   "date": 1152724696007
+  },
+  {
+   "type": "edit",
+   "id": "1745f9670a2dcf56",
+   "item": {
+    "type": "markdown",
+    "id": "1745f9670a2dcf56",
+    "text": "By changing the order, you are changing the context of the discussion. This results in a loss of information. For instance, you've been repeatily wrong or introduced errors in your refactoring of pages to your format. Loss of signal is bad. Stating \"Well, people can go back in the history and...\" is false, both behaviorily and factually. People that come along, including ourselves in the years to come, won't examine the history to see what it used to be during a particular time during a dialog. Also, we've lost a fair bit of history already, with the change of this web site's software from its old PhP software to the current [[MediaWiki]] software. In 3 or 4 years, when its upgraded again, that history will most likely be lost again. Total information loss at that point."
+   },
+   "date": 1152725150000,
+   "author": "StarPilot",
+   "summary": "/* We are fixed by time */"
+  },
+  {
+   "type": "edit",
+   "id": "3dd30a79e06a89fa",
+   "item": {
+    "type": "markdown",
+    "id": "3dd30a79e06a89fa",
+    "text": "If you cannot follow social norms, you are in effect excluding the majority of people from ever being able to participate in this venture. That's the complete and total opposite to all that [[WikiWorld]] is dedicated to. Furthermore, your summaries are often false, error prone, and misleading. But a new explorer here isn't liable to figure that out for a long while, if ever. After all, if you cliff note a book for someone, why should they ever read the full text of the book? But in not reading the full text, they'll miss the larger breath of most of the articles that have significant exchanges on them. As I've said elsewhere, most of [[WikiWorld]]'s concepts and explanations lie in the interchange of viewpoints and in the dialog itself. People just won't get that, if [[WikiWorld]] is re-written using your new system."
+   },
+   "date": 1152725150001
+  },
+  {
+   "type": "edit",
+   "id": "c60eed6d94ed4602",
+   "item": {
+    "type": "markdown",
+    "id": "c60eed6d94ed4602",
+    "text": "I don't mind experiments and trying something new. That is how we learn why things are done as they are, and if there might be a better/more efficent way that meets our goals. However, as a Professional Human Engineer --- that is, I'm paid to know and understand what it is people do --- and the knowledge base I've built up in that professional capacity leads me to conclude that your system will not have the same results as sticking to the traditional norm. It will result in less participation, and less learning. [[WikiWorld]] is after more participation and more learning. Ergo, I believe your system takes us in the wrong direction."
+   },
+   "date": 1152725150002
+  },
+  {
+   "type": "edit",
+   "id": "2cb71dbbc2300fcb",
+   "item": {
+    "type": "markdown",
+    "id": "2cb71dbbc2300fcb",
+    "text": "I *believe* I understand what it is you are trying to do, but we are losing too much signal in the effort to summarize, and put the most current info first (something your system is failing to actually do). There's a saying in software development--- don't keep reinventing the wheel, especially if you keep making the wheels not round."
+   },
+   "date": 1152725150003
+  },
+  {
+   "type": "remove",
+   "id": "9d05983af26453c0",
+   "date": 1152727913000,
+   "author": "Alle van Meeteren",
+   "summary": "/* We are fixed by time */"
+  },
+  {
+   "type": "remove",
+   "id": "3e674e19fe3eedc5",
+   "date": 1152727913001
+  },
+  {
+   "type": "remove",
+   "id": "a4eca199af8495ec",
+   "date": 1152727913002
+  },
+  {
+   "type": "remove",
+   "id": "1745f9670a2dcf56",
+   "date": 1152727913003
+  },
+  {
+   "type": "remove",
+   "id": "3dd30a79e06a89fa",
+   "date": 1152727913004
+  },
+  {
+   "type": "remove",
+   "id": "c60eed6d94ed4602",
+   "date": 1152727913005
+  },
+  {
+   "type": "remove",
+   "id": "2cb71dbbc2300fcb",
+   "date": 1152727913006
+  },
+  {
+   "type": "remove",
+   "id": "702947761699337b",
+   "date": 1152727913007
+  },
+  {
+   "type": "add",
+   "id": "c060a6b1558339b9",
+   "item": {
+    "type": "markdown",
+    "id": "c060a6b1558339b9",
+    "text": "#### StarPilot 13:18, 12 July 2006 (EDT)"
+   },
+   "after": "8483a5704348e723",
+   "date": 1152727966000,
+   "author": "Alle van Meeteren",
+   "summary": "/* The discussion system of Alle */"
+  },
+  {
+   "type": "add",
+   "id": "785ccb6b0f3060b5",
+   "item": {
+    "type": "markdown",
+    "id": "785ccb6b0f3060b5",
+    "text": "You are incorrect. We are fixed by time. Every time I make an addition, that's a signal I send forward in time. You recieve it, whether the next second or the next week, and then you respond by making your own reply. That's a signal that proprogates forward."
+   },
+   "after": "c060a6b1558339b9",
+   "date": 1152727966001
+  },
+  {
+   "type": "add",
+   "id": "5080cf10fbdc32c7",
+   "item": {
+    "type": "markdown",
+    "id": "5080cf10fbdc32c7",
+    "text": "Anyone else that is interested in the conversation needs to recieve the signals in their original order, if they are to be able to logically follow along. The reason is simple: That's normal. A dialog is an ordered sequence, not an unordered or reversed order sequence. When people transcribe an oral speech or debate and prepare it for others to read, they don't start at the end and work their way backward."
+   },
+   "after": "785ccb6b0f3060b5",
+   "date": 1152727966002
+  },
+  {
+   "type": "add",
+   "id": "a294a0339226d56d",
+   "item": {
+    "type": "markdown",
+    "id": "a294a0339226d56d",
+    "text": "By changing the order, you are changing the context of the discussion. This results in a loss of information. For instance, you've been repeatily wrong or introduced errors in your refactoring of pages to your format. Loss of signal is bad. Stating \"Well, people can go back in the history and...\" is false, both behaviorily and factually. People that come along, including ourselves in the years to come, won't examine the history to see what it used to be during a particular time during a dialog. Also, we've lost a fair bit of history already, with the change of this web site's software from its old PhP software to the current [[MediaWiki]] software. In 3 or 4 years, when its upgraded again, that history will most likely be lost again. Total information loss at that point."
+   },
+   "after": "5080cf10fbdc32c7",
+   "date": 1152727966003
+  },
+  {
+   "type": "add",
+   "id": "0c8665ee7775127e",
+   "item": {
+    "type": "markdown",
+    "id": "0c8665ee7775127e",
+    "text": "If you cannot follow social norms, you are in effect excluding the majority of people from ever being able to participate in this venture. That's the complete and total opposite to all that [[WikiWorld]] is dedicated to. Furthermore, your summaries are often false, error prone, and misleading. But a new explorer here isn't liable to figure that out for a long while, if ever. After all, if you cliff note a book for someone, why should they ever read the full text of the book? But in not reading the full text, they'll miss the larger breath of most of the articles that have significant exchanges on them. As I've said elsewhere, most of [[WikiWorld]]'s concepts and explanations lie in the interchange of viewpoints and in the dialog itself. People just won't get that, if [[WikiWorld]] is re-written using your new system."
+   },
+   "after": "a294a0339226d56d",
+   "date": 1152727966004
+  },
+  {
+   "type": "add",
+   "id": "449b635286d05a39",
+   "item": {
+    "type": "markdown",
+    "id": "449b635286d05a39",
+    "text": "I don't mind experiments and trying something new. That is how we learn why things are done as they are, and if there might be a better/more efficent way that meets our goals. However, as a Professional Human Engineer --- that is, I'm paid to know and understand what it is people do --- and the knowledge base I've built up in that professional capacity leads me to conclude that your system will not have the same results as sticking to the traditional norm. It will result in less participation, and less learning. [[WikiWorld]] is after more participation and more learning. Ergo, I believe your system takes us in the wrong direction."
+   },
+   "after": "0c8665ee7775127e",
+   "date": 1152727966005
+  },
+  {
+   "type": "add",
+   "id": "451223ed61cd0b90",
+   "item": {
+    "type": "markdown",
+    "id": "451223ed61cd0b90",
+    "text": "I *believe* I understand what it is you are trying to do, but we are losing too much signal in the effort to summarize, and put the most current info first (something your system is failing to actually do). There's a saying in software development--- don't keep reinventing the wheel, especially if you keep making the wheels not round."
+   },
+   "after": "449b635286d05a39",
+   "date": 1152727966006
+  },
+  {
+   "type": "add",
+   "id": "00ae91b5d2e05e02",
+   "item": {
+    "type": "markdown",
+    "id": "00ae91b5d2e05e02",
+    "text": "--"
+   },
+   "after": "451223ed61cd0b90",
+   "date": 1152727966007
+  },
+  {
+   "type": "remove",
+   "id": "00ae91b5d2e05e02",
+   "date": 1152728144000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[User:StarPilot|StarPilot]] 13:18, 12 July 2006 (EDT) */"
+  },
+  {
+   "type": "add",
+   "id": "a1cd9033f8f31c35",
+   "item": {
+    "type": "markdown",
+    "id": "a1cd9033f8f31c35",
+    "text": "#### Alle van Meeteren 14:31, 12 July 2006 (EDT)"
+   },
+   "after": "8483a5704348e723",
+   "date": 1152729069000,
+   "author": "Alle van Meeteren",
+   "summary": "/* The discussion system of Alle */"
+  },
+  {
+   "type": "add",
+   "id": "013a2ea4d8e7ac94",
+   "item": {
+    "type": "markdown",
+    "id": "013a2ea4d8e7ac94",
+    "text": "StarPilot, part of my system is that the next contributor rewrites the survey. If you think it can be done better, do it."
+   },
+   "after": "a1cd9033f8f31c35",
+   "date": 1152729069001
+  },
+  {
+   "type": "add",
+   "id": "fb7eb29cf4b8730a",
+   "item": {
+    "type": "markdown",
+    "id": "fb7eb29cf4b8730a",
+    "text": "I disagree with you that I change the context. Readers only have to read it upside down. They will get used to it. For us, partakers of the discussion, that order is more logical. If a discussion becomes extended one have to scroll along stale texts, before one arrives at the fresh text."
+   },
+   "after": "013a2ea4d8e7ac94",
+   "date": 1152729069002
+  },
+  {
+   "type": "add",
+   "id": "0a05641bf9c687a8",
+   "item": {
+    "type": "markdown",
+    "id": "0a05641bf9c687a8",
+    "text": "You are particular interested in saving the signal. I do not see any lost of signal by putting the most recent contribution above. It is the contribution I am most interested in. You, as the former contribution shall have some notion about what you wrote. If you do not recognize it in my contribution or you do not remember what you wrote you can read it below."
+   },
+   "after": "fb7eb29cf4b8730a",
+   "date": 1152729069003
+  },
+  {
+   "type": "add",
+   "id": "6091c77516f9b874",
+   "item": {
+    "type": "markdown",
+    "id": "6091c77516f9b874",
+    "text": "I am interested in our dialog. I have to understand the text of the participant before I can react in a good way. In the survey you can read what I read in your text and what was for me the important point. I had to reflect on your text before I could react. That is more important for me than offer the dialog for a reading along time to others."
+   },
+   "after": "0a05641bf9c687a8",
+   "date": 1152729069004
+  },
+  {
+   "type": "add",
+   "id": "225b074ac4dbeb48",
+   "item": {
+    "type": "markdown",
+    "id": "225b074ac4dbeb48",
+    "text": "I disagree with you that it is a social norm to start the dialog with the oldest contribution. It is just a habit, people did not reflect on."
+   },
+   "after": "6091c77516f9b874",
+   "date": 1152729069005
+  },
+  {
+   "type": "add",
+   "id": "750b96b13a999740",
+   "item": {
+    "type": "markdown",
+    "id": "750b96b13a999740",
+    "text": "## You think people can understand a dialog if we randomly order the text?"
+   },
+   "after": "05b5a2b64bc2793b",
+   "date": 1152735069000,
+   "author": "StarPilot",
+   "summary": "You think people can understand a dialog if we randomly order the text?"
+  },
+  {
+   "type": "add",
+   "id": "ef15a3920982301c",
+   "item": {
+    "type": "markdown",
+    "id": "ef15a3920982301c",
+    "text": "Order is important. If the order isn't maintained, it is very difficult to follow the conversation. Take a look at the articles where Jim and I have long exchanges, where the order of replying is not natural (where Jim replies within my reply, and then I reply to that, and then he replies, etc). Those articles are not very easy to follow. It's why I evolved my replying to breaking out my deeper replies, and just quoting a sentence or so of the embedded or long replies in a seperate reply."
+   },
+   "after": "750b96b13a999740",
+   "date": 1152735069001
+  },
+  {
+   "type": "add",
+   "id": "ed533516ed671c8d",
+   "item": {
+    "type": "markdown",
+    "id": "ed533516ed671c8d",
+    "text": "A simple bottom up isn't impenetrable. But your system breaks out bits and loses signal, as well as changes its context. It doesn't maintain the order. And people other then you (which is why we write this article) don't get presented with the text in the natural order. Mystery novels do not start with the solution and work their way backward to the start. We don't tell our stories from the conclusion to the start. There is a reason for that. Its not \"just because\", it's so that the audience can follow along. We write our articles and replies so that *our audience can follow along*. If you were only writing a private email, it wouldn't be quite as troublesome. As we are making contributions to the collective mind and knowledge for future [[WikiWorld]] members and visitors, it is important for them to be able to follow a particular article or discussion as easily it is for us (and arguably, more important for them then for the actual participants!)."
+   },
+   "after": "ef15a3920982301c",
+   "date": 1152735069002
+  },
+  {
+   "type": "add",
+   "id": "9d2161505743b689",
+   "item": {
+    "type": "markdown",
+    "id": "9d2161505743b689",
+    "text": "--StarPilot 16:11, 12 July 2006 (EDT)"
+   },
+   "after": "ed533516ed671c8d",
+   "date": 1152735069003
+  },
+  {
+   "type": "add",
+   "id": "e4edc076077695df",
+   "item": {
+    "type": "markdown",
+    "id": "e4edc076077695df",
+    "text": "StarPilot thinks it is impossible to follow the discussion system of Alle. Alle tried to argument that a discussion system using internet texts, needs other qualifications as a discussion IRL. It has something to do with time."
+   },
+   "after": "8483a5704348e723",
+   "date": 1152796597000,
+   "author": "Alle van Meeteren",
+   "summary": "/* The discussion system of Alle */"
+  },
+  {
+   "type": "edit",
+   "id": "e4edc076077695df",
+   "item": {
+    "type": "markdown",
+    "id": "e4edc076077695df",
+    "text": "#### StarPilot 16:11, 12 July 2006 (EDT)"
+   },
+   "date": 1152797131000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "839f35e22474d150",
+   "item": {
+    "type": "markdown",
+    "id": "839f35e22474d150",
+    "text": "Order is important. If the order isn't maintained, it is very difficult to follow the conversation. Take a look at the articles where Jim and I have long exchanges, where the order of replying is not natural (where Jim replies within my reply, and then I reply to that, and then he replies, etc). Those articles are not very easy to follow. It's why I evolved my replying to breaking out my deeper replies, and just quoting a sentence or so of the embedded or long replies in a seperate reply."
+   },
+   "after": "e4edc076077695df",
+   "date": 1152797131001
+  },
+  {
+   "type": "add",
+   "id": "2f4deb0d5fc217fe",
+   "item": {
+    "type": "markdown",
+    "id": "2f4deb0d5fc217fe",
+    "text": "A simple bottom up isn't impenetrable. But your system breaks out bits and loses signal, as well as changes its context. It doesn't maintain the order. And people other then you (which is why we write this article) don't get presented with the text in the natural order. Mystery novels do not start with the solution and work their way backward to the start. We don't tell our stories from the conclusion to the start. There is a reason for that. Its not \"just because\", it's so that the audience can follow along. We write our articles and replies so that *our audience can follow along*. If you were only writing a private email, it wouldn't be quite as troublesome. As we are making contributions to the collective mind and knowledge for future [[WikiWorld]] members and visitors, it is important for them to be able to follow a particular article or discussion as easily it is for us (and arguably, more important for them then for the actual participants!)."
+   },
+   "after": "839f35e22474d150",
+   "date": 1152797131002
+  },
+  {
+   "type": "add",
+   "id": "fc8d5af53027242b",
+   "item": {
+    "type": "markdown",
+    "id": "fc8d5af53027242b",
+    "text": "--"
+   },
+   "after": "2f4deb0d5fc217fe",
+   "date": 1152797131003
+  },
+  {
+   "type": "remove",
+   "id": "ef15a3920982301c",
+   "date": 1152797131004
+  },
+  {
+   "type": "remove",
+   "id": "ed533516ed671c8d",
+   "date": 1152797131005
+  },
+  {
+   "type": "remove",
+   "id": "9d2161505743b689",
+   "date": 1152797131006
+  },
+  {
+   "type": "remove",
+   "id": "fc8d5af53027242b",
+   "date": 1152797403000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[User:StarPilot|StarPilot]] 16:11, 12 July 2006 (EDT) */"
+  },
+  {
+   "type": "remove",
+   "id": "750b96b13a999740",
+   "date": 1152797520000,
+   "author": "Alle van Meeteren",
+   "summary": "/* You think people can understand a dialog if we randomly order the text? */"
+  },
+  {
+   "type": "add",
+   "id": "a4ce4b1d1f00263c",
+   "item": {
+    "type": "markdown",
+    "id": "a4ce4b1d1f00263c",
+    "text": "#### Alle van Meeteren 09:49, 13 July 2006 (EDT)"
+   },
+   "after": "8483a5704348e723",
+   "date": 1152798563000,
+   "author": "Alle van Meeteren",
+   "summary": "/* The discussion system of Alle */"
+  },
+  {
+   "type": "add",
+   "id": "858beebdda648a7c",
+   "item": {
+    "type": "markdown",
+    "id": "858beebdda648a7c",
+    "text": "StarPilot,"
+   },
+   "after": "a4ce4b1d1f00263c",
+   "date": 1152798563001
+  },
+  {
+   "type": "add",
+   "id": "04074d1f338de42b",
+   "item": {
+    "type": "markdown",
+    "id": "04074d1f338de42b",
+    "text": "There is an important difference between a story, an article on one side, and a discussion, dialog on the other side. Stories, articles are meant to be ready, but a dialog is going on. You focus yourself on the readers as if our dialog is readymade. But we are in the middle of it. We are preparing our contributions to the collective mind, not delivering that contributions. That we do on our article pages. So, if we are not writing for the reader passing-by, I think we have to focus on the other participants in the dialog. In my system the overview has a function to the readers. They can have a quick survey of the discussion. I am sure they will be interested in that.Not everyone had time to read the whole dialog. The participant is most interested in the new contribution. He knows the older texts, more or less. When a discussion is lasting, a participant has to travel a long way to the bottom of a page to find that new contribution. That is troublesome and unnecessary. The participant wants to know how his former contribution is conceived. He can read it in the reaction, but he can read it also in the overview. That is an important place. That will be the headline for his contribution, by which it will be known in the future. Is that headline correct? An important question. Time will make that much signal will die, the headline will survive longer."
+   },
+   "after": "858beebdda648a7c",
+   "date": 1152798563002
+  },
+  {
+   "type": "add",
+   "id": "e1b3263436c616ee",
+   "item": {
+    "type": "markdown",
+    "id": "e1b3263436c616ee",
+    "text": "## Then you don't understand Wiki ([[ConsensusByDefault]])"
+   },
+   "after": "05b5a2b64bc2793b",
+   "date": 1152824078000,
+   "author": "StarPilot",
+   "summary": "Then you don't understand Wiki ([[ConsensusByDefault]])"
+  },
+  {
+   "type": "add",
+   "id": "eebda0003a79965a",
+   "item": {
+    "type": "markdown",
+    "id": "eebda0003a79965a",
+    "text": "Alle, it seems you do not understand the nature of Wiki ([[ConsensusByDefault]])."
+   },
+   "after": "e1b3263436c616ee",
+   "date": 1152824078001
+  },
+  {
+   "type": "add",
+   "id": "7a827a5946da2adf",
+   "item": {
+    "type": "markdown",
+    "id": "7a827a5946da2adf",
+    "text": "The nature of a Wiki dialog (such as what we are having), is that it is completed article until the next edit (the next \"reply\" in a dialog). Understand? If you find it inconvinent to go to the bottom, then under Wiki standards, you should just delete all the old text. It's useless to you. BAM! Gone. [[ConsensusByDefault]]."
+   },
+   "after": "eebda0003a79965a",
+   "date": 1152824078002
+  },
+  {
+   "type": "add",
+   "id": "579e3dc88efa4a88",
+   "item": {
+    "type": "markdown",
+    "id": "579e3dc88efa4a88",
+    "text": "If someone, such as say, myself, thinks that old info is important, then its off to history to rescue it. If that same someone thinks your change was worthless, then its a total restore. If they think it had some worth or merit, they'll add it in. If that someone agrees with you, but just wanted to add some details, then that someone just edits your reply, and forgets about the old stuff. This is them agreeing that it's not important."
+   },
+   "after": "7a827a5946da2adf",
+   "date": 1152824078003
+  },
+  {
+   "type": "add",
+   "id": "d95408244b80cff0",
+   "item": {
+    "type": "markdown",
+    "id": "d95408244b80cff0",
+    "text": "That is the nature of Wiki. *There is no difference between a factual entry, a dialog between individuals, a novella, or a rant!* The only difference that exist is how individual users choose to use the Wiki."
+   },
+   "after": "579e3dc88efa4a88",
+   "date": 1152824078004
+  },
+  {
+   "type": "add",
+   "id": "8e2b958579f6f59f",
+   "item": {
+    "type": "markdown",
+    "id": "8e2b958579f6f59f",
+    "text": "On [http://www.wikipedia.com/ Wikipedia], they want their articles to be \"just the facts\". Their discussion pages are serial sequentional affairs, so that those that become interested in the article can follow the discussion, become informed, and then participate. Works for them, as their stated goal is to be a reference of facts, so their articles needs to not have their discussions embedded with their encyclopedic articles."
+   },
+   "after": "d95408244b80cff0",
+   "date": 1152824078005
+  },
+  {
+   "type": "add",
+   "id": "1cce22901e4ce67f",
+   "item": {
+    "type": "markdown",
+    "id": "1cce22901e4ce67f",
+    "text": "[[WikiWorld]]'s purpose is different. It's purpose is *dialog*. *It's purpose is to find more intelligent answers then an individual can find alone.* This is [[CollectiveIntelligence]]. You are breaking this site's purpose in scattering a solitary dialog into dozens of unrelated pages and sub-groupings, changing their order. We aren't having a **dialog**, we are having a **filing**. I add a data point, you file it away where it makes sense to you. I add another data point, you file it away. **'Filings only make sense to the person that invents the filing!**' We aren't leaving a [[WikiWorld]] article that shows the emergence of a more informed opinion, the creation of the best current consensus ([[ConsensusByDefault]]). Seperating out that process, that dialog, destroys the true article for those that will follow us, preventing them from being able to pick up where we left of and continue to refine the ideas and opinions until they are the smartest answer achieveable."
+   },
+   "after": "8e2b958579f6f59f",
+   "date": 1152824078006
+  },
+  {
+   "type": "add",
+   "id": "4206bfaadaf03602",
+   "item": {
+    "type": "markdown",
+    "id": "4206bfaadaf03602",
+    "text": "**What is convinent for you is immaterial to this site and its purpose**. This site is dedicated to dialog, to the refining of the consensus. Look through this site's history, and you will see that this is true."
+   },
+   "after": "1cce22901e4ce67f",
+   "date": 1152824078007
+  },
+  {
+   "type": "add",
+   "id": "b9de27066feca72d",
+   "item": {
+    "type": "markdown",
+    "id": "b9de27066feca72d",
+    "text": "*we* embrace change, experimentation, and new ideas. However, *I* find your current system lacking, destroying the emergent wisdom of the dialog. *I* don't like the lose of that signal, as that's what we are seeking. If you are truly interested in examining modern communication possibilities, and experimenting with how to improve it, you should go to a site dedicated to that (which would help expose you to their ideas, and you may aid them in refining theirs, achieving [[CollectiveIntelligence]]). This is a site dedicated to finding the way to [[TheGoodLife]] for everyone. Normal communication works well for us, so we aren't currently seeking a better way to communicate in text. ;-) In our purpose, we cannot just present a final brief on how that is achievable. We need to provide articles that cover the viewpoints and show how to reason to accepting the changes that will bring about [[TheGoodLife]] for everyone. You cannot just dictate to a people how they must live--- they'll just do what they want as soon as you aren't standing over them with a gun or hammer (see: [[SkinnersLaw]]). *we* need them to buy into it, and that means lots of dialog, lots of interesting *stories*, of tales, of monologues and discertations. For that, we need to use the normal structures and conventions."
+   },
+   "after": "4206bfaadaf03602",
+   "date": 1152824078008
+  },
+  {
+   "type": "add",
+   "id": "ede4ba54edadc560",
+   "item": {
+    "type": "markdown",
+    "id": "ede4ba54edadc560",
+    "text": "Your current system is costing you more time then just diffing and seeing my change on the diff and then making your own reply. It might make you feel better, reordering this tiny corner of the internet, but it certainly isn't saving yourself time. It will cost each visitor even more time, trying to puzzle it out. If it costs them too much time, they won't bother, and that means whatever knowledge might be in the page is lost. We want to encourage learning and thought, not discourage learning and the lack of thinking."
+   },
+   "after": "b9de27066feca72d",
+   "date": 1152824078009
+  },
+  {
+   "type": "add",
+   "id": "b6b5b1ef7b0ec264",
+   "item": {
+    "type": "markdown",
+    "id": "b6b5b1ef7b0ec264",
+    "text": "--StarPilot 16:54, 13 July 2006 (EDT)"
+   },
+   "after": "ede4ba54edadc560",
+   "date": 1152824078010
+  },
+  {
+   "type": "remove",
+   "id": "e1b3263436c616ee",
+   "date": 1152860690000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Then you don't understand Wiki ([[ConsensusByDefault]]) */"
+  },
+  {
+   "type": "remove",
+   "id": "eebda0003a79965a",
+   "date": 1152860690001
+  },
+  {
+   "type": "remove",
+   "id": "7a827a5946da2adf",
+   "date": 1152860690002
+  },
+  {
+   "type": "remove",
+   "id": "579e3dc88efa4a88",
+   "date": 1152860690003
+  },
+  {
+   "type": "remove",
+   "id": "d95408244b80cff0",
+   "date": 1152860690004
+  },
+  {
+   "type": "remove",
+   "id": "8e2b958579f6f59f",
+   "date": 1152860690005
+  },
+  {
+   "type": "remove",
+   "id": "1cce22901e4ce67f",
+   "date": 1152860690006
+  },
+  {
+   "type": "remove",
+   "id": "4206bfaadaf03602",
+   "date": 1152860690007
+  },
+  {
+   "type": "remove",
+   "id": "b9de27066feca72d",
+   "date": 1152860690008
+  },
+  {
+   "type": "remove",
+   "id": "ede4ba54edadc560",
+   "date": 1152860690009
+  },
+  {
+   "type": "remove",
+   "id": "b6b5b1ef7b0ec264",
+   "date": 1152860690010
+  },
+  {
+   "type": "add",
+   "id": "b60f8688f45ce661",
+   "item": {
+    "type": "markdown",
+    "id": "b60f8688f45ce661",
+    "text": "#### Alle van Meeteren 03:48, 14 July 2006 (EDT)"
+   },
+   "after": "8483a5704348e723",
+   "date": 1152863299000,
+   "author": "Alle van Meeteren",
+   "summary": "/* The discussion system of Alle */"
+  },
+  {
+   "type": "add",
+   "id": "67375d1895ecdf85",
+   "item": {
+    "type": "markdown",
+    "id": "67375d1895ecdf85",
+    "text": "StarPilot,"
+   },
+   "after": "b60f8688f45ce661",
+   "date": 1152863299001
+  },
+  {
+   "type": "add",
+   "id": "7251e614f4e7d301",
+   "item": {
+    "type": "markdown",
+    "id": "7251e614f4e7d301",
+    "text": "I think I understand the wiki-concept in general and the concept of this [[WikiWorld]] very well. I am the owner of a wiki (www.ankervoorfilosofie.nl) for several years now. I have this wiki to be a help for dialogs on Newsgroups. So I have spent a lot of time and energy thinking about the best way to present a dialog on a wiki."
+   },
+   "after": "67375d1895ecdf85",
+   "date": 1152863299002
+  },
+  {
+   "type": "add",
+   "id": "f638ee526b70b321",
+   "item": {
+    "type": "markdown",
+    "id": "f638ee526b70b321",
+    "text": "As you should have noticed I found technical solutions for some of the problems you mentioned, But what is needed is a close look to the system."
+   },
+   "after": "7251e614f4e7d301",
+   "date": 1152863299003
+  },
+  {
+   "type": "add",
+   "id": "661d1d33ac44dd73",
+   "item": {
+    "type": "markdown",
+    "id": "661d1d33ac44dd73",
+    "text": "You do not see the difference between an article page and a discussion page. You removed our discussion on talk:SocialContract, because you think the [[SocialContract]] page is the discussion itself."
+   },
+   "after": "f638ee526b70b321",
+   "date": 1152863299004
+  },
+  {
+   "type": "add",
+   "id": "394fdc36509196f9",
+   "item": {
+    "type": "markdown",
+    "id": "394fdc36509196f9",
+    "text": "I am not shifting around with the contributions. I give them a certain and sophisticated order. But you still have to learn what the ratio of that order is. I will continue this action and try to find ways to refined the system."
+   },
+   "after": "661d1d33ac44dd73",
+   "date": 1152863299005
+  },
+  {
+   "type": "add",
+   "id": "31384fdc82767dc2",
+   "item": {
+    "type": "markdown",
+    "id": "31384fdc82767dc2",
+    "text": "You worded the [[ConsensusByDefault]] idea well. But it is true for the article-pages. And we have to be prudent with it."
+   },
+   "after": "394fdc36509196f9",
+   "date": 1152863299006
+  },
+  {
+   "type": "add",
+   "id": "ecf34502c0a9f09c",
+   "item": {
+    "type": "markdown",
+    "id": "ecf34502c0a9f09c",
+    "text": "I will stop our discussion for the next week. I am on holiday. Will you quietly  think about this system. It is not bad at all."
+   },
+   "after": "31384fdc82767dc2",
+   "date": 1152863299007
+  },
+  {
+   "type": "add",
+   "id": "ddb479f42b96843e",
+   "item": {
+    "type": "markdown",
+    "id": "ddb479f42b96843e",
+    "text": "#### StarPilot 16:54, 13 July 2006 (EDT)"
+   },
+   "after": "ecf34502c0a9f09c",
+   "date": 1152863299008
+  },
+  {
+   "type": "add",
+   "id": "fbdb04daa2505a52",
+   "item": {
+    "type": "markdown",
+    "id": "fbdb04daa2505a52",
+    "text": "Alle, it seems you do not understand the nature of Wiki ([[ConsensusByDefault]])."
+   },
+   "after": "ddb479f42b96843e",
+   "date": 1152863299009
+  },
+  {
+   "type": "add",
+   "id": "634bc08dc7ab3f4c",
+   "item": {
+    "type": "markdown",
+    "id": "634bc08dc7ab3f4c",
+    "text": "The nature of a Wiki dialog (such as what we are having), is that it is completed article until the next edit (the next \"reply\" in a dialog). Understand? If you find it inconvinent to go to the bottom, then under Wiki standards, you should just delete all the old text. It's useless to you. BAM! Gone. [[ConsensusByDefault]]."
+   },
+   "after": "fbdb04daa2505a52",
+   "date": 1152863299010
+  },
+  {
+   "type": "add",
+   "id": "dea38c06d149ecf6",
+   "item": {
+    "type": "markdown",
+    "id": "dea38c06d149ecf6",
+    "text": "If someone, such as say, myself, thinks that old info is important, then its off to history to rescue it. If that same someone thinks your change was worthless, then its a total restore. If they think it had some worth or merit, they'll add it in. If that someone agrees with you, but just wanted to add some details, then that someone just edits your reply, and forgets about the old stuff. This is them agreeing that it's not important."
+   },
+   "after": "634bc08dc7ab3f4c",
+   "date": 1152863299011
+  },
+  {
+   "type": "add",
+   "id": "7c6efd688a677fd3",
+   "item": {
+    "type": "markdown",
+    "id": "7c6efd688a677fd3",
+    "text": "That is the nature of Wiki. *There is no difference between a factual entry, a dialog between individuals, a novella, or a rant!* The only difference that exist is how individual users choose to use the Wiki."
+   },
+   "after": "dea38c06d149ecf6",
+   "date": 1152863299012
+  },
+  {
+   "type": "add",
+   "id": "554bd7e0e5d7f14c",
+   "item": {
+    "type": "markdown",
+    "id": "554bd7e0e5d7f14c",
+    "text": "On [http://www.wikipedia.com/ Wikipedia], they want their articles to be \"just the facts\". Their discussion pages are serial sequentional affairs, so that those that become interested in the article can follow the discussion, become informed, and then participate. Works for them, as their stated goal is to be a reference of facts, so their articles needs to not have their discussions embedded with their encyclopedic articles."
+   },
+   "after": "7c6efd688a677fd3",
+   "date": 1152863299013
+  },
+  {
+   "type": "add",
+   "id": "cbd01e9744045434",
+   "item": {
+    "type": "markdown",
+    "id": "cbd01e9744045434",
+    "text": "[[WikiWorld]]'s purpose is different. It's purpose is *dialog*. *It's purpose is to find more intelligent answers then an individual can find alone.* This is [[CollectiveIntelligence]]. You are breaking this site's purpose in scattering a solitary dialog into dozens of unrelated pages and sub-groupings, changing their order. We aren't having a **dialog**, we are having a **filing**. I add a data point, you file it away where it makes sense to you. I add another data point, you file it away. **'Filings only make sense to the person that invents the filing!**' We aren't leaving a [[WikiWorld]] article that shows the emergence of a more informed opinion, the creation of the best current consensus ([[ConsensusByDefault]]). Seperating out that process, that dialog, destroys the true article for those that will follow us, preventing them from being able to pick up where we left of and continue to refine the ideas and opinions until they are the smartest answer achieveable."
+   },
+   "after": "554bd7e0e5d7f14c",
+   "date": 1152863299014
+  },
+  {
+   "type": "add",
+   "id": "a2730b2b342e8356",
+   "item": {
+    "type": "markdown",
+    "id": "a2730b2b342e8356",
+    "text": "**What is convinent for you is immaterial to this site and its purpose**. This site is dedicated to dialog, to the refining of the consensus. Look through this site's history, and you will see that this is true."
+   },
+   "after": "cbd01e9744045434",
+   "date": 1152863299015
+  },
+  {
+   "type": "add",
+   "id": "53f4a4362f6b974d",
+   "item": {
+    "type": "markdown",
+    "id": "53f4a4362f6b974d",
+    "text": "*we* embrace change, experimentation, and new ideas. However, *I* find your current system lacking, destroying the emergent wisdom of the dialog. *I* don't like the lose of that signal, as that's what we are seeking. If you are truly interested in examining modern communication possibilities, and experimenting with how to improve it, you should go to a site dedicated to that (which would help expose you to their ideas, and you may aid them in refining theirs, achieving [[CollectiveIntelligence]]). This is a site dedicated to finding the way to [[TheGoodLife]] for everyone. Normal communication works well for us, so we aren't currently seeking a better way to communicate in text. ;-) In our purpose, we cannot just present a final brief on how that is achievable. We need to provide articles that cover the viewpoints and show how to reason to accepting the changes that will bring about [[TheGoodLife]] for everyone. You cannot just dictate to a people how they must live--- they'll just do what they want as soon as you aren't standing over them with a gun or hammer (see: [[SkinnersLaw]]). *we* need them to buy into it, and that means lots of dialog, lots of interesting *stories*, of tales, of monologues and discertations. For that, we need to use the normal structures and conventions."
+   },
+   "after": "a2730b2b342e8356",
+   "date": 1152863299016
+  },
+  {
+   "type": "add",
+   "id": "b2e2b3c801648b9f",
+   "item": {
+    "type": "markdown",
+    "id": "b2e2b3c801648b9f",
+    "text": "Your current system is costing you more time then just diffing and seeing my change on the diff and then making your own reply. It might make you feel better, reordering this tiny corner of the internet, but it certainly isn't saving yourself time. It will cost each visitor even more time, trying to puzzle it out. If it costs them too much time, they won't bother, and that means whatever knowledge might be in the page is lost. We want to encourage learning and thought, not discourage learning and the lack of thinking."
+   },
+   "after": "53f4a4362f6b974d",
+   "date": 1152863299017
+  },
+  {
+   "type": "edit",
+   "id": "31384fdc82767dc2",
+   "item": {
+    "type": "markdown",
+    "id": "31384fdc82767dc2",
+    "text": "You worded the [[ConsensusByDefault]] idea well. But it is true for the article-pages. And we have to be prudent with it. Old texts can be of use, but it is not necessary that they stay on the best places. It is not necessary to delete them to give a better place to a newer text. Just give that newer text that better place, and the old text a place that is less better."
+   },
+   "date": 1152863531000,
+   "author": "Alle van Meeteren",
+   "summary": "/* The discussion system of Alle */"
+  },
+  {
+   "type": "edit",
+   "id": "f638ee526b70b321",
+   "item": {
+    "type": "markdown",
+    "id": "f638ee526b70b321",
+    "text": "As you should have noticed I found technical solutions for some of the problems you mentioned.I ask you to have a close look to the system."
+   },
+   "date": 1152871411000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[User:Alle van Meeteren|Alle van Meeteren]] 03:48, 14 July 2006 (EDT) */"
+  },
+  {
+   "type": "edit",
+   "id": "661d1d33ac44dd73",
+   "item": {
+    "type": "markdown",
+    "id": "661d1d33ac44dd73",
+    "text": "You do not see the difference between an article page and a discussion page. But there is a big difference. In a discussion people speak to eachother. On a article page someone is speaking to the reader. That is quite another thing. It is good to seperate this two functions. It is good for the discussion, because one can speak directly to the other participants, it is good for the article, because the page shall speak with one voice. That is much easier to read. Most of the times a reader does not want to read the discussion itself, but the (temporary) result of the discussion."
+   },
+   "date": 1152871411001
+  },
+  {
+   "type": "edit",
+   "id": "394fdc36509196f9",
+   "item": {
+    "type": "markdown",
+    "id": "394fdc36509196f9",
+    "text": "I am not shifting around with the contributions, as you think. I give them a certain and sophisticated order. Only, you don't see that order. You shall become used to it, and I am sure you will love it, when you are acquainted with it. It is very transparant, starting with a short description of the dialog, the last contribution on a prominent place and lastly links to related contributions. I, for myself, will continue this action and try to find ways to refine the system."
+   },
+   "date": 1152871411002
+  },
+  {
+   "type": "edit",
+   "id": "31384fdc82767dc2",
+   "item": {
+    "type": "markdown",
+    "id": "31384fdc82767dc2",
+    "text": "You worded the [[ConsensusByDefault]] idea well. But it is only true for the article-pages. And we have to be prudent with it. In discussion-pages we only use it for minor changes. On the whole we leave the contribution of a person as it is. It is his voice. In a dialog old texts are of use, but it is not necessary that they stay on the best places. It is not necessary to delete them to give a better place to a newer text. Just give that newer text that better place, and the old text a place that is less better."
+   },
+   "date": 1152871411003
+  },
+  {
+   "type": "edit",
+   "id": "ecf34502c0a9f09c",
+   "item": {
+    "type": "markdown",
+    "id": "ecf34502c0a9f09c",
+    "text": "I will stop our discussion for a next week. I am on holiday. Will you quietly  think about this system? I hope you will find it is not bad at all.Just give it time."
+   },
+   "date": 1152871411004
+  },
+  {
+   "type": "edit",
+   "id": "7251e614f4e7d301",
+   "item": {
+    "type": "markdown",
+    "id": "7251e614f4e7d301",
+    "text": "I think I understand the wiki-concept in general and the concept of this [[WikiWorld]] very well. Reasons: I am the owner of a (Media)wiki (www.ankervoorfilosofie.nl) for several years now. I have this Anker-wiki to be a help for dialogs on Newsgroups. So I have spent a lot of time and energy thinking about the best way to present a dialog on a wiki. Beside that I am a academic philosopher, used to thorough thinking. Perhaps I am just the one person giving a butterfly beat, that will change the world? It is possible. You are in that case the other person that gives that beat a change or just smother it, so it will never has another effect than the effect it had on you."
+   },
+   "date": 1152876113000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[User:Alle van Meeteren|Alle van Meeteren]] 03:48, 14 July 2006 (EDT) */"
+  },
+  {
+   "type": "edit",
+   "id": "f638ee526b70b321",
+   "item": {
+    "type": "markdown",
+    "id": "f638ee526b70b321",
+    "text": "As you should have noticed I found technical solutions for some of the problems you mentioned. I ask you to have a close look to the system."
+   },
+   "date": 1152876113001
+  },
+  {
+   "type": "edit",
+   "id": "8483a5704348e723",
+   "item": {
+    "type": "markdown",
+    "id": "8483a5704348e723",
+    "text": "## What refinements does [[Communication norms]] need?"
+   },
+   "date": 1152901383000,
+   "author": "StarPilot"
+  },
+  {
+   "type": "edit",
+   "id": "b60f8688f45ce661",
+   "item": {
+    "type": "markdown",
+    "id": "b60f8688f45ce661",
+    "text": "## What sections are under intense debate?"
+   },
+   "date": 1152901383001
+  },
+  {
+   "type": "edit",
+   "id": "67375d1895ecdf85",
+   "item": {
+    "type": "markdown",
+    "id": "67375d1895ecdf85",
+    "text": "These sections may need to have a new page made, to allow a [[ConsensusByDefault]] to form."
+   },
+   "date": 1152901383002
+  },
+  {
+   "type": "edit",
+   "id": "7251e614f4e7d301",
+   "item": {
+    "type": "markdown",
+    "id": "7251e614f4e7d301",
+    "text": "**Other intense issues here**\n> Add in your other issues here"
+   },
+   "date": 1152901383003
+  },
+  {
+   "type": "remove",
+   "id": "f638ee526b70b321",
+   "date": 1152901383004
+  },
+  {
+   "type": "remove",
+   "id": "661d1d33ac44dd73",
+   "date": 1152901383005
+  },
+  {
+   "type": "remove",
+   "id": "394fdc36509196f9",
+   "date": 1152901383006
+  },
+  {
+   "type": "remove",
+   "id": "31384fdc82767dc2",
+   "date": 1152901383007
+  },
+  {
+   "type": "remove",
+   "id": "ecf34502c0a9f09c",
+   "date": 1152901383008
+  },
+  {
+   "type": "remove",
+   "id": "ddb479f42b96843e",
+   "date": 1152901383009
+  },
+  {
+   "type": "remove",
+   "id": "fbdb04daa2505a52",
+   "date": 1152901383010
+  },
+  {
+   "type": "remove",
+   "id": "634bc08dc7ab3f4c",
+   "date": 1152901383011
+  },
+  {
+   "type": "remove",
+   "id": "dea38c06d149ecf6",
+   "date": 1152901383012
+  },
+  {
+   "type": "remove",
+   "id": "7c6efd688a677fd3",
+   "date": 1152901383013
+  },
+  {
+   "type": "remove",
+   "id": "554bd7e0e5d7f14c",
+   "date": 1152901383014
+  },
+  {
+   "type": "remove",
+   "id": "cbd01e9744045434",
+   "date": 1152901383015
+  },
+  {
+   "type": "remove",
+   "id": "a2730b2b342e8356",
+   "date": 1152901383016
+  },
+  {
+   "type": "remove",
+   "id": "53f4a4362f6b974d",
+   "date": 1152901383017
+  },
+  {
+   "type": "remove",
+   "id": "b2e2b3c801648b9f",
+   "date": 1152901383018
+  },
+  {
+   "type": "remove",
+   "id": "a4ce4b1d1f00263c",
+   "date": 1152901383019
+  },
+  {
+   "type": "remove",
+   "id": "858beebdda648a7c",
+   "date": 1152901383020
+  },
+  {
+   "type": "remove",
+   "id": "04074d1f338de42b",
+   "date": 1152901383021
+  },
+  {
+   "type": "remove",
+   "id": "e4edc076077695df",
+   "date": 1152901383022
+  },
+  {
+   "type": "remove",
+   "id": "839f35e22474d150",
+   "date": 1152901383023
+  },
+  {
+   "type": "remove",
+   "id": "2f4deb0d5fc217fe",
+   "date": 1152901383024
+  },
+  {
+   "type": "remove",
+   "id": "a1cd9033f8f31c35",
+   "date": 1152901383025
+  },
+  {
+   "type": "remove",
+   "id": "013a2ea4d8e7ac94",
+   "date": 1152901383026
+  },
+  {
+   "type": "remove",
+   "id": "fb7eb29cf4b8730a",
+   "date": 1152901383027
+  },
+  {
+   "type": "remove",
+   "id": "0a05641bf9c687a8",
+   "date": 1152901383028
+  },
+  {
+   "type": "remove",
+   "id": "6091c77516f9b874",
+   "date": 1152901383029
+  },
+  {
+   "type": "remove",
+   "id": "225b074ac4dbeb48",
+   "date": 1152901383030
+  },
+  {
+   "type": "remove",
+   "id": "c060a6b1558339b9",
+   "date": 1152901383031
+  },
+  {
+   "type": "remove",
+   "id": "785ccb6b0f3060b5",
+   "date": 1152901383032
+  },
+  {
+   "type": "remove",
+   "id": "5080cf10fbdc32c7",
+   "date": 1152901383033
+  },
+  {
+   "type": "remove",
+   "id": "a294a0339226d56d",
+   "date": 1152901383034
+  },
+  {
+   "type": "remove",
+   "id": "0c8665ee7775127e",
+   "date": 1152901383035
+  },
+  {
+   "type": "remove",
+   "id": "449b635286d05a39",
+   "date": 1152901383036
+  },
+  {
+   "type": "remove",
+   "id": "451223ed61cd0b90",
+   "date": 1152901383037
+  },
+  {
+   "type": "remove",
+   "id": "3a4d82b1f0842f5f",
+   "date": 1152901383038
+  },
+  {
+   "type": "remove",
+   "id": "b8f8c5d24e2d87a1",
+   "date": 1152901383039
+  },
+  {
+   "type": "remove",
+   "id": "24cfcd6234ee6110",
+   "date": 1152901383040
+  },
+  {
+   "type": "remove",
+   "id": "68a0ee569bf559e4",
+   "date": 1152901383041
+  },
+  {
+   "type": "remove",
+   "id": "05b5a2b64bc2793b",
+   "date": 1152901383042
+  },
+  {
+   "type": "add",
+   "id": "8a342288f5008e29",
+   "item": {
+    "type": "markdown",
+    "id": "8a342288f5008e29",
+    "text": "## To Do"
+   },
+   "after": "7251e614f4e7d301",
+   "date": 1152903082000,
+   "author": "StarPilot",
+   "summary": "No longer in use"
+  },
+  {
+   "type": "add",
+   "id": "5d82ab7f47a3814a",
+   "item": {
+    "type": "markdown",
+    "id": "5d82ab7f47a3814a",
+    "text": "[[ToDo]]: Delete this page. Not linked by anything, therefore, not needed."
+   },
+   "after": "8a342288f5008e29",
+   "date": 1152903082001
+  },
+  {
+   "type": "edit",
+   "id": "8483a5704348e723",
+   "item": {
+    "type": "markdown",
+    "id": "8483a5704348e723",
+    "text": "### The discussion system of Alle"
+   },
+   "date": 1152941564000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "b60f8688f45ce661",
+   "item": {
+    "type": "markdown",
+    "id": "b60f8688f45ce661",
+    "text": "#### Alle van Meeteren 03:48, 14 July 2006 (EDT)"
+   },
+   "date": 1152941564001
+  },
+  {
+   "type": "edit",
+   "id": "67375d1895ecdf85",
+   "item": {
+    "type": "markdown",
+    "id": "67375d1895ecdf85",
+    "text": "StarPilot,"
+   },
+   "date": 1152941564002
+  },
+  {
+   "type": "edit",
+   "id": "7251e614f4e7d301",
+   "item": {
+    "type": "markdown",
+    "id": "7251e614f4e7d301",
+    "text": "I think I understand the wiki-concept in general and the concept of this [[WikiWorld]] very well. Reasons: I am the owner of a (Media)wiki (www.ankervoorfilosofie.nl) for several years now. I have this Anker-wiki to be a help for dialogs on Newsgroups. So I have spent a lot of time and energy thinking about the best way to present a dialog on a wiki. Beside that I am a academic philosopher, used to thorough thinking. Perhaps I am just the one person giving a butterfly beat, that will change the world? It is possible. You are in that case the other person that gives that beat a change or just smother it, so it will never has another effect than the effect it had on you."
+   },
+   "date": 1152941564003
+  },
+  {
+   "type": "edit",
+   "id": "8a342288f5008e29",
+   "item": {
+    "type": "markdown",
+    "id": "8a342288f5008e29",
+    "text": "As you should have noticed I found technical solutions for some of the problems you mentioned. I ask you to have a close look to the system."
+   },
+   "date": 1152941564004
+  },
+  {
+   "type": "edit",
+   "id": "5d82ab7f47a3814a",
+   "item": {
+    "type": "markdown",
+    "id": "5d82ab7f47a3814a",
+    "text": "You do not see the difference between an article page and a discussion page. But there is a big difference. In a discussion people speak to eachother. On a article page someone is speaking to the reader. That is quite another thing. It is good to seperate this two functions. It is good for the discussion, because one can speak directly to the other participants, it is good for the article, because the page shall speak with one voice. That is much easier to read. Most of the times a reader does not want to read the discussion itself, but the (temporary) result of the discussion."
+   },
+   "date": 1152941564005
+  },
+  {
+   "type": "add",
+   "id": "11c90d95f51e3e79",
+   "item": {
+    "type": "markdown",
+    "id": "11c90d95f51e3e79",
+    "text": "I am not shifting around with the contributions, as you think. I give them a certain and sophisticated order. Only, you don't see that order. You shall become used to it, and I am sure you will love it, when you are acquainted with it. It is very transparant, starting with a short description of the dialog, the last contribution on a prominent place and lastly links to related contributions. I, for myself, will continue this action and try to find ways to refine the system."
+   },
+   "after": "5d82ab7f47a3814a",
+   "date": 1152941564006
+  },
+  {
+   "type": "add",
+   "id": "85bb9280eab2818b",
+   "item": {
+    "type": "markdown",
+    "id": "85bb9280eab2818b",
+    "text": "You worded the [[ConsensusByDefault]] idea well. But it is only true for the article-pages. And we have to be prudent with it. In discussion-pages we only use it for minor changes. On the whole we leave the contribution of a person as it is. It is his voice. In a dialog old texts are of use, but it is not necessary that they stay on the best places. It is not necessary to delete them to give a better place to a newer text. Just give that newer text that better place, and the old text a place that is less better."
+   },
+   "after": "11c90d95f51e3e79",
+   "date": 1152941564007
+  },
+  {
+   "type": "add",
+   "id": "3a4834c6bd490863",
+   "item": {
+    "type": "markdown",
+    "id": "3a4834c6bd490863",
+    "text": "I will stop our discussion for a next week. I am on holiday. Will you quietly  think about this system? I hope you will find it is not bad at all.Just give it time."
+   },
+   "after": "85bb9280eab2818b",
+   "date": 1152941564008
+  },
+  {
+   "type": "add",
+   "id": "a1e8dac21daec3d4",
+   "item": {
+    "type": "markdown",
+    "id": "a1e8dac21daec3d4",
+    "text": "#### StarPilot 16:54, 13 July 2006 (EDT)"
+   },
+   "after": "3a4834c6bd490863",
+   "date": 1152941564009
+  },
+  {
+   "type": "add",
+   "id": "5688b5e72c2e2e74",
+   "item": {
+    "type": "markdown",
+    "id": "5688b5e72c2e2e74",
+    "text": "Alle, it seems you do not understand the nature of Wiki ([[ConsensusByDefault]])."
+   },
+   "after": "a1e8dac21daec3d4",
+   "date": 1152941564010
+  },
+  {
+   "type": "add",
+   "id": "f7ca5b4e5ce80d54",
+   "item": {
+    "type": "markdown",
+    "id": "f7ca5b4e5ce80d54",
+    "text": "The nature of a Wiki dialog (such as what we are having), is that it is completed article until the next edit (the next \"reply\" in a dialog). Understand? If you find it inconvinent to go to the bottom, then under Wiki standards, you should just delete all the old text. It's useless to you. BAM! Gone. [[ConsensusByDefault]]."
+   },
+   "after": "5688b5e72c2e2e74",
+   "date": 1152941564011
+  },
+  {
+   "type": "add",
+   "id": "88cc6680b6646771",
+   "item": {
+    "type": "markdown",
+    "id": "88cc6680b6646771",
+    "text": "If someone, such as say, myself, thinks that old info is important, then its off to history to rescue it. If that same someone thinks your change was worthless, then its a total restore. If they think it had some worth or merit, they'll add it in. If that someone agrees with you, but just wanted to add some details, then that someone just edits your reply, and forgets about the old stuff. This is them agreeing that it's not important."
+   },
+   "after": "f7ca5b4e5ce80d54",
+   "date": 1152941564012
+  },
+  {
+   "type": "add",
+   "id": "7ad20a82521bd5cf",
+   "item": {
+    "type": "markdown",
+    "id": "7ad20a82521bd5cf",
+    "text": "That is the nature of Wiki. *There is no difference between a factual entry, a dialog between individuals, a novella, or a rant!* The only difference that exist is how individual users choose to use the Wiki."
+   },
+   "after": "88cc6680b6646771",
+   "date": 1152941564013
+  },
+  {
+   "type": "add",
+   "id": "cd6160f4c3644624",
+   "item": {
+    "type": "markdown",
+    "id": "cd6160f4c3644624",
+    "text": "On [http://www.wikipedia.com/ Wikipedia], they want their articles to be \"just the facts\". Their discussion pages are serial sequentional affairs, so that those that become interested in the article can follow the discussion, become informed, and then participate. Works for them, as their stated goal is to be a reference of facts, so their articles needs to not have their discussions embedded with their encyclopedic articles."
+   },
+   "after": "7ad20a82521bd5cf",
+   "date": 1152941564014
+  },
+  {
+   "type": "add",
+   "id": "919b2fbcf37578b0",
+   "item": {
+    "type": "markdown",
+    "id": "919b2fbcf37578b0",
+    "text": "[[WikiWorld]]'s purpose is different. It's purpose is *dialog*. *It's purpose is to find more intelligent answers then an individual can find alone.* This is [[CollectiveIntelligence]]. You are breaking this site's purpose in scattering a solitary dialog into dozens of unrelated pages and sub-groupings, changing their order. We aren't having a **dialog**, we are having a **filing**. I add a data point, you file it away where it makes sense to you. I add another data point, you file it away. **'Filings only make sense to the person that invents the filing!**' We aren't leaving a [[WikiWorld]] article that shows the emergence of a more informed opinion, the creation of the best current consensus ([[ConsensusByDefault]]). Seperating out that process, that dialog, destroys the true article for those that will follow us, preventing them from being able to pick up where we left of and continue to refine the ideas and opinions until they are the smartest answer achieveable."
+   },
+   "after": "cd6160f4c3644624",
+   "date": 1152941564015
+  },
+  {
+   "type": "add",
+   "id": "424a7410c5fa0190",
+   "item": {
+    "type": "markdown",
+    "id": "424a7410c5fa0190",
+    "text": "**What is convinent for you is immaterial to this site and its purpose**. This site is dedicated to dialog, to the refining of the consensus. Look through this site's history, and you will see that this is true."
+   },
+   "after": "919b2fbcf37578b0",
+   "date": 1152941564016
+  },
+  {
+   "type": "add",
+   "id": "03209cb2c188ac2e",
+   "item": {
+    "type": "markdown",
+    "id": "03209cb2c188ac2e",
+    "text": "*we* embrace change, experimentation, and new ideas. However, *I* find your current system lacking, destroying the emergent wisdom of the dialog. *I* don't like the lose of that signal, as that's what we are seeking. If you are truly interested in examining modern communication possibilities, and experimenting with how to improve it, you should go to a site dedicated to that (which would help expose you to their ideas, and you may aid them in refining theirs, achieving [[CollectiveIntelligence]]). This is a site dedicated to finding the way to [[TheGoodLife]] for everyone. Normal communication works well for us, so we aren't currently seeking a better way to communicate in text. ;-) In our purpose, we cannot just present a final brief on how that is achievable. We need to provide articles that cover the viewpoints and show how to reason to accepting the changes that will bring about [[TheGoodLife]] for everyone. You cannot just dictate to a people how they must live--- they'll just do what they want as soon as you aren't standing over them with a gun or hammer (see: [[SkinnersLaw]]). *we* need them to buy into it, and that means lots of dialog, lots of interesting *stories*, of tales, of monologues and discertations. For that, we need to use the normal structures and conventions."
+   },
+   "after": "424a7410c5fa0190",
+   "date": 1152941564017
+  },
+  {
+   "type": "add",
+   "id": "7cf9d04ed651133e",
+   "item": {
+    "type": "markdown",
+    "id": "7cf9d04ed651133e",
+    "text": "Your current system is costing you more time then just diffing and seeing my change on the diff and then making your own reply. It might make you feel better, reordering this tiny corner of the internet, but it certainly isn't saving yourself time. It will cost each visitor even more time, trying to puzzle it out. If it costs them too much time, they won't bother, and that means whatever knowledge might be in the page is lost. We want to encourage learning and thought, not discourage learning and the lack of thinking."
+   },
+   "after": "03209cb2c188ac2e",
+   "date": 1152941564018
+  },
+  {
+   "type": "add",
+   "id": "a478720021cf4651",
+   "item": {
+    "type": "markdown",
+    "id": "a478720021cf4651",
+    "text": "#### Alle van Meeteren 09:49, 13 July 2006 (EDT)"
+   },
+   "after": "7cf9d04ed651133e",
+   "date": 1152941564019
+  },
+  {
+   "type": "add",
+   "id": "fb25365ddac8282e",
+   "item": {
+    "type": "markdown",
+    "id": "fb25365ddac8282e",
+    "text": "StarPilot,"
+   },
+   "after": "a478720021cf4651",
+   "date": 1152941564020
+  },
+  {
+   "type": "add",
+   "id": "0bd6d2e62382dd66",
+   "item": {
+    "type": "markdown",
+    "id": "0bd6d2e62382dd66",
+    "text": "There is an important difference between a story, an article on one side, and a discussion, dialog on the other side. Stories, articles are meant to be ready, but a dialog is going on. You focus yourself on the readers as if our dialog is readymade. But we are in the middle of it. We are preparing our contributions to the collective mind, not delivering that contributions. That we do on our article pages. So, if we are not writing for the reader passing-by, I think we have to focus on the other participants in the dialog. In my system the overview has a function to the readers. They can have a quick survey of the discussion. I am sure they will be interested in that.Not everyone had time to read the whole dialog. The participant is most interested in the new contribution. He knows the older texts, more or less. When a discussion is lasting, a participant has to travel a long way to the bottom of a page to find that new contribution. That is troublesome and unnecessary. The participant wants to know how his former contribution is conceived. He can read it in the reaction, but he can read it also in the overview. That is an important place. That will be the headline for his contribution, by which it will be known in the future. Is that headline correct? An important question. Time will make that much signal will die, the headline will survive longer."
+   },
+   "after": "fb25365ddac8282e",
+   "date": 1152941564021
+  },
+  {
+   "type": "add",
+   "id": "880f51886d40619f",
+   "item": {
+    "type": "markdown",
+    "id": "880f51886d40619f",
+    "text": "#### StarPilot 16:11, 12 July 2006 (EDT)"
+   },
+   "after": "0bd6d2e62382dd66",
+   "date": 1152941564022
+  },
+  {
+   "type": "add",
+   "id": "5c82103b5e9bb967",
+   "item": {
+    "type": "markdown",
+    "id": "5c82103b5e9bb967",
+    "text": "Order is important. If the order isn't maintained, it is very difficult to follow the conversation. Take a look at the articles where Jim and I have long exchanges, where the order of replying is not natural (where Jim replies within my reply, and then I reply to that, and then he replies, etc). Those articles are not very easy to follow. It's why I evolved my replying to breaking out my deeper replies, and just quoting a sentence or so of the embedded or long replies in a seperate reply."
+   },
+   "after": "880f51886d40619f",
+   "date": 1152941564023
+  },
+  {
+   "type": "add",
+   "id": "96697b6af4baa507",
+   "item": {
+    "type": "markdown",
+    "id": "96697b6af4baa507",
+    "text": "A simple bottom up isn't impenetrable. But your system breaks out bits and loses signal, as well as changes its context. It doesn't maintain the order. And people other then you (which is why we write this article) don't get presented with the text in the natural order. Mystery novels do not start with the solution and work their way backward to the start. We don't tell our stories from the conclusion to the start. There is a reason for that. Its not \"just because\", it's so that the audience can follow along. We write our articles and replies so that *our audience can follow along*. If you were only writing a private email, it wouldn't be quite as troublesome. As we are making contributions to the collective mind and knowledge for future [[WikiWorld]] members and visitors, it is important for them to be able to follow a particular article or discussion as easily it is for us (and arguably, more important for them then for the actual participants!)."
+   },
+   "after": "5c82103b5e9bb967",
+   "date": 1152941564024
+  },
+  {
+   "type": "add",
+   "id": "a5044e5fda684187",
+   "item": {
+    "type": "markdown",
+    "id": "a5044e5fda684187",
+    "text": "#### Alle van Meeteren 14:31, 12 July 2006 (EDT)"
+   },
+   "after": "96697b6af4baa507",
+   "date": 1152941564025
+  },
+  {
+   "type": "add",
+   "id": "dd3d5d131eba873b",
+   "item": {
+    "type": "markdown",
+    "id": "dd3d5d131eba873b",
+    "text": "StarPilot, part of my system is that the next contributor rewrites the survey. If you think it can be done better, do it."
+   },
+   "after": "a5044e5fda684187",
+   "date": 1152941564026
+  },
+  {
+   "type": "add",
+   "id": "5a2708c28e8ee312",
+   "item": {
+    "type": "markdown",
+    "id": "5a2708c28e8ee312",
+    "text": "I disagree with you that I change the context. Readers only have to read it upside down. They will get used to it. For us, partakers of the discussion, that order is more logical. If a discussion becomes extended one have to scroll along stale texts, before one arrives at the fresh text."
+   },
+   "after": "dd3d5d131eba873b",
+   "date": 1152941564027
+  },
+  {
+   "type": "add",
+   "id": "3881667f2fe3b095",
+   "item": {
+    "type": "markdown",
+    "id": "3881667f2fe3b095",
+    "text": "You are particular interested in saving the signal. I do not see any lost of signal by putting the most recent contribution above. It is the contribution I am most interested in. You, as the former contribution shall have some notion about what you wrote. If you do not recognize it in my contribution or you do not remember what you wrote you can read it below."
+   },
+   "after": "5a2708c28e8ee312",
+   "date": 1152941564028
+  },
+  {
+   "type": "add",
+   "id": "5d6d5a07b7853397",
+   "item": {
+    "type": "markdown",
+    "id": "5d6d5a07b7853397",
+    "text": "I am interested in our dialog. I have to understand the text of the participant before I can react in a good way. In the survey you can read what I read in your text and what was for me the important point. I had to reflect on your text before I could react. That is more important for me than offer the dialog for a reading along time to others."
+   },
+   "after": "3881667f2fe3b095",
+   "date": 1152941564029
+  },
+  {
+   "type": "add",
+   "id": "1a52c01c6f836d1b",
+   "item": {
+    "type": "markdown",
+    "id": "1a52c01c6f836d1b",
+    "text": "I disagree with you that it is a social norm to start the dialog with the oldest contribution. It is just a habit, people did not reflect on."
+   },
+   "after": "5d6d5a07b7853397",
+   "date": 1152941564030
+  },
+  {
+   "type": "add",
+   "id": "5c4c41744df67582",
+   "item": {
+    "type": "markdown",
+    "id": "5c4c41744df67582",
+    "text": "#### StarPilot 13:18, 12 July 2006 (EDT)"
+   },
+   "after": "1a52c01c6f836d1b",
+   "date": 1152941564031
+  },
+  {
+   "type": "add",
+   "id": "62c6525c99b9cdb5",
+   "item": {
+    "type": "markdown",
+    "id": "62c6525c99b9cdb5",
+    "text": "You are incorrect. We are fixed by time. Every time I make an addition, that's a signal I send forward in time. You recieve it, whether the next second or the next week, and then you respond by making your own reply. That's a signal that proprogates forward."
+   },
+   "after": "5c4c41744df67582",
+   "date": 1152941564032
+  },
+  {
+   "type": "add",
+   "id": "8873cfe8fcb5701c",
+   "item": {
+    "type": "markdown",
+    "id": "8873cfe8fcb5701c",
+    "text": "Anyone else that is interested in the conversation needs to recieve the signals in their original order, if they are to be able to logically follow along. The reason is simple: That's normal. A dialog is an ordered sequence, not an unordered or reversed order sequence. When people transcribe an oral speech or debate and prepare it for others to read, they don't start at the end and work their way backward."
+   },
+   "after": "62c6525c99b9cdb5",
+   "date": 1152941564033
+  },
+  {
+   "type": "add",
+   "id": "f4209bfd54b43715",
+   "item": {
+    "type": "markdown",
+    "id": "f4209bfd54b43715",
+    "text": "By changing the order, you are changing the context of the discussion. This results in a loss of information. For instance, you've been repeatily wrong or introduced errors in your refactoring of pages to your format. Loss of signal is bad. Stating \"Well, people can go back in the history and...\" is false, both behaviorily and factually. People that come along, including ourselves in the years to come, won't examine the history to see what it used to be during a particular time during a dialog. Also, we've lost a fair bit of history already, with the change of this web site's software from its old PhP software to the current [[MediaWiki]] software. In 3 or 4 years, when its upgraded again, that history will most likely be lost again. Total information loss at that point."
+   },
+   "after": "8873cfe8fcb5701c",
+   "date": 1152941564034
+  },
+  {
+   "type": "add",
+   "id": "98fce1ffebf09ffc",
+   "item": {
+    "type": "markdown",
+    "id": "98fce1ffebf09ffc",
+    "text": "If you cannot follow social norms, you are in effect excluding the majority of people from ever being able to participate in this venture. That's the complete and total opposite to all that [[WikiWorld]] is dedicated to. Furthermore, your summaries are often false, error prone, and misleading. But a new explorer here isn't liable to figure that out for a long while, if ever. After all, if you cliff note a book for someone, why should they ever read the full text of the book? But in not reading the full text, they'll miss the larger breath of most of the articles that have significant exchanges on them. As I've said elsewhere, most of [[WikiWorld]]'s concepts and explanations lie in the interchange of viewpoints and in the dialog itself. People just won't get that, if [[WikiWorld]] is re-written using your new system."
+   },
+   "after": "f4209bfd54b43715",
+   "date": 1152941564035
+  },
+  {
+   "type": "add",
+   "id": "21e682aaf6b892f3",
+   "item": {
+    "type": "markdown",
+    "id": "21e682aaf6b892f3",
+    "text": "I don't mind experiments and trying something new. That is how we learn why things are done as they are, and if there might be a better/more efficent way that meets our goals. However, as a Professional Human Engineer --- that is, I'm paid to know and understand what it is people do --- and the knowledge base I've built up in that professional capacity leads me to conclude that your system will not have the same results as sticking to the traditional norm. It will result in less participation, and less learning. [[WikiWorld]] is after more participation and more learning. Ergo, I believe your system takes us in the wrong direction."
+   },
+   "after": "98fce1ffebf09ffc",
+   "date": 1152941564036
+  },
+  {
+   "type": "add",
+   "id": "bae1033cba6a9358",
+   "item": {
+    "type": "markdown",
+    "id": "bae1033cba6a9358",
+    "text": "I *believe* I understand what it is you are trying to do, but we are losing too much signal in the effort to summarize, and put the most current info first (something your system is failing to actually do). There's a saying in software development--- don't keep reinventing the wheel, especially if you keep making the wheels not round."
+   },
+   "after": "21e682aaf6b892f3",
+   "date": 1152941564037
+  },
+  {
+   "type": "add",
+   "id": "b7c36eb412c224d8",
+   "item": {
+    "type": "markdown",
+    "id": "b7c36eb412c224d8",
+    "text": "#### Alle van Meeteren 06:20, 12 July 2006 (EDT)"
+   },
+   "after": "bae1033cba6a9358",
+   "date": 1152941564038
+  },
+  {
+   "type": "add",
+   "id": "ea863625f6bb8c60",
+   "item": {
+    "type": "markdown",
+    "id": "ea863625f6bb8c60",
+    "text": "StarPilot,"
+   },
+   "after": "b7c36eb412c224d8",
+   "date": 1152941564039
+  },
+  {
+   "type": "add",
+   "id": "184860a20d1bdf08",
+   "item": {
+    "type": "markdown",
+    "id": "184860a20d1bdf08",
+    "text": "I think the experience you had with the my moving around of discussions is part of our learning proces. It is a break with existing norms, sure, but are the existing norms the right norms for our dialog? We do not have a dialog IRL here. IRL it is impossible to follow the discussion with a continued amplyfying of the survey of the discussion. The IRL-dialog can only go from the start till the end. Our dialog  is not fixed by time."
+   },
+   "after": "ea863625f6bb8c60",
+   "date": 1152941564040
+  },
+  {
+   "type": "add",
+   "id": "8c660bb7e7030427",
+   "item": {
+    "type": "markdown",
+    "id": "8c660bb7e7030427",
+    "text": "#### StarPilot 12:31, 11 July 2006 (EDT)"
+   },
+   "after": "184860a20d1bdf08",
+   "date": 1152941564041
+  },
+  {
+   "type": "add",
+   "id": "7afedd9bbf8c356e",
+   "item": {
+    "type": "markdown",
+    "id": "7afedd9bbf8c356e",
+    "text": "BTW, you guys are about to lose me permantently. Three different discussions got broken apart and moved around, making them near impossible to follow. If this becomes norm for this new [[WikiWorld]], it won't be worth my time to come here, and then I'll stop participating. And I know I won't be able to turn on other people to it, as it's too far from communication norms to be followed by the majority of humanity."
+   },
+   "after": "8c660bb7e7030427",
+   "date": 1152941564042
+  },
+  {
+   "type": "edit",
+   "id": "8483a5704348e723",
+   "item": {
+    "type": "markdown",
+    "id": "8483a5704348e723",
+    "text": "## What refinements does [[Communication norms]] need?"
+   },
+   "date": 1153167982000,
+   "author": "StarPilot",
+   "summary": "Refactored"
+  },
+  {
+   "type": "edit",
+   "id": "b60f8688f45ce661",
+   "item": {
+    "type": "markdown",
+    "id": "b60f8688f45ce661",
+    "text": "It either needs to be created, or this page needs to be deleted."
+   },
+   "date": 1153167982001
+  },
+  {
+   "type": "edit",
+   "id": "67375d1895ecdf85",
+   "item": {
+    "type": "markdown",
+    "id": "67375d1895ecdf85",
+    "text": "## What sections are under intense debate?"
+   },
+   "date": 1153167982002
+  },
+  {
+   "type": "edit",
+   "id": "7251e614f4e7d301",
+   "item": {
+    "type": "markdown",
+    "id": "7251e614f4e7d301",
+    "text": "These sections may need to have a new page made, to allow a [[ConsensusByDefault]] to form."
+   },
+   "date": 1153167982003
+  },
+  {
+   "type": "edit",
+   "id": "8a342288f5008e29",
+   "item": {
+    "type": "markdown",
+    "id": "8a342288f5008e29",
+    "text": "**[[WikiWorld]]'s default is standard serial conversaion**\n> [[JimScarver]] says to follow the norms, so he and others can follow the dialog."
+   },
+   "date": 1153167982004
+  },
+  {
+   "type": "edit",
+   "id": "5d82ab7f47a3814a",
+   "item": {
+    "type": "markdown",
+    "id": "5d82ab7f47a3814a",
+    "text": "**Other intense issues here**\n> Add in your other issues here"
+   },
+   "date": 1153167982005
+  },
+  {
+   "type": "edit",
+   "id": "11c90d95f51e3e79",
+   "item": {
+    "type": "markdown",
+    "id": "11c90d95f51e3e79",
+    "text": "## To Do"
+   },
+   "date": 1153167982006
+  },
+  {
+   "type": "edit",
+   "id": "85bb9280eab2818b",
+   "item": {
+    "type": "markdown",
+    "id": "85bb9280eab2818b",
+    "text": "[[ToDo]]: Create an actual article explaining that [[WikiWorld]] prefers a standard serial system whenever possible, as the aim of the site is to enable new users to follow a conversation and follow the synthesis of knowledge or consenus. This also allows them to file a counter-claim and re-examine the consensus. Note: this page might not be needed, as Writing on Wiki should probably cover the subject itself."
+   },
+   "date": 1153167982007
+  },
+  {
+   "type": "edit",
+   "id": "3a4834c6bd490863",
+   "item": {
+    "type": "markdown",
+    "id": "3a4834c6bd490863",
+    "text": "[[ToDo]]: Delete this page. Not needed. The conversation about communication systems and norms moved to Alle's User Talk. While User talk pages are highly volatile, the info itself is currently retrievable (until irretrivable loss of DB or change of Wiki software)."
+   },
+   "date": 1153167982008
+  },
+  {
+   "type": "remove",
+   "id": "a1e8dac21daec3d4",
+   "date": 1153167982009
+  },
+  {
+   "type": "remove",
+   "id": "5688b5e72c2e2e74",
+   "date": 1153167982010
+  },
+  {
+   "type": "remove",
+   "id": "f7ca5b4e5ce80d54",
+   "date": 1153167982011
+  },
+  {
+   "type": "remove",
+   "id": "88cc6680b6646771",
+   "date": 1153167982012
+  },
+  {
+   "type": "remove",
+   "id": "7ad20a82521bd5cf",
+   "date": 1153167982013
+  },
+  {
+   "type": "remove",
+   "id": "cd6160f4c3644624",
+   "date": 1153167982014
+  },
+  {
+   "type": "remove",
+   "id": "919b2fbcf37578b0",
+   "date": 1153167982015
+  },
+  {
+   "type": "remove",
+   "id": "424a7410c5fa0190",
+   "date": 1153167982016
+  },
+  {
+   "type": "remove",
+   "id": "03209cb2c188ac2e",
+   "date": 1153167982017
+  },
+  {
+   "type": "remove",
+   "id": "7cf9d04ed651133e",
+   "date": 1153167982018
+  },
+  {
+   "type": "remove",
+   "id": "a478720021cf4651",
+   "date": 1153167982019
+  },
+  {
+   "type": "remove",
+   "id": "fb25365ddac8282e",
+   "date": 1153167982020
+  },
+  {
+   "type": "remove",
+   "id": "0bd6d2e62382dd66",
+   "date": 1153167982021
+  },
+  {
+   "type": "remove",
+   "id": "880f51886d40619f",
+   "date": 1153167982022
+  },
+  {
+   "type": "remove",
+   "id": "5c82103b5e9bb967",
+   "date": 1153167982023
+  },
+  {
+   "type": "remove",
+   "id": "96697b6af4baa507",
+   "date": 1153167982024
+  },
+  {
+   "type": "remove",
+   "id": "a5044e5fda684187",
+   "date": 1153167982025
+  },
+  {
+   "type": "remove",
+   "id": "dd3d5d131eba873b",
+   "date": 1153167982026
+  },
+  {
+   "type": "remove",
+   "id": "5a2708c28e8ee312",
+   "date": 1153167982027
+  },
+  {
+   "type": "remove",
+   "id": "3881667f2fe3b095",
+   "date": 1153167982028
+  },
+  {
+   "type": "remove",
+   "id": "5d6d5a07b7853397",
+   "date": 1153167982029
+  },
+  {
+   "type": "remove",
+   "id": "1a52c01c6f836d1b",
+   "date": 1153167982030
+  },
+  {
+   "type": "remove",
+   "id": "5c4c41744df67582",
+   "date": 1153167982031
+  },
+  {
+   "type": "remove",
+   "id": "62c6525c99b9cdb5",
+   "date": 1153167982032
+  },
+  {
+   "type": "remove",
+   "id": "8873cfe8fcb5701c",
+   "date": 1153167982033
+  },
+  {
+   "type": "remove",
+   "id": "f4209bfd54b43715",
+   "date": 1153167982034
+  },
+  {
+   "type": "remove",
+   "id": "98fce1ffebf09ffc",
+   "date": 1153167982035
+  },
+  {
+   "type": "remove",
+   "id": "21e682aaf6b892f3",
+   "date": 1153167982036
+  },
+  {
+   "type": "remove",
+   "id": "bae1033cba6a9358",
+   "date": 1153167982037
+  },
+  {
+   "type": "remove",
+   "id": "b7c36eb412c224d8",
+   "date": 1153167982038
+  },
+  {
+   "type": "remove",
+   "id": "ea863625f6bb8c60",
+   "date": 1153167982039
+  },
+  {
+   "type": "remove",
+   "id": "184860a20d1bdf08",
+   "date": 1153167982040
+  },
+  {
+   "type": "remove",
+   "id": "8c660bb7e7030427",
+   "date": 1153167982041
+  },
+  {
+   "type": "remove",
+   "id": "7afedd9bbf8c356e",
+   "date": 1153167982042
+  },
+  {
+   "type": "edit",
+   "id": "85bb9280eab2818b",
+   "item": {
+    "type": "markdown",
+    "id": "85bb9280eab2818b",
+    "text": "<tasks> [3] Create an actual article explaining that [[WikiWorld]] prefers a standard serial system whenever possible, as the aim of the site is to enable new users to follow a conversation and follow the synthesis of knowledge or consenus. This also allows them to file a counter-claim and re-examine the consensus. Note: this page might not be needed, as Writing on Wiki should probably cover the subject itself."
+   },
+   "date": 1154203641000,
+   "author": "KenSchry",
+   "summary": "updating ToDo"
+  },
+  {
+   "type": "edit",
+   "id": "3a4834c6bd490863",
+   "item": {
+    "type": "markdown",
+    "id": "3a4834c6bd490863",
+    "text": "[3] Delete this page. Not needed. The conversation about communication systems and norms moved to Alle's User Talk. While User talk pages are highly volatile, the info itself is currently retrievable (until irretrivable loss of DB or change of Wiki software). </tasks>"
+   },
+   "date": 1154203641001
+  },
+  {
+   "type": "edit",
+   "id": "85bb9280eab2818b",
+   "item": {
+    "type": "markdown",
+    "id": "85bb9280eab2818b",
+    "text": "<tasks> [3] Create an actual article explaining that [[WikiWorld]] prefers a standard serial system whenever possible, as the aim of the site is to enable new users to follow a conversation and follow the synthesis of knowledge or consensus. This also allows them to file a counter-claim and re-examine the consensus. Note: this page might not be needed, as [[Writing on WikiWorld]] should probably cover the subject itself."
+   },
+   "date": 1154237592000,
+   "author": "Alle van Meeteren",
+   "summary": "/* To Do */"
+  }
+ ]
+}

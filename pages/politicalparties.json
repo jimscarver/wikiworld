@@ -1,0 +1,64 @@
+{
+ "title": "PoliticalParties",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "40e9b4202285884d",
+   "text": "Political parties are a necessary evil.  Political systems, are [[ChaordicSystem]]s.  Until the information age, parties were the only way to collaborate in the political system based on interests rather than geography.  The two party system tends to keep power in the hands of the wealthy, which can be a good thing, as they have the most at stake in maintaining a healthy economy and hanging on to wealth, does take some competence.  It is better that the successful rule, than the bums.  The tyranny of the majority acts with the lowest common denominator of humanity rather than the [[CollectiveIntelligence]].  Political parties are necessary until we have a better way."
+  },
+  {
+   "type": "markdown",
+   "id": "7784f83512324e3d",
+   "text": "Now we have the power.  The Internet is free.  Should we have the vision, we can accomplish anything.  Individuals together with purpose are more powerful than anyone."
+  },
+  {
+   "type": "markdown",
+   "id": "c311f05806a37b76",
+   "text": "[[DeclarationOfInterdependence]], [[SocialContract]], [[AnewGo]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PoliticalParties",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "40e9b4202285884d",
+   "item": {
+    "type": "markdown",
+    "id": "40e9b4202285884d",
+    "text": "Political parties are a necessary evil.  Political systems, are [[ChaordicSystem]]s.  Until the information age, parties were the only way to collaborate in the political system based on interests rather than geography.  The two party system tends to keep power in the hands of the wealthy, which can be a good thing, as they have the most at stake in maintaining a healthy economy and hanging on to wealth, does take some competence.  It is better that the successful rule, than the bums.  The tyranny of the majority acts with the lowest common denominator of humanity rather than the [[CollectiveIntelligence]].  Political parties are necessary until we have a better way."
+   },
+   "date": 1151876437001
+  },
+  {
+   "type": "add",
+   "id": "7784f83512324e3d",
+   "item": {
+    "type": "markdown",
+    "id": "7784f83512324e3d",
+    "text": "Now we have the power.  The Internet is free.  Should we have the vision, we can accomplish anything.  Individuals together with purpose are more powerful than anyone."
+   },
+   "after": "40e9b4202285884d",
+   "date": 1151876437002
+  },
+  {
+   "type": "add",
+   "id": "c311f05806a37b76",
+   "item": {
+    "type": "markdown",
+    "id": "c311f05806a37b76",
+    "text": "[[DeclarationOfInterdependence]], [[SocialContract]], [[AnewGo]]"
+   },
+   "after": "7784f83512324e3d",
+   "date": 1151876437003
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "title": "Bill Story",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "641970935a6f9de1",
+   "text": "## [[BillScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "c6ae079d4d2afbfc",
+   "text": "I gotta love him, what a great big brother to have, he thinks he treated me badly, but I know, he is the best.  He always gave me the bigger piece of cake (not always but you know).  He always looked our for me and tried to steer me from my wayward ways.  He put up with a lot of [[HammeringBill]]. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "83c365e223fb7bd3",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b6bfb59000ffe6be",
+   "text": "I'll always remember a business trip I went on with him, we had a stop in San Fransisco and were flying on to Reno.  The temporature was dropping like a rock and the snow started.  Our plane headed down the runway in the driving snow.  I was looking out the window, (yeah, Bill let me have the window seat, what a guy) when the plane started to slide sideways on the icy snow.  We barely made it in the air before leaving the runway completely.  We were the last plane allowed to fly out that night, they closed the airport.  But the excitement was just beginning====  The rough ride of air pockets turned wild as we got over the rockys.  The plane was dropping and swinging so wildly I was getting really scared.  And then I started to turn green and was about to puke.  I timidly looked over at Bill to see how he was fairing.  He had a sly grin on his face which seemed a bit strange to me.  Then he looked over at me and the grin broke into a smile and he shouted out, Yippie!, Yahoo!, Yea Ha!, bringing laughter and relief to me and rest of the passengers.  His unbrideled enthusuasm was so contagious that it turned utter fear to the excitement of wild west bronco ride adventure.  Ya gotta love him. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "33bb8717ab1448be",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "788e7e3b0df62446",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "653ae0b535846d05",
+   "text": "Can't do much better than that in a travel companion. -- [[LorraineLee]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Bill Story",
+    "story": []
+   },
+   "date": 1240805562000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "641970935a6f9de1",
+   "item": {
+    "type": "markdown",
+    "id": "641970935a6f9de1",
+    "text": "## [[BillScarver]]"
+   },
+   "date": 1240805562001
+  },
+  {
+   "type": "add",
+   "id": "c6ae079d4d2afbfc",
+   "item": {
+    "type": "markdown",
+    "id": "c6ae079d4d2afbfc",
+    "text": "I gotta love him, what a great big brother to have, he thinks he treated me badly, but I know, he is the best.  He always gave me the bigger piece of cake (not always but you know).  He always looked our for me and tried to steer me from my wayward ways.  He put up with a lot of [[HammeringBill]]. -- [[JimScarver]]"
+   },
+   "after": "641970935a6f9de1",
+   "date": 1240805562002
+  },
+  {
+   "type": "add",
+   "id": "83c365e223fb7bd3",
+   "item": {
+    "type": "markdown",
+    "id": "83c365e223fb7bd3",
+    "text": "---"
+   },
+   "after": "c6ae079d4d2afbfc",
+   "date": 1240805562003
+  },
+  {
+   "type": "add",
+   "id": "b6bfb59000ffe6be",
+   "item": {
+    "type": "markdown",
+    "id": "b6bfb59000ffe6be",
+    "text": "I'll always remember a business trip I went on with him, we had a stop in San Fransisco and were flying on to Reno.  The temporature was dropping like a rock and the snow started.  Our plane headed down the runway in the driving snow.  I was looking out the window, (yeah, Bill let me have the window seat, what a guy) when the plane started to slide sideways on the icy snow.  We barely made it in the air before leaving the runway completely.  We were the last plane allowed to fly out that night, they closed the airport.  But the excitement was just beginning====  The rough ride of air pockets turned wild as we got over the rockys.  The plane was dropping and swinging so wildly I was getting really scared.  And then I started to turn green and was about to puke.  I timidly looked over at Bill to see how he was fairing.  He had a sly grin on his face which seemed a bit strange to me.  Then he looked over at me and the grin broke into a smile and he shouted out, Yippie!, Yahoo!, Yea Ha!, bringing laughter and relief to me and rest of the passengers.  His unbrideled enthusuasm was so contagious that it turned utter fear to the excitement of wild west bronco ride adventure.  Ya gotta love him. -- [[JimScarver]]"
+   },
+   "after": "83c365e223fb7bd3",
+   "date": 1240805562004
+  },
+  {
+   "type": "add",
+   "id": "33bb8717ab1448be",
+   "item": {
+    "type": "markdown",
+    "id": "33bb8717ab1448be",
+    "text": "## =="
+   },
+   "after": "b6bfb59000ffe6be",
+   "date": 1240805562005
+  },
+  {
+   "type": "add",
+   "id": "788e7e3b0df62446",
+   "item": {
+    "type": "markdown",
+    "id": "788e7e3b0df62446",
+    "text": "---"
+   },
+   "after": "33bb8717ab1448be",
+   "date": 1240805562006
+  },
+  {
+   "type": "add",
+   "id": "653ae0b535846d05",
+   "item": {
+    "type": "markdown",
+    "id": "653ae0b535846d05",
+    "text": "Can't do much better than that in a travel companion. -- [[LorraineLee]]"
+   },
+   "after": "788e7e3b0df62446",
+   "date": 1240805562007
+  }
+ ]
+}

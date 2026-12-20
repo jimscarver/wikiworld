@@ -1,0 +1,48 @@
+{
+ "title": "HeirarchicalOrganisation",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "680ca72314eef655",
+   "text": "**Definition** The classical way of organising people.  The thinking is to have more experienced and able people controlling less experienced and less able in a pyramid structure."
+  },
+  {
+   "type": "markdown",
+   "id": "e22a286434bb5817",
+   "text": "In most cases the structure degenerates and it is the power hungry who rise to the top."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "HeirarchicalOrganisation",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "680ca72314eef655",
+   "item": {
+    "type": "markdown",
+    "id": "680ca72314eef655",
+    "text": "**Definition** The classical way of organising people.  The thinking is to have more experienced and able people controlling less experienced and less able in a pyramid structure."
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "e22a286434bb5817",
+   "item": {
+    "type": "markdown",
+    "id": "e22a286434bb5817",
+    "text": "In most cases the structure degenerates and it is the power hungry who rise to the top."
+   },
+   "after": "680ca72314eef655",
+   "date": 1151876428002
+  }
+ ]
+}

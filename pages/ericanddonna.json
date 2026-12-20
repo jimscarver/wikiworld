@@ -1,0 +1,70 @@
+{
+ "title": "EricAndDonna",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "228c95c2964e0395",
+   "text": "[http://www.whitescarver.com/gallery/album125 http://www.whitescarver.com/gallery/album125]"
+  },
+  {
+   "type": "markdown",
+   "id": "959aac06f39939aa",
+   "text": "BACK TO [[WhitescarverFamilyIndex]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "EricAndDonna",
+    "story": []
+   },
+   "date": 1239548465000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "228c95c2964e0395",
+   "item": {
+    "type": "markdown",
+    "id": "228c95c2964e0395",
+    "text": "THIS LIND IS TEMPORARILY INACTIVE"
+   },
+   "date": 1239548465001
+  },
+  {
+   "type": "edit",
+   "id": "228c95c2964e0395",
+   "item": {
+    "type": "markdown",
+    "id": "228c95c2964e0395",
+    "text": "THIS LINK IS TEMPORARILY INACTIVE"
+   },
+   "date": 1239548489000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "228c95c2964e0395",
+   "item": {
+    "type": "markdown",
+    "id": "228c95c2964e0395",
+    "text": "[http://www.whitescarver.com/gallery/album125 http://www.whitescarver.com/gallery/album125]"
+   },
+   "date": 1239936182000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "959aac06f39939aa",
+   "item": {
+    "type": "markdown",
+    "id": "959aac06f39939aa",
+    "text": "BACK TO [[WhitescarverFamilyIndex]]"
+   },
+   "after": "228c95c2964e0395",
+   "date": 1239936999000,
+   "author": "BillScarver"
+  }
+ ]
+}

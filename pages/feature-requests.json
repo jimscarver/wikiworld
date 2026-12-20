@@ -1,0 +1,92 @@
+{
+ "title": "Feature Requests",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "e963cacc3b8ddc9a",
+   "text": "## Possibile Features to Explore"
+  },
+  {
+   "type": "markdown",
+   "id": "b2fe5d30cee65e41",
+   "text": "- Spellchecking: Would be very nice to reimplement\n- [[MetaPage]] functionality?: Depends on the outcome of the discussion at [[Meta:MetaPage]]\n- Update the logo so that the white border is invisible: Just haven't had the time to do it.\n- Examine different themes than the [[MediaWiki]] default: Have not had the time to explore options.\n- Automatic CamelCasing of Wiki Links\n- Replace mediawiki search with google search? (see [http://meta.wikimedia.org/wiki/Google_Search-2 http://meta.wikimedia.org/wiki/Google_Search-2])"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Feature Requests",
+    "story": []
+   },
+   "date": 1154122845000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "e963cacc3b8ddc9a",
+   "item": {
+    "type": "markdown",
+    "id": "e963cacc3b8ddc9a",
+    "text": "Right now, I'm going to utilize this section of the page as a ToDoList of immediate [[MediaWiki]] features..."
+   },
+   "date": 1154122845001
+  },
+  {
+   "type": "add",
+   "id": "b2fe5d30cee65e41",
+   "item": {
+    "type": "markdown",
+    "id": "b2fe5d30cee65e41",
+    "text": "- Spellchecking: Would be very nice to reimplement\n- [[ToDo]] tracking: Have to examine the different extensions already available, to see which suits our needs best.\n- [[MetaPage]] functionality?: Depends on the outcome of the discussion at [[Meta:MetaPage]]\n- Update the logo so that the white border is invisible: Just haven't had the time to do it.\n- Examine different themes than the [[MediaWiki]] default: Have not had the time to explore options."
+   },
+   "after": "e963cacc3b8ddc9a",
+   "date": 1154122845002
+  },
+  {
+   "type": "edit",
+   "id": "e963cacc3b8ddc9a",
+   "item": {
+    "type": "markdown",
+    "id": "e963cacc3b8ddc9a",
+    "text": "## Possibile Features to Explore"
+   },
+   "date": 1154133136000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "b2fe5d30cee65e41",
+   "item": {
+    "type": "markdown",
+    "id": "b2fe5d30cee65e41",
+    "text": "- Spellchecking: Would be very nice to reimplement\n- [[ToDo]] tracking: Have to examine the different extensions already available, to see which suits our needs best.\n- [[MetaPage]] functionality?: Depends on the outcome of the discussion at [[Meta:MetaPage]]\n- Update the logo so that the white border is invisible: Just haven't had the time to do it.\n- Examine different themes than the [[MediaWiki]] default: Have not had the time to explore options.\n- Automatic CamelCasing of Wiki Links"
+   },
+   "date": 1154133136001
+  },
+  {
+   "type": "edit",
+   "id": "b2fe5d30cee65e41",
+   "item": {
+    "type": "markdown",
+    "id": "b2fe5d30cee65e41",
+    "text": "- Spellchecking: Would be very nice to reimplement\n- [[MetaPage]] functionality?: Depends on the outcome of the discussion at [[Meta:MetaPage]]\n- Update the logo so that the white border is invisible: Just haven't had the time to do it.\n- Examine different themes than the [[MediaWiki]] default: Have not had the time to explore options.\n- Automatic CamelCasing of Wiki Links"
+   },
+   "date": 1154205767000,
+   "author": "KenSchry",
+   "summary": "completed ToDo System"
+  },
+  {
+   "type": "edit",
+   "id": "b2fe5d30cee65e41",
+   "item": {
+    "type": "markdown",
+    "id": "b2fe5d30cee65e41",
+    "text": "- Spellchecking: Would be very nice to reimplement\n- [[MetaPage]] functionality?: Depends on the outcome of the discussion at [[Meta:MetaPage]]\n- Update the logo so that the white border is invisible: Just haven't had the time to do it.\n- Examine different themes than the [[MediaWiki]] default: Have not had the time to explore options.\n- Automatic CamelCasing of Wiki Links\n- Replace mediawiki search with google search? (see [http://meta.wikimedia.org/wiki/Google_Search-2 http://meta.wikimedia.org/wiki/Google_Search-2])"
+   },
+   "date": 1157378872000,
+   "author": "KenSchry",
+   "summary": "adding new possibility"
+  }
+ ]
+}

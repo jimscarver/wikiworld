@@ -1,0 +1,80 @@
+{
+ "title": "CategoryCongressionalProcedure",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a81a8e4df48af7cd",
+   "text": "These are some pages that [[BayleShanks]] made to refine ideas about a modified [[RobertsRules]] for our Congress (feel free to write on them; if others like the idea we can discuss it on these pages)."
+  },
+  {
+   "type": "markdown",
+   "id": "b3ebc6b1e7861d90",
+   "text": "Currently, nothing in this category has force -- it's just discussion."
+  },
+  {
+   "type": "markdown",
+   "id": "9dcd115ce1004b39",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c79ddac8d0fdfeb9",
+   "text": "[[CategoryCategory]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "CategoryCongressionalProcedure",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "a81a8e4df48af7cd",
+   "item": {
+    "type": "markdown",
+    "id": "a81a8e4df48af7cd",
+    "text": "These are some pages that [[BayleShanks]] made to refine ideas about a modified [[RobertsRules]] for our Congress (feel free to write on them; if others like the idea we can discuss it on these pages)."
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "b3ebc6b1e7861d90",
+   "item": {
+    "type": "markdown",
+    "id": "b3ebc6b1e7861d90",
+    "text": "Currently, nothing in this category has force -- it's just discussion."
+   },
+   "after": "a81a8e4df48af7cd",
+   "date": 1151876421002
+  },
+  {
+   "type": "add",
+   "id": "9dcd115ce1004b39",
+   "item": {
+    "type": "markdown",
+    "id": "9dcd115ce1004b39",
+    "text": "---"
+   },
+   "after": "b3ebc6b1e7861d90",
+   "date": 1151876421003
+  },
+  {
+   "type": "add",
+   "id": "c79ddac8d0fdfeb9",
+   "item": {
+    "type": "markdown",
+    "id": "c79ddac8d0fdfeb9",
+    "text": "[[CategoryCategory]]"
+   },
+   "after": "9dcd115ce1004b39",
+   "date": 1151876421004
+  }
+ ]
+}

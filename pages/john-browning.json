@@ -1,0 +1,95 @@
+{
+ "title": "John Browning",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "23c2e36818ac6079",
+   "text": "John Browning"
+  },
+  {
+   "type": "markdown",
+   "id": "447b251fcaedcf5c",
+   "text": "- Born: April 16, 1749\n- Died: September 25, 1818"
+  },
+  {
+   "type": "markdown",
+   "id": "7acf9d2c577d1f8a",
+   "text": "- Married: Elizabeth Strother"
+  },
+  {
+   "type": "markdown",
+   "id": "114e49a1c5ed8785",
+   "text": "- Father: [[Francis Browning b.1724]]\n- Mother: Frances Norman"
+  },
+  {
+   "type": "markdown",
+   "id": "7be39f5fa5a3dc20",
+   "text": "- Child: [[Francis Browning]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "John Browning",
+    "story": []
+   },
+   "date": 1165827041000,
+   "author": "69.253.15.210"
+  },
+  {
+   "type": "add",
+   "id": "23c2e36818ac6079",
+   "item": {
+    "type": "markdown",
+    "id": "23c2e36818ac6079",
+    "text": "John Browning"
+   },
+   "date": 1165827041001
+  },
+  {
+   "type": "add",
+   "id": "447b251fcaedcf5c",
+   "item": {
+    "type": "markdown",
+    "id": "447b251fcaedcf5c",
+    "text": "- Born: April 16, 1749\n- Died: September 25, 1818"
+   },
+   "after": "23c2e36818ac6079",
+   "date": 1165827041002
+  },
+  {
+   "type": "add",
+   "id": "7acf9d2c577d1f8a",
+   "item": {
+    "type": "markdown",
+    "id": "7acf9d2c577d1f8a",
+    "text": "- Married: Elizabeth Strother"
+   },
+   "after": "447b251fcaedcf5c",
+   "date": 1165827041003
+  },
+  {
+   "type": "add",
+   "id": "114e49a1c5ed8785",
+   "item": {
+    "type": "markdown",
+    "id": "114e49a1c5ed8785",
+    "text": "- Father: [[Francis Browning b.1724]]\n- Mother: Frances Norman"
+   },
+   "after": "7acf9d2c577d1f8a",
+   "date": 1165827041004
+  },
+  {
+   "type": "add",
+   "id": "7be39f5fa5a3dc20",
+   "item": {
+    "type": "markdown",
+    "id": "7be39f5fa5a3dc20",
+    "text": "- Child: [[Francis Browning]]"
+   },
+   "after": "114e49a1c5ed8785",
+   "date": 1165827041005
+  }
+ ]
+}

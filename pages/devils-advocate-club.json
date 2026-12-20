@@ -1,0 +1,78 @@
+{
+ "title": "Devil's Advocate Club",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3b22fdd0724c8788",
+   "text": "In general a devil's advocate doesn't advocate on behalf of devils, unless someone else in the room is advocating against (or otherwise opposing) devils.  The defining characteristic of a devil's advocate is positioning of self opposite the other in friendly discussion.  My ([[LorraineLee]]) mother tells me that my maternal grandfather was a superb devil's advocate.  She should know, as it takes one to know one."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Devil's Advocate Club",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3b22fdd0724c8788",
+   "item": {
+    "type": "markdown",
+    "id": "3b22fdd0724c8788",
+    "text": "In general a devil's advocate doesn't advocate on behalf of devils, unless someone else in the room is advocating against (or otherwise opposing) devils.  The defining characteristic of a devil's advocate is positioning of self opposite the other in friendly discussion.  My| ([[LorraineLee]]) mother tells me that my maternal grandfather was a superb devil's advocate.  She should know, as it takes one to know one."
+   },
+   "date": 1151876426001
+  },
+  {
+   "type": "edit",
+   "id": "3b22fdd0724c8788",
+   "item": {
+    "type": "markdown",
+    "id": "3b22fdd0724c8788",
+    "text": "In general a devil's advocate doesn't advocate on behalf of devils, unless someone else in the room is advocating against (or otherwise opposing) devils.  The defining characteristic of a devil's advocate is positioning of self opposite the other in friendly discussion.  [My|LorraineLee] mother tells me that my maternal grandfather was a superb devil's advocate.  She should know, as it takes one to know one."
+   },
+   "date": 1157378334000,
+   "author": "KenSchry",
+   "summary": "restoring page not converted in original port"
+  },
+  {
+   "type": "edit",
+   "id": "3b22fdd0724c8788",
+   "item": {
+    "type": "markdown",
+    "id": "3b22fdd0724c8788",
+    "text": "In general a devil's advocate doesn't advocate on behalf of devils, unless someone else in the room is advocating against (or otherwise opposing) devils.  The defining characteristic of a devil's advocate is positioning of self opposite the other in friendly discussion.  My ([[LorraineLee]]) mother tells me that my maternal grandfather was a superb devil's advocate.  She should know, as it takes one to know one."
+   },
+   "date": 1157378356000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "3b22fdd0724c8788",
+   "item": {
+    "type": "markdown",
+    "id": "3b22fdd0724c8788",
+    "text": "This site is gay.  Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160669251000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "edit",
+   "id": "3b22fdd0724c8788",
+   "item": {
+    "type": "markdown",
+    "id": "3b22fdd0724c8788",
+    "text": "In general a devil's advocate doesn't advocate on behalf of devils, unless someone else in the room is advocating against (or otherwise opposing) devils.  The defining characteristic of a devil's advocate is positioning of self opposite the other in friendly discussion.  My ([[LorraineLee]]) mother tells me that my maternal grandfather was a superb devil's advocate.  She should know, as it takes one to know one."
+   },
+   "date": 1160698272000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:KenSchry|KenSchry]]"
+  }
+ ]
+}

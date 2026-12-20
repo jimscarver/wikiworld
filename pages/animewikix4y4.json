@@ -1,0 +1,119 @@
+{
+ "title": "AnimeWikiX4Y4",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c913d39ef6dd6d46",
+   "text": "You keep walking until you come to an abandoned building."
+  },
+  {
+   "type": "markdown",
+   "id": "64c727fe2851646f",
+   "text": "It has a \"Caution\" sign outside of it, but you don't think it looks dangerous (And what makes *you* the expert on architecture? =D)"
+  },
+  {
+   "type": "markdown",
+   "id": "abd1af78827b29b0",
+   "text": "Walk in the building||[[AnimeWikiAbanBuildEntrance]] ([[AnimeWikiX4Y5]]) || Turn around and go the way you came"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiX4Y4",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c913d39ef6dd6d46",
+   "item": {
+    "type": "markdown",
+    "id": "c913d39ef6dd6d46",
+    "text": "You keep walking until you come to an abandoned building."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "31cb986ff132f780",
+   "item": {
+    "type": "markdown",
+    "id": "31cb986ff132f780",
+    "text": "It has a \"Caution\" sign outside of it, but you don't think it looks dangerous (And what makes *you* the expert on architecture? =D)"
+   },
+   "after": "c913d39ef6dd6d46",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "f7791165ab7056e7",
+   "item": {
+    "type": "markdown",
+    "id": "f7791165ab7056e7",
+    "text": "Walk in the building||[[AnimeWikiAbanBuildEntrance]] ([[AnimeWikiX4Y5]]) || Turn around and go the way you came"
+   },
+   "after": "31cb986ff132f780",
+   "date": 1151876419003
+  },
+  {
+   "type": "edit",
+   "id": "c913d39ef6dd6d46",
+   "item": {
+    "type": "markdown",
+    "id": "c913d39ef6dd6d46",
+    "text": "This site is gay.  Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160671449000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "31cb986ff132f780",
+   "date": 1160671449001
+  },
+  {
+   "type": "remove",
+   "id": "f7791165ab7056e7",
+   "date": 1160671449002
+  },
+  {
+   "type": "edit",
+   "id": "c913d39ef6dd6d46",
+   "item": {
+    "type": "markdown",
+    "id": "c913d39ef6dd6d46",
+    "text": "You keep walking until you come to an abandoned building."
+   },
+   "date": 1160689715000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:Admin|Admin]]"
+  },
+  {
+   "type": "add",
+   "id": "64c727fe2851646f",
+   "item": {
+    "type": "markdown",
+    "id": "64c727fe2851646f",
+    "text": "It has a \"Caution\" sign outside of it, but you don't think it looks dangerous (And what makes *you* the expert on architecture? =D)"
+   },
+   "after": "c913d39ef6dd6d46",
+   "date": 1160689715001
+  },
+  {
+   "type": "add",
+   "id": "abd1af78827b29b0",
+   "item": {
+    "type": "markdown",
+    "id": "abd1af78827b29b0",
+    "text": "Walk in the building||[[AnimeWikiAbanBuildEntrance]] ([[AnimeWikiX4Y5]]) || Turn around and go the way you came"
+   },
+   "after": "64c727fe2851646f",
+   "date": 1160689715002
+  }
+ ]
+}

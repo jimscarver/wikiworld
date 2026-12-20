@@ -1,0 +1,48 @@
+{
+ "title": "ThanksGiving",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "53ffc286985ac770",
+   "text": "Thanks giving is saying thank you. I am not very socially aware and don't say thank you as often as I should. I assume people know how thankful I am. As I get older it seems Thanksgiving becomes more thanks getting and I am sweetly surprised how truly wonderful my pathetic life really is. I am thankful for [[TheGoodLife]], I am thankful for All.  -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "e5c2a0c0836dbc66",
+   "text": "Existence is magnificent and we are part of it, wow. Being thankful for being is being who you are the best you can be. Take a chance, leave your mark. If you can't do anything right as least you serve as a bad example. Those who seek, find. Those that are relentless in their striving, achieve. For that alone we can celebrate. Let us give each other that power to express who we are in our own way that we may share in the abundance of the value thus created and be thankful."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ThanksGiving",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "53ffc286985ac770",
+   "item": {
+    "type": "markdown",
+    "id": "53ffc286985ac770",
+    "text": "Thanks giving is saying thank you. I am not very socially aware and don't say thank you as often as I should. I assume people know how thankful I am. As I get older it seems Thanksgiving becomes more thanks getting and I am sweetly surprised how truly wonderful my pathetic life really is. I am thankful for [[TheGoodLife]], I am thankful for All.  -- [[JimScarver]]"
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "e5c2a0c0836dbc66",
+   "item": {
+    "type": "markdown",
+    "id": "e5c2a0c0836dbc66",
+    "text": "Existence is magnificent and we are part of it, wow. Being thankful for being is being who you are the best you can be. Take a chance, leave your mark. If you can't do anything right as least you serve as a bad example. Those who seek, find. Those that are relentless in their striving, achieve. For that alone we can celebrate. Let us give each other that power to express who we are in our own way that we may share in the abundance of the value thus created and be thankful."
+   },
+   "after": "53ffc286985ac770",
+   "date": 1151876441002
+  }
+ ]
+}

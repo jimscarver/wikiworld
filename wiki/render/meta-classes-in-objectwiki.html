@@ -1,0 +1,32 @@
+<p>===Conclusions:</p>
+<h2>=</h2>
+<p>In <a class="internal" href="#/objectwiki" data-slug="objectwiki">ObjectWiki</a> we make no distinction between instances, classes and meta-classes.  Everything is an object and we just leave it at that.  An object can inherit from any object.  In other words you can use any existing object as a model for making a new object.</p>
+<hr />
+<p>===Discussion:</p>
+<h2>=</h2>
+<p>====Exercise:  Define a small, basic set of objects from which all other objects can be defined.</p>
+<h2>==</h2>
+<p>An object is a collection of attribute value pairs, and an object class is a collection of attributes that an object of that class may contain.  How do you define the object attribute without first knowing what an attribute is?  This question brings me to the conclusion that there is a small set of object definitions that must be assumed before you can begin using them to build more complex objects.  –DavidSiegel</p>
+<p>====What Is The Infinite Regress Of Objects And Classes?</p>
+<h2>==</h2>
+<p>from <a href="http://www.cyberdyne-object-sys.com/oofaq2/body/basics.htm" target="_blank" rel="noopener nofollow">http://www.cyberdyne-object-sys.com/oofaq2/body/basics.htm</a> Object Basics</p>
+<pre><code>- *In the authors opinion, a myth. The story goes an object is an instance of a class (Meta-Object), a class is an instance of a Meta-Class, which must also be an instance of a Meta-Meta-Class, which must also be an instance of a Meta- Meta-Meta-Class, ... Closure can be achieved with an instance-of loop, as with a Meta-Class being an instance of itself or with a "Meta-Class - Meta-Class class" instance-of loop (as in Smalltalk).*
+</code></pre>
+<hr />
+<p>Let us start simply.  The most basic attribute of an object is it's value.</p>
+<p>In <a class="internal" href="#/objectwiki" data-slug="objectwiki">ObjectWiki</a> the most basic Object is a Character.  Characters represent themselves, they include a, b, c, ... z, 0, 1, 2, ... 9, ====, @, ... /.  There are three subclasses of characters, AlphabeticCharacter, Numeric, and Special.</p>
+<h2>==</h2>
+<p>Next Strings represent a list of characters.  There are there main sub classes of Words, AlphaNumeric, and Numbers.</p>
+<p>Stings and numbers in <a class="internal" href="#/objectwiki" data-slug="objectwiki">ObjectWiki</a> are ordinal objects.  That means they represent themselves.  The Word "dog" has the value "dog".  The Number 123 has the value 123.</p>
+<p>Teaching people about classes, meta-classes and instances is almost useless.  I gave that up.  In <a class="internal" href="#/objectwiki" data-slug="objectwiki">ObjectWiki</a> we make no distinction between instances, classes and meta-classes.  Everything is an object and we just leave it at that.  An object can inherit from any object.  In other words you can use any existing object as a model for making a new object.</p>
+<p>These <a class="internal" href="#/ordinalobjects" data-slug="ordinalobjects">OrdinalObjects</a> are built in to <a class="internal" href="#/objectwiki" data-slug="objectwiki">ObjectWiki</a>.  We don't need to say:</p>
+<p>====class: WikiObject</p>
+<h2>==</h2>
+<p>====class: Word</p>
+<h2>==</h2>
+<p>====name: dog</p>
+<h2>==</h2>
+<p>====value: dog</p>
+<h2>==</h2>
+<p>since strings simply represent themselves.</p>
+<p class="history">1 revision, 2006, by Admin.</p>

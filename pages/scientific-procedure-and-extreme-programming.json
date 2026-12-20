@@ -1,0 +1,835 @@
+{
+ "title": "Scientific Procedure And Extreme Programming",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0aab7a52ddde3fae",
+   "text": "====Scientific Procedure And [[ExtremeProgramming]] : similarities discussion"
+  },
+  {
+   "type": "markdown",
+   "id": "b739c73ce362529b",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "3aa35d712357370b",
+   "text": "Am I the only person that has noticed the similarities in Scientific Principal and [[ExtremeProgramming]] (and other AgileDevelopmentMethods, I suppose)."
+  },
+  {
+   "type": "markdown",
+   "id": "0f63bc577a3d41d7",
+   "text": "-Step 1: Get something that works on the small scale. -Step 2: Refactor to Once and Only Once, if needed. -Step 3: Test each step, to make sure it continues to model the behavior expected with your test range. -Step 4: Elaborate it, repeating steps 1-4, until it fills your large scale needs."
+  },
+  {
+   "type": "markdown",
+   "id": "a4b24b4374b3f3ef",
+   "text": "Ok, the OaOO is mine, but it does seem to be what some in Science are after, to keep the complexity down, and as practice for a ToE (Theory of Everything)."
+  },
+  {
+   "type": "markdown",
+   "id": "19b5f27adb4d0796",
+   "text": "Anyways... I'm wondering... did the XP guys have to rediscover that on their own, or did they benefit from a few centuries of human effort focused on understanding and furthering intellectual concepts into the real world? :-D"
+  },
+  {
+   "type": "markdown",
+   "id": "6146ec0c5155a91f",
+   "text": "My other question: If Scientific Procedure is so slow now... how long will it be before [[ExtremeProgramming]] goes from a Rapid Development Methodology to a Glacial Development Methodology? After all, the original Scientific Proceedure generated results quickly. ;-)"
+  },
+  {
+   "type": "markdown",
+   "id": "45295b8babee4a84",
+   "text": "---StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Scientific Procedure And Extreme Programming",
+    "story": []
+   },
+   "date": 1151876440000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0aab7a52ddde3fae",
+   "item": {
+    "type": "markdown",
+    "id": "0aab7a52ddde3fae",
+    "text": "====Scientific Procedure And [[ExtremeProgramming]] : similarities discussion"
+   },
+   "date": 1151876440001
+  },
+  {
+   "type": "add",
+   "id": "b739c73ce362529b",
+   "item": {
+    "type": "markdown",
+    "id": "b739c73ce362529b",
+    "text": "## =="
+   },
+   "after": "0aab7a52ddde3fae",
+   "date": 1151876440002
+  },
+  {
+   "type": "add",
+   "id": "3aa35d712357370b",
+   "item": {
+    "type": "markdown",
+    "id": "3aa35d712357370b",
+    "text": "Am I the only person that has noticed the similarities in Scientific Principal and [[ExtremeProgramming]] (and other AgileDevelopmentMethods, I suppose)."
+   },
+   "after": "b739c73ce362529b",
+   "date": 1151876440003
+  },
+  {
+   "type": "add",
+   "id": "0f63bc577a3d41d7",
+   "item": {
+    "type": "markdown",
+    "id": "0f63bc577a3d41d7",
+    "text": "-Step 1: Get something that works on the small scale. -Step 2: Refactor to Once and Only Once, if needed. -Step 3: Test each step, to make sure it continues to model the behavior expected with your test range. -Step 4: Elaborate it, repeating steps 1-4, until it fills your large scale needs."
+   },
+   "after": "3aa35d712357370b",
+   "date": 1151876440004
+  },
+  {
+   "type": "add",
+   "id": "a4b24b4374b3f3ef",
+   "item": {
+    "type": "markdown",
+    "id": "a4b24b4374b3f3ef",
+    "text": "Ok, the OaOO is mine, but it does seem to be what some in Science are after, to keep the complexity down, and as practice for a ToE (Theory of Everything)."
+   },
+   "after": "0f63bc577a3d41d7",
+   "date": 1151876440005
+  },
+  {
+   "type": "add",
+   "id": "19b5f27adb4d0796",
+   "item": {
+    "type": "markdown",
+    "id": "19b5f27adb4d0796",
+    "text": "Anyways... I'm wondering... did the XP guys have to rediscover that on their own, or did they benefit from a few centuries of human effort focused on understanding and furthering intellectual concepts into the real world? :-D"
+   },
+   "after": "a4b24b4374b3f3ef",
+   "date": 1151876440006
+  },
+  {
+   "type": "add",
+   "id": "6146ec0c5155a91f",
+   "item": {
+    "type": "markdown",
+    "id": "6146ec0c5155a91f",
+    "text": "My other question: If Scientific Procedure is so slow now... how long will it be before [[ExtremeProgramming]] goes from a Rapid Development Methodology to a Glacial Development Methodology? After all, the original Scientific Proceedure generated results quickly. ;-)"
+   },
+   "after": "19b5f27adb4d0796",
+   "date": 1151876440007
+  },
+  {
+   "type": "add",
+   "id": "45295b8babee4a84",
+   "item": {
+    "type": "markdown",
+    "id": "45295b8babee4a84",
+    "text": "---StarPilot"
+   },
+   "after": "6146ec0c5155a91f",
+   "date": 1151876440008
+  },
+  {
+   "type": "edit",
+   "id": "0aab7a52ddde3fae",
+   "item": {
+    "type": "markdown",
+    "id": "0aab7a52ddde3fae",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164059073000,
+   "author": "Ken Schry"
+  },
+  {
+   "type": "edit",
+   "id": "b739c73ce362529b",
+   "item": {
+    "type": "markdown",
+    "id": "b739c73ce362529b",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164059073001
+  },
+  {
+   "type": "edit",
+   "id": "3aa35d712357370b",
+   "item": {
+    "type": "markdown",
+    "id": "3aa35d712357370b",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164059073002
+  },
+  {
+   "type": "edit",
+   "id": "0f63bc577a3d41d7",
+   "item": {
+    "type": "markdown",
+    "id": "0f63bc577a3d41d7",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164059073003
+  },
+  {
+   "type": "edit",
+   "id": "a4b24b4374b3f3ef",
+   "item": {
+    "type": "markdown",
+    "id": "a4b24b4374b3f3ef",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164059073004
+  },
+  {
+   "type": "edit",
+   "id": "19b5f27adb4d0796",
+   "item": {
+    "type": "markdown",
+    "id": "19b5f27adb4d0796",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164059073005
+  },
+  {
+   "type": "edit",
+   "id": "6146ec0c5155a91f",
+   "item": {
+    "type": "markdown",
+    "id": "6146ec0c5155a91f",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164059073006
+  },
+  {
+   "type": "edit",
+   "id": "45295b8babee4a84",
+   "item": {
+    "type": "markdown",
+    "id": "45295b8babee4a84",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164059073007
+  },
+  {
+   "type": "add",
+   "id": "58a8e934494aa879",
+   "item": {
+    "type": "markdown",
+    "id": "58a8e934494aa879",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "45295b8babee4a84",
+   "date": 1164059073008
+  },
+  {
+   "type": "add",
+   "id": "1b35b71c71a99a71",
+   "item": {
+    "type": "markdown",
+    "id": "1b35b71c71a99a71",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "58a8e934494aa879",
+   "date": 1164059073009
+  },
+  {
+   "type": "add",
+   "id": "45f2f1f1a638f519",
+   "item": {
+    "type": "markdown",
+    "id": "45f2f1f1a638f519",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "1b35b71c71a99a71",
+   "date": 1164059073010
+  },
+  {
+   "type": "add",
+   "id": "5353c871e0a1699d",
+   "item": {
+    "type": "markdown",
+    "id": "5353c871e0a1699d",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "45f2f1f1a638f519",
+   "date": 1164059073011
+  },
+  {
+   "type": "add",
+   "id": "9e6e48bf73fa0019",
+   "item": {
+    "type": "markdown",
+    "id": "9e6e48bf73fa0019",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "5353c871e0a1699d",
+   "date": 1164059073012
+  },
+  {
+   "type": "add",
+   "id": "9778a61f47bbf713",
+   "item": {
+    "type": "markdown",
+    "id": "9778a61f47bbf713",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "9e6e48bf73fa0019",
+   "date": 1164059073013
+  },
+  {
+   "type": "add",
+   "id": "f15872cba86d697f",
+   "item": {
+    "type": "markdown",
+    "id": "f15872cba86d697f",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "9778a61f47bbf713",
+   "date": 1164059073014
+  },
+  {
+   "type": "add",
+   "id": "dfdb8a1b97edfca9",
+   "item": {
+    "type": "markdown",
+    "id": "dfdb8a1b97edfca9",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "f15872cba86d697f",
+   "date": 1164059073015
+  },
+  {
+   "type": "add",
+   "id": "eab0f5065e81befa",
+   "item": {
+    "type": "markdown",
+    "id": "eab0f5065e81befa",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "dfdb8a1b97edfca9",
+   "date": 1164059073016
+  },
+  {
+   "type": "add",
+   "id": "325edd23650295ca",
+   "item": {
+    "type": "markdown",
+    "id": "325edd23650295ca",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "eab0f5065e81befa",
+   "date": 1164059073017
+  },
+  {
+   "type": "add",
+   "id": "409a79e720b96b38",
+   "item": {
+    "type": "markdown",
+    "id": "409a79e720b96b38",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "325edd23650295ca",
+   "date": 1164059073018
+  },
+  {
+   "type": "add",
+   "id": "17ca3ad227761469",
+   "item": {
+    "type": "markdown",
+    "id": "17ca3ad227761469",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "409a79e720b96b38",
+   "date": 1164059073019
+  },
+  {
+   "type": "add",
+   "id": "d6652410522f0733",
+   "item": {
+    "type": "markdown",
+    "id": "d6652410522f0733",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "17ca3ad227761469",
+   "date": 1164059073020
+  },
+  {
+   "type": "add",
+   "id": "9ed203ee7bd87114",
+   "item": {
+    "type": "markdown",
+    "id": "9ed203ee7bd87114",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "d6652410522f0733",
+   "date": 1164059073021
+  },
+  {
+   "type": "add",
+   "id": "d4ddb9a079cbb10d",
+   "item": {
+    "type": "markdown",
+    "id": "d4ddb9a079cbb10d",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "9ed203ee7bd87114",
+   "date": 1164059073022
+  },
+  {
+   "type": "add",
+   "id": "483721d492f1bc05",
+   "item": {
+    "type": "markdown",
+    "id": "483721d492f1bc05",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "d4ddb9a079cbb10d",
+   "date": 1164059073023
+  },
+  {
+   "type": "add",
+   "id": "277b54a6d0fe6644",
+   "item": {
+    "type": "markdown",
+    "id": "277b54a6d0fe6644",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "483721d492f1bc05",
+   "date": 1164059073024
+  },
+  {
+   "type": "add",
+   "id": "110f765d89c36e0b",
+   "item": {
+    "type": "markdown",
+    "id": "110f765d89c36e0b",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "277b54a6d0fe6644",
+   "date": 1164059073025
+  },
+  {
+   "type": "add",
+   "id": "2c4a5ed3d45fe92c",
+   "item": {
+    "type": "markdown",
+    "id": "2c4a5ed3d45fe92c",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "110f765d89c36e0b",
+   "date": 1164059073026
+  },
+  {
+   "type": "add",
+   "id": "bc38c130013c8f30",
+   "item": {
+    "type": "markdown",
+    "id": "bc38c130013c8f30",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "2c4a5ed3d45fe92c",
+   "date": 1164059073027
+  },
+  {
+   "type": "add",
+   "id": "ee8a9517f1e19b0c",
+   "item": {
+    "type": "markdown",
+    "id": "ee8a9517f1e19b0c",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "bc38c130013c8f30",
+   "date": 1164059073028
+  },
+  {
+   "type": "add",
+   "id": "d2749a669811a3b4",
+   "item": {
+    "type": "markdown",
+    "id": "d2749a669811a3b4",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "ee8a9517f1e19b0c",
+   "date": 1164059073029
+  },
+  {
+   "type": "add",
+   "id": "f36c3b45ba8e02d3",
+   "item": {
+    "type": "markdown",
+    "id": "f36c3b45ba8e02d3",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "d2749a669811a3b4",
+   "date": 1164059073030
+  },
+  {
+   "type": "add",
+   "id": "17a9f34a33a5cd2f",
+   "item": {
+    "type": "markdown",
+    "id": "17a9f34a33a5cd2f",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "f36c3b45ba8e02d3",
+   "date": 1164059073031
+  },
+  {
+   "type": "add",
+   "id": "8f5d39e84c8d74d2",
+   "item": {
+    "type": "markdown",
+    "id": "8f5d39e84c8d74d2",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "17a9f34a33a5cd2f",
+   "date": 1164059073032
+  },
+  {
+   "type": "add",
+   "id": "6685aee595c0b4ef",
+   "item": {
+    "type": "markdown",
+    "id": "6685aee595c0b4ef",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "8f5d39e84c8d74d2",
+   "date": 1164059073033
+  },
+  {
+   "type": "add",
+   "id": "029723b322245c62",
+   "item": {
+    "type": "markdown",
+    "id": "029723b322245c62",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "6685aee595c0b4ef",
+   "date": 1164059073034
+  },
+  {
+   "type": "add",
+   "id": "6457e41865376bd5",
+   "item": {
+    "type": "markdown",
+    "id": "6457e41865376bd5",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "029723b322245c62",
+   "date": 1164059073035
+  },
+  {
+   "type": "add",
+   "id": "665a6302c182ef1f",
+   "item": {
+    "type": "markdown",
+    "id": "665a6302c182ef1f",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "6457e41865376bd5",
+   "date": 1164059073036
+  },
+  {
+   "type": "add",
+   "id": "c37bb44f7c0bc3bd",
+   "item": {
+    "type": "markdown",
+    "id": "c37bb44f7c0bc3bd",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "665a6302c182ef1f",
+   "date": 1164059073037
+  },
+  {
+   "type": "add",
+   "id": "ce89837c840a06aa",
+   "item": {
+    "type": "markdown",
+    "id": "ce89837c840a06aa",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "c37bb44f7c0bc3bd",
+   "date": 1164059073038
+  },
+  {
+   "type": "add",
+   "id": "e2da27522c73b7f8",
+   "item": {
+    "type": "markdown",
+    "id": "e2da27522c73b7f8",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "ce89837c840a06aa",
+   "date": 1164059073039
+  },
+  {
+   "type": "add",
+   "id": "3d50097f512ded66",
+   "item": {
+    "type": "markdown",
+    "id": "3d50097f512ded66",
+    "text": "[http://fchan.hentaiplanet.net/ - because fchan owns you -]"
+   },
+   "after": "e2da27522c73b7f8",
+   "date": 1164059073040
+  },
+  {
+   "type": "edit",
+   "id": "0aab7a52ddde3fae",
+   "item": {
+    "type": "markdown",
+    "id": "0aab7a52ddde3fae",
+    "text": "====Scientific Procedure And [[ExtremeProgramming]] : similarities discussion"
+   },
+   "date": 1164062172000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/Ken Schry|Ken Schry]] ([[User_talk:Ken Schry|Talk]]); changed back to last version by [[User:Admin|Admin]]"
+  },
+  {
+   "type": "edit",
+   "id": "b739c73ce362529b",
+   "item": {
+    "type": "markdown",
+    "id": "b739c73ce362529b",
+    "text": "## =="
+   },
+   "date": 1164062172001
+  },
+  {
+   "type": "edit",
+   "id": "3aa35d712357370b",
+   "item": {
+    "type": "markdown",
+    "id": "3aa35d712357370b",
+    "text": "Am I the only person that has noticed the similarities in Scientific Principal and [[ExtremeProgramming]] (and other AgileDevelopmentMethods, I suppose)."
+   },
+   "date": 1164062172002
+  },
+  {
+   "type": "edit",
+   "id": "0f63bc577a3d41d7",
+   "item": {
+    "type": "markdown",
+    "id": "0f63bc577a3d41d7",
+    "text": "-Step 1: Get something that works on the small scale. -Step 2: Refactor to Once and Only Once, if needed. -Step 3: Test each step, to make sure it continues to model the behavior expected with your test range. -Step 4: Elaborate it, repeating steps 1-4, until it fills your large scale needs."
+   },
+   "date": 1164062172003
+  },
+  {
+   "type": "edit",
+   "id": "a4b24b4374b3f3ef",
+   "item": {
+    "type": "markdown",
+    "id": "a4b24b4374b3f3ef",
+    "text": "Ok, the OaOO is mine, but it does seem to be what some in Science are after, to keep the complexity down, and as practice for a ToE (Theory of Everything)."
+   },
+   "date": 1164062172004
+  },
+  {
+   "type": "edit",
+   "id": "19b5f27adb4d0796",
+   "item": {
+    "type": "markdown",
+    "id": "19b5f27adb4d0796",
+    "text": "Anyways... I'm wondering... did the XP guys have to rediscover that on their own, or did they benefit from a few centuries of human effort focused on understanding and furthering intellectual concepts into the real world? :-D"
+   },
+   "date": 1164062172005
+  },
+  {
+   "type": "edit",
+   "id": "6146ec0c5155a91f",
+   "item": {
+    "type": "markdown",
+    "id": "6146ec0c5155a91f",
+    "text": "My other question: If Scientific Procedure is so slow now... how long will it be before [[ExtremeProgramming]] goes from a Rapid Development Methodology to a Glacial Development Methodology? After all, the original Scientific Proceedure generated results quickly. ;-)"
+   },
+   "date": 1164062172006
+  },
+  {
+   "type": "edit",
+   "id": "45295b8babee4a84",
+   "item": {
+    "type": "markdown",
+    "id": "45295b8babee4a84",
+    "text": "---StarPilot"
+   },
+   "date": 1164062172007
+  },
+  {
+   "type": "remove",
+   "id": "58a8e934494aa879",
+   "date": 1164062172008
+  },
+  {
+   "type": "remove",
+   "id": "1b35b71c71a99a71",
+   "date": 1164062172009
+  },
+  {
+   "type": "remove",
+   "id": "45f2f1f1a638f519",
+   "date": 1164062172010
+  },
+  {
+   "type": "remove",
+   "id": "5353c871e0a1699d",
+   "date": 1164062172011
+  },
+  {
+   "type": "remove",
+   "id": "9e6e48bf73fa0019",
+   "date": 1164062172012
+  },
+  {
+   "type": "remove",
+   "id": "9778a61f47bbf713",
+   "date": 1164062172013
+  },
+  {
+   "type": "remove",
+   "id": "f15872cba86d697f",
+   "date": 1164062172014
+  },
+  {
+   "type": "remove",
+   "id": "dfdb8a1b97edfca9",
+   "date": 1164062172015
+  },
+  {
+   "type": "remove",
+   "id": "eab0f5065e81befa",
+   "date": 1164062172016
+  },
+  {
+   "type": "remove",
+   "id": "325edd23650295ca",
+   "date": 1164062172017
+  },
+  {
+   "type": "remove",
+   "id": "409a79e720b96b38",
+   "date": 1164062172018
+  },
+  {
+   "type": "remove",
+   "id": "17ca3ad227761469",
+   "date": 1164062172019
+  },
+  {
+   "type": "remove",
+   "id": "d6652410522f0733",
+   "date": 1164062172020
+  },
+  {
+   "type": "remove",
+   "id": "9ed203ee7bd87114",
+   "date": 1164062172021
+  },
+  {
+   "type": "remove",
+   "id": "d4ddb9a079cbb10d",
+   "date": 1164062172022
+  },
+  {
+   "type": "remove",
+   "id": "483721d492f1bc05",
+   "date": 1164062172023
+  },
+  {
+   "type": "remove",
+   "id": "277b54a6d0fe6644",
+   "date": 1164062172024
+  },
+  {
+   "type": "remove",
+   "id": "110f765d89c36e0b",
+   "date": 1164062172025
+  },
+  {
+   "type": "remove",
+   "id": "2c4a5ed3d45fe92c",
+   "date": 1164062172026
+  },
+  {
+   "type": "remove",
+   "id": "bc38c130013c8f30",
+   "date": 1164062172027
+  },
+  {
+   "type": "remove",
+   "id": "ee8a9517f1e19b0c",
+   "date": 1164062172028
+  },
+  {
+   "type": "remove",
+   "id": "d2749a669811a3b4",
+   "date": 1164062172029
+  },
+  {
+   "type": "remove",
+   "id": "f36c3b45ba8e02d3",
+   "date": 1164062172030
+  },
+  {
+   "type": "remove",
+   "id": "17a9f34a33a5cd2f",
+   "date": 1164062172031
+  },
+  {
+   "type": "remove",
+   "id": "8f5d39e84c8d74d2",
+   "date": 1164062172032
+  },
+  {
+   "type": "remove",
+   "id": "6685aee595c0b4ef",
+   "date": 1164062172033
+  },
+  {
+   "type": "remove",
+   "id": "029723b322245c62",
+   "date": 1164062172034
+  },
+  {
+   "type": "remove",
+   "id": "6457e41865376bd5",
+   "date": 1164062172035
+  },
+  {
+   "type": "remove",
+   "id": "665a6302c182ef1f",
+   "date": 1164062172036
+  },
+  {
+   "type": "remove",
+   "id": "c37bb44f7c0bc3bd",
+   "date": 1164062172037
+  },
+  {
+   "type": "remove",
+   "id": "ce89837c840a06aa",
+   "date": 1164062172038
+  },
+  {
+   "type": "remove",
+   "id": "e2da27522c73b7f8",
+   "date": 1164062172039
+  },
+  {
+   "type": "remove",
+   "id": "3d50097f512ded66",
+   "date": 1164062172040
+  }
+ ]
+}

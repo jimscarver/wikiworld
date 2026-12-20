@@ -1,0 +1,32 @@
+{
+ "title": "PubWanDataEntryLayer",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "58ac57336f42f09a",
+   "text": "A collection of tables structured for those aspects of pubwan data entry that fit a single-table (batch?) model of a more or less fixed collection of fields representing each record.  Data entry records (rows) represent \"data points\" in the raw, from field observations, such as visits to retail establishments, CatchWeighting, updates to UPC-to-NDB mapping, or other data entry operations."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PubWanDataEntryLayer",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "58ac57336f42f09a",
+   "item": {
+    "type": "markdown",
+    "id": "58ac57336f42f09a",
+    "text": "A collection of tables structured for those aspects of pubwan data entry that fit a single-table (batch?) model of a more or less fixed collection of fields representing each record.  Data entry records (rows) represent \"data points\" in the raw, from field observations, such as visits to retail establishments, CatchWeighting, updates to UPC-to-NDB mapping, or other data entry operations."
+   },
+   "date": 1151876437001
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "title": "CMBR",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "4c0129d754d9bf10",
+   "text": "Cosmic Microwave Background Radiation"
+  },
+  {
+   "type": "markdown",
+   "id": "60a1a2f36baee991",
+   "text": "Often refered to as CMB in Astronomy and Cosmology."
+  },
+  {
+   "type": "markdown",
+   "id": "762e62179ae09b96",
+   "text": "It is the radiation unleashed about 380,000 years after the BigBang, when the universe had first expanded enough to cool and allow atoms to form. Due to the expansion of the Universe, this radiation has been red-shifted into the Microwave range."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "CMBR",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "4c0129d754d9bf10",
+   "item": {
+    "type": "markdown",
+    "id": "4c0129d754d9bf10",
+    "text": "Cosmic Microwave Background Radiation"
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "60a1a2f36baee991",
+   "item": {
+    "type": "markdown",
+    "id": "60a1a2f36baee991",
+    "text": "Often refered to as CMB in Astronomy and Cosmology."
+   },
+   "after": "4c0129d754d9bf10",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "762e62179ae09b96",
+   "item": {
+    "type": "markdown",
+    "id": "762e62179ae09b96",
+    "text": "It is the radiation unleashed about 380,000 years after the BigBang, when the universe had first expanded enough to cool and allow atoms to form. Due to the expansion of the Universe, this radiation has been red-shifted into the Microwave range."
+   },
+   "after": "60a1a2f36baee991",
+   "date": 1151876422003
+  }
+ ]
+}

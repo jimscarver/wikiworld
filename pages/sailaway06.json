@@ -1,0 +1,111 @@
+{
+ "title": "SailAway06",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "e39826fc9f577eaa",
+   "text": "[http://www.whitescarver.com/albums/061014/S5003501.thumb.jpg http://www.whitescarver.com/albums/061014/S5003501.thumb.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "f0f431bacdac511a",
+   "text": "[http://www.whitescarver.com/albums/061014/S5003505.sized.jpg http://www.whitescarver.com/albums/061014/S5003505.sized.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "6f4a4f527c4bda39",
+   "text": "trip one [http://www.whitescarver.com/gallery/061014?page=2 pics]"
+  },
+  {
+   "type": "markdown",
+   "id": "fd6d95cef5df7076",
+   "text": "[http://www.whitescarver.com/albums/061201florida2/DSC01228.thumb.jpg http://www.whitescarver.com/albums/061201florida2/DSC01228.thumb.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "c78f599543a6ae49",
+   "text": "trip two [http://www.whitescarver.com/gallery/061201florida2?page=2 pics]"
+  },
+  {
+   "type": "markdown",
+   "id": "2317afdb947b62af",
+   "text": "[http://www.whitescarver.com/albums/061201florida2/DSCN2718.sized.jpg http://www.whitescarver.com/albums/061201florida2/DSCN2718.sized.jpg]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SailAway06",
+    "story": []
+   },
+   "date": 1176654665000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "e39826fc9f577eaa",
+   "item": {
+    "type": "markdown",
+    "id": "e39826fc9f577eaa",
+    "text": "[http://www.whitescarver.com/albums/061014/S5003501.thumb.jpg http://www.whitescarver.com/albums/061014/S5003501.thumb.jpg]"
+   },
+   "date": 1176654665001
+  },
+  {
+   "type": "add",
+   "id": "f0f431bacdac511a",
+   "item": {
+    "type": "markdown",
+    "id": "f0f431bacdac511a",
+    "text": "[http://www.whitescarver.com/albums/061014/S5003505.sized.jpg http://www.whitescarver.com/albums/061014/S5003505.sized.jpg]"
+   },
+   "after": "e39826fc9f577eaa",
+   "date": 1176654665002
+  },
+  {
+   "type": "add",
+   "id": "6f4a4f527c4bda39",
+   "item": {
+    "type": "markdown",
+    "id": "6f4a4f527c4bda39",
+    "text": "trip one [http://www.whitescarver.com/gallery/061014?page=2 pics]"
+   },
+   "after": "f0f431bacdac511a",
+   "date": 1176654665003
+  },
+  {
+   "type": "add",
+   "id": "fd6d95cef5df7076",
+   "item": {
+    "type": "markdown",
+    "id": "fd6d95cef5df7076",
+    "text": "[http://www.whitescarver.com/albums/061201florida2/DSC01228.thumb.jpg http://www.whitescarver.com/albums/061201florida2/DSC01228.thumb.jpg]"
+   },
+   "after": "6f4a4f527c4bda39",
+   "date": 1176654665004
+  },
+  {
+   "type": "add",
+   "id": "c78f599543a6ae49",
+   "item": {
+    "type": "markdown",
+    "id": "c78f599543a6ae49",
+    "text": "trip two [http://www.whitescarver.com/gallery/061201florida2?page=2 pics]"
+   },
+   "after": "fd6d95cef5df7076",
+   "date": 1176654665005
+  },
+  {
+   "type": "add",
+   "id": "2317afdb947b62af",
+   "item": {
+    "type": "markdown",
+    "id": "2317afdb947b62af",
+    "text": "[http://www.whitescarver.com/albums/061201florida2/DSCN2718.sized.jpg http://www.whitescarver.com/albums/061201florida2/DSCN2718.sized.jpg]"
+   },
+   "after": "c78f599543a6ae49",
+   "date": 1176654665006
+  }
+ ]
+}

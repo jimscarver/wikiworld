@@ -1,0 +1,128 @@
+{
+ "title": "AnewGoHours",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b787a5297f8666ba",
+   "text": "Work somthing like [http://www.ithacahours.org http://www.ithacahours.org] [http://www.knowing.org/interconnections/Groups/Gatherings/Next/Past/Photos/Ithaca*Cartoon/Ithaca*Cartoon.jpg http://www.knowing.org/interconnections/Groups/Gatherings/Next/Past/Photos/Ithaca*Cartoon/Ithaca*Cartoon.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "5719f91f652efa20",
+   "text": "[http://www.ithacahours.com/otherhours.html http://www.ithacahours.com/otherhours.html] Other hours chits"
+  },
+  {
+   "type": "markdown",
+   "id": "b992d841f10a5fbc",
+   "text": "Rather than correspond to a fixed amout of real money [[AnewGo]] hour should float is the chit exchange.  A nominal value of $10 per hour is probably a minimum top strive for, but if the value of money should drop, we want [[AnewGo]] chits to float independently."
+  },
+  {
+   "type": "markdown",
+   "id": "a9de632126f82ed3",
+   "text": "Unlike the printed versions, [[AnewGo]] hours are primarily electronic.  [[ToDo]]: [[AnewGoHours]] software support."
+  },
+  {
+   "type": "markdown",
+   "id": "76abd1813f5c8c8b",
+   "text": "Do we need more than one kind on [[AnewGoHours]]?  There should be separate chits to represent each different value represented. # government community service hours - good for future government community services # Ithica like cooperative hours - good for future business/personal services # Edu Hours for collaborative teaching and learning at [[AnewGoUni]] # My hours - single business or individual hours - good for specific future business/personal service.  These need not be hours at all, chits can be independent of hours.  It is included here in case hours are meaningful with respect to the value represented."
+  },
+  {
+   "type": "markdown",
+   "id": "3ca8405325a30963",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a5a6954b3902c13e",
+   "text": "Or perhaps we can attempt something a little more far-reaching. See some ideas on [[AnewGoMoney]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoHours",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "b787a5297f8666ba",
+   "item": {
+    "type": "markdown",
+    "id": "b787a5297f8666ba",
+    "text": "Work somthing like [http://www.ithacahours.org http://www.ithacahours.org] [http://www.knowing.org/interconnections/Groups/Gatherings/Next/Past/Photos/Ithaca*Cartoon/Ithaca*Cartoon.jpg http://www.knowing.org/interconnections/Groups/Gatherings/Next/Past/Photos/Ithaca*Cartoon/Ithaca*Cartoon.jpg]"
+   },
+   "date": 1151876418001
+  },
+  {
+   "type": "add",
+   "id": "5719f91f652efa20",
+   "item": {
+    "type": "markdown",
+    "id": "5719f91f652efa20",
+    "text": "[http://www.ithacahours.com/otherhours.html http://www.ithacahours.com/otherhours.html] Other hours chits"
+   },
+   "after": "b787a5297f8666ba",
+   "date": 1151876418002
+  },
+  {
+   "type": "add",
+   "id": "b992d841f10a5fbc",
+   "item": {
+    "type": "markdown",
+    "id": "b992d841f10a5fbc",
+    "text": "Rather than correspond to a fixed amout of real money [[AnewGo]] hour should float is the chit exchange.  A nominal value of $10 per hour is probably a minimum top strive for, but if the value of money should drop, we want [[AnewGo]] chits to float independently."
+   },
+   "after": "5719f91f652efa20",
+   "date": 1151876418003
+  },
+  {
+   "type": "add",
+   "id": "a9de632126f82ed3",
+   "item": {
+    "type": "markdown",
+    "id": "a9de632126f82ed3",
+    "text": "Unlike the printed versions, [[AnewGo]] hours are primarily electronic.  [[ToDo]]: [[AnewGoHours]] software support."
+   },
+   "after": "b992d841f10a5fbc",
+   "date": 1151876418004
+  },
+  {
+   "type": "add",
+   "id": "76abd1813f5c8c8b",
+   "item": {
+    "type": "markdown",
+    "id": "76abd1813f5c8c8b",
+    "text": "Do we need more than one kind on [[AnewGoHours]]?  There should be separate chits to represent each different value represented. # government community service hours - good for future government community services # Ithica like cooperative hours - good for future business/personal services # Edu Hours for collaborative teaching and learning at [[AnewGoUni]] # My hours - single business or individual hours - good for specific future business/personal service.  These need not be hours at all, chits can be independent of hours.  It is included here in case hours are meaningful with respect to the value represented."
+   },
+   "after": "a9de632126f82ed3",
+   "date": 1151876418005
+  },
+  {
+   "type": "add",
+   "id": "3ca8405325a30963",
+   "item": {
+    "type": "markdown",
+    "id": "3ca8405325a30963",
+    "text": "---"
+   },
+   "after": "76abd1813f5c8c8b",
+   "date": 1151876418006
+  },
+  {
+   "type": "add",
+   "id": "a5a6954b3902c13e",
+   "item": {
+    "type": "markdown",
+    "id": "a5a6954b3902c13e",
+    "text": "Or perhaps we can attempt something a little more far-reaching. See some ideas on [[AnewGoMoney]]."
+   },
+   "after": "3ca8405325a30963",
+   "date": 1151876418007
+  }
+ ]
+}

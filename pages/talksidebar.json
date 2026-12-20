@@ -1,0 +1,508 @@
+{
+ "title": "Talk:Sidebar",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "7b0249724b3be5c8",
+   "text": "The navigation bar on the left is very customizable, and will accept any Wiki page as a link. This can be a very useful tool for us. I think that it would be a convenient way to access active pages. So, we just need suggestions as to what should be added, as well as changed."
+  },
+  {
+   "type": "markdown",
+   "id": "e9d8ff6e305727a6",
+   "text": "## Current Navigation Bar"
+  },
+  {
+   "type": "markdown",
+   "id": "3294342d317ba28b",
+   "text": "- Home Page\n- Community Portal\n- Current Events\n- Recent Changes\n- Random Page\n- Help"
+  },
+  {
+   "type": "markdown",
+   "id": "df62dcda09060548",
+   "text": "### Votes"
+  },
+  {
+   "type": "markdown",
+   "id": "aeaf7d6d4e29d7f1",
+   "text": "<u>KenSchry 10:31, 8 July 2006 (EDT)</u><br> <b>Keep</b>: Home Page, Recent Changes, Random Page, Help<br> <b>Lose</b>: Community Portal, Current Events<br>"
+  },
+  {
+   "type": "markdown",
+   "id": "9cb47281d63469ae",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "134c61416e93699b",
+   "text": "**Keep:** Home Page, Current Events, Recent Changes, Random Page, Help Don't care on the others (at this time) --StarPilot 18:08, 10 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "84e45b2d6cab7112",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e51a83b0e97b51b5",
+   "text": "Your vote here?"
+  },
+  {
+   "type": "markdown",
+   "id": "f639a929710ecfad",
+   "text": "## Suggestions"
+  },
+  {
+   "type": "markdown",
+   "id": "d21be971f228c5c6",
+   "text": "<u>KenSchry 10:31, 8 July 2006 (EDT)</u><br> Add the [[VirtualClassroom]], [[DearDiary]] (Once we get it working again), and [[RecentVisitors]]"
+  },
+  {
+   "type": "markdown",
+   "id": "70d4caee662bca04",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8846706c26b7f395",
+   "text": "Your suggestion here?"
+  },
+  {
+   "type": "markdown",
+   "id": "2917562c265ec685",
+   "text": "Alle van Meeteren 06:00, 9 July 2006 (EDT) The page [[WE]] and [[ToDo]] instead of Current Events?"
+  },
+  {
+   "type": "markdown",
+   "id": "648e7fc232874c6a",
+   "text": "StarPilot Shouldn't Community Portal = our old page link list (ie, Wikis here, other highly interesting links)?"
+  },
+  {
+   "type": "markdown",
+   "id": "ff819dfa875147f0",
+   "text": "Alle van Meeteren 06:03, 11 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "4ed22cce4386e918",
+   "text": "StarPilot,"
+  },
+  {
+   "type": "markdown",
+   "id": "64979da56eb02a58",
+   "text": "If we place [[WE]] on the side-bar it will have the prominent place it deserves. Perhaps even above Home Page. An user sees it all the time as a reminder that this [[WikiWorld]] is a collective effort. We can not force ourselves to create a [[WE]] link on every page. You think we have to be economical of the sidebar?"
+  },
+  {
+   "type": "markdown",
+   "id": "e4aa863c15da9a23",
+   "text": "[[ToDo]] is an event for the worker. Let us rename Current Events in [[ToDo]]."
+  },
+  {
+   "type": "markdown",
+   "id": "8c380edec189643b",
+   "text": "StarPilot I don't see [[ToDo]] nor WE as links from the main navigation bar. [[ToDo]] would be more appropriate under Current events (as work waiting to be done), and WE is one of the top links on the [[WikiWorld]] websites. It's a [[WikiWorld]]'s jargon term, and by linking WE as we do, any newcomer can simply click on it to find out what it is."
+  },
+  {
+   "type": "markdown",
+   "id": "5abfd1d63bf3e84a",
+   "text": "## [[ToDo]]"
+  },
+  {
+   "type": "markdown",
+   "id": "94bffb9e9977ca6f",
+   "text": "<tasks> [ ] Reach a conclusion as to the fate of the Sidebar. </tasks>"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:Sidebar",
+    "story": []
+   },
+   "date": 1152369060000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "7b0249724b3be5c8",
+   "item": {
+    "type": "markdown",
+    "id": "7b0249724b3be5c8",
+    "text": "The navigation bar on the left is very customizable, and will accept any Wiki page as a link. This can be a very useful tool for us. I think that it would be a convenient way to access active pages. So, we just need suggestions as to what should be added, as well as changed."
+   },
+   "date": 1152369060001
+  },
+  {
+   "type": "add",
+   "id": "e9d8ff6e305727a6",
+   "item": {
+    "type": "markdown",
+    "id": "e9d8ff6e305727a6",
+    "text": "## Current Navigation Bar"
+   },
+   "after": "7b0249724b3be5c8",
+   "date": 1152369060002
+  },
+  {
+   "type": "add",
+   "id": "3294342d317ba28b",
+   "item": {
+    "type": "markdown",
+    "id": "3294342d317ba28b",
+    "text": "- Home Page\n- Community Portal\n- Current Events\n- Recent Changes\n- Random Page\n- Help"
+   },
+   "after": "e9d8ff6e305727a6",
+   "date": 1152369060003
+  },
+  {
+   "type": "add",
+   "id": "df62dcda09060548",
+   "item": {
+    "type": "markdown",
+    "id": "df62dcda09060548",
+    "text": "### Votes"
+   },
+   "after": "3294342d317ba28b",
+   "date": 1152369060004
+  },
+  {
+   "type": "add",
+   "id": "aeaf7d6d4e29d7f1",
+   "item": {
+    "type": "markdown",
+    "id": "aeaf7d6d4e29d7f1",
+    "text": "<u>KenSchry 10:31, 8 July 2006 (EDT)</u><br> <b>Keep</b>: Home Page, Recent Changes, Random Page, Help<br> <b>Lose</b>: Community Portal, Current Events<br>"
+   },
+   "after": "df62dcda09060548",
+   "date": 1152369060005
+  },
+  {
+   "type": "add",
+   "id": "84e45b2d6cab7112",
+   "item": {
+    "type": "markdown",
+    "id": "84e45b2d6cab7112",
+    "text": "---"
+   },
+   "after": "aeaf7d6d4e29d7f1",
+   "date": 1152369060006
+  },
+  {
+   "type": "add",
+   "id": "e51a83b0e97b51b5",
+   "item": {
+    "type": "markdown",
+    "id": "e51a83b0e97b51b5",
+    "text": "Your vote here?"
+   },
+   "after": "84e45b2d6cab7112",
+   "date": 1152369060007
+  },
+  {
+   "type": "add",
+   "id": "f639a929710ecfad",
+   "item": {
+    "type": "markdown",
+    "id": "f639a929710ecfad",
+    "text": "## Suggestions"
+   },
+   "after": "e51a83b0e97b51b5",
+   "date": 1152369060008
+  },
+  {
+   "type": "add",
+   "id": "d21be971f228c5c6",
+   "item": {
+    "type": "markdown",
+    "id": "d21be971f228c5c6",
+    "text": "<u>KenSchry 10:31, 8 July 2006 (EDT)</u><br> Add the [[VirtualClassroom]], [[DearDiary]] (Once we get it working again), and [[RecentVisitors]]"
+   },
+   "after": "f639a929710ecfad",
+   "date": 1152369060009
+  },
+  {
+   "type": "add",
+   "id": "70d4caee662bca04",
+   "item": {
+    "type": "markdown",
+    "id": "70d4caee662bca04",
+    "text": "---"
+   },
+   "after": "d21be971f228c5c6",
+   "date": 1152369060010
+  },
+  {
+   "type": "add",
+   "id": "8846706c26b7f395",
+   "item": {
+    "type": "markdown",
+    "id": "8846706c26b7f395",
+    "text": "Your suggestion here?"
+   },
+   "after": "70d4caee662bca04",
+   "date": 1152369060011
+  },
+  {
+   "type": "add",
+   "id": "2917562c265ec685",
+   "item": {
+    "type": "markdown",
+    "id": "2917562c265ec685",
+    "text": "Alle van Meeteren 06:00, 9 July 2006 (EDT) Perhaps [[WE]] and [[ToDo]]?"
+   },
+   "after": "8846706c26b7f395",
+   "date": 1152439252000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Suggestions */"
+  },
+  {
+   "type": "edit",
+   "id": "2917562c265ec685",
+   "item": {
+    "type": "markdown",
+    "id": "2917562c265ec685",
+    "text": "Alle van Meeteren 06:00, 9 July 2006 (EDT)"
+   },
+   "date": 1152439284000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Suggestions */"
+  },
+  {
+   "type": "add",
+   "id": "7aecc50de01659ad",
+   "item": {
+    "type": "markdown",
+    "id": "7aecc50de01659ad",
+    "text": "Perhaps the pages [[WE]] and [[ToDo]]?"
+   },
+   "after": "2917562c265ec685",
+   "date": 1152439284001
+  },
+  {
+   "type": "edit",
+   "id": "7aecc50de01659ad",
+   "item": {
+    "type": "markdown",
+    "id": "7aecc50de01659ad",
+    "text": "Perhaps the page [[WE]]?"
+   },
+   "date": 1152439324000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Suggestions */"
+  },
+  {
+   "type": "edit",
+   "id": "7aecc50de01659ad",
+   "item": {
+    "type": "markdown",
+    "id": "7aecc50de01659ad",
+    "text": "Perhaps the page [[WE]], and [[ToDo]]?"
+   },
+   "date": 1152539393000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Suggestions */"
+  },
+  {
+   "type": "edit",
+   "id": "2917562c265ec685",
+   "item": {
+    "type": "markdown",
+    "id": "2917562c265ec685",
+    "text": "Alle van Meeteren 06:00, 9 July 2006 (EDT) The pages [[WE]] and [[ToDo]]?"
+   },
+   "date": 1152539525000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Suggestions */"
+  },
+  {
+   "type": "remove",
+   "id": "7aecc50de01659ad",
+   "date": 1152539525001
+  },
+  {
+   "type": "add",
+   "id": "9cb47281d63469ae",
+   "item": {
+    "type": "markdown",
+    "id": "9cb47281d63469ae",
+    "text": "---"
+   },
+   "after": "aeaf7d6d4e29d7f1",
+   "date": 1152569317000,
+   "author": "StarPilot"
+  },
+  {
+   "type": "add",
+   "id": "134c61416e93699b",
+   "item": {
+    "type": "markdown",
+    "id": "134c61416e93699b",
+    "text": "**Keep:** Home Page, Current Events, Recent Changes, Random Page, Help Don't care on the others (at this time) --StarPilot 18:08, 10 July 2006 (EDT)"
+   },
+   "after": "9cb47281d63469ae",
+   "date": 1152569317001
+  },
+  {
+   "type": "add",
+   "id": "648e7fc232874c6a",
+   "item": {
+    "type": "markdown",
+    "id": "648e7fc232874c6a",
+    "text": "## Discussion"
+   },
+   "after": "2917562c265ec685",
+   "date": 1152569317002
+  },
+  {
+   "type": "add",
+   "id": "ff819dfa875147f0",
+   "item": {
+    "type": "markdown",
+    "id": "ff819dfa875147f0",
+    "text": "Shouldn't Community Portal = our old page link list (ie, Wikis here, other highly interesting links)?"
+   },
+   "after": "648e7fc232874c6a",
+   "date": 1152569317003
+  },
+  {
+   "type": "add",
+   "id": "4ed22cce4386e918",
+   "item": {
+    "type": "markdown",
+    "id": "4ed22cce4386e918",
+    "text": "I don't see [[ToDo]] nor [[WE]] as links from the main navigation bar. [[ToDo]] would be more appropriate under [[Current events]] (as work waiting to be done), and [[WE]] is one of the top links on the [[WikiWorld]] websites. It's a [[WikiWorld]]'s jargon term, and by linking [[WE]] as we do, any newcomer can simply click on it to find out what it is."
+   },
+   "after": "ff819dfa875147f0",
+   "date": 1152569317004
+  },
+  {
+   "type": "add",
+   "id": "64979da56eb02a58",
+   "item": {
+    "type": "markdown",
+    "id": "64979da56eb02a58",
+    "text": "--StarPilot"
+   },
+   "after": "4ed22cce4386e918",
+   "date": 1152569317005
+  },
+  {
+   "type": "edit",
+   "id": "2917562c265ec685",
+   "item": {
+    "type": "markdown",
+    "id": "2917562c265ec685",
+    "text": "Alle van Meeteren 06:00, 9 July 2006 (EDT) The page [[WE]] and [[ToDo]] instead of Current Events?"
+   },
+   "date": 1152612181000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "648e7fc232874c6a",
+   "item": {
+    "type": "markdown",
+    "id": "648e7fc232874c6a",
+    "text": "StarPilot Shouldn't Community Portal = our old page link list (ie, Wikis here, other highly interesting links)?"
+   },
+   "date": 1152612181001
+  },
+  {
+   "type": "edit",
+   "id": "ff819dfa875147f0",
+   "item": {
+    "type": "markdown",
+    "id": "ff819dfa875147f0",
+    "text": "Alle van Meeteren 06:03, 11 July 2006 (EDT)"
+   },
+   "date": 1152612181002
+  },
+  {
+   "type": "edit",
+   "id": "4ed22cce4386e918",
+   "item": {
+    "type": "markdown",
+    "id": "4ed22cce4386e918",
+    "text": "StarPilot,"
+   },
+   "date": 1152612181003
+  },
+  {
+   "type": "edit",
+   "id": "64979da56eb02a58",
+   "item": {
+    "type": "markdown",
+    "id": "64979da56eb02a58",
+    "text": "If we place [[WE]] on the side-bar it will have the prominent place it deserves. Perhaps even above Home Page. An user sees it all the time as a reminder that this [[WikiWorld]] is a collective effort. We can not force ourselves to create a [[WE]] link on every page. You think we have to be economical of the sidebar?"
+   },
+   "date": 1152612181004
+  },
+  {
+   "type": "add",
+   "id": "e4aa863c15da9a23",
+   "item": {
+    "type": "markdown",
+    "id": "e4aa863c15da9a23",
+    "text": "StarPilot I don't see [[WE]] as link from the main navigation bar. [[WE]] is one of the top links on the [[WikiWorld]] websites. It's a [[WikiWorld]]'s jargon term, and by linking [[WE]] as we do, any newcomer can simply click on it to find out what it is."
+   },
+   "after": "64979da56eb02a58",
+   "date": 1152612181005
+  },
+  {
+   "type": "add",
+   "id": "5abfd1d63bf3e84a",
+   "item": {
+    "type": "markdown",
+    "id": "5abfd1d63bf3e84a",
+    "text": "--"
+   },
+   "after": "e4aa863c15da9a23",
+   "date": 1152612181006
+  },
+  {
+   "type": "edit",
+   "id": "e4aa863c15da9a23",
+   "item": {
+    "type": "markdown",
+    "id": "e4aa863c15da9a23",
+    "text": "[[ToDo]] is an event for the worker. Let us rename Current Events in [[ToDo]]."
+   },
+   "date": 1152612362000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "8c380edec189643b",
+   "item": {
+    "type": "markdown",
+    "id": "8c380edec189643b",
+    "text": "StarPilot I don't see [[ToDo]] nor WE as links from the main navigation bar. [[ToDo]] would be more appropriate under Current events (as work waiting to be done), and WE is one of the top links on the [[WikiWorld]] websites. It's a [[WikiWorld]]'s jargon term, and by linking WE as we do, any newcomer can simply click on it to find out what it is."
+   },
+   "after": "e4aa863c15da9a23",
+   "date": 1152612362001
+  },
+  {
+   "type": "edit",
+   "id": "5abfd1d63bf3e84a",
+   "item": {
+    "type": "markdown",
+    "id": "5abfd1d63bf3e84a",
+    "text": "## [[ToDo]]"
+   },
+   "date": 1154202668000,
+   "author": "KenSchry",
+   "summary": "ToDo"
+  },
+  {
+   "type": "add",
+   "id": "94bffb9e9977ca6f",
+   "item": {
+    "type": "markdown",
+    "id": "94bffb9e9977ca6f",
+    "text": "<tasks> [ ] Reach a conclusion as to the fate of the Sidebar. </tasks>"
+   },
+   "after": "5abfd1d63bf3e84a",
+   "date": 1154202668001
+  }
+ ]
+}

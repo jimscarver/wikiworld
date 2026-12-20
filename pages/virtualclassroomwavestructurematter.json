@@ -1,0 +1,349 @@
+{
+ "title": "VirtualClassroomWaveStructureMatter",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0aa863ee7447aeb7",
+   "text": "By request of StarPilot, [[VirtualClassroomWaveStructureMatter]] is now open. Fire away folks. I just add a cautionary note that not everyone involved agrees on what WSM actually is. So what follows is my view and anyone else can say what they want."
+  },
+  {
+   "type": "markdown",
+   "id": "567f52df9a427758",
+   "text": "What is [[WSM]] or the Wave Structure of Matter?"
+  },
+  {
+   "type": "markdown",
+   "id": "e6eca6bc15f81f01",
+   "text": "It is the idea that matter is not something intrinsically different from anything else in the universe, which really means e/m. Matter is spherical standing waves of electromagnetism. There is an in wave and an outwave that between them make a standing wave. Each of the in and out wave are made up of spheres coming inwards or outwards and obviously the outwave is the in wave after it passes through the centre."
+  },
+  {
+   "type": "markdown",
+   "id": "c6b7f34484e7ecc5",
+   "text": "How does the in wave know where it is supposed to appear?"
+  },
+  {
+   "type": "markdown",
+   "id": "edfc59a33d85a95e",
+   "text": "Well, it doesn't. Wheeler and Feynman had mystical problems with advance and retarded waves and almost got the solution. The solution is that the waves do not need to know where to converge on the particle because wherever they converge, that is the particle. Note that the sum of a bunch (bunch means a heck of a lot of tiny ones) of plane waves through a point is a spherical wave - this is a mathematical fact."
+  },
+  {
+   "type": "markdown",
+   "id": "ed41ea690a933c22",
+   "text": "What is the wavelength of these waves?"
+  },
+  {
+   "type": "markdown",
+   "id": "857362fff5579185",
+   "text": "They have a wavelength given by the Compton wavelength of the particle. This means that de Broglie wave behavior can all be correctly calculated by the interaction of the particle's spherical wave structure with the observer's particle's spherical wave structure. It seems that de Broglie understood all this but that history (as it is prone) only kept about half of what he worked out."
+  },
+  {
+   "type": "markdown",
+   "id": "41e278d0837bd2d9",
+   "text": "What is the wave made of?  (DavidSiegel)"
+  },
+  {
+   "type": "markdown",
+   "id": "ad945c46e76cc642",
+   "text": "There are various ways of looking at it. To stay close to standard physics, I would say it is an electromagnetic wave following Maxwell's equations. However as Maxwell's equations fit a tensile aether, it is a simpler form for understanding - once you get your head around the idea that the whole universe is solid and that what we see as solids is just vibrations of that solid. All the reasons for dismissing an aether in the early 1900s were overturned once Schroedinger and de Broglie showed that matter is also waves."
+  },
+  {
+   "type": "markdown",
+   "id": "30bcc730e291bfd9",
+   "text": "DS| - I imagine a fish tank with fish made of waves of water.  These fish don't know they live in water, they are water.  They can't see or touch or otherwise sense the water since any act of sensing would just be more waves in water.  They might be able to collect something like a ball made of more vibrations and **throw** it at another ball and see it break down into smaller vibrations in water.  Or they might be able to create a stream of such balls directed through a small space between two walls of vibrations and measure the effect of the waves interacting and interfering or amplifying each other.  (particle accelerators, slit experiment)  Am I on the right track?"
+  },
+  {
+   "type": "markdown",
+   "id": "27e10d6861b82cab",
+   "text": "DS| - My fish tank would have to be completely isolated from outside input or output.  The water would have to be absolutely purified H2O.  The temperature would have to remain constant.  The nature of the waves would be governed by how two molecules of water interact when they approach each other.  The smallest unit of measure would be determined by the nature of one molecule of water.  My tank would have to be quite large in order to accommodate the kind of complexity that a fish made up of these waves would require.  One **atom** of such a fish would likely need a tank the size of our planet or solar system, give or take a few hundred orders of magnitude."
+  },
+  {
+   "type": "markdown",
+   "id": "7d3e7bc39e7ccfbe",
+   "text": "What rules govern this solid of which we are but waves?  What does our tank look like from the outside?  Is it a closed system, or is there a little kid banging on it from the outside every once in a while?  If we as sentient beings emerge from thousands of tiny standing waves, could another class of objects, animate or otherwise, exist in media that also communicates standing waves?  ---DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "3a1f90935a63087a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b61a322ac9606b0c",
+   "text": "More questions? Fire away..."
+  },
+  {
+   "type": "markdown",
+   "id": "ceb9248caa3db227",
+   "text": "Your questions go here. Thank you."
+  },
+  {
+   "type": "markdown",
+   "id": "13158dce58dbb184",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "3e183ba229ce7189",
+   "text": "[[CategoryVirtualClassroom]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "VirtualClassroomWaveStructureMatter",
+    "story": []
+   },
+   "date": 1151876444000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0aa863ee7447aeb7",
+   "item": {
+    "type": "markdown",
+    "id": "0aa863ee7447aeb7",
+    "text": "By request of StarPilot, [[VirtualClassroomWaveStructureMatter]] is now open. Fire away folks. I just add a cautionary note that not everyone involved agrees on what WSM actually is. So what follows is my view and anyone else can say what they want."
+   },
+   "date": 1151876444001
+  },
+  {
+   "type": "add",
+   "id": "567f52df9a427758",
+   "item": {
+    "type": "markdown",
+    "id": "567f52df9a427758",
+    "text": "What is [[WSM]] or the Wave Structure of Matter?"
+   },
+   "after": "0aa863ee7447aeb7",
+   "date": 1151876444002
+  },
+  {
+   "type": "add",
+   "id": "e6eca6bc15f81f01",
+   "item": {
+    "type": "markdown",
+    "id": "e6eca6bc15f81f01",
+    "text": "It is the idea that matter is not something intrinsically different from anything else in the universe, which really means e/m. Matter is spherical standing waves of electromagnetism. There is an in wave and an outwave that between them make a standing wave. Each of the in and out wave are made up of spheres coming inwards or outwards and obviously the outwave is the in wave after it passes through the centre."
+   },
+   "after": "567f52df9a427758",
+   "date": 1151876444003
+  },
+  {
+   "type": "add",
+   "id": "c6b7f34484e7ecc5",
+   "item": {
+    "type": "markdown",
+    "id": "c6b7f34484e7ecc5",
+    "text": "How does the in wave know where to appear at?"
+   },
+   "after": "e6eca6bc15f81f01",
+   "date": 1151876444004
+  },
+  {
+   "type": "add",
+   "id": "edfc59a33d85a95e",
+   "item": {
+    "type": "markdown",
+    "id": "edfc59a33d85a95e",
+    "text": "Well it doesn't. Wheeler and Feynman had mystical problems with advance and retarded waves and almost got the solution. The solution is that the waves do not need to know where to converge on the particle because wherever they converge that is the particle. Note that the sum of a bunch (bunch means a heck of a lot of tiny ones) of plane waves through apoint is a spherical wave - this is a mathematical fact."
+   },
+   "after": "c6b7f34484e7ecc5",
+   "date": 1151876444005
+  },
+  {
+   "type": "add",
+   "id": "ed41ea690a933c22",
+   "item": {
+    "type": "markdown",
+    "id": "ed41ea690a933c22",
+    "text": "What is the wavelength of these waves?"
+   },
+   "after": "edfc59a33d85a95e",
+   "date": 1151876444006
+  },
+  {
+   "type": "add",
+   "id": "857362fff5579185",
+   "item": {
+    "type": "markdown",
+    "id": "857362fff5579185",
+    "text": "They have wavelength given by the Compton wavelength of the particle. This means that de Broglie wave behavior can all be correctly calculated by the interaction of the particles spherical wave structure with the observer's particles spherical wave structure. It seems that de Broglie understood all this but that history (as it is prone) only kept about half of what he worked out."
+   },
+   "after": "ed41ea690a933c22",
+   "date": 1151876444007
+  },
+  {
+   "type": "add",
+   "id": "41e278d0837bd2d9",
+   "item": {
+    "type": "markdown",
+    "id": "41e278d0837bd2d9",
+    "text": "What is the wave made of?  (DavidSiegel)"
+   },
+   "after": "857362fff5579185",
+   "date": 1151876444008
+  },
+  {
+   "type": "add",
+   "id": "ad945c46e76cc642",
+   "item": {
+    "type": "markdown",
+    "id": "ad945c46e76cc642",
+    "text": "There are various ways of looking at it. To stay close to standard physics I would say it is an electromagnetic wave following Maxwell's equations. However as Maxwell equations fit an tensile aether, it is a simpler form for understanding - once you get your head around the idea that the whole universe is solid and what we see as solids is just vibraitions of that solid. All the reasons for dismissing an aether in the early 1900s were overturned once Schroedinger and de Broglie showed that matter is aalso waves."
+   },
+   "after": "41e278d0837bd2d9",
+   "date": 1151876444009
+  },
+  {
+   "type": "add",
+   "id": "30bcc730e291bfd9",
+   "item": {
+    "type": "markdown",
+    "id": "30bcc730e291bfd9",
+    "text": "DS| - I imagine a fish tank with fish made of waves of water.  These fish don’t know they live in water they are water.  They can't see or touch or otherwise sense the water since any act of sensing would just be more waves in water.  They might be able to collect something like a ball made of more vibrations and **throw** it at another ball and see it break down into smaller vibrations in water.  Or they might be able to create a stream of such balls directed through a small space between two walls of vibrations and measure the effect of the waves interacting and interfering or amplifying each other.  (particle accelerators, slit experiment)  Am I on the right track?"
+   },
+   "after": "ad945c46e76cc642",
+   "date": 1151876444010
+  },
+  {
+   "type": "add",
+   "id": "27e10d6861b82cab",
+   "item": {
+    "type": "markdown",
+    "id": "27e10d6861b82cab",
+    "text": "DS| - My fish tank would have to be completely isolated from outside input or output.  The water would have to be absolutely purified H2O.  The temperature would have to remain constant.  The nature of the waves would be governed by how two molecules of water interact when they approach each other.  The smallest unit of measure would be determined by the nature of one molecule of water.  My tank would have to be quite large in order to accommodate the kind of complexity that a fish made up of these waves would require.  One **atom** of such a fish would likely need a tank the size of our planet or solar system, give or take a few hundred orders of magnitude."
+   },
+   "after": "30bcc730e291bfd9",
+   "date": 1151876444011
+  },
+  {
+   "type": "add",
+   "id": "7d3e7bc39e7ccfbe",
+   "item": {
+    "type": "markdown",
+    "id": "7d3e7bc39e7ccfbe",
+    "text": "What rules govern this solid of which we are but waves?  What does our tank look like from the outside?  Is it a closed system, or is there a little kid banging on it from the outside every once in a while?  If we as sentient beings emerge from thousands of tiny standing waves could another class of objects, animate or otherwise, exist in media that also communicates standing waves?  ---DavidSiegel"
+   },
+   "after": "27e10d6861b82cab",
+   "date": 1151876444012
+  },
+  {
+   "type": "add",
+   "id": "3a1f90935a63087a",
+   "item": {
+    "type": "markdown",
+    "id": "3a1f90935a63087a",
+    "text": "---"
+   },
+   "after": "7d3e7bc39e7ccfbe",
+   "date": 1151876444013
+  },
+  {
+   "type": "add",
+   "id": "b61a322ac9606b0c",
+   "item": {
+    "type": "markdown",
+    "id": "b61a322ac9606b0c",
+    "text": "More questions? Fire away..."
+   },
+   "after": "3a1f90935a63087a",
+   "date": 1151876444014
+  },
+  {
+   "type": "add",
+   "id": "ceb9248caa3db227",
+   "item": {
+    "type": "markdown",
+    "id": "ceb9248caa3db227",
+    "text": "Your questions go here. Thank you."
+   },
+   "after": "b61a322ac9606b0c",
+   "date": 1151876444015
+  },
+  {
+   "type": "add",
+   "id": "13158dce58dbb184",
+   "item": {
+    "type": "markdown",
+    "id": "13158dce58dbb184",
+    "text": "---"
+   },
+   "after": "ceb9248caa3db227",
+   "date": 1151876444016
+  },
+  {
+   "type": "add",
+   "id": "3e183ba229ce7189",
+   "item": {
+    "type": "markdown",
+    "id": "3e183ba229ce7189",
+    "text": "[[CategoryVirtualClassroom]]"
+   },
+   "after": "13158dce58dbb184",
+   "date": 1151876444017
+  },
+  {
+   "type": "edit",
+   "id": "c6b7f34484e7ecc5",
+   "item": {
+    "type": "markdown",
+    "id": "c6b7f34484e7ecc5",
+    "text": "How does the in wave know where it is supposed to appear?"
+   },
+   "date": 1277577048000,
+   "author": "Khem Caigan"
+  },
+  {
+   "type": "edit",
+   "id": "edfc59a33d85a95e",
+   "item": {
+    "type": "markdown",
+    "id": "edfc59a33d85a95e",
+    "text": "Well, it doesn't. Wheeler and Feynman had mystical problems with advance and retarded waves and almost got the solution. The solution is that the waves do not need to know where to converge on the particle because wherever they converge, that is the particle. Note that the sum of a bunch (bunch means a heck of a lot of tiny ones) of plane waves through a point is a spherical wave - this is a mathematical fact."
+   },
+   "date": 1277577048001
+  },
+  {
+   "type": "edit",
+   "id": "857362fff5579185",
+   "item": {
+    "type": "markdown",
+    "id": "857362fff5579185",
+    "text": "They have a wavelength given by the Compton wavelength of the particle. This means that de Broglie wave behavior can all be correctly calculated by the interaction of the particle's spherical wave structure with the observer's particle's spherical wave structure. It seems that de Broglie understood all this but that history (as it is prone) only kept about half of what he worked out."
+   },
+   "date": 1277577048002
+  },
+  {
+   "type": "edit",
+   "id": "ad945c46e76cc642",
+   "item": {
+    "type": "markdown",
+    "id": "ad945c46e76cc642",
+    "text": "There are various ways of looking at it. To stay close to standard physics, I would say it is an electromagnetic wave following Maxwell's equations. However as Maxwell's equations fit a tensile aether, it is a simpler form for understanding - once you get your head around the idea that the whole universe is solid and that what we see as solids is just vibrations of that solid. All the reasons for dismissing an aether in the early 1900s were overturned once Schroedinger and de Broglie showed that matter is also waves."
+   },
+   "date": 1277577048003
+  },
+  {
+   "type": "edit",
+   "id": "30bcc730e291bfd9",
+   "item": {
+    "type": "markdown",
+    "id": "30bcc730e291bfd9",
+    "text": "DS| - I imagine a fish tank with fish made of waves of water.  These fish don't know they live in water, they are water.  They can't see or touch or otherwise sense the water since any act of sensing would just be more waves in water.  They might be able to collect something like a ball made of more vibrations and **throw** it at another ball and see it break down into smaller vibrations in water.  Or they might be able to create a stream of such balls directed through a small space between two walls of vibrations and measure the effect of the waves interacting and interfering or amplifying each other.  (particle accelerators, slit experiment)  Am I on the right track?"
+   },
+   "date": 1277577048004
+  },
+  {
+   "type": "edit",
+   "id": "7d3e7bc39e7ccfbe",
+   "item": {
+    "type": "markdown",
+    "id": "7d3e7bc39e7ccfbe",
+    "text": "What rules govern this solid of which we are but waves?  What does our tank look like from the outside?  Is it a closed system, or is there a little kid banging on it from the outside every once in a while?  If we as sentient beings emerge from thousands of tiny standing waves, could another class of objects, animate or otherwise, exist in media that also communicates standing waves?  ---DavidSiegel"
+   },
+   "date": 1277577048005
+  }
+ ]
+}

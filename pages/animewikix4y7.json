@@ -1,0 +1,71 @@
+{
+ "title": "AnimeWikiX4Y7",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c8206843da3c66a7",
+   "text": "You are on a path raised high above the land surrounding it. In the east, a dense forest blocks off your vision, but you're too high up to descend into it. To the direct north is a small village... it looks like it must be a few dozen meters above ground level."
+  },
+  {
+   "type": "markdown",
+   "id": "c66c76fe70a12a96",
+   "text": "Go North ([[AnimeWikiX4Y8]]) || Go South ([[AnimeWikiX4Y6]]) || *Go East* ||  *Go West*"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiX4Y7",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c8206843da3c66a7",
+   "item": {
+    "type": "markdown",
+    "id": "c8206843da3c66a7",
+    "text": "You are on a path raised high above the land surrounding it. In the east, a dense forest blocks off your vision, but you're too high up to descend into it. To the direct north is a small village... it looks like it must be a few dozen meters above ground level."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "c66c76fe70a12a96",
+   "item": {
+    "type": "markdown",
+    "id": "c66c76fe70a12a96",
+    "text": "Go North||[[AnimeWikiX4Y8]] ([[AnimeWikiX4Y6]]) || Go South || *Go East* ||  *Go West*"
+   },
+   "after": "c8206843da3c66a7",
+   "date": 1151876419002
+  },
+  {
+   "type": "edit",
+   "id": "c66c76fe70a12a96",
+   "item": {
+    "type": "markdown",
+    "id": "c66c76fe70a12a96",
+    "text": "Go North ([[AnimeWikiX4Y8]]) || Go South || *Go East* ||  *Go West*"
+   },
+   "date": 1152220533000,
+   "author": "StarPilot"
+  },
+  {
+   "type": "edit",
+   "id": "c66c76fe70a12a96",
+   "item": {
+    "type": "markdown",
+    "id": "c66c76fe70a12a96",
+    "text": "Go North ([[AnimeWikiX4Y8]]) || Go South ([[AnimeWikiX4Y6]]) || *Go East* ||  *Go West*"
+   },
+   "date": 1152220640000,
+   "author": "StarPilot",
+   "summary": "Added link for going south"
+  }
+ ]
+}

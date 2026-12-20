@@ -1,0 +1,256 @@
+{
+ "title": "WizardWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d8fac583e62e4f87",
+   "text": "I am a college student at [[RowanUniversity]]. I currently attend the College of Engineering and I have been offered FreeFood to attend a meeting. That is where I am headed next."
+  },
+  {
+   "type": "markdown",
+   "id": "4ac5645c3b79f2ac",
+   "text": "Ohh and I've been using PhpNuke for a while for a newspaper. Head over to [http://www.bthsnews.org http://www.bthsnews.org] to see a good example. I noticed Xanthus.net (did I get that right?) uses nuke too."
+  },
+  {
+   "type": "markdown",
+   "id": "ce18de3826afd8f7",
+   "text": "And last but not least [http://www.roborooter.com http://www.roborooter.com] is my personal own web page. I'm much more likely to update that then here. --- Definatly something to be said for Wiki"
+  },
+  {
+   "type": "markdown",
+   "id": "9a89dd85b9afeb6b",
+   "text": "OrphanedPages"
+  },
+  {
+   "type": "markdown",
+   "id": "22d93451b086e3ae",
+   "text": "I'm now looking for a way to find links with no pages."
+  },
+  {
+   "type": "markdown",
+   "id": "17a33289dfb00da2",
+   "text": "This song has some meaning that applies... but I'm not sure what yet."
+  },
+  {
+   "type": "markdown",
+   "id": "49fd9f8a79a0e5d9",
+   "text": "\"Back 2 Good\" It's nothing, it's so normal you Just stand there I could say so much But I don't go there cuz I don't want to I was thinking if you were lonely Maybe we could leave here and no one would know At least not to the point that we would think so"
+  },
+  {
+   "type": "markdown",
+   "id": "e6bae63341db3389",
+   "text": "Everyone here, knows everyone here is thinking about Somebody else It's best if we all keep it under our heads I couldn't tell, if anyone here was feeling the way I do But I'm lonely now, and I don't know how To get it back to good"
+  },
+  {
+   "type": "markdown",
+   "id": "9a0d1cb86d985707",
+   "text": "This don't mean that, you own me This ain't no good, in fact it's phony as hell But things worked out just like you wanted too If you see me out you don't know me Try to turn your head, try to give me some room To figure out just what I'm going to do"
+  },
+  {
+   "type": "markdown",
+   "id": "a3c4603907cb1c4d",
+   "text": "And everyone here, hates everyone here for doing just like They do It's best if we all keep this quiet instead And I couldn't tell, why everyone here was doing me like They do But I'm sorry now, and I don't know how To get it back to good"
+  },
+  {
+   "type": "markdown",
+   "id": "cdb1d47d628cd67a",
+   "text": "Everyone here, is wondering what it's like to be with Somebody else Everyone here's to blame, everyone here Gets caught up in the pleasure of the pain, everyone hides Shades of shame, but looking inside we're the same, we're The same And we're all grown now, but we don't know how To get it back to good"
+  },
+  {
+   "type": "markdown",
+   "id": "f9cc155969b894fc",
+   "text": "Everyone here, knows everyone here is thinking 'bout Somebody else It's best if we all keep this under our heads I couldn't tell, if anyone here was feeling the way I do But it's over now, and I don't know how, it's over now There's no getting back to good"
+  },
+  {
+   "type": "markdown",
+   "id": "63f002a4d033ace7",
+   "text": "[[MatchboxTwenty]] --- Wow thats a lot of unaddressed links. You'd think there'd be a mod for that or something. Has anyone explored using wiki for writing reports. Since it keeps track of every change, you'd be able to track your writing process. Any thoughts?"
+  },
+  {
+   "type": "markdown",
+   "id": "877f9dc758366aee",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a8a38aec764190ee",
+   "text": "[[CategoryHomePage]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WizardWiki",
+    "story": []
+   },
+   "date": 1151876448000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "d8fac583e62e4f87",
+   "item": {
+    "type": "markdown",
+    "id": "d8fac583e62e4f87",
+    "text": "I am a college student at [[RowanUniversity]]. I currently attend the College of Engineering and I have been offered FreeFood to attend a meeting. That is where I am headed next."
+   },
+   "date": 1151876448001
+  },
+  {
+   "type": "add",
+   "id": "4ac5645c3b79f2ac",
+   "item": {
+    "type": "markdown",
+    "id": "4ac5645c3b79f2ac",
+    "text": "Ohh and I've been using PhpNuke for a while for a newspaper. Head over to [http://www.bthsnews.org http://www.bthsnews.org] to see a good example. I noticed Xanthus.net (did I get that right?) uses nuke too."
+   },
+   "after": "d8fac583e62e4f87",
+   "date": 1151876448002
+  },
+  {
+   "type": "add",
+   "id": "ce18de3826afd8f7",
+   "item": {
+    "type": "markdown",
+    "id": "ce18de3826afd8f7",
+    "text": "And last but not least [http://www.roborooter.com http://www.roborooter.com] is my personal own web page. I'm much more likely to update that then here. --- Definatly something to be said for Wiki"
+   },
+   "after": "4ac5645c3b79f2ac",
+   "date": 1151876448003
+  },
+  {
+   "type": "add",
+   "id": "9a89dd85b9afeb6b",
+   "item": {
+    "type": "markdown",
+    "id": "9a89dd85b9afeb6b",
+    "text": "OrphanedPages"
+   },
+   "after": "ce18de3826afd8f7",
+   "date": 1151876448004
+  },
+  {
+   "type": "add",
+   "id": "22d93451b086e3ae",
+   "item": {
+    "type": "markdown",
+    "id": "22d93451b086e3ae",
+    "text": "I'm now looking for a way to find links with no pages."
+   },
+   "after": "9a89dd85b9afeb6b",
+   "date": 1151876448005
+  },
+  {
+   "type": "add",
+   "id": "17a33289dfb00da2",
+   "item": {
+    "type": "markdown",
+    "id": "17a33289dfb00da2",
+    "text": "This song has some meaning that applies... but I'm not sure what yet."
+   },
+   "after": "22d93451b086e3ae",
+   "date": 1151876448006
+  },
+  {
+   "type": "add",
+   "id": "49fd9f8a79a0e5d9",
+   "item": {
+    "type": "markdown",
+    "id": "49fd9f8a79a0e5d9",
+    "text": "\"Back 2 Good\" It's nothing, it's so normal you Just stand there I could say so much But I don't go there cuz I don't want to I was thinking if you were lonely Maybe we could leave here and no one would know At least not to the point that we would think so"
+   },
+   "after": "17a33289dfb00da2",
+   "date": 1151876448007
+  },
+  {
+   "type": "add",
+   "id": "e6bae63341db3389",
+   "item": {
+    "type": "markdown",
+    "id": "e6bae63341db3389",
+    "text": "Everyone here, knows everyone here is thinking about Somebody else It's best if we all keep it under our heads I couldn't tell, if anyone here was feeling the way I do But I'm lonely now, and I don't know how To get it back to good"
+   },
+   "after": "49fd9f8a79a0e5d9",
+   "date": 1151876448008
+  },
+  {
+   "type": "add",
+   "id": "9a0d1cb86d985707",
+   "item": {
+    "type": "markdown",
+    "id": "9a0d1cb86d985707",
+    "text": "This don't mean that, you own me This ain't no good, in fact it's phony as hell But things worked out just like you wanted too If you see me out you don't know me Try to turn your head, try to give me some room To figure out just what I'm going to do"
+   },
+   "after": "e6bae63341db3389",
+   "date": 1151876448009
+  },
+  {
+   "type": "add",
+   "id": "a3c4603907cb1c4d",
+   "item": {
+    "type": "markdown",
+    "id": "a3c4603907cb1c4d",
+    "text": "And everyone here, hates everyone here for doing just like They do It's best if we all keep this quiet instead And I couldn't tell, why everyone here was doing me like They do But I'm sorry now, and I don't know how To get it back to good"
+   },
+   "after": "9a0d1cb86d985707",
+   "date": 1151876448010
+  },
+  {
+   "type": "add",
+   "id": "cdb1d47d628cd67a",
+   "item": {
+    "type": "markdown",
+    "id": "cdb1d47d628cd67a",
+    "text": "Everyone here, is wondering what it's like to be with Somebody else Everyone here's to blame, everyone here Gets caught up in the pleasure of the pain, everyone hides Shades of shame, but looking inside we're the same, we're The same And we're all grown now, but we don't know how To get it back to good"
+   },
+   "after": "a3c4603907cb1c4d",
+   "date": 1151876448011
+  },
+  {
+   "type": "add",
+   "id": "f9cc155969b894fc",
+   "item": {
+    "type": "markdown",
+    "id": "f9cc155969b894fc",
+    "text": "Everyone here, knows everyone here is thinking 'bout Somebody else It's best if we all keep this under our heads I couldn't tell, if anyone here was feeling the way I do But it's over now, and I don't know how, it's over now There's no getting back to good"
+   },
+   "after": "cdb1d47d628cd67a",
+   "date": 1151876448012
+  },
+  {
+   "type": "add",
+   "id": "63f002a4d033ace7",
+   "item": {
+    "type": "markdown",
+    "id": "63f002a4d033ace7",
+    "text": "[[MatchboxTwenty]] --- Wow thats a lot of unaddressed links. You'd think there'd be a mod for that or something. Has anyone explored using wiki for writing reports. Since it keeps track of every change, you'd be able to track your writing process. Any thoughts?"
+   },
+   "after": "f9cc155969b894fc",
+   "date": 1151876448013
+  },
+  {
+   "type": "add",
+   "id": "877f9dc758366aee",
+   "item": {
+    "type": "markdown",
+    "id": "877f9dc758366aee",
+    "text": "---"
+   },
+   "after": "63f002a4d033ace7",
+   "date": 1151876448014
+  },
+  {
+   "type": "add",
+   "id": "a8a38aec764190ee",
+   "item": {
+    "type": "markdown",
+    "id": "a8a38aec764190ee",
+    "text": "[[CategoryHomePage]]"
+   },
+   "after": "877f9dc758366aee",
+   "date": 1151876448015
+  }
+ ]
+}

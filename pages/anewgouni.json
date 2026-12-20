@@ -1,0 +1,144 @@
+{
+ "title": "AnewGoUni",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "eed488269d0c6010",
+   "text": "This University established 2003-06-10 will offer a courses in [[AnewGoLaw]] and [[AnewGoHistory]] in 2004."
+  },
+  {
+   "type": "markdown",
+   "id": "10b0594d27505825",
+   "text": "It a school of [[AnewGo University]]."
+  },
+  {
+   "type": "markdown",
+   "id": "6e59441b083b41c9",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7ed15562d3c20e3d",
+   "text": "[[AnewGoUni]] invites [[CategoryVirtualClassroom]] structure to be included also in 2004."
+  },
+  {
+   "type": "markdown",
+   "id": "2c6c33cfbd549188",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "499150bf5d49735d",
+   "text": "Does [[AnewGoUni]] have any policies wrt classified and/or proprietary research?  Inquiring minds want to know."
+  },
+  {
+   "type": "markdown",
+   "id": "10bd8448f336c44c",
+   "text": "Categories: VirtualClassroom"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoUni",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "eed488269d0c6010",
+   "item": {
+    "type": "markdown",
+    "id": "eed488269d0c6010",
+    "text": "This University established 2003-6-10 will offer a courses in [[AnewGoLaw]] and [[AnewGoHistory]] in 2004."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "6e59441b083b41c9",
+   "item": {
+    "type": "markdown",
+    "id": "6e59441b083b41c9",
+    "text": "---"
+   },
+   "after": "eed488269d0c6010",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "7ed15562d3c20e3d",
+   "item": {
+    "type": "markdown",
+    "id": "7ed15562d3c20e3d",
+    "text": "[[AnewGoUni]] invites [[CategoryVirtualClassroom]] structure to be included also in 2004."
+   },
+   "after": "6e59441b083b41c9",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "2c6c33cfbd549188",
+   "item": {
+    "type": "markdown",
+    "id": "2c6c33cfbd549188",
+    "text": "---"
+   },
+   "after": "7ed15562d3c20e3d",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "499150bf5d49735d",
+   "item": {
+    "type": "markdown",
+    "id": "499150bf5d49735d",
+    "text": "Does [[AnewGoUni]] have any policies wrt classified and/or proprietary research?  Inquiring minds want to know."
+   },
+   "after": "2c6c33cfbd549188",
+   "date": 1151876419005
+  },
+  {
+   "type": "edit",
+   "id": "eed488269d0c6010",
+   "item": {
+    "type": "markdown",
+    "id": "eed488269d0c6010",
+    "text": "This University established 2003-06-10 will offer a courses in [[AnewGoLaw]] and [[AnewGoHistory]] in 2004."
+   },
+   "date": 1152219416000,
+   "author": "StarPilot",
+   "summary": "Fixed date format"
+  },
+  {
+   "type": "add",
+   "id": "10bd8448f336c44c",
+   "item": {
+    "type": "markdown",
+    "id": "10bd8448f336c44c",
+    "text": "Categories: VirtualClassroom"
+   },
+   "after": "499150bf5d49735d",
+   "date": 1153085817000,
+   "author": "KenSchry",
+   "summary": "adding instance of virtual classroom back."
+  },
+  {
+   "type": "add",
+   "id": "10b0594d27505825",
+   "item": {
+    "type": "markdown",
+    "id": "10b0594d27505825",
+    "text": "It a school of [[AnewGo University]]."
+   },
+   "after": "eed488269d0c6010",
+   "date": 1230999353000,
+   "author": "JimScarver",
+   "summary": "link"
+  }
+ ]
+}

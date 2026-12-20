@@ -1,0 +1,415 @@
+{
+ "title": "JokeOfTheDay.2006-07-17",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "723b0a73ace21fb5",
+   "text": "## Polish Divorce"
+  },
+  {
+   "type": "markdown",
+   "id": "63f9535029948015",
+   "text": "A Polish man moved to the USA and married an American girl."
+  },
+  {
+   "type": "markdown",
+   "id": "c6365160eda43ef5",
+   "text": "Although his English was far from perfect, they got along very well until one day he rushed into a lawyer's office and asked him if he could arrange a divorce for him."
+  },
+  {
+   "type": "markdown",
+   "id": "caa2ddbd443a8633",
+   "text": "The lawyer said that getting a divorce would depend on the circumstances, and asked him the following questions:"
+  },
+  {
+   "type": "markdown",
+   "id": "1926b694ef8a2dc6",
+   "text": "Have you any grounds?"
+  },
+  {
+   "type": "markdown",
+   "id": "461d6b698f5ab665",
+   "text": "Yes, an acre and half and nice little home."
+  },
+  {
+   "type": "markdown",
+   "id": "b4f3791d3c514fae",
+   "text": "No, I mean what is the foundation of this case?"
+  },
+  {
+   "type": "markdown",
+   "id": "11839c22396bfa37",
+   "text": "It made of concrete."
+  },
+  {
+   "type": "markdown",
+   "id": "f19c62a2c73bdb16",
+   "text": "I don't think you understand. Does either of you have a real grudge?"
+  },
+  {
+   "type": "markdown",
+   "id": "5c79f5c4bfa8988b",
+   "text": "No, we have carport, and not need one."
+  },
+  {
+   "type": "markdown",
+   "id": "e207a5689fe7a6fe",
+   "text": "I mean. What are your relations like?"
+  },
+  {
+   "type": "markdown",
+   "id": "11621fab9f938959",
+   "text": "All my relations still in Poland."
+  },
+  {
+   "type": "markdown",
+   "id": "410bdd060827f7a1",
+   "text": "Is there any infidelity in your marriage?"
+  },
+  {
+   "type": "markdown",
+   "id": "8e75f25f1b0257f4",
+   "text": "We have hi-fidelity stereo and good DVD player."
+  },
+  {
+   "type": "markdown",
+   "id": "acd7d3e2a79764e7",
+   "text": "Does your wife beat you up?"
+  },
+  {
+   "type": "markdown",
+   "id": "200c1ffd70840c2b",
+   "text": "No, I always up before her."
+  },
+  {
+   "type": "markdown",
+   "id": "0159d419b4bb2220",
+   "text": "Is your wife a nagger?"
+  },
+  {
+   "type": "markdown",
+   "id": "7213c8ac6dca484d",
+   "text": "No, she white."
+  },
+  {
+   "type": "markdown",
+   "id": "13ce3e490f9550ea",
+   "text": "Why do you want this divorce?"
+  },
+  {
+   "type": "markdown",
+   "id": "314fbbb087f44aae",
+   "text": "She going to kill me."
+  },
+  {
+   "type": "markdown",
+   "id": "2492c66e5c574bb8",
+   "text": "What makes you think that?"
+  },
+  {
+   "type": "markdown",
+   "id": "0e954771dcd26a9a",
+   "text": "I got proof."
+  },
+  {
+   "type": "markdown",
+   "id": "3ba4532619c4798a",
+   "text": "What kind of proof?"
+  },
+  {
+   "type": "markdown",
+   "id": "0c369a4a298b7a58",
+   "text": "She going to poison me. She buy a bottle at drugstore and put on shelf in bathroom."
+  },
+  {
+   "type": "markdown",
+   "id": "cc0e4a29c277e8ea",
+   "text": "I can read, and it say: \"Polish Remover\"."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2006-07-17",
+    "story": []
+   },
+   "date": 1153179415000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "723b0a73ace21fb5",
+   "item": {
+    "type": "markdown",
+    "id": "723b0a73ace21fb5",
+    "text": "## Polish Divorce"
+   },
+   "date": 1153179415001
+  },
+  {
+   "type": "add",
+   "id": "63f9535029948015",
+   "item": {
+    "type": "markdown",
+    "id": "63f9535029948015",
+    "text": "A Polish man moved to the USA and married an American girl."
+   },
+   "after": "723b0a73ace21fb5",
+   "date": 1153179415002
+  },
+  {
+   "type": "add",
+   "id": "c6365160eda43ef5",
+   "item": {
+    "type": "markdown",
+    "id": "c6365160eda43ef5",
+    "text": "Although his English was far from perfect, they got along very well until one day he rushed into a lawyer's office and asked him if he could arrange a divorce for him."
+   },
+   "after": "63f9535029948015",
+   "date": 1153179415003
+  },
+  {
+   "type": "add",
+   "id": "caa2ddbd443a8633",
+   "item": {
+    "type": "markdown",
+    "id": "caa2ddbd443a8633",
+    "text": "The lawyer said that getting a divorce would depend on the circumstances, and asked him the following questions:"
+   },
+   "after": "c6365160eda43ef5",
+   "date": 1153179415004
+  },
+  {
+   "type": "add",
+   "id": "1926b694ef8a2dc6",
+   "item": {
+    "type": "markdown",
+    "id": "1926b694ef8a2dc6",
+    "text": "Have you any grounds?"
+   },
+   "after": "caa2ddbd443a8633",
+   "date": 1153179415005
+  },
+  {
+   "type": "add",
+   "id": "461d6b698f5ab665",
+   "item": {
+    "type": "markdown",
+    "id": "461d6b698f5ab665",
+    "text": "Yes, an acre and half and nice little home."
+   },
+   "after": "1926b694ef8a2dc6",
+   "date": 1153179415006
+  },
+  {
+   "type": "add",
+   "id": "b4f3791d3c514fae",
+   "item": {
+    "type": "markdown",
+    "id": "b4f3791d3c514fae",
+    "text": "No, I mean what is the foundation of this case?"
+   },
+   "after": "461d6b698f5ab665",
+   "date": 1153179415007
+  },
+  {
+   "type": "add",
+   "id": "11839c22396bfa37",
+   "item": {
+    "type": "markdown",
+    "id": "11839c22396bfa37",
+    "text": "It made of concrete."
+   },
+   "after": "b4f3791d3c514fae",
+   "date": 1153179415008
+  },
+  {
+   "type": "add",
+   "id": "f19c62a2c73bdb16",
+   "item": {
+    "type": "markdown",
+    "id": "f19c62a2c73bdb16",
+    "text": "I don't think you understand. Does either of you have a real grudge?"
+   },
+   "after": "11839c22396bfa37",
+   "date": 1153179415009
+  },
+  {
+   "type": "add",
+   "id": "5c79f5c4bfa8988b",
+   "item": {
+    "type": "markdown",
+    "id": "5c79f5c4bfa8988b",
+    "text": "No, we have carport, and not need one."
+   },
+   "after": "f19c62a2c73bdb16",
+   "date": 1153179415010
+  },
+  {
+   "type": "add",
+   "id": "e207a5689fe7a6fe",
+   "item": {
+    "type": "markdown",
+    "id": "e207a5689fe7a6fe",
+    "text": "I mean. What are your relations like?"
+   },
+   "after": "5c79f5c4bfa8988b",
+   "date": 1153179415011
+  },
+  {
+   "type": "add",
+   "id": "11621fab9f938959",
+   "item": {
+    "type": "markdown",
+    "id": "11621fab9f938959",
+    "text": "All my relations still in Poland."
+   },
+   "after": "e207a5689fe7a6fe",
+   "date": 1153179415012
+  },
+  {
+   "type": "add",
+   "id": "410bdd060827f7a1",
+   "item": {
+    "type": "markdown",
+    "id": "410bdd060827f7a1",
+    "text": "Is there any infidelity in your marriage?"
+   },
+   "after": "11621fab9f938959",
+   "date": 1153179415013
+  },
+  {
+   "type": "add",
+   "id": "8e75f25f1b0257f4",
+   "item": {
+    "type": "markdown",
+    "id": "8e75f25f1b0257f4",
+    "text": "We have hi-fidelity stereo and good DVD player."
+   },
+   "after": "410bdd060827f7a1",
+   "date": 1153179415014
+  },
+  {
+   "type": "add",
+   "id": "acd7d3e2a79764e7",
+   "item": {
+    "type": "markdown",
+    "id": "acd7d3e2a79764e7",
+    "text": "Does your wife beat you up?"
+   },
+   "after": "8e75f25f1b0257f4",
+   "date": 1153179415015
+  },
+  {
+   "type": "add",
+   "id": "200c1ffd70840c2b",
+   "item": {
+    "type": "markdown",
+    "id": "200c1ffd70840c2b",
+    "text": "No, I always up before her."
+   },
+   "after": "acd7d3e2a79764e7",
+   "date": 1153179415016
+  },
+  {
+   "type": "add",
+   "id": "0159d419b4bb2220",
+   "item": {
+    "type": "markdown",
+    "id": "0159d419b4bb2220",
+    "text": "Is your wife a nagger?"
+   },
+   "after": "200c1ffd70840c2b",
+   "date": 1153179415017
+  },
+  {
+   "type": "add",
+   "id": "7213c8ac6dca484d",
+   "item": {
+    "type": "markdown",
+    "id": "7213c8ac6dca484d",
+    "text": "No, she white."
+   },
+   "after": "0159d419b4bb2220",
+   "date": 1153179415018
+  },
+  {
+   "type": "add",
+   "id": "13ce3e490f9550ea",
+   "item": {
+    "type": "markdown",
+    "id": "13ce3e490f9550ea",
+    "text": "Why do you want this divorce?"
+   },
+   "after": "7213c8ac6dca484d",
+   "date": 1153179415019
+  },
+  {
+   "type": "add",
+   "id": "314fbbb087f44aae",
+   "item": {
+    "type": "markdown",
+    "id": "314fbbb087f44aae",
+    "text": "She going to kill me."
+   },
+   "after": "13ce3e490f9550ea",
+   "date": 1153179415020
+  },
+  {
+   "type": "add",
+   "id": "2492c66e5c574bb8",
+   "item": {
+    "type": "markdown",
+    "id": "2492c66e5c574bb8",
+    "text": "What makes you think that?"
+   },
+   "after": "314fbbb087f44aae",
+   "date": 1153179415021
+  },
+  {
+   "type": "add",
+   "id": "0e954771dcd26a9a",
+   "item": {
+    "type": "markdown",
+    "id": "0e954771dcd26a9a",
+    "text": "I got proof."
+   },
+   "after": "2492c66e5c574bb8",
+   "date": 1153179415022
+  },
+  {
+   "type": "add",
+   "id": "3ba4532619c4798a",
+   "item": {
+    "type": "markdown",
+    "id": "3ba4532619c4798a",
+    "text": "What kind of proof?"
+   },
+   "after": "0e954771dcd26a9a",
+   "date": 1153179415023
+  },
+  {
+   "type": "add",
+   "id": "0c369a4a298b7a58",
+   "item": {
+    "type": "markdown",
+    "id": "0c369a4a298b7a58",
+    "text": "She going to poison me. She buy a bottle at drugstore and put on shelf in bathroom."
+   },
+   "after": "3ba4532619c4798a",
+   "date": 1153179415024
+  },
+  {
+   "type": "add",
+   "id": "cc0e4a29c277e8ea",
+   "item": {
+    "type": "markdown",
+    "id": "cc0e4a29c277e8ea",
+    "text": "I can read, and it say: \"Polish Remover\"."
+   },
+   "after": "0c369a4a298b7a58",
+   "date": 1153179415025
+  }
+ ]
+}

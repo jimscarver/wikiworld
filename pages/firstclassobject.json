@@ -1,0 +1,47 @@
+{
+ "title": "FirstClassObject",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "79ce559f20fe6068",
+   "text": "first class objects are \"gentleman objects\".  The manage themselves and are well behaved.  They have global identity."
+  },
+  {
+   "type": "markdown",
+   "id": "b5bad35912fac4fe",
+   "text": "See [[FirstClassObjectsOnTheWeb]] [[InformationEgg]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "FirstClassObject",
+    "story": []
+   },
+   "date": 1167681099000,
+   "author": "69.115.53.232"
+  },
+  {
+   "type": "add",
+   "id": "79ce559f20fe6068",
+   "item": {
+    "type": "markdown",
+    "id": "79ce559f20fe6068",
+    "text": "first class objects are \"gentleman objects\".  The manage themselves and are well behaved.  They have global identity."
+   },
+   "date": 1167681099001
+  },
+  {
+   "type": "add",
+   "id": "b5bad35912fac4fe",
+   "item": {
+    "type": "markdown",
+    "id": "b5bad35912fac4fe",
+    "text": "See [[FirstClassObjectsOnTheWeb]] [[InformationEgg]]"
+   },
+   "after": "79ce559f20fe6068",
+   "date": 1167681099002
+  }
+ ]
+}

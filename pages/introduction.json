@@ -1,0 +1,209 @@
+{
+ "title": "INTRODUCTION",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8187abd41be2f6de",
+   "text": "> This Introduction summarizes the main aspects of the project.  "
+  },
+  {
+   "type": "markdown",
+   "id": "91ec9626b1186101",
+   "text": "[[THE BACKGROUND]]"
+  },
+  {
+   "type": "markdown",
+   "id": "17b298dffaaaae1a",
+   "text": "[[THE TECHNOLOGY]]"
+  },
+  {
+   "type": "markdown",
+   "id": "ff73b77dac91beaa",
+   "text": "[[THE OPPORTUNITY]]"
+  },
+  {
+   "type": "markdown",
+   "id": "6d0fc23c42310be3",
+   "text": "[[THE PLAN]]"
+  },
+  {
+   "type": "markdown",
+   "id": "71d1cb3135ad1d53",
+   "text": "[[THE CHALLENGE]]"
+  },
+  {
+   "type": "markdown",
+   "id": "0479d0b7eda0b077",
+   "text": "[[THE RETURN]]"
+  },
+  {
+   "type": "markdown",
+   "id": "99d8d406c563f594",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7b977a113c54567e",
+   "text": "[http://scarvnet.com/DOCS/phase1.htm View] entire document"
+  },
+  {
+   "type": "markdown",
+   "id": "46cc9e71daf59b4e",
+   "text": "Back to [[Phase I]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "INTRODUCTION",
+    "story": []
+   },
+   "date": 1261264553000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "8187abd41be2f6de",
+   "item": {
+    "type": "markdown",
+    "id": "8187abd41be2f6de",
+    "text": "This Introduction summarizes the main aspects of the project."
+   },
+   "date": 1261264553001
+  },
+  {
+   "type": "add",
+   "id": "91ec9626b1186101",
+   "item": {
+    "type": "markdown",
+    "id": "91ec9626b1186101",
+    "text": "[[THE BACKGROUND]]"
+   },
+   "after": "8187abd41be2f6de",
+   "date": 1261264553002
+  },
+  {
+   "type": "add",
+   "id": "17b298dffaaaae1a",
+   "item": {
+    "type": "markdown",
+    "id": "17b298dffaaaae1a",
+    "text": "[[THE TECHNOLOGY]]"
+   },
+   "after": "91ec9626b1186101",
+   "date": 1261264553003
+  },
+  {
+   "type": "add",
+   "id": "ff73b77dac91beaa",
+   "item": {
+    "type": "markdown",
+    "id": "ff73b77dac91beaa",
+    "text": "[[THE OPPORTUNITY]]"
+   },
+   "after": "17b298dffaaaae1a",
+   "date": 1261264553004
+  },
+  {
+   "type": "add",
+   "id": "6d0fc23c42310be3",
+   "item": {
+    "type": "markdown",
+    "id": "6d0fc23c42310be3",
+    "text": "[[THE PLAN]]"
+   },
+   "after": "ff73b77dac91beaa",
+   "date": 1261264553005
+  },
+  {
+   "type": "add",
+   "id": "71d1cb3135ad1d53",
+   "item": {
+    "type": "markdown",
+    "id": "71d1cb3135ad1d53",
+    "text": "[[THE CHALLENGE]]"
+   },
+   "after": "6d0fc23c42310be3",
+   "date": 1261264553006
+  },
+  {
+   "type": "add",
+   "id": "0479d0b7eda0b077",
+   "item": {
+    "type": "markdown",
+    "id": "0479d0b7eda0b077",
+    "text": "[[THE RETURN]]"
+   },
+   "after": "71d1cb3135ad1d53",
+   "date": 1261264553007
+  },
+  {
+   "type": "edit",
+   "id": "8187abd41be2f6de",
+   "item": {
+    "type": "markdown",
+    "id": "8187abd41be2f6de",
+    "text": "> This Introduction summarizes the main aspects of the project.  "
+   },
+   "date": 1261265916000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "99d8d406c563f594",
+   "item": {
+    "type": "markdown",
+    "id": "99d8d406c563f594",
+    "text": "---"
+   },
+   "after": "0479d0b7eda0b077",
+   "date": 1261265916001
+  },
+  {
+   "type": "add",
+   "id": "46cc9e71daf59b4e",
+   "item": {
+    "type": "markdown",
+    "id": "46cc9e71daf59b4e",
+    "text": "Back to [[Phase I]]"
+   },
+   "after": "99d8d406c563f594",
+   "date": 1261265916002
+  },
+  {
+   "type": "add",
+   "id": "7b977a113c54567e",
+   "item": {
+    "type": "markdown",
+    "id": "7b977a113c54567e",
+    "text": "[http://mail.google.com/mail/?ui=2&ik=74b74fd193&view=att&th=125a9ce17378fc41&attid=0.2&disp=vah&zw View] entire document"
+   },
+   "after": "99d8d406c563f594",
+   "date": 1261275733000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "7b977a113c54567e",
+   "item": {
+    "type": "markdown",
+    "id": "7b977a113c54567e",
+    "text": "[http://scarvnet.com/DOCS/phase1.doc View] entire document"
+   },
+   "date": 1261541021000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "7b977a113c54567e",
+   "item": {
+    "type": "markdown",
+    "id": "7b977a113c54567e",
+    "text": "[http://scarvnet.com/DOCS/phase1.htm View] entire document"
+   },
+   "date": 1262497132000,
+   "author": "BillScarver"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "title": "BinaryDifferentials",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "187b623b15950a84",
+   "text": "Differences define our world.  It is differentiation that distinguishes something from nothing and apples from oranges."
+  },
+  {
+   "type": "markdown",
+   "id": "b1a4f2a9a040bc2a",
+   "text": "A binary differential can be conceived or perceived as a dialectal, a Yin Yang, a bit, or a line segment of indeterminate length as it manifests the most basic logical dimension, a discrete differentiation from nothingness."
+  },
+  {
+   "type": "markdown",
+   "id": "50ef09c6f5d24727",
+   "text": "Changes in mathematics go to zero as a limit at infinity. The real world of planets and stars differences, does not manifest these infinities,  in the limit, changes take discrete values in the quantum, a change, or no change, above or below, hotter or colder, up or down, across time or space, depending on [[ReferenceFrame]] according to our [[ExperienceModel]].  All of experience and thus measurement and physics can be reduced to binary differentials.  It was unexpected that all changes perceived turn out to be combinations of multiple binary differentials and that binary differentials are the basic stuff of the information universe in [[InformationPhysics]]."
+  },
+  {
+   "type": "markdown",
+   "id": "2ae35a76c4ebcdb4",
+   "text": "Quantum differential represents the unit action or difference manifest by a unit state change. Wojciech Zurek and Anton Zeilinger showed these correspond to single bit measurements, higher or lower, faster or slower, hotter or colder. We get to answer as many questions as we have quantum differentials. Further, only the questions that are answered are manifest. They represent the basic stuff of both the universe, and of information itself, making them the natural bases for information physics."
+  },
+  {
+   "type": "markdown",
+   "id": "db94ab46fc80ad73",
+   "text": "The binary differential is the [[WikiPedia]]:Sheffer_stroke of the universe.  By equivalence to nand-delays lattices (networks) of binary differentials manifest universal computing."
+  },
+  {
+   "type": "markdown",
+   "id": "764e205d583f5898",
+   "text": "Systems of these are what we ultimately perceive rather than independent quanta. The structure is arbitrary as long as universal computing is manifest in the model as in the universe. The simplest bottom layer consistent with experience is differentials adding or canceling in a common dimension, or defining an independent dimension."
+  },
+  {
+   "type": "markdown",
+   "id": "64d7f2256297b897",
+   "text": "Binary differentials do not inherently possess an absolute direction in space or time.  See [[TheCaseOfTheElectronCollision]].  Perceived orderings depend on [[ReferenceFrame]]."
+  },
+  {
+   "type": "markdown",
+   "id": "537d77b3b7a09e91",
+   "text": "Shannon showed how arbitrary analog signals can be represents discreetly as bits in theory.  The challenge of [[InformationPhysics]] is to understand how our continuous seeming classical realm is manifest from discrete binary differentials."
+  },
+  {
+   "type": "markdown",
+   "id": "38098596517d23b8",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c96fa4703be0fbe3",
+   "text": "[[InformationPhysics]], [[ExperienceModel]], [[InformationUniverse]], [[ItFromShit]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BinaryDifferentials",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "187b623b15950a84",
+   "item": {
+    "type": "markdown",
+    "id": "187b623b15950a84",
+    "text": "Differences define our world.  It is differentiation that distinguishes something from nothing and apples from oranges."
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "b1a4f2a9a040bc2a",
+   "item": {
+    "type": "markdown",
+    "id": "b1a4f2a9a040bc2a",
+    "text": "A binary differential can be conceived or perceived as a dialectal, a Yin Yang, a bit, or a line segment of indeterminate length as it manifests the most basic logical dimension, a discrete differentiation from nothingness."
+   },
+   "after": "187b623b15950a84",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "50ef09c6f5d24727",
+   "item": {
+    "type": "markdown",
+    "id": "50ef09c6f5d24727",
+    "text": "Changes in mathematics go to zero as a limit at infinity. The real world of planets and stars differences, does not manifest these infinities,  in the limit, changes take discrete values in the quantum, a change, or no change, above or below, hotter or colder, up or down, across time or space, depending on [[ReferenceFrame]] according to our [[ExperienceModel]].  All of experience and thus measurement and physics can be reduced to binary differentials.  It was unexpected that all changes perceived turn out to be combinations of multiple binary differentials and that binary differentials are the basic stuff of the information universe in [[InformationPhysics]]."
+   },
+   "after": "b1a4f2a9a040bc2a",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "2ae35a76c4ebcdb4",
+   "item": {
+    "type": "markdown",
+    "id": "2ae35a76c4ebcdb4",
+    "text": "Quantum differential represents the unit action or difference manifest by a unit state change. Wojciech Zurek and Anton Zeilinger showed these correspond to single bit measurements, higher or lower, faster or slower, hotter or colder. We get to answer as many questions as we have quantum differentials. Further, only the questions that are answered are manifest. They represent the basic stuff of both the universe, and of information itself, making them the natural bases for information physics."
+   },
+   "after": "50ef09c6f5d24727",
+   "date": 1151876420004
+  },
+  {
+   "type": "add",
+   "id": "db94ab46fc80ad73",
+   "item": {
+    "type": "markdown",
+    "id": "db94ab46fc80ad73",
+    "text": "The binary differential is the [[WikiPedia]]:Sheffer_stroke of the universe.  By equivalence to nand-delays lattices (networks) of binary differentials manifest universal computing."
+   },
+   "after": "2ae35a76c4ebcdb4",
+   "date": 1151876420005
+  },
+  {
+   "type": "add",
+   "id": "764e205d583f5898",
+   "item": {
+    "type": "markdown",
+    "id": "764e205d583f5898",
+    "text": "Systems of these are what we ultimately perceive rather than independent quanta. The structure is arbitrary as long as universal computing is manifest in the model as in the universe. The simplest bottom layer consistent with experience is differentials adding or canceling in a common dimension, or defining an independent dimension."
+   },
+   "after": "db94ab46fc80ad73",
+   "date": 1151876420006
+  },
+  {
+   "type": "add",
+   "id": "64d7f2256297b897",
+   "item": {
+    "type": "markdown",
+    "id": "64d7f2256297b897",
+    "text": "Binary differentials do not inherently possess an absolute direction in space or time.  See [[TheCaseOfTheElectronCollision]].  Perceived orderings depend on [[ReferenceFrame]]."
+   },
+   "after": "764e205d583f5898",
+   "date": 1151876420007
+  },
+  {
+   "type": "add",
+   "id": "537d77b3b7a09e91",
+   "item": {
+    "type": "markdown",
+    "id": "537d77b3b7a09e91",
+    "text": "Shannon showed how arbitrary analog signals can be represents discreetly as bits in theory.  The challenge of [[InformationPhysics]] is to understand how our continuous seeming classical realm is manifest from discrete binary differentials."
+   },
+   "after": "64d7f2256297b897",
+   "date": 1151876420008
+  },
+  {
+   "type": "add",
+   "id": "38098596517d23b8",
+   "item": {
+    "type": "markdown",
+    "id": "38098596517d23b8",
+    "text": "---"
+   },
+   "after": "537d77b3b7a09e91",
+   "date": 1151876420009
+  },
+  {
+   "type": "add",
+   "id": "c96fa4703be0fbe3",
+   "item": {
+    "type": "markdown",
+    "id": "c96fa4703be0fbe3",
+    "text": "[[InformationPhysics]], [[ExperienceModel]], [[InformationUniverse]], [[ItFromShit]]"
+   },
+   "after": "38098596517d23b8",
+   "date": 1151876420010
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "title": "ManTech",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "407fef9004d556a5",
+   "text": "Phyllis takes a career detour."
+  },
+  {
+   "type": "markdown",
+   "id": "7500c5fa46672649",
+   "text": "In January 2004 Phyllis changed jobs and also took a sabbatical to search out something that would be right for her.  She absolutely loves her job now."
+  },
+  {
+   "type": "markdown",
+   "id": "ab4d1ae872817447",
+   "text": "BACK TO [[BillAndPhyl]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ManTech",
+    "story": []
+   },
+   "date": 1151876434000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "407fef9004d556a5",
+   "item": {
+    "type": "markdown",
+    "id": "407fef9004d556a5",
+    "text": "Phyllis gives [[ManTech]] Corporation a try but ends up back at General Dynamics"
+   },
+   "date": 1151876434001
+  },
+  {
+   "type": "add",
+   "id": "7500c5fa46672649",
+   "item": {
+    "type": "markdown",
+    "id": "7500c5fa46672649",
+    "text": "In January 2004 Phyllis was offered what seemed to be a move upward in Human Resources Management at [[ManTech]] Corporation.  After a month it was obvious that things were not working out as anticipated, so she took a sabbatical to search out something that would be right for her.  Meanwhile, General Dynamics offered an interesting opportunity in the field, which she ended up taking and loves it."
+   },
+   "after": "407fef9004d556a5",
+   "date": 1151876434002
+  },
+  {
+   "type": "add",
+   "id": "ab4d1ae872817447",
+   "item": {
+    "type": "markdown",
+    "id": "ab4d1ae872817447",
+    "text": "BACK TO [[BillAndPhyl]]"
+   },
+   "after": "7500c5fa46672649",
+   "date": 1151876434003
+  },
+  {
+   "type": "edit",
+   "id": "407fef9004d556a5",
+   "item": {
+    "type": "markdown",
+    "id": "407fef9004d556a5",
+    "text": "Phyllis takes a career detour."
+   },
+   "date": 1199319858000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "7500c5fa46672649",
+   "item": {
+    "type": "markdown",
+    "id": "7500c5fa46672649",
+    "text": "In January 2004 Phyllis changed jobs and also took a sabbatical to search out something that would be right for her.  She absolutely loves her job now."
+   },
+   "date": 1199319858001
+  }
+ ]
+}

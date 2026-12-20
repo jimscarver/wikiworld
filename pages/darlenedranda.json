@@ -1,0 +1,144 @@
+{
+ "title": "DarleneDranda",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a55db3446a76d23e",
+   "text": "Greetings==== I am Darlene Dranda, the publisher of [[WineScoop]] and friend of [http://Xanthus.Net http://Xanthus.Net]. For wine reviews, wine stories and entertainment, go to [http://www.winescoop.com http://www.winescoop.com]. To see our Gallery of wine tasting events, go to [http://www.whitescarver.com/gallery/winescoop http://www.whitescarver.com/gallery/winescoop]. To learn more about marketing your products on our site, please send an email to mailto:ddranda@winescoop.com."
+  },
+  {
+   "type": "markdown",
+   "id": "1a7dfaf7905c16b4",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "983ffa167b2a4d64",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a749decf98db923e",
+   "text": "Welcome====  Good luck with [http://WineScoop.com http://WineScoop.com] and your future sites like [http://WineConfidential.com http://WineConfidential.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "1919548f2143574c",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "2e9b1df6d7644f27",
+   "text": "You have registered a number of doamains through the xanthus affiliate http:/TheRealNIC.com.  Please list the domain you have for sponsors to sponsor so that you recover your investment.  Thanks for being a friend to [http://Xanthus.Net http://Xanthus.Net]"
+  },
+  {
+   "type": "markdown",
+   "id": "0915195cffe1c54f",
+   "text": "Cheers==== your friend, -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "f382bbe4622e2e85",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DarleneDranda",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "a55db3446a76d23e",
+   "item": {
+    "type": "markdown",
+    "id": "a55db3446a76d23e",
+    "text": "Greetings==== I am Darlene Dranda, the publisher of [[WineScoop]] and friend of [http://Xanthus.Net http://Xanthus.Net]. For wine reviews, wine stories and entertainment, go to [http://www.winescoop.com http://www.winescoop.com]. To see our Gallery of wine tasting events, go to [http://www.whitescarver.com/gallery/winescoop http://www.whitescarver.com/gallery/winescoop]. To learn more about marketing your products on our site, please send an email to mailto:ddranda@winescoop.com."
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "1a7dfaf7905c16b4",
+   "item": {
+    "type": "markdown",
+    "id": "1a7dfaf7905c16b4",
+    "text": "## =="
+   },
+   "after": "a55db3446a76d23e",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "983ffa167b2a4d64",
+   "item": {
+    "type": "markdown",
+    "id": "983ffa167b2a4d64",
+    "text": "---"
+   },
+   "after": "1a7dfaf7905c16b4",
+   "date": 1151876422003
+  },
+  {
+   "type": "add",
+   "id": "a749decf98db923e",
+   "item": {
+    "type": "markdown",
+    "id": "a749decf98db923e",
+    "text": "Welcome====  Good luck with [http://WineScoop.com http://WineScoop.com] and your future sites like [http://WineConfidential.com http://WineConfidential.com]"
+   },
+   "after": "983ffa167b2a4d64",
+   "date": 1151876422004
+  },
+  {
+   "type": "add",
+   "id": "1919548f2143574c",
+   "item": {
+    "type": "markdown",
+    "id": "1919548f2143574c",
+    "text": "## =="
+   },
+   "after": "a749decf98db923e",
+   "date": 1151876422005
+  },
+  {
+   "type": "add",
+   "id": "2e9b1df6d7644f27",
+   "item": {
+    "type": "markdown",
+    "id": "2e9b1df6d7644f27",
+    "text": "You have registered a number of doamains through the xanthus affiliate http:/TheRealNIC.com.  Please list the domain you have for sponsors to sponsor so that you recover your investment.  Thanks for being a friend to [http://Xanthus.Net http://Xanthus.Net]"
+   },
+   "after": "1919548f2143574c",
+   "date": 1151876422006
+  },
+  {
+   "type": "add",
+   "id": "0915195cffe1c54f",
+   "item": {
+    "type": "markdown",
+    "id": "0915195cffe1c54f",
+    "text": "Cheers==== your friend, -- [[JimScarver]]"
+   },
+   "after": "2e9b1df6d7644f27",
+   "date": 1151876422007
+  },
+  {
+   "type": "add",
+   "id": "f382bbe4622e2e85",
+   "item": {
+    "type": "markdown",
+    "id": "f382bbe4622e2e85",
+    "text": "## =="
+   },
+   "after": "0915195cffe1c54f",
+   "date": 1151876422008
+  }
+ ]
+}

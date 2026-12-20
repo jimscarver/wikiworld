@@ -1,0 +1,235 @@
+{
+ "title": "EquivalencePrinciple",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ba5f2a861dadddd4",
+   "text": "The cornerstone of general relativity is the equivalence principle, by assuming gravitational acceleration was the same as inertial acceleration Einstein was able to expand the theory of Special Relativity to include gravitational systems."
+  },
+  {
+   "type": "markdown",
+   "id": "185071c524525568",
+   "text": "Spacetime geodesics curve in toward masses exhibiting the equivalence principle."
+  },
+  {
+   "type": "markdown",
+   "id": "60d03c0bd7bc123d",
+   "text": "In a sense, at least in part, inertia is the effort it takes for objects to escape their own gravity well according to General Relativity."
+  },
+  {
+   "type": "markdown",
+   "id": "4c9cf8423ec4ca5c",
+   "text": "GR does not explain why but it can be understood from the quantum perspective if you consider that all energy in the quantum propagates only at the speed of light and matter is composed of such energy.  The sum of all the light speed velocity vectors is zero in the rest frame of the object.  The amount of energy you must apply to change the average to a different frame depends on the total energy or mass of the object."
+  },
+  {
+   "type": "markdown",
+   "id": "dcf5b57fa4cef742",
+   "text": "It is easy to see how inertial mass is exhibited in this process. Understanding the gravitational effect is a bit more difficult."
+  },
+  {
+   "type": "markdown",
+   "id": "7d20da250a42adc8",
+   "text": "In GR mass bends space such that energy flowing through/near the mass takes longer to travel than energy going past it at a distance.  This time hysteresis exhibits the gravitational effect, or curving of spacetime."
+  },
+  {
+   "type": "markdown",
+   "id": "3ea711519f3e0c28",
+   "text": "The curvature of space mathematically has the exact same effect as acceleration making gravity equivalent to acceleration."
+  },
+  {
+   "type": "markdown",
+   "id": "d91d1352119239ca",
+   "text": "In the quantum light speed does not change but light travels further instead accounting for the additional delay by travelling in other dimensions orthogonal to our own.  These so called \"curled up\" dimensions are not really curly at all.  they are straight as arrows in other local directions."
+  },
+  {
+   "type": "markdown",
+   "id": "1021bdfaaeddc2ec",
+   "text": "The tricky part is understanding how this internal effect in a mass exhibits gravity external to the mass.  To understand this, first consider, as Wheeler put it, that the vacuum energy is only marginally less energetic than matter, and that it constantly interacts with matter such that the vacuum is shaped by the interaction with matter."
+  },
+  {
+   "type": "markdown",
+   "id": "6c98dd03ad1d0daa",
+   "text": "As Wheeler said, space tells matter how to move, matter tells space how to bend."
+  },
+  {
+   "type": "markdown",
+   "id": "e8ef5703cc5a4cbd",
+   "text": "If we accept that only spacetime exists which is animated by energy then, in the information model, gravity becomes equivalent to local spacetime entropy do to the time delay mass exhibits."
+  },
+  {
+   "type": "markdown",
+   "id": "4ef86bca1c24a032",
+   "text": "The equivalence between gravitational and inertial mass is that they are both a function of the total internal energy of the mass and both due the the bending of space due to the mass.  Understanding how this happens requires examining the nature of the vacuum which resists changes in velocity and mass which resists changes in time together."
+  },
+  {
+   "type": "markdown",
+   "id": "236931972167ef75",
+   "text": "See [[RelativeStateSpace]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "EquivalencePrinciple",
+    "story": []
+   },
+   "date": 1164297141000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "ba5f2a861dadddd4",
+   "item": {
+    "type": "markdown",
+    "id": "ba5f2a861dadddd4",
+    "text": "The cornerstone of general relativity is the equivalence principle, by assuming gravitational acceleration was the same as inergial acceleration Einstein was able to expand the theory of Special Relativity to include gravitational systems."
+   },
+   "date": 1164297141001
+  },
+  {
+   "type": "add",
+   "id": "185071c524525568",
+   "item": {
+    "type": "markdown",
+    "id": "185071c524525568",
+    "text": "Spacetime geodesics curve in toward masses exhibiting the equivalence principle."
+   },
+   "after": "ba5f2a861dadddd4",
+   "date": 1164297141002
+  },
+  {
+   "type": "add",
+   "id": "60d03c0bd7bc123d",
+   "item": {
+    "type": "markdown",
+    "id": "60d03c0bd7bc123d",
+    "text": "In a sense, at least in part, inertia is the effort it takes for objects to escape their own gravity well according to General Relativity."
+   },
+   "after": "185071c524525568",
+   "date": 1164297141003
+  },
+  {
+   "type": "add",
+   "id": "4c9cf8423ec4ca5c",
+   "item": {
+    "type": "markdown",
+    "id": "4c9cf8423ec4ca5c",
+    "text": "GR does not explain why but it can be understood from the quantum perspective if you consider that all energy in the quantum propagates only at the speed of light and matter is composed of such energy.  The sum of all the light speed velocity vectors is zero in the rest frame of the object.  The amount of energy you must apply to change the average to a different frame depends on the total energy or mass of the object."
+   },
+   "after": "60d03c0bd7bc123d",
+   "date": 1164297141004
+  },
+  {
+   "type": "add",
+   "id": "dcf5b57fa4cef742",
+   "item": {
+    "type": "markdown",
+    "id": "dcf5b57fa4cef742",
+    "text": "It is easy to see how inertial mass is exhibited in this process. Understanding the gravitational effect is a bit more difficult."
+   },
+   "after": "4c9cf8423ec4ca5c",
+   "date": 1164297141005
+  },
+  {
+   "type": "add",
+   "id": "7d20da250a42adc8",
+   "item": {
+    "type": "markdown",
+    "id": "7d20da250a42adc8",
+    "text": "In GR mass bends space such that energy flowing through/near the mass takes longer to travel than energy going past it at a distance.  This time hysteresis exhibits the gravitational effect, or curving of spacetime."
+   },
+   "after": "dcf5b57fa4cef742",
+   "date": 1164297141006
+  },
+  {
+   "type": "add",
+   "id": "3ea711519f3e0c28",
+   "item": {
+    "type": "markdown",
+    "id": "3ea711519f3e0c28",
+    "text": "The curvature of space mathematically has the exact same effect as acceleration making gravity equivalent to acceleration."
+   },
+   "after": "7d20da250a42adc8",
+   "date": 1164297141007
+  },
+  {
+   "type": "add",
+   "id": "d91d1352119239ca",
+   "item": {
+    "type": "markdown",
+    "id": "d91d1352119239ca",
+    "text": "In the quantum light speed does not change but light travels further instead accounting for the additional delay by travelling in other dimensions orthogonal to our own.  These so called \"curled up\" dimensions are not really curly at all.  they are straight as arrows in other local directions."
+   },
+   "after": "3ea711519f3e0c28",
+   "date": 1164297141008
+  },
+  {
+   "type": "add",
+   "id": "1021bdfaaeddc2ec",
+   "item": {
+    "type": "markdown",
+    "id": "1021bdfaaeddc2ec",
+    "text": "The tricky part is understanding how this internal effect in a mass exhibits gravity external to the mass.  To understand this, first consider, as Wheeler put it, that the vacuum energy is only marginally less energetic than matter, and that it constantly interacts with matter such that the vacuum is shaped by the interaction with matter."
+   },
+   "after": "d91d1352119239ca",
+   "date": 1164297141009
+  },
+  {
+   "type": "add",
+   "id": "6c98dd03ad1d0daa",
+   "item": {
+    "type": "markdown",
+    "id": "6c98dd03ad1d0daa",
+    "text": "As Wheeler said, space tells matter how to move, matter tells space how to bend."
+   },
+   "after": "1021bdfaaeddc2ec",
+   "date": 1164297141010
+  },
+  {
+   "type": "add",
+   "id": "e8ef5703cc5a4cbd",
+   "item": {
+    "type": "markdown",
+    "id": "e8ef5703cc5a4cbd",
+    "text": "If we accept that only spacetime exists which is animated by energy then, in the information model, gravity becomes equivalent to local spacetime entropy do to the time delay mass exhibits."
+   },
+   "after": "6c98dd03ad1d0daa",
+   "date": 1164297141011
+  },
+  {
+   "type": "add",
+   "id": "4ef86bca1c24a032",
+   "item": {
+    "type": "markdown",
+    "id": "4ef86bca1c24a032",
+    "text": "The equivalence between gravitational and inertial mass is that they are both a function of the total internal energy of the mass and both due the the bending of space due to the mass.  Understanding how this happens requires examining the nature of the vacuum which resists changes in velocity and mass which resists changes in time together."
+   },
+   "after": "e8ef5703cc5a4cbd",
+   "date": 1164297141012
+  },
+  {
+   "type": "add",
+   "id": "236931972167ef75",
+   "item": {
+    "type": "markdown",
+    "id": "236931972167ef75",
+    "text": "See [[RelativeStateSpace]]"
+   },
+   "after": "4ef86bca1c24a032",
+   "date": 1164297141013
+  },
+  {
+   "type": "edit",
+   "id": "ba5f2a861dadddd4",
+   "item": {
+    "type": "markdown",
+    "id": "ba5f2a861dadddd4",
+    "text": "The cornerstone of general relativity is the equivalence principle, by assuming gravitational acceleration was the same as inertial acceleration Einstein was able to expand the theory of Special Relativity to include gravitational systems."
+   },
+   "date": 1164298842000,
+   "author": "JimScarver",
+   "summary": "spelling"
+  }
+ ]
+}

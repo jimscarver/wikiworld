@@ -1,0 +1,176 @@
+{
+ "title": "Sol",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3675d22febdc0782",
+   "text": "Our sun."
+  },
+  {
+   "type": "markdown",
+   "id": "80ea2b964aa64b29",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "bd7ec371283b5c1c",
+   "text": "In what culture?"
+  },
+  {
+   "type": "markdown",
+   "id": "3a02bcf74fabd0d8",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4937c34ce63c39b8",
+   "text": "I think that is latin or greek.  In physics groups SOL usually means [[SpeedOfLight]]."
+  },
+  {
+   "type": "markdown",
+   "id": "a1421d1973140589",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c001af90890a9ad9",
+   "text": "In america, it means \"Shit Out of Luck\"."
+  },
+  {
+   "type": "markdown",
+   "id": "69067b4e907e129a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "3368cc42aefe1e50",
+   "text": "It is the only name ever listed in all the writings I've seen for our Sun, other then Sun. Whether in popular writing or physics papers. The fact that it is an acrynom for [[SpeedOfLight]] I've always found to be quite fitting."
+  },
+  {
+   "type": "markdown",
+   "id": "b64cd1a5885df692",
+   "text": "The other meaning is also sometimes appropriate, I think. :-D"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Sol",
+    "story": []
+   },
+   "date": 1151876440000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3675d22febdc0782",
+   "item": {
+    "type": "markdown",
+    "id": "3675d22febdc0782",
+    "text": "Our sun."
+   },
+   "date": 1151876440001
+  },
+  {
+   "type": "add",
+   "id": "80ea2b964aa64b29",
+   "item": {
+    "type": "markdown",
+    "id": "80ea2b964aa64b29",
+    "text": "---"
+   },
+   "after": "3675d22febdc0782",
+   "date": 1151876440002
+  },
+  {
+   "type": "add",
+   "id": "bd7ec371283b5c1c",
+   "item": {
+    "type": "markdown",
+    "id": "bd7ec371283b5c1c",
+    "text": "In what culture?"
+   },
+   "after": "80ea2b964aa64b29",
+   "date": 1151876440003
+  },
+  {
+   "type": "add",
+   "id": "3a02bcf74fabd0d8",
+   "item": {
+    "type": "markdown",
+    "id": "3a02bcf74fabd0d8",
+    "text": "---"
+   },
+   "after": "bd7ec371283b5c1c",
+   "date": 1151876440004
+  },
+  {
+   "type": "add",
+   "id": "4937c34ce63c39b8",
+   "item": {
+    "type": "markdown",
+    "id": "4937c34ce63c39b8",
+    "text": "I think that is latin or greek.  In physics groups SOL usually means [[SpeedOfLight]]."
+   },
+   "after": "3a02bcf74fabd0d8",
+   "date": 1151876440005
+  },
+  {
+   "type": "add",
+   "id": "a1421d1973140589",
+   "item": {
+    "type": "markdown",
+    "id": "a1421d1973140589",
+    "text": "---"
+   },
+   "after": "4937c34ce63c39b8",
+   "date": 1151876440006
+  },
+  {
+   "type": "add",
+   "id": "c001af90890a9ad9",
+   "item": {
+    "type": "markdown",
+    "id": "c001af90890a9ad9",
+    "text": "In america, it means \"Shit Out of Luck\"."
+   },
+   "after": "a1421d1973140589",
+   "date": 1151876440007
+  },
+  {
+   "type": "add",
+   "id": "69067b4e907e129a",
+   "item": {
+    "type": "markdown",
+    "id": "69067b4e907e129a",
+    "text": "---"
+   },
+   "after": "c001af90890a9ad9",
+   "date": 1151876440008
+  },
+  {
+   "type": "add",
+   "id": "3368cc42aefe1e50",
+   "item": {
+    "type": "markdown",
+    "id": "3368cc42aefe1e50",
+    "text": "It is the only name ever listed in all the writings I've seen for our Sun, other then Sun. Whether in popular writing or physics papers. The fact that it is an acrynom for [[SpeedOfLight]] I've always found to be quite fitting."
+   },
+   "after": "69067b4e907e129a",
+   "date": 1151876440009
+  },
+  {
+   "type": "add",
+   "id": "b64cd1a5885df692",
+   "item": {
+    "type": "markdown",
+    "id": "b64cd1a5885df692",
+    "text": "The other meaning is also sometimes appropriate, I think. :-D"
+   },
+   "after": "3368cc42aefe1e50",
+   "date": 1151876440010
+  }
+ ]
+}

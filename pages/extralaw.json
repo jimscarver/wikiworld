@@ -1,0 +1,48 @@
+{
+ "title": "ExtraLaw",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5a0cae9e843b6b9c",
+   "text": "All laws existing at the moment remain. Laws governing geographical states remain. [[NewLaw]] is an addition to existing Laws, and International Law. If it is in conflict with geographical laws it will have to be resolved in the International Court. The advantage of [[NewLaw]] is that it will carry more moral spirit if it is considered right and proper by the [[AnewGo]] population. It will carry the same weight as a petition or street march if not more."
+  },
+  {
+   "type": "markdown",
+   "id": "f2cce758e334d349",
+   "text": "Understand this is a new concept and a more mature foundation than previous structures."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ExtraLaw",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "5a0cae9e843b6b9c",
+   "item": {
+    "type": "markdown",
+    "id": "5a0cae9e843b6b9c",
+    "text": "All laws existing at the moment remain. Laws governing geographical states remain. [[NewLaw]] is an addition to existing Laws, and International Law. If it is in conflict with geographical laws it will have to be resolved in the International Court. The advantage of [[NewLaw]] is that it will carry more moral spirit if it is considered right and proper by the [[AnewGo]] population. It will carry the same weight as a petition or street march if not more."
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "f2cce758e334d349",
+   "item": {
+    "type": "markdown",
+    "id": "f2cce758e334d349",
+    "text": "Understand this is a new concept and a more mature foundation than previous structures."
+   },
+   "after": "5a0cae9e843b6b9c",
+   "date": 1151876427002
+  }
+ ]
+}

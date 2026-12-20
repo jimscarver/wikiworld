@@ -1,0 +1,96 @@
+{
+ "title": "VotingPeriod",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "e69536dda4455834",
+   "text": "The [[VotingPeriod]] is what happens when a Motion comes to a vote. Voting may not be closed less than one week from the opening of a [[VotingPeriod]], nor more than one and one half months after the opening. Only a Chair may close a [[VotingPeriod]]."
+  },
+  {
+   "type": "markdown",
+   "id": "8817fa769c28dd4f",
+   "text": "The one week [[VotingPeriod]] minimum ensures that you may check only once a week without missing anything. Chairs are encouraged to lengthen the voting period as necessary to provide everyone a chance to vote."
+  },
+  {
+   "type": "markdown",
+   "id": "174642c578d68550",
+   "text": "Note that any member may declare their vote BEFORE the opening of a [[VotingPeriod]]. All such declarations must be made on the page corresponding to the motion. Such declarations may be changed at any time by that member. This allows members to go on vacation or to be out of touch during a [[VotingPeriod]] while still having an influence on questions."
+  },
+  {
+   "type": "markdown",
+   "id": "c7d45bf099a6a5c2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "bde3b05d8ba64f5f",
+   "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "VotingPeriod",
+    "story": []
+   },
+   "date": 1151876444000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "e69536dda4455834",
+   "item": {
+    "type": "markdown",
+    "id": "e69536dda4455834",
+    "text": "The [[VotingPeriod]] is what happens when a Motion comes to a vote. Voting may not be closed less than one week from the opening of a [[VotingPeriod]], nor more than one and one half months after the opening. Only a Chair may close a [[VotingPeriod]]."
+   },
+   "date": 1151876444001
+  },
+  {
+   "type": "add",
+   "id": "8817fa769c28dd4f",
+   "item": {
+    "type": "markdown",
+    "id": "8817fa769c28dd4f",
+    "text": "The one week [[VotingPeriod]] minimum ensures that you may check only once a week without missing anything. Chairs are encouraged to lengthen the voting period as necessary to provide everyone a chance to vote."
+   },
+   "after": "e69536dda4455834",
+   "date": 1151876444002
+  },
+  {
+   "type": "add",
+   "id": "174642c578d68550",
+   "item": {
+    "type": "markdown",
+    "id": "174642c578d68550",
+    "text": "Note that any member may declare their vote BEFORE the opening of a [[VotingPeriod]]. All such declarations must be made on the page corresponding to the motion. Such declarations may be changed at any time by that member. This allows members to go on vacation or to be out of touch during a [[VotingPeriod]] while still having an influence on questions."
+   },
+   "after": "8817fa769c28dd4f",
+   "date": 1151876444003
+  },
+  {
+   "type": "add",
+   "id": "c7d45bf099a6a5c2",
+   "item": {
+    "type": "markdown",
+    "id": "c7d45bf099a6a5c2",
+    "text": "---"
+   },
+   "after": "174642c578d68550",
+   "date": 1151876444004
+  },
+  {
+   "type": "add",
+   "id": "bde3b05d8ba64f5f",
+   "item": {
+    "type": "markdown",
+    "id": "bde3b05d8ba64f5f",
+    "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+   },
+   "after": "c7d45bf099a6a5c2",
+   "date": 1151876444005
+  }
+ ]
+}

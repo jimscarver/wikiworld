@@ -1,0 +1,305 @@
+{
+ "title": "DearDiary.2006-11-10",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "fa563f8f7afec9af",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "10a5d0b0badcf66d",
+   "text": "It's been a hell of a week.  I booked my flights to florida for my dental appt and 2nd excusion on the \"Lucky Duck\" sloop.  I do live [[TheGoodLife]]."
+  },
+  {
+   "type": "markdown",
+   "id": "3df66928dd7b3469",
+   "text": "I did not vote, I am against all the candidates.  I could not even vote against anyone."
+  },
+  {
+   "type": "markdown",
+   "id": "43fccf4e66aeaf25",
+   "text": "I suppose it is my duty to vote against the republicans, as war is stupider than anything.  but I could not bring myself to vote for stupidity at all."
+  },
+  {
+   "type": "markdown",
+   "id": "d90c753480a3006c",
+   "text": "Speaking of stupid, we had vandals with a lot of time on their hands and nothing meaningfull to do.  They totally distroyed wikiworld and initiated a week of hell."
+  },
+  {
+   "type": "markdown",
+   "id": "bbc14e1b7c5ff602",
+   "text": "I manage this system in exchange for free hosting.  We have management software, paid for, so that I should not have much to do in the way of management as i am a poor manager."
+  },
+  {
+   "type": "markdown",
+   "id": "838f42171ac9eda3",
+   "text": "But, in restoring wikiworld, the managment software got really stupid and deleted everything else."
+  },
+  {
+   "type": "markdown",
+   "id": "b69a7a7fccf5affb",
+   "text": "Thank God I made lots of backups.  Well, I'd be stupid not to.  I've been put out of business many times in the last 30 years by hackers.  I'd be rich and famous no doubt otherwize."
+  },
+  {
+   "type": "markdown",
+   "id": "a857df1f0bc7908a",
+   "text": "I sympathize with the vandals because this site represents FREEDOM of thought.  When 4chan was disabled WE made a judgement against others enforsing our idea of [[TheGoodLife]].  1st amendment rights are sacred to me and I allowed that right to be compromized.  Truth, reality, I value.  Self rightousness and judgement I detest."
+  },
+  {
+   "type": "markdown",
+   "id": "88149222c1895b15",
+   "text": "4chan was a good participant for a number of years.  They obeyed our wishes and did not exhibit potentially offensive material here generally.  Offences were most often fixed promptly as wikiworld includes family sites."
+  },
+  {
+   "type": "markdown",
+   "id": "2f1fb510dc84bcf3",
+   "text": "Speaking of spupid, I lost emails and databases three time due to the destructive nature of pleskrestore.  I have lost my credibility as an IT professional."
+  },
+  {
+   "type": "markdown",
+   "id": "61a4f5099768180e",
+   "text": "So why am I happy?  Because life is good beyond my wildest expectations."
+  },
+  {
+   "type": "markdown",
+   "id": "acca046fc3fe57ba",
+   "text": "[http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=2647024 http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=2647024]"
+  },
+  {
+   "type": "markdown",
+   "id": "1d95cc5aee8ee4ca",
+   "text": "I am listening to my own personalized radio station [http://www.pandora.com/?sc=sh161001217090658063 http://www.pandora.com/?sc=sh161001217090658063]"
+  },
+  {
+   "type": "markdown",
+   "id": "a7c6d2e805bb92f6",
+   "text": "I should be sleeping.  i finally enhanced and reenabled all our normal backups today, after a sleepless week of failed recoveries and lost programs twice rewritten."
+  },
+  {
+   "type": "markdown",
+   "id": "cea8e140e82d9823",
+   "text": "[[JimScarver]] 01:20, 10 November 2006 (EST)"
+  },
+  {
+   "type": "markdown",
+   "id": "30df438955d7f96e",
+   "text": "Well they replaced the memory again this morning, hopefully this machine will stay up now."
+  },
+  {
+   "type": "markdown",
+   "id": "09605a3ba804e060",
+   "text": "[[JimScarver]] 20:58, 11 November 2006 (EST)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2006-11-10",
+    "story": []
+   },
+   "date": 1163139627000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "fa563f8f7afec9af",
+   "item": {
+    "type": "markdown",
+    "id": "fa563f8f7afec9af",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1163139627001
+  },
+  {
+   "type": "add",
+   "id": "10a5d0b0badcf66d",
+   "item": {
+    "type": "markdown",
+    "id": "10a5d0b0badcf66d",
+    "text": "It's been a hell of a week.  I booked my flights to florida for my dental appt and 2nd excusion on the \"Lucky Duck\" sloop.  I do live [[TheGoodLife]]."
+   },
+   "after": "fa563f8f7afec9af",
+   "date": 1163139627002
+  },
+  {
+   "type": "add",
+   "id": "3df66928dd7b3469",
+   "item": {
+    "type": "markdown",
+    "id": "3df66928dd7b3469",
+    "text": "I did not vote, I am against all the candidates.  I could not even vote against anyone."
+   },
+   "after": "10a5d0b0badcf66d",
+   "date": 1163139627003
+  },
+  {
+   "type": "add",
+   "id": "43fccf4e66aeaf25",
+   "item": {
+    "type": "markdown",
+    "id": "43fccf4e66aeaf25",
+    "text": "I suppose it is my duty to vote against the republicans, as war is stupider than anything.  but I could not bring myself to vote for stupidity at all."
+   },
+   "after": "3df66928dd7b3469",
+   "date": 1163139627004
+  },
+  {
+   "type": "add",
+   "id": "d90c753480a3006c",
+   "item": {
+    "type": "markdown",
+    "id": "d90c753480a3006c",
+    "text": "Speaking of stupid, we had vandals with a lot of time on their hands and nothing meaningfull to do.  They totally distroyed wikiworld and initiated a week of hell."
+   },
+   "after": "43fccf4e66aeaf25",
+   "date": 1163139627005
+  },
+  {
+   "type": "add",
+   "id": "bbc14e1b7c5ff602",
+   "item": {
+    "type": "markdown",
+    "id": "bbc14e1b7c5ff602",
+    "text": "I manage this system in exchange for free hosting.  We have management software, paid for, so that I should not have much to do in the way of management as i am a poor manager."
+   },
+   "after": "d90c753480a3006c",
+   "date": 1163139627006
+  },
+  {
+   "type": "add",
+   "id": "838f42171ac9eda3",
+   "item": {
+    "type": "markdown",
+    "id": "838f42171ac9eda3",
+    "text": "But, in restoring wikiworld, the managment software got really stupid and deleted everything else."
+   },
+   "after": "bbc14e1b7c5ff602",
+   "date": 1163139627007
+  },
+  {
+   "type": "add",
+   "id": "b69a7a7fccf5affb",
+   "item": {
+    "type": "markdown",
+    "id": "b69a7a7fccf5affb",
+    "text": "Thank God I made lots of backups.  Well, I'd be stupid not to.  I've been put out of business many times in the last 30 years by hackers.  I'd be rich and famous no doubt otherwize."
+   },
+   "after": "838f42171ac9eda3",
+   "date": 1163139627008
+  },
+  {
+   "type": "add",
+   "id": "a857df1f0bc7908a",
+   "item": {
+    "type": "markdown",
+    "id": "a857df1f0bc7908a",
+    "text": "I sympathize with the vandals because this site represents FREEDOM of thought.  When 4chan was disabled WE made a judgement against others enforsing our idea of [[TheGoodLife]].  1st amendment rights are sacred to me and I allowed that right to be compromized.  Truth, reality, I value.  Self rightousness and judgement I detest."
+   },
+   "after": "b69a7a7fccf5affb",
+   "date": 1163139627009
+  },
+  {
+   "type": "add",
+   "id": "88149222c1895b15",
+   "item": {
+    "type": "markdown",
+    "id": "88149222c1895b15",
+    "text": "4chan was a good participant for a number of years.  They obeyed our wishes and did not exhibit potentially offensive material here generally.  Offences were most often fixed promptly as wikiworld includes family sites."
+   },
+   "after": "a857df1f0bc7908a",
+   "date": 1163139627010
+  },
+  {
+   "type": "add",
+   "id": "2f1fb510dc84bcf3",
+   "item": {
+    "type": "markdown",
+    "id": "2f1fb510dc84bcf3",
+    "text": "Speaking of spupid, I lost emails and databases three time due to the destructive nature of pleskrestore.  I have lost my credibility as an IT professional."
+   },
+   "after": "88149222c1895b15",
+   "date": 1163139627011
+  },
+  {
+   "type": "add",
+   "id": "61a4f5099768180e",
+   "item": {
+    "type": "markdown",
+    "id": "61a4f5099768180e",
+    "text": "So why am I happy?  Because life is good beyond my wildest expectations."
+   },
+   "after": "2f1fb510dc84bcf3",
+   "date": 1163139627012
+  },
+  {
+   "type": "add",
+   "id": "acca046fc3fe57ba",
+   "item": {
+    "type": "markdown",
+    "id": "acca046fc3fe57ba",
+    "text": "[http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=2647024 http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=2647024]"
+   },
+   "after": "61a4f5099768180e",
+   "date": 1163139627013
+  },
+  {
+   "type": "add",
+   "id": "1d95cc5aee8ee4ca",
+   "item": {
+    "type": "markdown",
+    "id": "1d95cc5aee8ee4ca",
+    "text": "I am listening to my own personalized radio station [http://www.pandora.com/?sc=sh161001217090658063 http://www.pandora.com/?sc=sh161001217090658063]"
+   },
+   "after": "acca046fc3fe57ba",
+   "date": 1163139627014
+  },
+  {
+   "type": "add",
+   "id": "a7c6d2e805bb92f6",
+   "item": {
+    "type": "markdown",
+    "id": "a7c6d2e805bb92f6",
+    "text": "I should be sleeping.  i finally enhanced and reenabled all our normal backups today, after a sleepless week of failed recoveries and lost programs twice rewritten."
+   },
+   "after": "1d95cc5aee8ee4ca",
+   "date": 1163139627015
+  },
+  {
+   "type": "add",
+   "id": "cea8e140e82d9823",
+   "item": {
+    "type": "markdown",
+    "id": "cea8e140e82d9823",
+    "text": "[[JimScarver]] 01:20, 10 November 2006 (EST)"
+   },
+   "after": "a7c6d2e805bb92f6",
+   "date": 1163139627016
+  },
+  {
+   "type": "add",
+   "id": "30df438955d7f96e",
+   "item": {
+    "type": "markdown",
+    "id": "30df438955d7f96e",
+    "text": "Well they replaced the memory again this morning, hopefully this machine will stay up now."
+   },
+   "after": "cea8e140e82d9823",
+   "date": 1163296686000,
+   "author": "JimScarver",
+   "summary": "DearDiary link fix"
+  },
+  {
+   "type": "add",
+   "id": "09605a3ba804e060",
+   "item": {
+    "type": "markdown",
+    "id": "09605a3ba804e060",
+    "text": "[[JimScarver]] 20:58, 11 November 2006 (EST)"
+   },
+   "after": "30df438955d7f96e",
+   "date": 1163296686001
+  }
+ ]
+}

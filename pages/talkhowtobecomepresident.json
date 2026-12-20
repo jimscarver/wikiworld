@@ -1,0 +1,48 @@
+{
+ "title": "Talk:HowToBecomePresident",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f50155849e9225f2",
+   "text": "I've thought how our Government has taken our freedom's and Country away form us. The only way to get them back is to all run for President. A few of the best will floot to the top and give them hell."
+  },
+  {
+   "type": "code",
+   "id": "2029a4363aa16dbd",
+   "text": "                                               johndaltonemery@aol.com"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:HowToBecomePresident",
+    "story": []
+   },
+   "date": 1169304736000,
+   "author": "64.12.116.201",
+   "summary": "how do you run for president?"
+  },
+  {
+   "type": "add",
+   "id": "f50155849e9225f2",
+   "item": {
+    "type": "markdown",
+    "id": "f50155849e9225f2",
+    "text": "I've thought how our Government has taken our freedom's and Country away form us. The only way to get them back is to all run for President. A few of the best will floot to the top and give them hell."
+   },
+   "date": 1169304736001
+  },
+  {
+   "type": "add",
+   "id": "2029a4363aa16dbd",
+   "item": {
+    "type": "code",
+    "id": "2029a4363aa16dbd",
+    "text": "                                               johndaltonemery@aol.com"
+   },
+   "after": "f50155849e9225f2",
+   "date": 1169304736002
+  }
+ ]
+}

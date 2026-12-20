@@ -1,0 +1,252 @@
+{
+ "title": "InformationLens",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "50b32beba80c045a",
+   "text": "[[ThomasMalone]] mentions [[InformationLens]] on his page."
+  },
+  {
+   "type": "markdown",
+   "id": "36b61127efa3eccd",
+   "text": "Q: What is an [[InformationLens]] and what does it do?"
+  },
+  {
+   "type": "markdown",
+   "id": "15580a9cbbc0d32f",
+   "text": "The Information Lens: An Intelligent System for Information Sharing in Organizations"
+  },
+  {
+   "type": "markdown",
+   "id": "e15a2c9bb806f799",
+   "text": "Problem addressed: efficient means of sharing information"
+  },
+  {
+   "type": "markdown",
+   "id": "8333f04be7182d30",
+   "text": "Current situation:"
+  },
+  {
+   "type": "markdown",
+   "id": "0dcbe060ba39440e",
+   "text": "- Too  much information to share\n- Too many people to share information with.\n- No automated protocal to get information to the people who want/need it\n- &#8220;Junk mail&#8221;"
+  },
+  {
+   "type": "markdown",
+   "id": "269ecfe984d9b01b",
+   "text": "The Information lens is proposed to be a general comprehensive solution that intends to &#8220;Help people filter, sort, and prioritize messages that are already addressed to them, and it also helps them find useful messages they would not otherwise have received.&#8221; (461)"
+  },
+  {
+   "type": "markdown",
+   "id": "b515b3f9b6db7aae",
+   "text": "> Malone, T. W.; Grant, K. R.; Turbak, F. A.; The Information Lens: An Intelligent System for Information Sharing in Organizations; In Human Factors in Computing Systems, CHI'86 Conference Proceedings (Boston, MA); ACM: New York, 1986; pp 1-8.  "
+  },
+  {
+   "type": "markdown",
+   "id": "57e11d04b8be046b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "2290be39ea775cc9",
+   "text": "Sounds like: [http://news.com.com/2100-1023-946952.html http://news.com.com/2100-1023-946952.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "7b34457c80a7a269",
+   "text": "Banter is making a product that learns how a user deals with their email (answers which ones first, just deletes from person X or mention project Y, etc), and appropriately acts that way (moving 'user opens from Person X first' to top of inbox, etc)."
+  },
+  {
+   "type": "markdown",
+   "id": "c621a0af7c32b9b4",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d7d58b49684943df",
+   "text": "Also sounds like [[PubWan]], or guerrilla consumer education.  If so, pleaze count me in"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "InformationLens",
+    "story": []
+   },
+   "date": 1151876430000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "50b32beba80c045a",
+   "item": {
+    "type": "markdown",
+    "id": "50b32beba80c045a",
+    "text": "[[ThomasMalone]] mentions [[InformationLens]] on his page."
+   },
+   "date": 1151876430001
+  },
+  {
+   "type": "add",
+   "id": "36b61127efa3eccd",
+   "item": {
+    "type": "markdown",
+    "id": "36b61127efa3eccd",
+    "text": "Q: What is an [[InformationLens]] and what does it do?"
+   },
+   "after": "50b32beba80c045a",
+   "date": 1151876430002
+  },
+  {
+   "type": "add",
+   "id": "15580a9cbbc0d32f",
+   "item": {
+    "type": "markdown",
+    "id": "15580a9cbbc0d32f",
+    "text": "The Information Lens: An Intelligent System for Information Sharing in Organizations"
+   },
+   "after": "36b61127efa3eccd",
+   "date": 1151876430003
+  },
+  {
+   "type": "add",
+   "id": "e15a2c9bb806f799",
+   "item": {
+    "type": "markdown",
+    "id": "e15a2c9bb806f799",
+    "text": "Problem addressed: efficient means of sharing information"
+   },
+   "after": "15580a9cbbc0d32f",
+   "date": 1151876430004
+  },
+  {
+   "type": "add",
+   "id": "8333f04be7182d30",
+   "item": {
+    "type": "markdown",
+    "id": "8333f04be7182d30",
+    "text": "Current situation:"
+   },
+   "after": "e15a2c9bb806f799",
+   "date": 1151876430005
+  },
+  {
+   "type": "add",
+   "id": "0dcbe060ba39440e",
+   "item": {
+    "type": "markdown",
+    "id": "0dcbe060ba39440e",
+    "text": "- Too  much information to share\n- Too many people to share information with.\n- No automated protocal to get information to the people who want/need it\n- &#8220;Junk mail&#8221;"
+   },
+   "after": "8333f04be7182d30",
+   "date": 1151876430006
+  },
+  {
+   "type": "add",
+   "id": "269ecfe984d9b01b",
+   "item": {
+    "type": "markdown",
+    "id": "269ecfe984d9b01b",
+    "text": "The Information lens is proposed to be a general comprehensive solution that intends to &#8220;Help people filter, sort, and prioritize messages that are already addressed to them, and it also helps them find useful messages they would not otherwise have received.&#8221; (461)"
+   },
+   "after": "0dcbe060ba39440e",
+   "date": 1151876430007
+  },
+  {
+   "type": "add",
+   "id": "b515b3f9b6db7aae",
+   "item": {
+    "type": "markdown",
+    "id": "b515b3f9b6db7aae",
+    "text": "> Malone, T. W.; Grant, K. R.; Turbak, F. A.; The Information Lens: An Intelligent System for Information Sharing in Organizations; In Human Factors in Computing Systems, CHI'86 Conference Proceedings (Boston, MA); ACM: New York, 1986; pp 1-8.  "
+   },
+   "after": "269ecfe984d9b01b",
+   "date": 1151876430008
+  },
+  {
+   "type": "add",
+   "id": "57e11d04b8be046b",
+   "item": {
+    "type": "markdown",
+    "id": "57e11d04b8be046b",
+    "text": "---"
+   },
+   "after": "b515b3f9b6db7aae",
+   "date": 1151876430009
+  },
+  {
+   "type": "add",
+   "id": "2290be39ea775cc9",
+   "item": {
+    "type": "markdown",
+    "id": "2290be39ea775cc9",
+    "text": "Sounds like: [http://news.com.com/2100-1023-946952.html http://news.com.com/2100-1023-946952.html]"
+   },
+   "after": "57e11d04b8be046b",
+   "date": 1151876430010
+  },
+  {
+   "type": "add",
+   "id": "7b34457c80a7a269",
+   "item": {
+    "type": "markdown",
+    "id": "7b34457c80a7a269",
+    "text": "Banter is making a product that learns how a user deals with their email (answers which ones first, just deletes from person X or mention project Y, etc), and appropriately acts that way (moving 'user opens from Person X first' to top of inbox, etc)."
+   },
+   "after": "2290be39ea775cc9",
+   "date": 1151876430011
+  },
+  {
+   "type": "add",
+   "id": "c621a0af7c32b9b4",
+   "item": {
+    "type": "markdown",
+    "id": "c621a0af7c32b9b4",
+    "text": "---"
+   },
+   "after": "7b34457c80a7a269",
+   "date": 1151876430012
+  },
+  {
+   "type": "add",
+   "id": "d7d58b49684943df",
+   "item": {
+    "type": "markdown",
+    "id": "d7d58b49684943df",
+    "text": "Also sounds like [[PubWan]], or guerrilla consumer education.  If so, pleaze count me in===="
+   },
+   "after": "c621a0af7c32b9b4",
+   "date": 1151876430013
+  },
+  {
+   "type": "add",
+   "id": "f3763d1e2a29b1cb",
+   "item": {
+    "type": "markdown",
+    "id": "f3763d1e2a29b1cb",
+    "text": "## =="
+   },
+   "after": "d7d58b49684943df",
+   "date": 1151876430014
+  },
+  {
+   "type": "edit",
+   "id": "d7d58b49684943df",
+   "item": {
+    "type": "markdown",
+    "id": "d7d58b49684943df",
+    "text": "Also sounds like [[PubWan]], or guerrilla consumer education.  If so, pleaze count me in"
+   },
+   "date": 1152220750000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "f3763d1e2a29b1cb",
+   "date": 1152220750001
+  }
+ ]
+}

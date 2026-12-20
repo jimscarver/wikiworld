@@ -1,0 +1,208 @@
+{
+ "title": "PubwanChat",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8af60fb21886689c",
+   "text": "==== proposition: use symbols instead of integers as identifiers."
+  },
+  {
+   "type": "markdown",
+   "id": "46d4d16cb32ffe67",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "1eda3bb6437883a5",
+   "text": "I see we are using integers as identifiers for our entities.  Before we get too far, there are pros and cons to using symbols instead.  A symbol is a unique string.  If we have a unique string we need not assign unique integers."
+  },
+  {
+   "type": "markdown",
+   "id": "75aaf736f409c416",
+   "text": "**pro**: tables become readable and more easily applied with simple tools."
+  },
+  {
+   "type": "markdown",
+   "id": "215f4eab668d98c6",
+   "text": "**con**: symbols can imply multiple meanings, e.g. fast, fast1, fast2."
+  },
+  {
+   "type": "markdown",
+   "id": "f48c0ed4aed34211",
+   "text": "**con**: a human must choose a unique symbol"
+  },
+  {
+   "type": "markdown",
+   "id": "bc9fec3c53787fdf",
+   "text": "**pro**: a unique symbol is usually obvious."
+  },
+  {
+   "type": "markdown",
+   "id": "bfcb4d6c16694627",
+   "text": "**con**: An unique symbol is usually a point of contention between different humans. (Numbers automatically assigned avoid this issue.)"
+  },
+  {
+   "type": "markdown",
+   "id": "b1fb0b42dc75c9f1",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "78b54db6372708d7",
+   "text": "==== requirement: audit trail"
+  },
+  {
+   "type": "markdown",
+   "id": "f6f50706127c6f9b",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "1f16eff135a32336",
+   "text": "We are responsible for our own backups.  A complete dump of structure and data in SQL is a good backup.  We can keep these virbatum on the [[PubWanBackup]] calendar."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PubwanChat",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8af60fb21886689c",
+   "item": {
+    "type": "markdown",
+    "id": "8af60fb21886689c",
+    "text": "==== proposition: use symbols instead of integers as identifiers."
+   },
+   "date": 1151876437001
+  },
+  {
+   "type": "add",
+   "id": "46d4d16cb32ffe67",
+   "item": {
+    "type": "markdown",
+    "id": "46d4d16cb32ffe67",
+    "text": "## =="
+   },
+   "after": "8af60fb21886689c",
+   "date": 1151876437002
+  },
+  {
+   "type": "add",
+   "id": "1eda3bb6437883a5",
+   "item": {
+    "type": "markdown",
+    "id": "1eda3bb6437883a5",
+    "text": "I see we are using integers as identifiers for our entities.  Before we get too far, there are pros and cons to using symbols instead.  A symbol is a unique string.  If we have a unique string we need not assign unique integers."
+   },
+   "after": "46d4d16cb32ffe67",
+   "date": 1151876437003
+  },
+  {
+   "type": "add",
+   "id": "75aaf736f409c416",
+   "item": {
+    "type": "markdown",
+    "id": "75aaf736f409c416",
+    "text": "**pro**: tables become readable and more easily applied with simple tools."
+   },
+   "after": "1eda3bb6437883a5",
+   "date": 1151876437004
+  },
+  {
+   "type": "add",
+   "id": "215f4eab668d98c6",
+   "item": {
+    "type": "markdown",
+    "id": "215f4eab668d98c6",
+    "text": "**con**: symbols can imply multiple meanings, e.g. fast, fast1, fast2."
+   },
+   "after": "75aaf736f409c416",
+   "date": 1151876437005
+  },
+  {
+   "type": "add",
+   "id": "f48c0ed4aed34211",
+   "item": {
+    "type": "markdown",
+    "id": "f48c0ed4aed34211",
+    "text": "**con**: a human must choose a unique symbol"
+   },
+   "after": "215f4eab668d98c6",
+   "date": 1151876437006
+  },
+  {
+   "type": "add",
+   "id": "bc9fec3c53787fdf",
+   "item": {
+    "type": "markdown",
+    "id": "bc9fec3c53787fdf",
+    "text": "**pro**: a unique symbol is usually obvious."
+   },
+   "after": "f48c0ed4aed34211",
+   "date": 1151876437007
+  },
+  {
+   "type": "add",
+   "id": "bfcb4d6c16694627",
+   "item": {
+    "type": "markdown",
+    "id": "bfcb4d6c16694627",
+    "text": "**con**: An unique symbol is usually a point of contention between different humans. (Numbers automatically assigned avoid this issue.)"
+   },
+   "after": "bc9fec3c53787fdf",
+   "date": 1151876437008
+  },
+  {
+   "type": "add",
+   "id": "b1fb0b42dc75c9f1",
+   "item": {
+    "type": "markdown",
+    "id": "b1fb0b42dc75c9f1",
+    "text": "---"
+   },
+   "after": "bfcb4d6c16694627",
+   "date": 1151876437009
+  },
+  {
+   "type": "add",
+   "id": "78b54db6372708d7",
+   "item": {
+    "type": "markdown",
+    "id": "78b54db6372708d7",
+    "text": "==== requirement: audit trail"
+   },
+   "after": "b1fb0b42dc75c9f1",
+   "date": 1151876437010
+  },
+  {
+   "type": "add",
+   "id": "f6f50706127c6f9b",
+   "item": {
+    "type": "markdown",
+    "id": "f6f50706127c6f9b",
+    "text": "## =="
+   },
+   "after": "78b54db6372708d7",
+   "date": 1151876437011
+  },
+  {
+   "type": "add",
+   "id": "1f16eff135a32336",
+   "item": {
+    "type": "markdown",
+    "id": "1f16eff135a32336",
+    "text": "We are responsible for our own backups.  A complete dump of structure and data in SQL is a good backup.  We can keep these virbatum on the [[PubWanBackup]] calendar."
+   },
+   "after": "f6f50706127c6f9b",
+   "date": 1151876437012
+  }
+ ]
+}

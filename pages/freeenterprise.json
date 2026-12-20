@@ -1,0 +1,144 @@
+{
+ "title": "FreeEnterprise",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ab9ddfea4cd00cf1",
+   "text": "Enterprise is not free when we tax income and sales.  Our founding fathers would roll over in their graves if they saw the stupid taxes we added in the last century that restrict, regulate, complicate and tax enterprise in this country."
+  },
+  {
+   "type": "markdown",
+   "id": "f344c805669ccd3f",
+   "text": "A chaotic economic environment, like the world economy, may be predicted by PerturbationTheory.  When we tax its leading positive indicators, it is bound to have fluctuations and downturns."
+  },
+  {
+   "type": "markdown",
+   "id": "e0098bcf86fea292",
+   "text": "If we want cooperative [[Capitalism]] that creates value, exploiting idle or abundant resources, by [[SkinnersLaw]], we should reward it by having no tax and no red tape."
+  },
+  {
+   "type": "markdown",
+   "id": "9274280e887dfda1",
+   "text": "Government taxes put most businesses out of business, the government is the highest paid employee of even small businesses.  It may be okay to tax profits but what sense is their in taxing businesses out of business.  And where the business fails, what right does the government have to be first in line of creditors to get paid?  [[VultureGovernment]] policies and actions must cease."
+  },
+  {
+   "type": "markdown",
+   "id": "0fc5c60dcab5bcc1",
+   "text": "How can be tax sustenance level living?  Would we tax the deer in the forest?  People should have at least [[AnimalRights]]."
+  },
+  {
+   "type": "markdown",
+   "id": "6cbc68a7d23a90ee",
+   "text": "You need a law degree to do business in this country.  The laws fill buildings and buildings.  Ignorance of the law is a reasonable excuse for [[DumbAnimals]] and we should employ affirmative action in enabling business that creates value.  We must expire old law and minimize and simplify new law."
+  },
+  {
+   "type": "markdown",
+   "id": "e5a55858cd025a4e",
+   "text": "Lazy Fare Capitalism is not enough.  In our collaboration called government we must be a responsible consumer, employer and bank.  It is in our interest to reward (no tax) enterprise that creates value, cushion market displacement, and discourage DogEatDogCompetition, [[VultureCapitalism]],  and scarce resource exploitation.  Our success depends on it."
+  },
+  {
+   "type": "markdown",
+   "id": "617f10df0e2644ab",
+   "text": "[http://www.cdfe.org/ http://www.cdfe.org/] %%%[http://www.freeent.com http://www.freeent.com] - the movie... %%%[http://www.freeenterprisesociety.com/ http://www.freeenterprisesociety.com/] %%%[http://www.americanidea.org/ http://www.americanidea.org/] %%%[http://www.free-market.net/ http://www.free-market.net/] %%%[http://www.fff.org/comment/com0204c.asp http://www.fff.org/comment/com0204c.asp] - bashing Bush, April 2002 %%%[http://www.fff.org http://www.fff.org] - Libertarian portal"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "FreeEnterprise",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ab9ddfea4cd00cf1",
+   "item": {
+    "type": "markdown",
+    "id": "ab9ddfea4cd00cf1",
+    "text": "Enterprise is not free when we tax income and sales.  Our founding fathers would roll over in their graves if they saw the stupid taxes we added in the last century that restrict, regulate, complicate and tax enterprise in this country."
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "f344c805669ccd3f",
+   "item": {
+    "type": "markdown",
+    "id": "f344c805669ccd3f",
+    "text": "A chaotic economic environment, like the world economy, may be predicted by PerturbationTheory.  When we tax its leading positive indicators, it is bound to have fluctuations and downturns."
+   },
+   "after": "ab9ddfea4cd00cf1",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "e0098bcf86fea292",
+   "item": {
+    "type": "markdown",
+    "id": "e0098bcf86fea292",
+    "text": "If we want cooperative [[Capitalism]] that creates value, exploiting idle or abundant resources, by [[SkinnersLaw]], we should reward it by having no tax and no red tape."
+   },
+   "after": "f344c805669ccd3f",
+   "date": 1151876427003
+  },
+  {
+   "type": "add",
+   "id": "9274280e887dfda1",
+   "item": {
+    "type": "markdown",
+    "id": "9274280e887dfda1",
+    "text": "Government taxes put most businesses out of business, the government is the highest paid employee of even small businesses.  It may be okay to tax profits but what sense is their in taxing businesses out of business.  And where the business fails, what right does the government have to be first in line of creditors to get paid?  [[VultureGovernment]] policies and actions must cease."
+   },
+   "after": "e0098bcf86fea292",
+   "date": 1151876427004
+  },
+  {
+   "type": "add",
+   "id": "0fc5c60dcab5bcc1",
+   "item": {
+    "type": "markdown",
+    "id": "0fc5c60dcab5bcc1",
+    "text": "How can be tax sustenance level living?  Would we tax the deer in the forest?  People should have at least [[AnimalRights]]."
+   },
+   "after": "9274280e887dfda1",
+   "date": 1151876427005
+  },
+  {
+   "type": "add",
+   "id": "6cbc68a7d23a90ee",
+   "item": {
+    "type": "markdown",
+    "id": "6cbc68a7d23a90ee",
+    "text": "You need a law degree to do business in this country.  The laws fill buildings and buildings.  Ignorance of the law is a reasonable excuse for [[DumbAnimals]] and we should employ affirmative action in enabling business that creates value.  We must expire old law and minimize and simplify new law."
+   },
+   "after": "0fc5c60dcab5bcc1",
+   "date": 1151876427006
+  },
+  {
+   "type": "add",
+   "id": "e5a55858cd025a4e",
+   "item": {
+    "type": "markdown",
+    "id": "e5a55858cd025a4e",
+    "text": "Lazy Fare Capitalism is not enough.  In our collaboration called government we must be a responsible consumer, employer and bank.  It is in our interest to reward (no tax) enterprise that creates value, cushion market displacement, and discourage DogEatDogCompetition, [[VultureCapitalism]],  and scarce resource exploitation.  Our success depends on it."
+   },
+   "after": "6cbc68a7d23a90ee",
+   "date": 1151876427007
+  },
+  {
+   "type": "add",
+   "id": "617f10df0e2644ab",
+   "item": {
+    "type": "markdown",
+    "id": "617f10df0e2644ab",
+    "text": "[http://www.cdfe.org/ http://www.cdfe.org/] %%%[http://www.freeent.com http://www.freeent.com] - the movie... %%%[http://www.freeenterprisesociety.com/ http://www.freeenterprisesociety.com/] %%%[http://www.americanidea.org/ http://www.americanidea.org/] %%%[http://www.free-market.net/ http://www.free-market.net/] %%%[http://www.fff.org/comment/com0204c.asp http://www.fff.org/comment/com0204c.asp] - bashing Bush, April 2002 %%%[http://www.fff.org http://www.fff.org] - Libertarian portal"
+   },
+   "after": "e5a55858cd025a4e",
+   "date": 1151876427008
+  }
+ ]
+}

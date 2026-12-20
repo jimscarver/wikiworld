@@ -1,0 +1,176 @@
+{
+ "title": "WhyAreWeHere",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9533cc6e9ed77798",
+   "text": "In [[InformationPhysics]] there is only one purpose, to defeat entropy."
+  },
+  {
+   "type": "markdown",
+   "id": "43c3507b5c67a89a",
+   "text": "In [[InformationPhysics]] the answer is that existence is participatory, we create each other by indirect self reference."
+  },
+  {
+   "type": "markdown",
+   "id": "db202e07e3f2490c",
+   "text": "No reasonable being would choose destruction over creation."
+  },
+  {
+   "type": "markdown",
+   "id": "def4ee47e7ad0f0a",
+   "text": "Something is better than nothing."
+  },
+  {
+   "type": "markdown",
+   "id": "6b110eef43bc3379",
+   "text": "Our possibilities are limitless."
+  },
+  {
+   "type": "markdown",
+   "id": "1c8fa6db04bca1a4",
+   "text": "--JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "ecfafb3570de5c1b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "fd23fb70adb95d97",
+   "text": "You wish to defeat entropy or merely keep it in check?"
+  },
+  {
+   "type": "markdown",
+   "id": "54c26dca8bdd6563",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "fc44e69905f95009",
+   "text": "There is no creation without destruction in the physical world.  The best we can do is create more value than we destroy, life need not be a zero sum game."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WhyAreWeHere",
+    "story": []
+   },
+   "date": 1151876446000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "9533cc6e9ed77798",
+   "item": {
+    "type": "markdown",
+    "id": "9533cc6e9ed77798",
+    "text": "In [[InformationPhysics]] there is only one purpose, to defeat entropy."
+   },
+   "date": 1151876446001
+  },
+  {
+   "type": "add",
+   "id": "43c3507b5c67a89a",
+   "item": {
+    "type": "markdown",
+    "id": "43c3507b5c67a89a",
+    "text": "In [[InformationPhysics]] the answer is that existence is participatory, we create each other by indirect self reference."
+   },
+   "after": "9533cc6e9ed77798",
+   "date": 1151876446002
+  },
+  {
+   "type": "add",
+   "id": "db202e07e3f2490c",
+   "item": {
+    "type": "markdown",
+    "id": "db202e07e3f2490c",
+    "text": "No reasonable being would choose destruction over creation."
+   },
+   "after": "43c3507b5c67a89a",
+   "date": 1151876446003
+  },
+  {
+   "type": "add",
+   "id": "def4ee47e7ad0f0a",
+   "item": {
+    "type": "markdown",
+    "id": "def4ee47e7ad0f0a",
+    "text": "Something is better than nothing."
+   },
+   "after": "db202e07e3f2490c",
+   "date": 1151876446004
+  },
+  {
+   "type": "add",
+   "id": "6b110eef43bc3379",
+   "item": {
+    "type": "markdown",
+    "id": "6b110eef43bc3379",
+    "text": "Our possibilities are limitless."
+   },
+   "after": "def4ee47e7ad0f0a",
+   "date": 1151876446005
+  },
+  {
+   "type": "add",
+   "id": "1c8fa6db04bca1a4",
+   "item": {
+    "type": "markdown",
+    "id": "1c8fa6db04bca1a4",
+    "text": "--JimScarver"
+   },
+   "after": "6b110eef43bc3379",
+   "date": 1151876446006
+  },
+  {
+   "type": "add",
+   "id": "ecfafb3570de5c1b",
+   "item": {
+    "type": "markdown",
+    "id": "ecfafb3570de5c1b",
+    "text": "---"
+   },
+   "after": "1c8fa6db04bca1a4",
+   "date": 1151876446007
+  },
+  {
+   "type": "add",
+   "id": "fd23fb70adb95d97",
+   "item": {
+    "type": "markdown",
+    "id": "fd23fb70adb95d97",
+    "text": "You wish to defeat entropy or merely keep it in check?"
+   },
+   "after": "ecfafb3570de5c1b",
+   "date": 1151876446008
+  },
+  {
+   "type": "add",
+   "id": "54c26dca8bdd6563",
+   "item": {
+    "type": "markdown",
+    "id": "54c26dca8bdd6563",
+    "text": "---"
+   },
+   "after": "fd23fb70adb95d97",
+   "date": 1151876446009
+  },
+  {
+   "type": "add",
+   "id": "fc44e69905f95009",
+   "item": {
+    "type": "markdown",
+    "id": "fc44e69905f95009",
+    "text": "There is no creation without destruction in the physical world.  The best we can do is create more value than we destroy, life need not be a zero sum game."
+   },
+   "after": "54c26dca8bdd6563",
+   "date": 1151876446010
+  }
+ ]
+}

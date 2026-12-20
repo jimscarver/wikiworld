@@ -1,0 +1,96 @@
+{
+ "title": "LawOfExceptions",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1bab52bbc1dc110f",
+   "text": "The exception proves the rule."
+  },
+  {
+   "type": "markdown",
+   "id": "fd980296abf4079d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "f32ee32ee46d5e8a",
+   "text": "There is an exception to every rule, except this rule."
+  },
+  {
+   "type": "markdown",
+   "id": "bf3a0977749a919f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "60dccb8eca7bd5d3",
+   "text": "On its face, the law of exceptions is absurd according to [[ClassicalLogic]].  Yet it is indeed quite true in that even it has an exception.  In [[Truth]] the statement involves self-reference and is undecidable by Godel.  It is a good example of undecidability and perhaps a basic principle of the nature of [[Truth]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "LawOfExceptions",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1bab52bbc1dc110f",
+   "item": {
+    "type": "markdown",
+    "id": "1bab52bbc1dc110f",
+    "text": "The exception proves the rule."
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "fd980296abf4079d",
+   "item": {
+    "type": "markdown",
+    "id": "fd980296abf4079d",
+    "text": "---"
+   },
+   "after": "1bab52bbc1dc110f",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "f32ee32ee46d5e8a",
+   "item": {
+    "type": "markdown",
+    "id": "f32ee32ee46d5e8a",
+    "text": "There is an exception to every rule, except this rule."
+   },
+   "after": "fd980296abf4079d",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "bf3a0977749a919f",
+   "item": {
+    "type": "markdown",
+    "id": "bf3a0977749a919f",
+    "text": "---"
+   },
+   "after": "f32ee32ee46d5e8a",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "60dccb8eca7bd5d3",
+   "item": {
+    "type": "markdown",
+    "id": "60dccb8eca7bd5d3",
+    "text": "On its face, the law of exceptions is absurd according to [[ClassicalLogic]].  Yet it is indeed quite true in that even it has an exception.  In [[Truth]] the statement involves self-reference and is undecidable by Godel.  It is a good example of undecidability and perhaps a basic principle of the nature of [[Truth]]."
+   },
+   "after": "bf3a0977749a919f",
+   "date": 1151876433005
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "title": "Phyllis' Place",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "52a9cf7e701e49af",
+   "text": "[http://www.facebook.com/people/Phyllis_Whitescarver/1059677910 Phyl's FaceBook] - [http://www.myspace.com/phylby Phyl's MySpace] - [http://www.whitescarver.com/gallery/BillAndPhyl **Our Pics**]"
+  },
+  {
+   "type": "markdown",
+   "id": "1c1989f9404bd6d1",
+   "text": "[[BillAndPhyl]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Phyllis' Place",
+    "story": []
+   },
+   "date": 1240807625000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "52a9cf7e701e49af",
+   "item": {
+    "type": "markdown",
+    "id": "52a9cf7e701e49af",
+    "text": "[http://www.facebook.com/people/Phyllis_Whitescarver/1059677910 Phyl's FaceBook] - [http://www.myspace.com/phylby Phyl's MySpace] - [http://www.whitescarver.com/gallery/BillAndPhyl **Our Pics**]"
+   },
+   "date": 1240807625001
+  },
+  {
+   "type": "add",
+   "id": "1c1989f9404bd6d1",
+   "item": {
+    "type": "markdown",
+    "id": "1c1989f9404bd6d1",
+    "text": "[[BillAndPhyl]]"
+   },
+   "after": "52a9cf7e701e49af",
+   "date": 1240807625002
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "RepresentativesOfTheWorld",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a7ea363db1898844",
+   "text": "The representative system being discussed in [[AnewGoCongress]] can be used for [[USW]]."
+  },
+  {
+   "type": "markdown",
+   "id": "8204a13913b9fd17",
+   "text": "Representation by interest, not only geography."
+  },
+  {
+   "type": "markdown",
+   "id": "1dc77a4b76da3fc5",
+   "text": "The representatives of the world aims to accurately reflect the will of the stake holders in any issue, by individually selected representatives, voting and polling."
+  },
+  {
+   "type": "markdown",
+   "id": "1fc0dca349dcc9f6",
+   "text": "Objective criteria is utilized in selecting the most representative representation for the stake holders."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RepresentativesOfTheWorld",
+    "story": []
+   },
+   "date": 1151876439000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "a7ea363db1898844",
+   "item": {
+    "type": "markdown",
+    "id": "a7ea363db1898844",
+    "text": "The representative system being discussed in [[AnewGoCongress]] can be used for [[USW]]."
+   },
+   "date": 1151876439001
+  },
+  {
+   "type": "add",
+   "id": "8204a13913b9fd17",
+   "item": {
+    "type": "markdown",
+    "id": "8204a13913b9fd17",
+    "text": "Representation by interest, not only geography."
+   },
+   "after": "a7ea363db1898844",
+   "date": 1151876439002
+  },
+  {
+   "type": "add",
+   "id": "1dc77a4b76da3fc5",
+   "item": {
+    "type": "markdown",
+    "id": "1dc77a4b76da3fc5",
+    "text": "The representatives of the world aims to accurately reflect the will of the stake holders in any issue, by individually selected representatives, voting and polling."
+   },
+   "after": "8204a13913b9fd17",
+   "date": 1151876439003
+  },
+  {
+   "type": "add",
+   "id": "1fc0dca349dcc9f6",
+   "item": {
+    "type": "markdown",
+    "id": "1fc0dca349dcc9f6",
+    "text": "Objective criteria is utilized in selecting the most representative representation for the stake holders."
+   },
+   "after": "1dc77a4b76da3fc5",
+   "date": 1151876439004
+  }
+ ]
+}

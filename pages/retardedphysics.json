@@ -1,0 +1,608 @@
+{
+ "title": "RetardedPhysics",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "bfcbaaf0298d0e44",
+   "text": "Something is sometimes nothing, relative to some other something.  Nothing is sometimes something, relative to some other nothing.  Without this, there would be nothing: neither nothing, nor something.  Nothing and something are equivalent.  Nothing and something are subject to a relativity -- one that encompasses Einstein's relativity in the same way that Einstein's relativity encompasses (and revises) Newton's relativity.  To put it another way, information is not always information.  A lack of information can be informative, from a certain point of view.  What is a source of information from one point of view might not be from another.  The important thing is that, wherever you are, some things manifest themselves to you, and they comprise your universe.  No matter that those things that manifest themselves have as much right to call themselves nothing as any nothing out there; your universe need only, and can only, be real for you."
+  },
+  {
+   "type": "markdown",
+   "id": "8cab8fcf57d49097",
+   "text": "-OutRadulous"
+  },
+  {
+   "type": "markdown",
+   "id": "d74fe6cf56ef3e1f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "08d84f26c60ba55f",
+   "text": "Nothing is sort of like the empty set."
+  },
+  {
+   "type": "markdown",
+   "id": "2dc2466122dc6d44",
+   "text": "Using set theory we can construct a general purpose logical system based on the empty set, {}.  We can, for example, construct the integers 0, 1, 2, 3 as {},  {{},{}}, {{},{},{}}, and set operations become arithmetic operations.  We can map integers to letters, words, or whatever.  Adding an order of evaluation (time) to the logical operations of set theory you can do general purpose computing. Any logical structure in any language, such as the universe, can be manifest."
+  },
+  {
+   "type": "markdown",
+   "id": "a8fe379cc4166d2d",
+   "text": "-JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "119312917ef1399f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "06efbd59b443aa74",
+   "text": "Using the empty set instead of integers is just playing with symbols.  Aren't you confusing semantics with physics if you venture to say that the existence of an alternate and equivalent mathematical language explains the relativity between somethingness and nothingness in nature?  If empty set constructs are equivalent to integer math, then both languages ought to reveal the same notions about the underlying reality, no?"
+  },
+  {
+   "type": "markdown",
+   "id": "837887a2e2be40c7",
+   "text": "-OutRadulous     Now I'm going to make [[ItFromShit]]"
+  },
+  {
+   "type": "markdown",
+   "id": "7b8c74d20975f4ad",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a849693eaf51b4cc",
+   "text": "[[LorraineLee]] asks: \"What advantage does your set theoretic construction of positive integers have over Peano's postulates?\""
+  },
+  {
+   "type": "markdown",
+   "id": "ce0c26c676acb887",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "48eb280cf027d2ce",
+   "text": "They are equivalent.  You could write a very similar set of postulates for the empty set sequence, if you were bored enough. [[OutRadulous]]"
+  },
+  {
+   "type": "markdown",
+   "id": "66c49c4248d00a9e",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8f3e7506da7b3aa6",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7f3fcb900f67407e",
+   "text": "Nothing is nothing, but the sum of the parts is less then the whole.  The participatory universe is less than nothing.  It's existance is based on the missing information.  Existance is a mistake. -JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "57a016ffd70be8ac",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8e3665fe900c38de",
+   "text": "Couldn't you just as easily say that the participatory universe is less than everything?  A mistake in a perfect everything would produce a substantively equivalent universe, no? -OutRadulous"
+  },
+  {
+   "type": "markdown",
+   "id": "a243b0a4a583ad95",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "9c94ae77b8d53563",
+   "text": "Not really. It is not a [[ZeroSumGame]], it is a negative sum game.  Everything would be nothing.  Nothing is nothing, not everything.  The manifest universe is  errors in nothingness, less than nothing, lower than shit. We don't notice that it is less than nothing, being less than nothing is different from nothing and is something after all.   -JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "428e5a18ec28ea40",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "5b21fd79ad1e7d1a",
+   "text": "the relativity of this conversation is equal to the proportions in which it is enclosed in; this edit size being, H22, W80. to confine ideas to a certain space is to limit it's value in every day life. due to these constrictions, i find it completely impossile to attempt the exploration of physical evidence of any said \"relativity\" rendering this conversation null. UNLESS, of course, you were to bring up the point of \"fractured dilemma\" - in which the entire discussion would be tranferred over into a mock-situation of what-if's and who-knows. i am prepared to contradict any person who cannot defend their argument and anyone who feels they have been prematurely outted from their closets."
+  },
+  {
+   "type": "markdown",
+   "id": "fce67b7fec9eb8e2",
+   "text": "[[InCrudiBull]]"
+  },
+  {
+   "type": "markdown",
+   "id": "8d719cff57926395",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "41ef5576b07e2b1c",
+   "text": "Dear [[InCrudiBull]],"
+  },
+  {
+   "type": "markdown",
+   "id": "971d523e441851b5",
+   "text": "Perhaps the limitations imposed by finite strings of words should be discussed in a new group, LanguageIsLimited, or something of that order.  Since the work I originally put on this page consisted an assertion, then I think responses in the form of retorts would be most productive.  To say that such assertions are worthless, given that they are finite strings used in an attempt to describe something infinite, is to defeat the purpose of this group.  To invoke this 'fractured dilemma' of which you speak, and which I have never heard of, would simply change the work from an assertion to a hypothetical scenario.  Such a transformation wouldn't alter the substance of the discussion; it would only confuse the language and lead to more typing.  For me, if not for you, this has already been a successful exploration of relativity, as it has generated thoughtful and worthwhile responses.  You say this conversation is null.  I say that's what makes it something. -OutRadulous now I will make [[ManifestDestiny]]"
+  },
+  {
+   "type": "markdown",
+   "id": "f792966f60cc730f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d98e469ee49df3b3",
+   "text": "By changing the conversation from the concept to hypothetical, it allows those who do not grasp the concept itself something to grasp. This can allow for further jumps of intution from the example/hypothetical to and understanding of the concept itself."
+  },
+  {
+   "type": "markdown",
+   "id": "430913c109ec45e1",
+   "text": "Of course, the debate does tends to side-track about the examples and their specifics, rather then the original concept. And this side-tracking action is an excellent way to shoot down the original concept 'by association'."
+  },
+  {
+   "type": "markdown",
+   "id": "9d85b6ffb28cd954",
+   "text": "You haven't made [[ManifestDestiny]] yet. We are still waiting. ;-) ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "90f16b16a79d0c69",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "17f23e13dc1ec660",
+   "text": "====News flash!"
+  },
+  {
+   "type": "markdown",
+   "id": "e1cef3af9c207d58",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "81fd9d9f3aa4ce9c",
+   "text": "Quantum mechanics has reveiled that objects in the universe create eachother in a participatory fashion.  Further examination reveils that they do so through deception and secrets.  Objects receive and transmit information like repeaters, but they delay and distort the information they mirror.  They are in fact manifest only by their inept information propogation.  Interations between objects are not witnessed by any other observers creating a secret world not manifest in any larger context. This conspiracy participates in limiting what is manifest."
+  },
+  {
+   "type": "markdown",
+   "id": "a111042ea4b25bd3",
+   "text": "The deceptiveness of existence is however what is manifest.  As the universe contains no perfect information decoder that perceives everthing and propogates it completely and accurately into the future all that exists are the remaining lies and deception."
+  },
+  {
+   "type": "markdown",
+   "id": "a16e09850ec580f9",
+   "text": "This turns out to be a boon for information physicists who need not model all that might happen, only how it is propogated."
+  },
+  {
+   "type": "markdown",
+   "id": "a7cfd33ea355be34",
+   "text": "-JimScarver"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RetardedPhysics",
+    "story": []
+   },
+   "date": 1151876439000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "bfcbaaf0298d0e44",
+   "item": {
+    "type": "markdown",
+    "id": "bfcbaaf0298d0e44",
+    "text": "Something is sometimes nothing, relative to some other something.  Nothing is sometimes something, relative to some other nothing.  Without this, there would be nothing: neither nothing, nor something.  Nothing and something are equivalent.  Nothing and something are subject to a relativity -- one that encompasses Einstein's relativity in the same way that Einstein's relativity encompasses (and revises) Newton's relativity.  To put it another way, information is not always information.  A lack of information can be informative, from a certain point of view.  What is a source of information from one point of view might not be from another.  The important thing is that, wherever you are, some things manifest themselves to you, and they comprise your universe.  No matter that those things that manifest themselves have as much right to call themselves nothing as any nothing out there; your universe need only, and can only, be real for you."
+   },
+   "date": 1151876439001
+  },
+  {
+   "type": "add",
+   "id": "8cab8fcf57d49097",
+   "item": {
+    "type": "markdown",
+    "id": "8cab8fcf57d49097",
+    "text": "-OutRadulous"
+   },
+   "after": "bfcbaaf0298d0e44",
+   "date": 1151876439002
+  },
+  {
+   "type": "add",
+   "id": "d74fe6cf56ef3e1f",
+   "item": {
+    "type": "markdown",
+    "id": "d74fe6cf56ef3e1f",
+    "text": "---"
+   },
+   "after": "8cab8fcf57d49097",
+   "date": 1151876439003
+  },
+  {
+   "type": "add",
+   "id": "08d84f26c60ba55f",
+   "item": {
+    "type": "markdown",
+    "id": "08d84f26c60ba55f",
+    "text": "Nothing is sort of like the empty set."
+   },
+   "after": "d74fe6cf56ef3e1f",
+   "date": 1151876439004
+  },
+  {
+   "type": "add",
+   "id": "2dc2466122dc6d44",
+   "item": {
+    "type": "markdown",
+    "id": "2dc2466122dc6d44",
+    "text": "Using set theory we can construct a general purpose logical system based on the empty set, {}.  We can, for example, construct the integers 0, 1, 2, 3 as {},  {{},{}}, {{},{},{}}, and set operations become arithmetic operations.  We can map integers to letters, words, or whatever.  Adding an order of evaluation (time) to the logical operations of set theory you can do general purpose computing. Any logical structure in any language, such as the universe, can be manifest."
+   },
+   "after": "08d84f26c60ba55f",
+   "date": 1151876439005
+  },
+  {
+   "type": "add",
+   "id": "a8fe379cc4166d2d",
+   "item": {
+    "type": "markdown",
+    "id": "a8fe379cc4166d2d",
+    "text": "-JimScarver"
+   },
+   "after": "2dc2466122dc6d44",
+   "date": 1151876439006
+  },
+  {
+   "type": "add",
+   "id": "119312917ef1399f",
+   "item": {
+    "type": "markdown",
+    "id": "119312917ef1399f",
+    "text": "---"
+   },
+   "after": "a8fe379cc4166d2d",
+   "date": 1151876439007
+  },
+  {
+   "type": "add",
+   "id": "06efbd59b443aa74",
+   "item": {
+    "type": "markdown",
+    "id": "06efbd59b443aa74",
+    "text": "Using the empty set instead of integers is just playing with symbols.  Aren't you confusing semantics with physics if you venture to say that the existence of an alternate and equivalent mathematical language explains the relativity between somethingness and nothingness in nature?  If empty set constructs are equivalent to integer math, then both languages ought to reveal the same notions about the underlying reality, no?"
+   },
+   "after": "119312917ef1399f",
+   "date": 1151876439008
+  },
+  {
+   "type": "add",
+   "id": "837887a2e2be40c7",
+   "item": {
+    "type": "markdown",
+    "id": "837887a2e2be40c7",
+    "text": "-OutRadulous     Now I'm going to make [[ItFromShit]]"
+   },
+   "after": "06efbd59b443aa74",
+   "date": 1151876439009
+  },
+  {
+   "type": "add",
+   "id": "7b8c74d20975f4ad",
+   "item": {
+    "type": "markdown",
+    "id": "7b8c74d20975f4ad",
+    "text": "---"
+   },
+   "after": "837887a2e2be40c7",
+   "date": 1151876439010
+  },
+  {
+   "type": "add",
+   "id": "a849693eaf51b4cc",
+   "item": {
+    "type": "markdown",
+    "id": "a849693eaf51b4cc",
+    "text": "[[LorraineLee]] asks: \"What advantage does your set theoretic construction of positive integers have over Peano's postulates?\""
+   },
+   "after": "7b8c74d20975f4ad",
+   "date": 1151876439011
+  },
+  {
+   "type": "add",
+   "id": "ce0c26c676acb887",
+   "item": {
+    "type": "markdown",
+    "id": "ce0c26c676acb887",
+    "text": "---"
+   },
+   "after": "a849693eaf51b4cc",
+   "date": 1151876439012
+  },
+  {
+   "type": "add",
+   "id": "48eb280cf027d2ce",
+   "item": {
+    "type": "markdown",
+    "id": "48eb280cf027d2ce",
+    "text": "They are equivalent.  You could write a very similar set of postulates for the empty set sequence, if you were bored enough. [[OutRadulous]]"
+   },
+   "after": "ce0c26c676acb887",
+   "date": 1151876439013
+  },
+  {
+   "type": "add",
+   "id": "66c49c4248d00a9e",
+   "item": {
+    "type": "markdown",
+    "id": "66c49c4248d00a9e",
+    "text": "---"
+   },
+   "after": "48eb280cf027d2ce",
+   "date": 1151876439014
+  },
+  {
+   "type": "add",
+   "id": "8f3e7506da7b3aa6",
+   "item": {
+    "type": "markdown",
+    "id": "8f3e7506da7b3aa6",
+    "text": "---"
+   },
+   "after": "66c49c4248d00a9e",
+   "date": 1151876439015
+  },
+  {
+   "type": "add",
+   "id": "7f3fcb900f67407e",
+   "item": {
+    "type": "markdown",
+    "id": "7f3fcb900f67407e",
+    "text": "Nothing is nothing, but the sum of the parts is less then the whole.  The participatory universe is less than nothing.  It's existance is based on the missing information.  Existance is a mistake. -JimScarver"
+   },
+   "after": "8f3e7506da7b3aa6",
+   "date": 1151876439016
+  },
+  {
+   "type": "add",
+   "id": "57a016ffd70be8ac",
+   "item": {
+    "type": "markdown",
+    "id": "57a016ffd70be8ac",
+    "text": "---"
+   },
+   "after": "7f3fcb900f67407e",
+   "date": 1151876439017
+  },
+  {
+   "type": "add",
+   "id": "8e3665fe900c38de",
+   "item": {
+    "type": "markdown",
+    "id": "8e3665fe900c38de",
+    "text": "Couldn't you just as easily say that the participatory universe is less than everything?  A mistake in a perfect everything would produce a substantively equivalent universe, no? -OutRadulous"
+   },
+   "after": "57a016ffd70be8ac",
+   "date": 1151876439018
+  },
+  {
+   "type": "add",
+   "id": "a243b0a4a583ad95",
+   "item": {
+    "type": "markdown",
+    "id": "a243b0a4a583ad95",
+    "text": "---"
+   },
+   "after": "8e3665fe900c38de",
+   "date": 1151876439019
+  },
+  {
+   "type": "add",
+   "id": "9c94ae77b8d53563",
+   "item": {
+    "type": "markdown",
+    "id": "9c94ae77b8d53563",
+    "text": "Not really. It is not a [[ZeroSumGame]], it is a negative sum game.  Everything would be nothing.  Nothing is nothing, not everything.  The manifest universe is  errors in nothingness, less than nothing, lower than shit. We don't notice that it is less than nothing, being less than nothing is different from nothing and is something after all.   -JimScarver"
+   },
+   "after": "a243b0a4a583ad95",
+   "date": 1151876439020
+  },
+  {
+   "type": "add",
+   "id": "428e5a18ec28ea40",
+   "item": {
+    "type": "markdown",
+    "id": "428e5a18ec28ea40",
+    "text": "---"
+   },
+   "after": "9c94ae77b8d53563",
+   "date": 1151876439021
+  },
+  {
+   "type": "add",
+   "id": "5b21fd79ad1e7d1a",
+   "item": {
+    "type": "markdown",
+    "id": "5b21fd79ad1e7d1a",
+    "text": "the relativity of this conversation is equal to the proportions in which it is enclosed in; this edit size being, H22, W80. to confine ideas to a certain space is to limit it's value in every day life. due to these constrictions, i find it completely impossile to attempt the exploration of physical evidence of any said \"relativity\" rendering this conversation null. UNLESS, of course, you were to bring up the point of \"fractured dilemma\" - in which the entire discussion would be tranferred over into a mock-situation of what-if's and who-knows. i am prepared to contradict any person who cannot defend their argument and anyone who feels they have been prematurely outted from their closets."
+   },
+   "after": "428e5a18ec28ea40",
+   "date": 1151876439022
+  },
+  {
+   "type": "add",
+   "id": "fce67b7fec9eb8e2",
+   "item": {
+    "type": "markdown",
+    "id": "fce67b7fec9eb8e2",
+    "text": "[[InCrudiBull]]"
+   },
+   "after": "5b21fd79ad1e7d1a",
+   "date": 1151876439023
+  },
+  {
+   "type": "add",
+   "id": "8d719cff57926395",
+   "item": {
+    "type": "markdown",
+    "id": "8d719cff57926395",
+    "text": "---"
+   },
+   "after": "fce67b7fec9eb8e2",
+   "date": 1151876439024
+  },
+  {
+   "type": "add",
+   "id": "41ef5576b07e2b1c",
+   "item": {
+    "type": "markdown",
+    "id": "41ef5576b07e2b1c",
+    "text": "Dear [[InCrudiBull]],"
+   },
+   "after": "8d719cff57926395",
+   "date": 1151876439025
+  },
+  {
+   "type": "add",
+   "id": "971d523e441851b5",
+   "item": {
+    "type": "markdown",
+    "id": "971d523e441851b5",
+    "text": "Perhaps the limitations imposed by finite strings of words should be discussed in a new group, LanguageIsLimited, or something of that order.  Since the work I originally put on this page consisted an assertion, then I think responses in the form of retorts would be most productive.  To say that such assertions are worthless, given that they are finite strings used in an attempt to describe something infinite, is to defeat the purpose of this group.  To invoke this 'fractured dilemma' of which you speak, and which I have never heard of, would simply change the work from an assertion to a hypothetical scenario.  Such a transformation wouldn't alter the substance of the discussion; it would only confuse the language and lead to more typing.  For me, if not for you, this has already been a successful exploration of relativity, as it has generated thoughtful and worthwhile responses.  You say this conversation is null.  I say that's what makes it something. -OutRadulous now I will make [[ManifestDestiny]]"
+   },
+   "after": "41ef5576b07e2b1c",
+   "date": 1151876439026
+  },
+  {
+   "type": "add",
+   "id": "f792966f60cc730f",
+   "item": {
+    "type": "markdown",
+    "id": "f792966f60cc730f",
+    "text": "---"
+   },
+   "after": "971d523e441851b5",
+   "date": 1151876439027
+  },
+  {
+   "type": "add",
+   "id": "d98e469ee49df3b3",
+   "item": {
+    "type": "markdown",
+    "id": "d98e469ee49df3b3",
+    "text": "By changing the conversation from the concept to hypothetical, it allows those who do not grasp the concept itself something to grasp. This can allow for further jumps of intution from the example/hypothetical to and understanding of the concept itself."
+   },
+   "after": "f792966f60cc730f",
+   "date": 1151876439028
+  },
+  {
+   "type": "add",
+   "id": "430913c109ec45e1",
+   "item": {
+    "type": "markdown",
+    "id": "430913c109ec45e1",
+    "text": "Of course, the debate does tends to side-track about the examples and their specifics, rather then the original concept. And this side-tracking action is an excellent way to shoot down the original concept 'by association'."
+   },
+   "after": "d98e469ee49df3b3",
+   "date": 1151876439029
+  },
+  {
+   "type": "add",
+   "id": "9d85b6ffb28cd954",
+   "item": {
+    "type": "markdown",
+    "id": "9d85b6ffb28cd954",
+    "text": "You haven't made [[ManifestDestiny]] yet. We are still waiting. ;-) ---StarPilot"
+   },
+   "after": "430913c109ec45e1",
+   "date": 1151876439030
+  },
+  {
+   "type": "add",
+   "id": "90f16b16a79d0c69",
+   "item": {
+    "type": "markdown",
+    "id": "90f16b16a79d0c69",
+    "text": "---"
+   },
+   "after": "9d85b6ffb28cd954",
+   "date": 1151876439031
+  },
+  {
+   "type": "add",
+   "id": "17f23e13dc1ec660",
+   "item": {
+    "type": "markdown",
+    "id": "17f23e13dc1ec660",
+    "text": "====News flash!"
+   },
+   "after": "90f16b16a79d0c69",
+   "date": 1151876439032
+  },
+  {
+   "type": "add",
+   "id": "e1cef3af9c207d58",
+   "item": {
+    "type": "markdown",
+    "id": "e1cef3af9c207d58",
+    "text": "## =="
+   },
+   "after": "17f23e13dc1ec660",
+   "date": 1151876439033
+  },
+  {
+   "type": "add",
+   "id": "81fd9d9f3aa4ce9c",
+   "item": {
+    "type": "markdown",
+    "id": "81fd9d9f3aa4ce9c",
+    "text": "Quantum mechanics has reveiled that objects in the universe create eachother in a participatory fashion.  Further examination reveils that they do so through deception and secrets.  Objects receive and transmit information like repeaters, but they delay and distort the information they mirror.  They are in fact manifest only by their inept information propogation.  Interations between objects are not witnessed by any other observers creating a secret world not manifest in any larger context. This conspiracy participates in limiting what is manifest."
+   },
+   "after": "e1cef3af9c207d58",
+   "date": 1151876439034
+  },
+  {
+   "type": "add",
+   "id": "a111042ea4b25bd3",
+   "item": {
+    "type": "markdown",
+    "id": "a111042ea4b25bd3",
+    "text": "The deceptiveness of existence is however what is manifest.  As the universe contains no perfect information decoder that perceives everthing and propogates it completely and accurately into the future all that exists are the remaining lies and deception."
+   },
+   "after": "81fd9d9f3aa4ce9c",
+   "date": 1151876439035
+  },
+  {
+   "type": "add",
+   "id": "a16e09850ec580f9",
+   "item": {
+    "type": "markdown",
+    "id": "a16e09850ec580f9",
+    "text": "This turns out to be a boon for information physicists who need not model all that might happen, only how it is propogated."
+   },
+   "after": "a111042ea4b25bd3",
+   "date": 1151876439036
+  },
+  {
+   "type": "add",
+   "id": "a7cfd33ea355be34",
+   "item": {
+    "type": "markdown",
+    "id": "a7cfd33ea355be34",
+    "text": "-JimScarver"
+   },
+   "after": "a16e09850ec580f9",
+   "date": 1151876439037
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "title": "LindaRogers",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f5cb833bb735ed22",
+   "text": "## About Linda Rogers"
+  },
+  {
+   "type": "markdown",
+   "id": "4fc62bcaf00e2f7a",
+   "text": "Email: lrogers@soundstreams.ca"
+  },
+  {
+   "type": "markdown",
+   "id": "25846926ecd527fa",
+   "text": "Linda Rogers came across [[WikiWorld]] mentioned on the Meta Network and came and had a look.  Your community looks interesting but maybe too hightech for me.  I'm an arts administrator who is considered a computer geek in my world but....."
+  },
+  {
+   "type": "markdown",
+   "id": "f38a770a04115d35",
+   "text": "## Welcome!"
+  },
+  {
+   "type": "markdown",
+   "id": "3727407b47f8b9b9",
+   "text": "Welcome Linda! For those who don't know about it (most everyone here), the Meta Network is a 20 year old community discussion system that grew in part, out of the [[EIES Legacy]].  I love their slogan, **Conversations that matter**.  [http://www.tmn.com http://www.tmn.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "992876ef6a94a391",
+   "text": "Anything goes here Linda.  Add topics you are interested in."
+  },
+  {
+   "type": "markdown",
+   "id": "f60342dbb7dba37e",
+   "text": "-[[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "49a1c4034bbb5aec",
+   "text": "You may be interested in [[AnewGo]] which is a collaborative art/political project"
+  },
+  {
+   "type": "markdown",
+   "id": "1c224739c53e1b8c",
+   "text": "-[[PhillipBannigan]]"
+  },
+  {
+   "type": "markdown",
+   "id": "c701ed7687417a5a",
+   "text": "Welcome Linda! I'm not sure how high tech this is. I hope its friendly enough for you to use and enjoy!"
+  },
+  {
+   "type": "markdown",
+   "id": "ace71997d7d7a14f",
+   "text": "-StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "LindaRogers",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f5cb833bb735ed22",
+   "item": {
+    "type": "markdown",
+    "id": "f5cb833bb735ed22",
+    "text": "Email:  lrogers@soundstreams.ca"
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "4fc62bcaf00e2f7a",
+   "item": {
+    "type": "markdown",
+    "id": "4fc62bcaf00e2f7a",
+    "text": "Linda Rogers came across Wikiworld mentioned on the Meta Network and came and had a look.  Your community looks interesting but maybe too hightech for me.  I'm an arts administrator who is considered a computer geek in my world but....."
+   },
+   "after": "f5cb833bb735ed22",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "25846926ecd527fa",
+   "item": {
+    "type": "markdown",
+    "id": "25846926ecd527fa",
+    "text": "---"
+   },
+   "after": "4fc62bcaf00e2f7a",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "f38a770a04115d35",
+   "item": {
+    "type": "markdown",
+    "id": "f38a770a04115d35",
+    "text": "Welcome Linda====  For those who don't know about it (most everyone here), the Meta Network is a 20 year old community discussion system that grew in part, out of the [[EIES Legacy]].  I love their slogan, **Conversations that matter**.  [http://www.tmn.com http://www.tmn.com]"
+   },
+   "after": "25846926ecd527fa",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "3727407b47f8b9b9",
+   "item": {
+    "type": "markdown",
+    "id": "3727407b47f8b9b9",
+    "text": "## =="
+   },
+   "after": "f38a770a04115d35",
+   "date": 1151876433005
+  },
+  {
+   "type": "add",
+   "id": "992876ef6a94a391",
+   "item": {
+    "type": "markdown",
+    "id": "992876ef6a94a391",
+    "text": "Anything goes here Linda.  Add topics you are interested in."
+   },
+   "after": "3727407b47f8b9b9",
+   "date": 1151876433006
+  },
+  {
+   "type": "add",
+   "id": "f60342dbb7dba37e",
+   "item": {
+    "type": "markdown",
+    "id": "f60342dbb7dba37e",
+    "text": "-JimScarver"
+   },
+   "after": "992876ef6a94a391",
+   "date": 1151876433007
+  },
+  {
+   "type": "add",
+   "id": "49a1c4034bbb5aec",
+   "item": {
+    "type": "markdown",
+    "id": "49a1c4034bbb5aec",
+    "text": "You may be interested in [[AnewGo]] which is a collaborative art/political project"
+   },
+   "after": "f60342dbb7dba37e",
+   "date": 1151876433008
+  },
+  {
+   "type": "add",
+   "id": "1c224739c53e1b8c",
+   "item": {
+    "type": "markdown",
+    "id": "1c224739c53e1b8c",
+    "text": "-PhilBannigan"
+   },
+   "after": "49a1c4034bbb5aec",
+   "date": 1151876433009
+  },
+  {
+   "type": "add",
+   "id": "c701ed7687417a5a",
+   "item": {
+    "type": "markdown",
+    "id": "c701ed7687417a5a",
+    "text": "Welcome Linda==== I'm not sure how high tech this is. I hope its friendly enough for you to use and enjoy!"
+   },
+   "after": "1c224739c53e1b8c",
+   "date": 1151876433010
+  },
+  {
+   "type": "add",
+   "id": "82c13090a9248135",
+   "item": {
+    "type": "markdown",
+    "id": "82c13090a9248135",
+    "text": "## =="
+   },
+   "after": "c701ed7687417a5a",
+   "date": 1151876433011
+  },
+  {
+   "type": "add",
+   "id": "ace71997d7d7a14f",
+   "item": {
+    "type": "markdown",
+    "id": "ace71997d7d7a14f",
+    "text": "-StarPilot"
+   },
+   "after": "82c13090a9248135",
+   "date": 1151876433012
+  },
+  {
+   "type": "edit",
+   "id": "f5cb833bb735ed22",
+   "item": {
+    "type": "markdown",
+    "id": "f5cb833bb735ed22",
+    "text": "## About Linda Rogers"
+   },
+   "date": 1153339681000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "4fc62bcaf00e2f7a",
+   "item": {
+    "type": "markdown",
+    "id": "4fc62bcaf00e2f7a",
+    "text": "Email: lrogers@soundstreams.ca"
+   },
+   "date": 1153339681001
+  },
+  {
+   "type": "edit",
+   "id": "25846926ecd527fa",
+   "item": {
+    "type": "markdown",
+    "id": "25846926ecd527fa",
+    "text": "Linda Rogers came across [[WikiWorld]] mentioned on the Meta Network and came and had a look.  Your community looks interesting but maybe too hightech for me.  I'm an arts administrator who is considered a computer geek in my world but....."
+   },
+   "date": 1153339681002
+  },
+  {
+   "type": "edit",
+   "id": "f38a770a04115d35",
+   "item": {
+    "type": "markdown",
+    "id": "f38a770a04115d35",
+    "text": "## Welcome!"
+   },
+   "date": 1153339681003
+  },
+  {
+   "type": "edit",
+   "id": "3727407b47f8b9b9",
+   "item": {
+    "type": "markdown",
+    "id": "3727407b47f8b9b9",
+    "text": "Welcome Linda! For those who don't know about it (most everyone here), the Meta Network is a 20 year old community discussion system that grew in part, out of the [[EIES Legacy]].  I love their slogan, **Conversations that matter**.  [http://www.tmn.com http://www.tmn.com]"
+   },
+   "date": 1153339681004
+  },
+  {
+   "type": "edit",
+   "id": "f60342dbb7dba37e",
+   "item": {
+    "type": "markdown",
+    "id": "f60342dbb7dba37e",
+    "text": "-[[JimScarver]]"
+   },
+   "date": 1153339681005
+  },
+  {
+   "type": "edit",
+   "id": "1c224739c53e1b8c",
+   "item": {
+    "type": "markdown",
+    "id": "1c224739c53e1b8c",
+    "text": "-[[PhillipBannigan]]"
+   },
+   "date": 1153339681006
+  },
+  {
+   "type": "edit",
+   "id": "c701ed7687417a5a",
+   "item": {
+    "type": "markdown",
+    "id": "c701ed7687417a5a",
+    "text": "Welcome Linda! I'm not sure how high tech this is. I hope its friendly enough for you to use and enjoy!"
+   },
+   "date": 1153339681007
+  },
+  {
+   "type": "remove",
+   "id": "82c13090a9248135",
+   "date": 1153339681008
+  }
+ ]
+}

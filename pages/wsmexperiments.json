@@ -1,0 +1,432 @@
+{
+ "title": "WsmExperiments",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "88da62bd0d06176c",
+   "text": "Some historical experiments that are relevant to [[WSM]]"
+  },
+  {
+   "type": "markdown",
+   "id": "e02c463b61f1a318",
+   "text": "In 1798 Henry Cavendish conducted a torsion bar experiment to find the value of the gravitational constant. It used the effect of gravitation of masses attracting each other in twisting a wire. By knowing the gravitational constant it is then possible to determine the mass of the earth. The gravitational constant remains one of the least accurately known physics constants to this day."
+  },
+  {
+   "type": "markdown",
+   "id": "700171c1b112d1b6",
+   "text": "[http://en.wikipedia.org/wiki/Torsion*bar*experiment http://en.wikipedia.org/wiki/Torsion*bar*experiment]"
+  },
+  {
+   "type": "markdown",
+   "id": "d54ec16df2bc1641",
+   "text": "Young's double-slit experiment was first performed about 1805 in an effort to resolve the question of whether light was a wave or particle. Young found clear evidence for the wave nature of light, in contradiction to Newton's view that light was made of particles. It uses two very narrow slits that are close together so that a light source coming through them will create two seperate sets of concentric waves which then interfere making a characteristic pattern of alternating dark and light lines in the regions where the waves cancel and support each other."
+  },
+  {
+   "type": "markdown",
+   "id": "038776c4b9e0db8f",
+   "text": "[http://en.wikipedia.org/wiki/Double-slit_experiment http://en.wikipedia.org/wiki/Double-slit_experiment]"
+  },
+  {
+   "type": "markdown",
+   "id": "82486cdf07c65261",
+   "text": "The Doppler effect was first analyzed by Christian Andreas Doppler in 1845 and is the apparent change in frequency or wavelength of a wave that is perceived by an observer moving relative to the source of the waves. For waves, such as sound waves, that propagate in a wave medium, the velocity of the observer and the source are reckoned relative to the medium in which the waves are transmitted. The total Doppler effect may therefore result from both motion of the source and motion of the observer. Each of these effects is analyzed separately."
+  },
+  {
+   "type": "markdown",
+   "id": "7fbc4ac092ce07f5",
+   "text": "[http://en.wikipedia.org/wiki/Doppler_Shift http://en.wikipedia.org/wiki/Doppler_Shift]"
+  },
+  {
+   "type": "markdown",
+   "id": "590d628e46b2d087",
+   "text": "The Michelson-Morley experiment was first performed in 1887 and attempted to measure the motion of the earth through the aether. The use of two paths at right angles to each other which would have differently affected the speed of light enables a sensitive interferometer to detect our velocity and was sensitive enough to show at least the earth's motion around the sun, and possibly the solar system motion as well if that existed. The null result was a shocking surprise to most physicists and various aether drift theories were proposed whereby the earth dragged some aether along with it. The problem was reconciling the null result with other results such as the aberration of star light."
+  },
+  {
+   "type": "markdown",
+   "id": "78f55cfddafa9590",
+   "text": "Eventually Einstein's special relativity was accepted as an explanation for the result and aether theories were considered to have been disproved. However subsequent to the work of Schroedinger and de Broglie, the Fitzgerald-Lorentz contraction is no longer an arbitrary function thatv attempts to fix the result, but an expected behaviour of matter that is composed of waves. Although Lorentz Ether Theory (LET) has been shown to be an equally valid interpretation of the results, the physics community has shown no interest in changing their minds again."
+  },
+  {
+   "type": "markdown",
+   "id": "c872599a5dcf2196",
+   "text": "[http://en.wikipedia.org/wiki/Michelson-Morley_experiment http://en.wikipedia.org/wiki/Michelson-Morley_experiment]"
+  },
+  {
+   "type": "markdown",
+   "id": "f272f1a0067770c4",
+   "text": "The Trouton Noble experiment was first performed in 1903 and attempted to electromagnetically test the effect predicted to be caused by the absolute motion of the Earth through the aether. In the experiment, a suspended parallel plate capacitor is held by a fine torsion fiber and is charged. An electromagnetic torque is measured due to magnetic forces since the capacitor is moving through the aether. The experiment determines if the passage of the Earth through the aether could be detected using electrical means. The 1903 experiment got a null result with rather primitive equipment, and modern versions have generally had a positive result, meaning that there is a motion relative to the aether."
+  },
+  {
+   "type": "markdown",
+   "id": "2eabbc10a8f0db38",
+   "text": "[http://en.wikipedia.org/wiki/Trouton*Noble*experiment http://en.wikipedia.org/wiki/Trouton*Noble*experiment]"
+  },
+  {
+   "type": "markdown",
+   "id": "74f13f929b243942",
+   "text": "The Kennedy-Thorndike experiment was first conducted in 1932 and is a modified Michelson-Morley experiment in which the path lengths of a split beam are made unequal. A null result would then not be able to be explained by Fitzgerald-Lorentz contraction. However some results are not null although the precision of the experiment is not sufficient for certainty."
+  },
+  {
+   "type": "markdown",
+   "id": "7af59bbe96827b2f",
+   "text": "[http://en.wikipedia.org/wiki/Kennedy-Thorndike_experiment http://en.wikipedia.org/wiki/Kennedy-Thorndike_experiment] [http://qom.physik.hu-berlin.de/research_kt.htm http://qom.physik.hu-berlin.de/research_kt.htm]"
+  },
+  {
+   "type": "markdown",
+   "id": "7a0aca6c2fd8e380",
+   "text": "The EPR paradox arises in quantum mechanics and leads to very counter-intuitive and paradoxical consequences. It is named after Einstein, Podolsky, and Rosen, who published the idea in 1935. The EPR paradox draws attention to a phenomenon predicted by quantum mechanics known as quantum entanglement, in which measurements on spatially separated quantum systems can instantaneously influence one another. As a result, quantum mechanics violates a principle formulated by Einstein, known as the principle of locality or local realism, which states that changes performed on one physical system should have no immediate effect on another spatially separated system."
+  },
+  {
+   "type": "markdown",
+   "id": "a44acb2a6c930fe9",
+   "text": "However the analysis of EPR experimental results is statistically flawed because results detected by one observer are discarded if the other observer does not have a coincident result and the resulting data is then considered representative."
+  },
+  {
+   "type": "markdown",
+   "id": "218d401792a2124c",
+   "text": "[http://en.wikipedia.org/wiki/EPR_paradox http://en.wikipedia.org/wiki/EPR_paradox] [http://en.wikipedia.org/wiki/Setup*of*the*EPR*experiment http://en.wikipedia.org/wiki/Setup*of*the*EPR*experiment]"
+  },
+  {
+   "type": "markdown",
+   "id": "7d7d2109f427c6c2",
+   "text": "The GHZ experiments are a class of experiments concerning hidden variables in quantum mechanics such as the EPR experiment. Because the experiment only includes data when all aparatus make a successful detection but assumes that the result is representative, it commits a fundamental sampling error. Results detected by one observer are discarded if another observer does not have a coincident result, so any non-locatility of the correlations are a result of statistical bias."
+  },
+  {
+   "type": "markdown",
+   "id": "7d4373c1d7f065e4",
+   "text": "[http://en.wikipedia.org/wiki/GHZ_experiment http://en.wikipedia.org/wiki/GHZ_experiment]"
+  },
+  {
+   "type": "markdown",
+   "id": "cb145dadb3b049a4",
+   "text": "Sagnac experiment (yet to do)"
+  },
+  {
+   "type": "markdown",
+   "id": "eb13c9284686dfca",
+   "text": "Silvertooth experiment (yet to do)"
+  },
+  {
+   "type": "markdown",
+   "id": "4837209b724959a8",
+   "text": "Compton scattering (yet to do)"
+  },
+  {
+   "type": "markdown",
+   "id": "b50c73115467a41b",
+   "text": "Aberration of starlight (yet to do)"
+  },
+  {
+   "type": "markdown",
+   "id": "f436fe3e94b278b5",
+   "text": "Proposed experiments :"
+  },
+  {
+   "type": "markdown",
+   "id": "25040ab42b34464d",
+   "text": "- [[WsmFotondecay]]"
+  },
+  {
+   "type": "markdown",
+   "id": "ef1fbe18a7159744",
+   "text": "- [[WsmFotonTest]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WsmExperiments",
+    "story": []
+   },
+   "date": 1151876448000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "88da62bd0d06176c",
+   "item": {
+    "type": "markdown",
+    "id": "88da62bd0d06176c",
+    "text": "Some historical experiments that are relevant to [[WSM]]"
+   },
+   "date": 1151876448001
+  },
+  {
+   "type": "add",
+   "id": "e02c463b61f1a318",
+   "item": {
+    "type": "markdown",
+    "id": "e02c463b61f1a318",
+    "text": "In 1798 Henry Cavendish conducted a torsion bar experiment to find the value of the gravitational constant. It used the effect of gravitation of masses attracting each other in twisting a wire. By knowing the gravitational constant it is then possible to determine the mass of the earth. The gravitational constant remains one of the least accurately known physics constants to this day."
+   },
+   "after": "88da62bd0d06176c",
+   "date": 1151876448002
+  },
+  {
+   "type": "add",
+   "id": "700171c1b112d1b6",
+   "item": {
+    "type": "markdown",
+    "id": "700171c1b112d1b6",
+    "text": "[http://en.wikipedia.org/wiki/Torsion*bar*experiment http://en.wikipedia.org/wiki/Torsion*bar*experiment]"
+   },
+   "after": "e02c463b61f1a318",
+   "date": 1151876448003
+  },
+  {
+   "type": "add",
+   "id": "d54ec16df2bc1641",
+   "item": {
+    "type": "markdown",
+    "id": "d54ec16df2bc1641",
+    "text": "Young's double-slit experiment was first performed about 1805 in an effort to resolve the question of whether light was a wave or particle. Young found clear evidence for the wave nature of light, in contradiction to Newton's view that light was made of particles. It uses two very narrow slits that are close together so that a light source coming through them will create two seperate sets of concentric waves which then interfere making a characteristic pattern of alternating dark and light lines in the regions where the waves cancel and support each other."
+   },
+   "after": "700171c1b112d1b6",
+   "date": 1151876448004
+  },
+  {
+   "type": "add",
+   "id": "038776c4b9e0db8f",
+   "item": {
+    "type": "markdown",
+    "id": "038776c4b9e0db8f",
+    "text": "[http://en.wikipedia.org/wiki/Double-slit_experiment http://en.wikipedia.org/wiki/Double-slit_experiment]"
+   },
+   "after": "d54ec16df2bc1641",
+   "date": 1151876448005
+  },
+  {
+   "type": "add",
+   "id": "82486cdf07c65261",
+   "item": {
+    "type": "markdown",
+    "id": "82486cdf07c65261",
+    "text": "The Doppler effect was first analyzed by Christian Andreas Doppler in 1845 and is the apparent change in frequency or wavelength of a wave that is perceived by an observer moving relative to the source of the waves. For waves, such as sound waves, that propagate in a wave medium, the velocity of the observer and the source are reckoned relative to the medium in which the waves are transmitted. The total Doppler effect may therefore result from both motion of the source and motion of the observer. Each of these effects is analyzed separately."
+   },
+   "after": "038776c4b9e0db8f",
+   "date": 1151876448006
+  },
+  {
+   "type": "add",
+   "id": "7fbc4ac092ce07f5",
+   "item": {
+    "type": "markdown",
+    "id": "7fbc4ac092ce07f5",
+    "text": "[http://en.wikipedia.org/wiki/Doppler_Shift http://en.wikipedia.org/wiki/Doppler_Shift]"
+   },
+   "after": "82486cdf07c65261",
+   "date": 1151876448007
+  },
+  {
+   "type": "add",
+   "id": "590d628e46b2d087",
+   "item": {
+    "type": "markdown",
+    "id": "590d628e46b2d087",
+    "text": "The Michelson-Morley experiment was first performed in 1887 and attempted to measure the motion of the earth through the aether. The use of two paths at right angles to each other which would have differently affected the speed of light enables a sensitive interferometer to detect our velocity and was sensitive enough to show at least the earth's motion around the sun, and possibly the solar system motion as well if that existed. The null result was a shocking surprise to most physicists and various aether drift theories were proposed whereby the earth dragged some aether along with it. The problem was reconciling the null result with other results such as the aberration of star light."
+   },
+   "after": "7fbc4ac092ce07f5",
+   "date": 1151876448008
+  },
+  {
+   "type": "add",
+   "id": "78f55cfddafa9590",
+   "item": {
+    "type": "markdown",
+    "id": "78f55cfddafa9590",
+    "text": "Eventually Einstein's special relativity was accepted as an explanation for the result and aether theories were considered to have been disproved. However subsequent to the work of Schroedinger and de Broglie, the Fitzgerald-Lorentz contraction is no longer an arbitrary function thatv attempts to fix the result, but an expected behaviour of matter that is composed of waves. Although Lorentz Ether Theory (LET) has been shown to be an equally valid interpretation of the results, the physics community has shown no interest in changing their minds again."
+   },
+   "after": "590d628e46b2d087",
+   "date": 1151876448009
+  },
+  {
+   "type": "add",
+   "id": "c872599a5dcf2196",
+   "item": {
+    "type": "markdown",
+    "id": "c872599a5dcf2196",
+    "text": "[http://en.wikipedia.org/wiki/Michelson-Morley_experiment http://en.wikipedia.org/wiki/Michelson-Morley_experiment]"
+   },
+   "after": "78f55cfddafa9590",
+   "date": 1151876448010
+  },
+  {
+   "type": "add",
+   "id": "f272f1a0067770c4",
+   "item": {
+    "type": "markdown",
+    "id": "f272f1a0067770c4",
+    "text": "The Trouton Noble experiment was first performed in 1903 and attempted to electromagnetically test the effect predicted to be caused by the absolute motion of the Earth through the aether. In the experiment, a suspended parallel plate capacitor is held by a fine torsion fiber and is charged. An electromagnetic torque is measured due to magnetic forces since the capacitor is moving through the aether. The experiment determines if the passage of the Earth through the aether could be detected using electrical means. The 1903 experiment got a null result with rather primitive equipment, and modern versions have generally had a positive result, meaning that there is a motion relative to the aether."
+   },
+   "after": "c872599a5dcf2196",
+   "date": 1151876448011
+  },
+  {
+   "type": "add",
+   "id": "2eabbc10a8f0db38",
+   "item": {
+    "type": "markdown",
+    "id": "2eabbc10a8f0db38",
+    "text": "[http://en.wikipedia.org/wiki/Trouton*Noble*experiment http://en.wikipedia.org/wiki/Trouton*Noble*experiment]"
+   },
+   "after": "f272f1a0067770c4",
+   "date": 1151876448012
+  },
+  {
+   "type": "add",
+   "id": "74f13f929b243942",
+   "item": {
+    "type": "markdown",
+    "id": "74f13f929b243942",
+    "text": "The Kennedy-Thorndike experiment was first conducted in 1932 and is a modified Michelson-Morley experiment in which the path lengths of a split beam are made unequal. A null result would then not be able to be explained by Fitzgerald-Lorentz contraction. However some results are not null although the precision of the experiment is not sufficient for certainty."
+   },
+   "after": "2eabbc10a8f0db38",
+   "date": 1151876448013
+  },
+  {
+   "type": "add",
+   "id": "7af59bbe96827b2f",
+   "item": {
+    "type": "markdown",
+    "id": "7af59bbe96827b2f",
+    "text": "[http://en.wikipedia.org/wiki/Kennedy-Thorndike_experiment http://en.wikipedia.org/wiki/Kennedy-Thorndike_experiment] [http://qom.physik.hu-berlin.de/research_kt.htm http://qom.physik.hu-berlin.de/research_kt.htm]"
+   },
+   "after": "74f13f929b243942",
+   "date": 1151876448014
+  },
+  {
+   "type": "add",
+   "id": "7a0aca6c2fd8e380",
+   "item": {
+    "type": "markdown",
+    "id": "7a0aca6c2fd8e380",
+    "text": "The EPR paradox arises in quantum mechanics and leads to very counter-intuitive and paradoxical consequences. It is named after Einstein, Podolsky, and Rosen, who published the idea in 1935. The EPR paradox draws attention to a phenomenon predicted by quantum mechanics known as quantum entanglement, in which measurements on spatially separated quantum systems can instantaneously influence one another. As a result, quantum mechanics violates a principle formulated by Einstein, known as the principle of locality or local realism, which states that changes performed on one physical system should have no immediate effect on another spatially separated system."
+   },
+   "after": "7af59bbe96827b2f",
+   "date": 1151876448015
+  },
+  {
+   "type": "add",
+   "id": "a44acb2a6c930fe9",
+   "item": {
+    "type": "markdown",
+    "id": "a44acb2a6c930fe9",
+    "text": "However the analysis of EPR experimental results is statistically flawed because results detected by one observer are discarded if the other observer does not have a coincident result and the resulting data is then considered representative."
+   },
+   "after": "7a0aca6c2fd8e380",
+   "date": 1151876448016
+  },
+  {
+   "type": "add",
+   "id": "218d401792a2124c",
+   "item": {
+    "type": "markdown",
+    "id": "218d401792a2124c",
+    "text": "[http://en.wikipedia.org/wiki/EPR_paradox http://en.wikipedia.org/wiki/EPR_paradox] [http://en.wikipedia.org/wiki/Setup*of*the*EPR*experiment http://en.wikipedia.org/wiki/Setup*of*the*EPR*experiment]"
+   },
+   "after": "a44acb2a6c930fe9",
+   "date": 1151876448017
+  },
+  {
+   "type": "add",
+   "id": "7d7d2109f427c6c2",
+   "item": {
+    "type": "markdown",
+    "id": "7d7d2109f427c6c2",
+    "text": "The GHZ experiments are a class of experiments concerning hidden variables in quantum mechanics such as the EPR experiment. Because the experiment only includes data when all aparatus make a successful detection but assumes that the result is representative, it commits a fundamental sampling error. Results detected by one observer are discarded if another observer does not have a coincident result, so any non-locatility of the correlations are a result of statistical bias."
+   },
+   "after": "218d401792a2124c",
+   "date": 1151876448018
+  },
+  {
+   "type": "add",
+   "id": "7d4373c1d7f065e4",
+   "item": {
+    "type": "markdown",
+    "id": "7d4373c1d7f065e4",
+    "text": "[http://en.wikipedia.org/wiki/GHZ_experiment http://en.wikipedia.org/wiki/GHZ_experiment]"
+   },
+   "after": "7d7d2109f427c6c2",
+   "date": 1151876448019
+  },
+  {
+   "type": "add",
+   "id": "cb145dadb3b049a4",
+   "item": {
+    "type": "markdown",
+    "id": "cb145dadb3b049a4",
+    "text": "Sagnac experiment (yet to do)"
+   },
+   "after": "7d4373c1d7f065e4",
+   "date": 1151876448020
+  },
+  {
+   "type": "add",
+   "id": "eb13c9284686dfca",
+   "item": {
+    "type": "markdown",
+    "id": "eb13c9284686dfca",
+    "text": "Silvertooth experiment (yet to do)"
+   },
+   "after": "cb145dadb3b049a4",
+   "date": 1151876448021
+  },
+  {
+   "type": "add",
+   "id": "4837209b724959a8",
+   "item": {
+    "type": "markdown",
+    "id": "4837209b724959a8",
+    "text": "Compton scattering (yet to do)"
+   },
+   "after": "eb13c9284686dfca",
+   "date": 1151876448022
+  },
+  {
+   "type": "add",
+   "id": "b50c73115467a41b",
+   "item": {
+    "type": "markdown",
+    "id": "b50c73115467a41b",
+    "text": "Aberration of starlight (yet to do)"
+   },
+   "after": "4837209b724959a8",
+   "date": 1151876448023
+  },
+  {
+   "type": "add",
+   "id": "f436fe3e94b278b5",
+   "item": {
+    "type": "markdown",
+    "id": "f436fe3e94b278b5",
+    "text": "Proposed experiments :"
+   },
+   "after": "b50c73115467a41b",
+   "date": 1151876448024
+  },
+  {
+   "type": "add",
+   "id": "25040ab42b34464d",
+   "item": {
+    "type": "markdown",
+    "id": "25040ab42b34464d",
+    "text": "- [[WsmFotondecay]]"
+   },
+   "after": "f436fe3e94b278b5",
+   "date": 1151876448025
+  },
+  {
+   "type": "add",
+   "id": "ef1fbe18a7159744",
+   "item": {
+    "type": "markdown",
+    "id": "ef1fbe18a7159744",
+    "text": "- [[WsmFotonTest]]"
+   },
+   "after": "25040ab42b34464d",
+   "date": 1151876448026
+  }
+ ]
+}

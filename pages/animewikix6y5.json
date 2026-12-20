@@ -1,0 +1,80 @@
+{
+ "title": "AnimeWikiX6Y5",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "027a303db47c764d",
+   "text": "You just keep walking along the path, until you run into an old man sitting cross-Legged on the ground smoking. The man said \"I am the Info-Physics guru [[JimScarver]]. You look troubled, my child.\""
+  },
+  {
+   "type": "markdown",
+   "id": "3dd34ccc089f6147",
+   "text": "You tell him of your tumbling through the void and landing at a bullitin board. He takes a drink of whiskey, strokes his beard and begins, \"My child, I believe your coming here was caused by a karmic rift of [[ZPE]] in a [[BlackHole]] (Yes jim, I know this is bullshit and that I'm ragging on you ;-))."
+  },
+  {
+   "type": "markdown",
+   "id": "506a21a832861674",
+   "text": "\"You do have some solutions to live [[TheGoodLife]] here though.\""
+  },
+  {
+   "type": "markdown",
+   "id": "b2747bffd4bbcc2c",
+   "text": "[http://synergy.xanthusinc.com:8982/ http://synergy.xanthusinc.com:8982/] || [[Go to a party with [[JimScarver]]||[[AnimeWikiJSParty]] Go to work at Xanthus Inc]] || Just sit down on the path annoying passerbys"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiX6Y5",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "027a303db47c764d",
+   "item": {
+    "type": "markdown",
+    "id": "027a303db47c764d",
+    "text": "You just keep walking along the path, until you run into an old man sitting cross-Legged on the ground smoking. The man said \"I am the Info-Physics guru [[JimScarver]]. You look troubled, my child.\""
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "3dd34ccc089f6147",
+   "item": {
+    "type": "markdown",
+    "id": "3dd34ccc089f6147",
+    "text": "You tell him of your tumbling through the void and landing at a bullitin board. He takes a drink of whiskey, strokes his beard and begins, \"My child, I believe your coming here was caused by a karmic rift of [[ZPE]] in a [[BlackHole]] (Yes jim, I know this is bullshit and that I'm ragging on you ;-))."
+   },
+   "after": "027a303db47c764d",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "506a21a832861674",
+   "item": {
+    "type": "markdown",
+    "id": "506a21a832861674",
+    "text": "\"You do have some solutions to live [[TheGoodLife]] here though.\""
+   },
+   "after": "3dd34ccc089f6147",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "b2747bffd4bbcc2c",
+   "item": {
+    "type": "markdown",
+    "id": "b2747bffd4bbcc2c",
+    "text": "[http://synergy.xanthusinc.com:8982/ http://synergy.xanthusinc.com:8982/] || [[Go to a party with [[JimScarver]]||[[AnimeWikiJSParty]] Go to work at Xanthus Inc]] || Just sit down on the path annoying passerbys"
+   },
+   "after": "506a21a832861674",
+   "date": 1151876420004
+  }
+ ]
+}

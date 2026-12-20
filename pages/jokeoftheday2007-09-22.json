@@ -1,0 +1,191 @@
+{
+ "title": "JokeOfTheDay.2007-09-22",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "741b48664cada208",
+   "text": "HELL explained by a CHEMISTRY STUDENT"
+  },
+  {
+   "type": "markdown",
+   "id": "6b7c05173d960813",
+   "text": "The following is an actual question given on a chemistry mid -term."
+  },
+  {
+   "type": "markdown",
+   "id": "4e6b03599ddc924b",
+   "text": "The answer by one student was so \"profound\" that the professor shared  it with colleagues, via the Internet, which is, of course, why we now  have the pleasure of enjoying it as well:"
+  },
+  {
+   "type": "markdown",
+   "id": "42b02cc16b745f7a",
+   "text": "Bonus Question: Is Hell exothermic (gives off heat) or endothermic (absorbs heat)? Most of the students wrote proofs of their beliefs  using Boyle's Law (gas cools when it expands and heats when it is  compressed) or some variant."
+  },
+  {
+   "type": "markdown",
+   "id": "1fc2bbba013f58d6",
+   "text": "One student, however, wrote the following:"
+  },
+  {
+   "type": "markdown",
+   "id": "5c9410a6ba1f6bfb",
+   "text": "First, we need to know how the mass of Hell is changing in time. So  we need to know the rate at which souls are moving into Hell and the  rate at which they are leaving. I think that we can safely assume  that once a soul gets to Hell, it will not leave. Therefore, no souls  are leaving. As for how many souls are entering Hell, let's look at  the different religions that exist in the world today. Most of these  religions state that if you are not a member of their religion, you  will go to Hell. Since there is more than one of these religions and  since people do not belong to more than one religion, we can project  that all souls go to Hell. With birth and death rates as they are, we  can expect the number of souls in Hell to increase exponentially.  Now, we look at the rate of change of the volume in Hell because  Boyle's Law states that in order for the temperature and pressure in  Hell to stay the same, the volume of H ell has to expand  proportionately as souls are added."
+  },
+  {
+   "type": "markdown",
+   "id": "6a29654e8b713f87",
+   "text": "This gives two possibilities:"
+  },
+  {
+   "type": "markdown",
+   "id": "ddf159b6d10b4a84",
+   "text": "1. If Hell is expanding at a slower rate than the rate at which souls enter Hell, then the temperature and pressure in Hell will increase  until all Hell breaks loose."
+  },
+  {
+   "type": "markdown",
+   "id": "a82fece8cb3d1817",
+   "text": "2. If Hell is expanding at a rate faster than the increase of souls  in Hell, then the temperature and pressure will drop until Hell  freezes over."
+  },
+  {
+   "type": "markdown",
+   "id": "b0e81b588bb8e68e",
+   "text": "So which is it? If we accept the postulate given to me by Teresa  during my Freshman year that, \"It will be a cold day in Hell before I  sleep with you,\" and take into account the fact that I slept with her  last night, then number two must be true, and thus I am sure that  Hell is exothermic and has already frozen over. The corollary of this  theory is that since Hell has frozen over, it follows that it is not  accepting any more souls and is therefore, extinct......leaving only  Heaven, thereby proving the existence of a divine being which  explains why, last night, Teresa kept shouting \"Oh my God.\""
+  },
+  {
+   "type": "markdown",
+   "id": "4eafd1523d8094f2",
+   "text": "THIS STUDENT RECEIVED THE ONLY \"A\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2007-09-22",
+    "story": []
+   },
+   "date": 1190487122000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "741b48664cada208",
+   "item": {
+    "type": "markdown",
+    "id": "741b48664cada208",
+    "text": "HELL explained by a CHEMISTRY STUDENT"
+   },
+   "date": 1190487122001
+  },
+  {
+   "type": "add",
+   "id": "6b7c05173d960813",
+   "item": {
+    "type": "markdown",
+    "id": "6b7c05173d960813",
+    "text": "The following is an actual question given on a chemistry mid -term."
+   },
+   "after": "741b48664cada208",
+   "date": 1190487122002
+  },
+  {
+   "type": "add",
+   "id": "4e6b03599ddc924b",
+   "item": {
+    "type": "markdown",
+    "id": "4e6b03599ddc924b",
+    "text": "The answer by one student was so \"profound\" that the professor shared  it with colleagues, via the Internet, which is, of course, why we now  have the pleasure of enjoying it as well:"
+   },
+   "after": "6b7c05173d960813",
+   "date": 1190487122003
+  },
+  {
+   "type": "add",
+   "id": "42b02cc16b745f7a",
+   "item": {
+    "type": "markdown",
+    "id": "42b02cc16b745f7a",
+    "text": "Bonus Question: Is Hell exothermic (gives off heat) or endothermic (absorbs heat)? Most of the students wrote proofs of their beliefs  using Boyle's Law (gas cools when it expands and heats when it is  compressed) or some variant."
+   },
+   "after": "4e6b03599ddc924b",
+   "date": 1190487122004
+  },
+  {
+   "type": "add",
+   "id": "1fc2bbba013f58d6",
+   "item": {
+    "type": "markdown",
+    "id": "1fc2bbba013f58d6",
+    "text": "One student, however, wrote the following:"
+   },
+   "after": "42b02cc16b745f7a",
+   "date": 1190487122005
+  },
+  {
+   "type": "add",
+   "id": "5c9410a6ba1f6bfb",
+   "item": {
+    "type": "markdown",
+    "id": "5c9410a6ba1f6bfb",
+    "text": "First, we need to know how the mass of Hell is changing in time. So  we need to know the rate at which souls are moving into Hell and the  rate at which they are leaving. I think that we can safely assume  that once a soul gets to Hell, it will not leave. Therefore, no souls  are leaving. As for how many souls are entering Hell, let's look at  the different religions that exist in the world today. Most of these  religions state that if you are not a member of their religion, you  will go to Hell. Since there is more than one of these religions and  since people do not belong to more than one religion, we can project  that all souls go to Hell. With birth and death rates as they are, we  can expect the number of souls in Hell to increase exponentially.  Now, we look at the rate of change of the volume in Hell because  Boyle's Law states that in order for the temperature and pressure in  Hell to stay the same, the volume of H ell has to expand  proportionately as souls are added."
+   },
+   "after": "1fc2bbba013f58d6",
+   "date": 1190487122006
+  },
+  {
+   "type": "add",
+   "id": "6a29654e8b713f87",
+   "item": {
+    "type": "markdown",
+    "id": "6a29654e8b713f87",
+    "text": "This gives two possibilities:"
+   },
+   "after": "5c9410a6ba1f6bfb",
+   "date": 1190487122007
+  },
+  {
+   "type": "add",
+   "id": "ddf159b6d10b4a84",
+   "item": {
+    "type": "markdown",
+    "id": "ddf159b6d10b4a84",
+    "text": "1. If Hell is expanding at a slower rate than the rate at which souls enter Hell, then the temperature and pressure in Hell will increase  until all Hell breaks loose."
+   },
+   "after": "6a29654e8b713f87",
+   "date": 1190487122008
+  },
+  {
+   "type": "add",
+   "id": "a82fece8cb3d1817",
+   "item": {
+    "type": "markdown",
+    "id": "a82fece8cb3d1817",
+    "text": "2. If Hell is expanding at a rate faster than the increase of souls  in Hell, then the temperature and pressure will drop until Hell  freezes over."
+   },
+   "after": "ddf159b6d10b4a84",
+   "date": 1190487122009
+  },
+  {
+   "type": "add",
+   "id": "b0e81b588bb8e68e",
+   "item": {
+    "type": "markdown",
+    "id": "b0e81b588bb8e68e",
+    "text": "So which is it? If we accept the postulate given to me by Teresa  during my Freshman year that, \"It will be a cold day in Hell before I  sleep with you,\" and take into account the fact that I slept with her  last night, then number two must be true, and thus I am sure that  Hell is exothermic and has already frozen over. The corollary of this  theory is that since Hell has frozen over, it follows that it is not  accepting any more souls and is therefore, extinct......leaving only  Heaven, thereby proving the existence of a divine being which  explains why, last night, Teresa kept shouting \"Oh my God.\""
+   },
+   "after": "a82fece8cb3d1817",
+   "date": 1190487122010
+  },
+  {
+   "type": "add",
+   "id": "4eafd1523d8094f2",
+   "item": {
+    "type": "markdown",
+    "id": "4eafd1523d8094f2",
+    "text": "THIS STUDENT RECEIVED THE ONLY \"A\""
+   },
+   "after": "b0e81b588bb8e68e",
+   "date": 1190487122011
+  }
+ ]
+}

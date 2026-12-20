@@ -1,0 +1,288 @@
+{
+ "title": "QuantumEventTimeSpace",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "952d8255d0a13307",
+   "text": "Quantum Event Time-space (QET) is a theory of everything (T.O.E.).  It unifies quantum electrodynamics and general relativity and demystifies quantum strangeness."
+  },
+  {
+   "type": "markdown",
+   "id": "6b3770541d6cb991",
+   "text": "In short, the physical universe is described by the familiar differential equations of physics.  But dx/dt fails to reach zero as a limit.  It is manifest in discrete Quanta| ([[WhatIsAQuanta]]).  These binary differentials may be seen to add, cancel, or fold into another dimension universally propagating (transmission, emission) alternative future perceptions (reception, absorption) which are resolved by the receiver's perspective (observational window) manifesting everything."
+  },
+  {
+   "type": "markdown",
+   "id": "9522bd3da416ce52",
+   "text": "It consists of an [[ExperienceModel]] and a [[SyntheticModel]].  The [[ExperienceModel]] avoids all aspects of theory, except as manifest by the data modeling the relative information we perceive.  The [[SyntheticModel]] models the unseen underlying absolute phenomonon."
+  },
+  {
+   "type": "markdown",
+   "id": "a22226b1d1c2f065",
+   "text": "1. Only relative information is manifest in our observational window about the underlying absolute reality. Space and time are manifestations of these relative events not the underlying reality. Relative event ordering manifests space, absolute ordering manifest [[Time]]."
+  },
+  {
+   "type": "markdown",
+   "id": "ff59a9051bd0f144",
+   "text": "2. space manifests relative time by a constant relationship"
+  },
+  {
+   "type": "markdown",
+   "id": "567efd0b464f743e",
+   "text": "3. time flows by a count of events"
+  },
+  {
+   "type": "markdown",
+   "id": "f3b95a84513f62fd",
+   "text": "4. relative movement through space delays your clock by a relationship such that absolute time orderings are not violated. Instantaneous or one event travel, delays your clock by distance / c. (increasing relative mass is just a convoluted way of accounting for this time difference)"
+  },
+  {
+   "type": "markdown",
+   "id": "cc16ae7bbc9601bb",
+   "text": "5. events manifest space and time, entropy (of the [[ZeroPointEnergy]]) manifests gravity. (warped space-time is just a convoluted way of accounting for the past space time lost to the chaos in matter and ultimately randomized into the distant future.)"
+  },
+  {
+   "type": "markdown",
+   "id": "a353c9ee93efef92",
+   "text": "6. the physics of the unobservable underlying absolute reality can be modeled most simply by logically interacting quantum dimensions that account for the observed relative phenomenon."
+  },
+  {
+   "type": "markdown",
+   "id": "45fe486d7b466811",
+   "text": "7. For every quantum action there is an opposite reaction."
+  },
+  {
+   "type": "markdown",
+   "id": "187ef0be0b742a02",
+   "text": "- electrons exclude one another defining space time over any distance\n- the state change in electron interactions is mirrored by each electron.\n- microcosmic quantum reaction manifests macrocosmic reactions with conservation of energy (information)."
+  },
+  {
+   "type": "markdown",
+   "id": "57c6a5f03546ada0",
+   "text": "8. Communicating objects are manifest as receivers and transmitters of electromagnetic information. Objects behave as antenna which internalize past state change information of equal or lesser logical state space size annihilating the received signal. Over time equivalent state change is broadcast into the future by the quantum reaction principle (7)."
+  },
+  {
+   "type": "markdown",
+   "id": "638c059b171858b8",
+   "text": "- the universe is radios all the way down :)"
+  },
+  {
+   "type": "markdown",
+   "id": "c66b8fac69d6afb4",
+   "text": "9. Light paths define space and time. The equations of classical physics and relativity are consistent with the experience model on the macrocosm, but in the microcosm dx/dt in these equations does not go to zero in the experience model, it goes to events, or light paths."
+  },
+  {
+   "type": "markdown",
+   "id": "40d98e55d4fa444f",
+   "text": "10.  Logical genesis occurs through perspective and composition. Logical perpectives generate possibilities only. 1+1=3. yin plus yang equals yin yang by composition. yang yin yang and yin yang yin are generated logically by contrasting a part with the whole."
+  },
+  {
+   "type": "markdown",
+   "id": "1333d04d863106af",
+   "text": "See also: [[ExperienceModel]], [[SyntheticModel]], [[BlackHole]], [[InformationPhysics]], [[InformationPhysicsVirtualClassroom]] * [[|http://groups.yahoo.com/group/InfoPhysics InfoPhysics yahoo group]] * [[ANewKindOfScience]] by Steven Wolfram * [http://InformationPhysics.com/QET2.htm http://InformationPhysics.com/QET2.htm] - the oject model * [http://InformationPhysics.com/InformationPhysics.html http://InformationPhysics.com/InformationPhysics.html] - the philosophy * [http://www.informationphysics.com/InfoPhysics.htm http://www.informationphysics.com/InfoPhysics.htm] - a presentation * [http://www.informationphysics.com http://www.informationphysics.com] - the website * [[InformationPhysicist]]"
+  },
+  {
+   "type": "markdown",
+   "id": "ab2263ab2326e060",
+   "text": "Have a look at discussions in the WSM group ([[NicoBenschop]] - 6jun04): * [http://groups.yahoo.com/group/Wave-Structure-Matter/ http://groups.yahoo.com/group/Wave-Structure-Matter/]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "QuantumEventTimeSpace",
+    "story": []
+   },
+   "date": 1151876438000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "952d8255d0a13307",
+   "item": {
+    "type": "markdown",
+    "id": "952d8255d0a13307",
+    "text": "Quantum Event Time-space (QET) is a theory of everything (T.O.E.).  It unifies quantum electrodynamics and general relativity and demystifies quantum strangeness."
+   },
+   "date": 1151876438001
+  },
+  {
+   "type": "add",
+   "id": "6b3770541d6cb991",
+   "item": {
+    "type": "markdown",
+    "id": "6b3770541d6cb991",
+    "text": "In short, the physical universe is described by the familiar differential equations of physics.  But dx/dt fails to reach zero as a limit.  It is manifest in discrete Quanta| ([[WhatIsAQuanta]]).  These binary differentials may be seen to add, cancel, or fold into another dimension universally propagating (transmission, emission) alternative future perceptions (reception, absorption) which are resolved by the receiver's perspective (observational window) manifesting everything."
+   },
+   "after": "952d8255d0a13307",
+   "date": 1151876438002
+  },
+  {
+   "type": "add",
+   "id": "9522bd3da416ce52",
+   "item": {
+    "type": "markdown",
+    "id": "9522bd3da416ce52",
+    "text": "It consists of an [[ExperienceModel]] and a [[SyntheticModel]].  The [[ExperienceModel]] avoids all aspects of theory, except as manifest by the data modeling the relative information we perceive.  The [[SyntheticModel]] models the unseen underlying absolute phenomonon."
+   },
+   "after": "6b3770541d6cb991",
+   "date": 1151876438003
+  },
+  {
+   "type": "add",
+   "id": "a22226b1d1c2f065",
+   "item": {
+    "type": "markdown",
+    "id": "a22226b1d1c2f065",
+    "text": "1. Only relative information is manifest in our observational window about the underlying absolute reality. Space and time are manifestations of these relative events not the underlying reality. Relative event ordering manifests space, absolute ordering manifest [[Time]]."
+   },
+   "after": "9522bd3da416ce52",
+   "date": 1151876438004
+  },
+  {
+   "type": "add",
+   "id": "ff59a9051bd0f144",
+   "item": {
+    "type": "markdown",
+    "id": "ff59a9051bd0f144",
+    "text": "2. space manifests relative time by a constant relationship"
+   },
+   "after": "a22226b1d1c2f065",
+   "date": 1151876438005
+  },
+  {
+   "type": "add",
+   "id": "567efd0b464f743e",
+   "item": {
+    "type": "markdown",
+    "id": "567efd0b464f743e",
+    "text": "3. time flows by a count of events"
+   },
+   "after": "ff59a9051bd0f144",
+   "date": 1151876438006
+  },
+  {
+   "type": "add",
+   "id": "f3b95a84513f62fd",
+   "item": {
+    "type": "markdown",
+    "id": "f3b95a84513f62fd",
+    "text": "4. relative movement through space delays your clock by a relationship such that absolute time orderings are not violated. Instantaneous or one event travel, delays your clock by distance / c. (increasing relative mass is just a convoluted way of accounting for this time difference)"
+   },
+   "after": "567efd0b464f743e",
+   "date": 1151876438007
+  },
+  {
+   "type": "add",
+   "id": "cc16ae7bbc9601bb",
+   "item": {
+    "type": "markdown",
+    "id": "cc16ae7bbc9601bb",
+    "text": "5. events manifest space and time, entropy (of the [[ZeroPointEnergy]]) manifests gravity. (warped space-time is just a convoluted way of accounting for the past space time lost to the chaos in matter and ultimately randomized into the distant future.)"
+   },
+   "after": "f3b95a84513f62fd",
+   "date": 1151876438008
+  },
+  {
+   "type": "add",
+   "id": "a353c9ee93efef92",
+   "item": {
+    "type": "markdown",
+    "id": "a353c9ee93efef92",
+    "text": "6. the physics of the unobservable underlying absolute reality can be modeled most simply by logically interacting quantum dimensions that account for the observed relative phenomenon."
+   },
+   "after": "cc16ae7bbc9601bb",
+   "date": 1151876438009
+  },
+  {
+   "type": "add",
+   "id": "45fe486d7b466811",
+   "item": {
+    "type": "markdown",
+    "id": "45fe486d7b466811",
+    "text": "7. For every quantum action there is an opposite reaction."
+   },
+   "after": "a353c9ee93efef92",
+   "date": 1151876438010
+  },
+  {
+   "type": "add",
+   "id": "187ef0be0b742a02",
+   "item": {
+    "type": "markdown",
+    "id": "187ef0be0b742a02",
+    "text": "- electrons exclude one another defining space time over any distance\n- the state change in electron interactions is mirrored by each electron.\n- microcosmic quantum reaction manifests macrocosmic reactions with conservation of energy (information)."
+   },
+   "after": "45fe486d7b466811",
+   "date": 1151876438011
+  },
+  {
+   "type": "add",
+   "id": "57c6a5f03546ada0",
+   "item": {
+    "type": "markdown",
+    "id": "57c6a5f03546ada0",
+    "text": "8. Communicating objects are manifest as receivers and transmitters of electromagnetic information. Objects behave as antenna which internalize past state change information of equal or lesser logical state space size annihilating the received signal. Over time equivalent state change is broadcast into the future by the quantum reaction principle (7)."
+   },
+   "after": "187ef0be0b742a02",
+   "date": 1151876438012
+  },
+  {
+   "type": "add",
+   "id": "638c059b171858b8",
+   "item": {
+    "type": "markdown",
+    "id": "638c059b171858b8",
+    "text": "- the universe is radios all the way down :)"
+   },
+   "after": "57c6a5f03546ada0",
+   "date": 1151876438013
+  },
+  {
+   "type": "add",
+   "id": "c66b8fac69d6afb4",
+   "item": {
+    "type": "markdown",
+    "id": "c66b8fac69d6afb4",
+    "text": "9. Light paths define space and time. The equations of classical physics and relativity are consistent with the experience model on the macrocosm, but in the microcosm dx/dt in these equations does not go to zero in the experience model, it goes to events, or light paths."
+   },
+   "after": "638c059b171858b8",
+   "date": 1151876438014
+  },
+  {
+   "type": "add",
+   "id": "40d98e55d4fa444f",
+   "item": {
+    "type": "markdown",
+    "id": "40d98e55d4fa444f",
+    "text": "10.  Logical genesis occurs through perspective and composition. Logical perpectives generate possibilities only. 1+1=3. yin plus yang equals yin yang by composition. yang yin yang and yin yang yin are generated logically by contrasting a part with the whole."
+   },
+   "after": "c66b8fac69d6afb4",
+   "date": 1151876438015
+  },
+  {
+   "type": "add",
+   "id": "1333d04d863106af",
+   "item": {
+    "type": "markdown",
+    "id": "1333d04d863106af",
+    "text": "See also: [[ExperienceModel]], [[SyntheticModel]], [[BlackHole]], [[InformationPhysics]], [[InformationPhysicsVirtualClassroom]] * [[|http://groups.yahoo.com/group/InfoPhysics InfoPhysics yahoo group]] * [[ANewKindOfScience]] by Steven Wolfram * [http://InformationPhysics.com/QET2.htm http://InformationPhysics.com/QET2.htm] - the oject model * [http://InformationPhysics.com/InformationPhysics.html http://InformationPhysics.com/InformationPhysics.html] - the philosophy * [http://www.informationphysics.com/InfoPhysics.htm http://www.informationphysics.com/InfoPhysics.htm] - a presentation * [http://www.informationphysics.com http://www.informationphysics.com] - the website * [[InformationPhysicist]]"
+   },
+   "after": "40d98e55d4fa444f",
+   "date": 1151876438016
+  },
+  {
+   "type": "add",
+   "id": "ab2263ab2326e060",
+   "item": {
+    "type": "markdown",
+    "id": "ab2263ab2326e060",
+    "text": "Have a look at discussions in the WSM group ([[NicoBenschop]] - 6jun04): * [http://groups.yahoo.com/group/Wave-Structure-Matter/ http://groups.yahoo.com/group/Wave-Structure-Matter/]"
+   },
+   "after": "1333d04d863106af",
+   "date": 1151876438017
+  }
+ ]
+}

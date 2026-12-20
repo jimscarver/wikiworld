@@ -1,0 +1,80 @@
+{
+ "title": "StarLee",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3fa64308b60d48d9",
+   "text": "Founder Space Crusader Consumer Advocate Association (SCCAA)."
+  },
+  {
+   "type": "markdown",
+   "id": "1b69847003f54726",
+   "text": "Consumerism creates everything and is magnificent when it creates value across the galaxy and beyond."
+  },
+  {
+   "type": "markdown",
+   "id": "89d3cb1cbf444b47",
+   "text": "Amen."
+  },
+  {
+   "type": "markdown",
+   "id": "fa4bd7e54c316dba",
+   "text": "> )"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "StarLee",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3fa64308b60d48d9",
+   "item": {
+    "type": "markdown",
+    "id": "3fa64308b60d48d9",
+    "text": "Founder Space Crusader Consumer Advocate Association (SCCAA)."
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "1b69847003f54726",
+   "item": {
+    "type": "markdown",
+    "id": "1b69847003f54726",
+    "text": "Consumerism creates everything and is magnificent when it creates value across the galaxy and beyond."
+   },
+   "after": "3fa64308b60d48d9",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "89d3cb1cbf444b47",
+   "item": {
+    "type": "markdown",
+    "id": "89d3cb1cbf444b47",
+    "text": "Amen."
+   },
+   "after": "1b69847003f54726",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "fa4bd7e54c316dba",
+   "item": {
+    "type": "markdown",
+    "id": "fa4bd7e54c316dba",
+    "text": "> )"
+   },
+   "after": "89d3cb1cbf444b47",
+   "date": 1151876441004
+  }
+ ]
+}

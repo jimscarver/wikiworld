@@ -1,0 +1,176 @@
+{
+ "title": "BayleShanks",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "59c30f7f96fd4ad6",
+   "text": "[http://purl.net/net/bshanks http://purl.net/net/bshanks]"
+  },
+  {
+   "type": "markdown",
+   "id": "a04fa64aaeda6e43",
+   "text": "You can reach me at [[BayleShanks]]@anewgo.org"
+  },
+  {
+   "type": "markdown",
+   "id": "8fe0f59641730c3c",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e0e636b4410c175e",
+   "text": "Welcome Bayle, to [[WikiWorld]] and [[AnewGo]], I think we [[WE]] like your funk, -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "1c698d460e14abfa",
+   "text": "Welcome Bayle==== Welcome to [[WikiWorld]] and [[AnewGo]]! Have fun, and feel free to contribute and refactor whatever you want to. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "efe83d2fe6bbdf35",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "f53a52f2f41c184e",
+   "text": "Welcome [[BayleShanks]]==== Enjoy [[WikiWorld]] and [[AnewGo]]. --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "f626962493465e41",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "63a6fce3e9b96d69",
+   "text": "Thanks==== Great to be here!"
+  },
+  {
+   "type": "markdown",
+   "id": "4d3c1835823ffa18",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BayleShanks",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "59c30f7f96fd4ad6",
+   "item": {
+    "type": "markdown",
+    "id": "59c30f7f96fd4ad6",
+    "text": "[http://purl.net/net/bshanks http://purl.net/net/bshanks]"
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "a04fa64aaeda6e43",
+   "item": {
+    "type": "markdown",
+    "id": "a04fa64aaeda6e43",
+    "text": "You can reach me at [[BayleShanks]]@anewgo.org"
+   },
+   "after": "59c30f7f96fd4ad6",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "8fe0f59641730c3c",
+   "item": {
+    "type": "markdown",
+    "id": "8fe0f59641730c3c",
+    "text": "---"
+   },
+   "after": "a04fa64aaeda6e43",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "e0e636b4410c175e",
+   "item": {
+    "type": "markdown",
+    "id": "e0e636b4410c175e",
+    "text": "Welcome Bayle, to [[WikiWorld]] and [[AnewGo]], I think we [[WE]] like your funk, -- [[JimScarver]]"
+   },
+   "after": "8fe0f59641730c3c",
+   "date": 1151876420004
+  },
+  {
+   "type": "add",
+   "id": "1c698d460e14abfa",
+   "item": {
+    "type": "markdown",
+    "id": "1c698d460e14abfa",
+    "text": "Welcome Bayle==== Welcome to [[WikiWorld]] and [[AnewGo]]! Have fun, and feel free to contribute and refactor whatever you want to. ---StarPilot"
+   },
+   "after": "e0e636b4410c175e",
+   "date": 1151876420005
+  },
+  {
+   "type": "add",
+   "id": "efe83d2fe6bbdf35",
+   "item": {
+    "type": "markdown",
+    "id": "efe83d2fe6bbdf35",
+    "text": "## =="
+   },
+   "after": "1c698d460e14abfa",
+   "date": 1151876420006
+  },
+  {
+   "type": "add",
+   "id": "f53a52f2f41c184e",
+   "item": {
+    "type": "markdown",
+    "id": "f53a52f2f41c184e",
+    "text": "Welcome [[BayleShanks]]==== Enjoy [[WikiWorld]] and [[AnewGo]]. --KenSchry"
+   },
+   "after": "efe83d2fe6bbdf35",
+   "date": 1151876420007
+  },
+  {
+   "type": "add",
+   "id": "f626962493465e41",
+   "item": {
+    "type": "markdown",
+    "id": "f626962493465e41",
+    "text": "## =="
+   },
+   "after": "f53a52f2f41c184e",
+   "date": 1151876420008
+  },
+  {
+   "type": "add",
+   "id": "63a6fce3e9b96d69",
+   "item": {
+    "type": "markdown",
+    "id": "63a6fce3e9b96d69",
+    "text": "Thanks==== Great to be here!"
+   },
+   "after": "f626962493465e41",
+   "date": 1151876420009
+  },
+  {
+   "type": "add",
+   "id": "4d3c1835823ffa18",
+   "item": {
+    "type": "markdown",
+    "id": "4d3c1835823ffa18",
+    "text": "## =="
+   },
+   "after": "63a6fce3e9b96d69",
+   "date": 1151876420010
+  }
+ ]
+}

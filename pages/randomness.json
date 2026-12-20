@@ -1,0 +1,48 @@
+{
+ "title": "RandomNess",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "32f10356b1327b3c",
+   "text": "I, [[RandomNess]], am interested in computers and computer-simulation of Life and [[Consciousness]]. I Program in C++ and am working on a project to simulate an intelligent being. I have devised an [[AggregateReligion]], calling upon a view of many other religions."
+  },
+  {
+   "type": "markdown",
+   "id": "ea63732503569767",
+   "text": "I suggest viewing ProperUseOfDuctTape, [[GeorgeW.Bush]] is not my favorite person."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RandomNess",
+    "story": []
+   },
+   "date": 1151876438000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "32f10356b1327b3c",
+   "item": {
+    "type": "markdown",
+    "id": "32f10356b1327b3c",
+    "text": "I, [[RandomNess]], am interested in computers and computer-simulation of Life and [[Consciousness]]. I Program in C++ and am working on a project to simulate an intelligent being. I have devised an [[AggregateReligion]], calling upon a view of many other religions."
+   },
+   "date": 1151876438001
+  },
+  {
+   "type": "add",
+   "id": "ea63732503569767",
+   "item": {
+    "type": "markdown",
+    "id": "ea63732503569767",
+    "text": "I suggest viewing ProperUseOfDuctTape, [[GeorgeW.Bush]] is not my favorite person."
+   },
+   "after": "32f10356b1327b3c",
+   "date": 1151876438002
+  }
+ ]
+}

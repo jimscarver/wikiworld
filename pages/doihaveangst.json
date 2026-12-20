@@ -1,0 +1,32 @@
+{
+ "title": "DoIHaveAngst",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "cf95e1c96b15e39a",
+   "text": "Angst is brought about by an over-reaction to a threat, real or perceived. I sleep very lightly, I wake up with sudden violent motions. I throw punches if you touch me when I'm sleeping. I'm over-reacting to a fear of mine. Which may or may not be real. I'm afraid of being assaulted, and in my mind, for good reason. Deciphering between the [[AwfulTruth]] and the [[SeaOfLies]] is not easy. Why bother anyway? We all get a kick out of watching me wake up in a state of sheer terror, and one day, someone who really does deserve to get knocked out will come near me in my sleep, and I just may vindicate my angst with a swift strike to a would-be EvilDoer. Anyone I care enough about to want to keep from my sleepy wrath, knows not to wake me up by touching me. -JaLong"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DoIHaveAngst",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "cf95e1c96b15e39a",
+   "item": {
+    "type": "markdown",
+    "id": "cf95e1c96b15e39a",
+    "text": "Angst is brought about by an over-reaction to a threat, real or perceived. I sleep very lightly, I wake up with sudden violent motions. I throw punches if you touch me when I'm sleeping. I'm over-reacting to a fear of mine. Which may or may not be real. I'm afraid of being assaulted, and in my mind, for good reason. Deciphering between the [[AwfulTruth]] and the [[SeaOfLies]] is not easy. Why bother anyway? We all get a kick out of watching me wake up in a state of sheer terror, and one day, someone who really does deserve to get knocked out will come near me in my sleep, and I just may vindicate my angst with a swift strike to a would-be EvilDoer. Anyone I care enough about to want to keep from my sleepy wrath, knows not to wake me up by touching me. -JaLong"
+   },
+   "date": 1151876426001
+  }
+ ]
+}

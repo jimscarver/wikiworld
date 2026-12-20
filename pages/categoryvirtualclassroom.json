@@ -1,0 +1,151 @@
+{
+ "title": "CategoryVirtualClassroom",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3d2789fa83917cb8",
+   "text": "A category of all [[VirtualClassroom]]s on this wiki."
+  },
+  {
+   "type": "markdown",
+   "id": "460c4761e4b5ba6a",
+   "text": "The following pages are in this category: <?plugin BackLinks page<code>Pagename noheader</code>1?>"
+  },
+  {
+   "type": "markdown",
+   "id": "ac25942c350123c7",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "5f78c1e7a8d010f7",
+   "text": "See [[InterWiki]] on the use of Category:Category vs. [[CategoryCategory]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "CategoryVirtualClassroom",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3d2789fa83917cb8",
+   "item": {
+    "type": "markdown",
+    "id": "3d2789fa83917cb8",
+    "text": "A category of all [[VirtualClassroom]]s on this wiki."
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "2b842d8288720c36",
+   "item": {
+    "type": "markdown",
+    "id": "2b842d8288720c36",
+    "text": "The following pages are in this category: <?plugin BackLinks page<code>Pagename noheader</code>1?>"
+   },
+   "after": "3d2789fa83917cb8",
+   "date": 1151876421002
+  },
+  {
+   "type": "add",
+   "id": "e19b125c2f66641c",
+   "item": {
+    "type": "markdown",
+    "id": "e19b125c2f66641c",
+    "text": "---"
+   },
+   "after": "2b842d8288720c36",
+   "date": 1151876421003
+  },
+  {
+   "type": "add",
+   "id": "98f3252774822204",
+   "item": {
+    "type": "markdown",
+    "id": "98f3252774822204",
+    "text": "See [[InterWiki]] on the use of Category:Category vs. [[CategoryCategory]]."
+   },
+   "after": "e19b125c2f66641c",
+   "date": 1151876421004
+  },
+  {
+   "type": "edit",
+   "id": "3d2789fa83917cb8",
+   "item": {
+    "type": "markdown",
+    "id": "3d2789fa83917cb8",
+    "text": "This site is gay. Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160669376000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "2b842d8288720c36",
+   "date": 1160669376001
+  },
+  {
+   "type": "remove",
+   "id": "e19b125c2f66641c",
+   "date": 1160669376002
+  },
+  {
+   "type": "remove",
+   "id": "98f3252774822204",
+   "date": 1160669376003
+  },
+  {
+   "type": "edit",
+   "id": "3d2789fa83917cb8",
+   "item": {
+    "type": "markdown",
+    "id": "3d2789fa83917cb8",
+    "text": "A category of all [[VirtualClassroom]]s on this wiki."
+   },
+   "date": 1160690485000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:Admin|Admin]]"
+  },
+  {
+   "type": "add",
+   "id": "460c4761e4b5ba6a",
+   "item": {
+    "type": "markdown",
+    "id": "460c4761e4b5ba6a",
+    "text": "The following pages are in this category: <?plugin BackLinks page<code>Pagename noheader</code>1?>"
+   },
+   "after": "3d2789fa83917cb8",
+   "date": 1160690485001
+  },
+  {
+   "type": "add",
+   "id": "ac25942c350123c7",
+   "item": {
+    "type": "markdown",
+    "id": "ac25942c350123c7",
+    "text": "---"
+   },
+   "after": "460c4761e4b5ba6a",
+   "date": 1160690485002
+  },
+  {
+   "type": "add",
+   "id": "5f78c1e7a8d010f7",
+   "item": {
+    "type": "markdown",
+    "id": "5f78c1e7a8d010f7",
+    "text": "See [[InterWiki]] on the use of Category:Category vs. [[CategoryCategory]]."
+   },
+   "after": "ac25942c350123c7",
+   "date": 1160690485003
+  }
+ ]
+}

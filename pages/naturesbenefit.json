@@ -1,0 +1,112 @@
+{
+ "title": "NaturesBenefit",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d5dd506c7de63fd5",
+   "text": "the best pharmaceutical natural nutrients to provide better health medicine treatment and prevention"
+  },
+  {
+   "type": "markdown",
+   "id": "c718a0667ecce01f",
+   "text": "Natures Benefit Inc. sells [[NaturalNutrients]] developed by Doctor Steven Holt MD and books written by Dr Holt and other leaders in the field of nutrition."
+  },
+  {
+   "type": "markdown",
+   "id": "e9f951b303c4e411",
+   "text": "No fad, no hype, just the highest quality nutrients from natural sources.  Dr Holt has also been involved with Robert Barefoot and other leading nutritional researchers doing the clinical research.  He does not like the wild claims some are making about the product. He simply wants to offer the best quality [[NaturalNutrients]] discovered by science."
+  },
+  {
+   "type": "markdown",
+   "id": "b391ebd028758a1b",
+   "text": "Natural nutrients simply work better, for you and your pets."
+  },
+  {
+   "type": "markdown",
+   "id": "5c6805dbe96030c2",
+   "text": "[http://NaturesBenefit.com http://NaturesBenefit.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "10298c4b9d90712f",
+   "text": "[http://CoralCalciumSpecials.com http://CoralCalciumSpecials.com] for a special price and book on [[CoralCalcium]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "NaturesBenefit",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "d5dd506c7de63fd5",
+   "item": {
+    "type": "markdown",
+    "id": "d5dd506c7de63fd5",
+    "text": "the best pharmaceutical natural nutrients to provide better health medicine treatment and prevention"
+   },
+   "date": 1151876435001
+  },
+  {
+   "type": "add",
+   "id": "c718a0667ecce01f",
+   "item": {
+    "type": "markdown",
+    "id": "c718a0667ecce01f",
+    "text": "Natures Benefit Inc. sells [[NaturalNutrients]] developed by Doctor Steven Holt MD and books written by Dr Holt and other leaders in the field of nutrition."
+   },
+   "after": "d5dd506c7de63fd5",
+   "date": 1151876435002
+  },
+  {
+   "type": "add",
+   "id": "e9f951b303c4e411",
+   "item": {
+    "type": "markdown",
+    "id": "e9f951b303c4e411",
+    "text": "No fad, no hype, just the highest quality nutrients from natural sources.  Dr Holt has also been involved with Robert Barefoot and other leading nutritional researchers doing the clinical research.  He does not like the wild claims some are making about the product. He simply wants to offer the best quality [[NaturalNutrients]] discovered by science."
+   },
+   "after": "c718a0667ecce01f",
+   "date": 1151876435003
+  },
+  {
+   "type": "add",
+   "id": "b391ebd028758a1b",
+   "item": {
+    "type": "markdown",
+    "id": "b391ebd028758a1b",
+    "text": "Natural nutrients simply work better, for you and your pets."
+   },
+   "after": "e9f951b303c4e411",
+   "date": 1151876435004
+  },
+  {
+   "type": "add",
+   "id": "5c6805dbe96030c2",
+   "item": {
+    "type": "markdown",
+    "id": "5c6805dbe96030c2",
+    "text": "[http://NaturesBenefit.com http://NaturesBenefit.com]"
+   },
+   "after": "b391ebd028758a1b",
+   "date": 1151876435005
+  },
+  {
+   "type": "add",
+   "id": "10298c4b9d90712f",
+   "item": {
+    "type": "markdown",
+    "id": "10298c4b9d90712f",
+    "text": "[http://CoralCalciumSpecials.com http://CoralCalciumSpecials.com] for a special price and book on [[CoralCalcium]]."
+   },
+   "after": "5c6805dbe96030c2",
+   "date": 1151876435006
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "title": "RegisterDomainName",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9274b240cf4c0f1e",
+   "text": "I suggest you register your domain, at [http://TheRealNic.com http://TheRealNic.com] for as little as $9.95/year before someone takes it==== -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "8666816257d8695b",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "77a84e9c1f4ef170",
+   "text": "If you may choose to host with [[XanthusInc]] please use the following as contact information in your domain name registration:"
+  },
+  {
+   "type": "markdown",
+   "id": "c9f14f166764f572",
+   "text": "<pre> Administrative Contact: Whitescarver, Jim  jim@xanthus.net Xanthus Inc. Suite 305 105 Lock Street Newark, nj 07103 United States 973-643-0920 Technical Contact: Moulton, Tom  tom@xanthus.net Xanthus Inc. Suite 305 105 Lock Street Newark, New Jersey 07103 United States (973) 643-0920 </verbatim>"
+  },
+  {
+   "type": "markdown",
+   "id": "f2e4e18a205c4684",
+   "text": "Your company and you should be the registrant and billing contact. It is considered good practice to register your business name yourself so that you control the domain, but [[XanthusInc]] will do it for you at your request if you provide the credit card and billing information information."
+  },
+  {
+   "type": "markdown",
+   "id": "7e759bc910795663",
+   "text": "If you register at [http://TheRealNIC.com http://TheRealNIC.com] the [[XanthusInc]] name servers, ns.xanthus.net and ns2.xanthus.net will be assigned by default.  You can register your domain to protect the name before deciding on a hosting company. Simply change technical contact and the name servers if neccessary to reflect the hosting company you select."
+  },
+  {
+   "type": "markdown",
+   "id": "0d66df4c01338527",
+   "text": "If you provide the website content material and logo etc. [[XanthusInc]] can put it on a decent website for as little as $500 and $20 per month with unlimited email aliases like info@Intell-Info.com, webmail, popmail, and imap email capabilities.  If you want additional services such as a professional class website that integrates your business process or internet marketing services we can quote that for you depending on your needs."
+  },
+  {
+   "type": "markdown",
+   "id": "960ea07b42cc4a23",
+   "text": "[[XanthusCustomerServiceInfo]]"
+  },
+  {
+   "type": "markdown",
+   "id": "8b35c6b184c2a5ef",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "af1b013b0a1487cb",
+   "text": "Noe Noes says: [http://www.irist.com http://www.irist.com] is $7.90/year for registering domains."
+  },
+  {
+   "type": "markdown",
+   "id": "83ad9af8ab3f9483",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b0315ba215ec4311",
+   "text": "Spend the extra two bucks for [http://TheRealNIC.com http://TheRealNIC.com] for unsurpassed customer support and a free home page on request."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RegisterDomainName",
+    "story": []
+   },
+   "date": 1151876439000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "9274b240cf4c0f1e",
+   "item": {
+    "type": "markdown",
+    "id": "9274b240cf4c0f1e",
+    "text": "I suggest you register your domain, at [http://TheRealNic.com http://TheRealNic.com] for as little as $9.95/year before someone takes it==== -- [[JimScarver]]"
+   },
+   "date": 1151876439001
+  },
+  {
+   "type": "add",
+   "id": "8666816257d8695b",
+   "item": {
+    "type": "markdown",
+    "id": "8666816257d8695b",
+    "text": "## =="
+   },
+   "after": "9274b240cf4c0f1e",
+   "date": 1151876439002
+  },
+  {
+   "type": "add",
+   "id": "77a84e9c1f4ef170",
+   "item": {
+    "type": "markdown",
+    "id": "77a84e9c1f4ef170",
+    "text": "If you may choose to host with [[XanthusInc]] please use the following as contact information in your domain name registration:"
+   },
+   "after": "8666816257d8695b",
+   "date": 1151876439003
+  },
+  {
+   "type": "add",
+   "id": "c9f14f166764f572",
+   "item": {
+    "type": "markdown",
+    "id": "c9f14f166764f572",
+    "text": "<pre> Administrative Contact: Whitescarver, Jim  jim@xanthus.net Xanthus Inc. Suite 305 105 Lock Street Newark, nj 07103 United States 973-643-0920 Technical Contact: Moulton, Tom  tom@xanthus.net Xanthus Inc. Suite 305 105 Lock Street Newark, New Jersey 07103 United States (973) 643-0920 </verbatim>"
+   },
+   "after": "77a84e9c1f4ef170",
+   "date": 1151876439004
+  },
+  {
+   "type": "add",
+   "id": "f2e4e18a205c4684",
+   "item": {
+    "type": "markdown",
+    "id": "f2e4e18a205c4684",
+    "text": "Your company and you should be the registrant and billing contact. It is considered good practice to register your business name yourself so that you control the domain, but [[XanthusInc]] will do it for you at your request if you provide the credit card and billing information information."
+   },
+   "after": "c9f14f166764f572",
+   "date": 1151876439005
+  },
+  {
+   "type": "add",
+   "id": "7e759bc910795663",
+   "item": {
+    "type": "markdown",
+    "id": "7e759bc910795663",
+    "text": "If you register at [http://TheRealNIC.com http://TheRealNIC.com] the [[XanthusInc]] name servers, ns.xanthus.net and ns2.xanthus.net will be assigned by default.  You can register your domain to protect the name before deciding on a hosting company. Simply change technical contact and the name servers if neccessary to reflect the hosting company you select."
+   },
+   "after": "f2e4e18a205c4684",
+   "date": 1151876439006
+  },
+  {
+   "type": "add",
+   "id": "0d66df4c01338527",
+   "item": {
+    "type": "markdown",
+    "id": "0d66df4c01338527",
+    "text": "If you provide the website content material and logo etc. [[XanthusInc]] can put it on a decent website for as little as $500 and $20 per month with unlimited email aliases like info@Intell-Info.com, webmail, popmail, and imap email capabilities.  If you want additional services such as a professional class website that integrates your business process or internet marketing services we can quote that for you depending on your needs."
+   },
+   "after": "7e759bc910795663",
+   "date": 1151876439007
+  },
+  {
+   "type": "add",
+   "id": "960ea07b42cc4a23",
+   "item": {
+    "type": "markdown",
+    "id": "960ea07b42cc4a23",
+    "text": "[[XanthusCustomerServiceInfo]]"
+   },
+   "after": "0d66df4c01338527",
+   "date": 1151876439008
+  },
+  {
+   "type": "add",
+   "id": "8b35c6b184c2a5ef",
+   "item": {
+    "type": "markdown",
+    "id": "8b35c6b184c2a5ef",
+    "text": "---"
+   },
+   "after": "960ea07b42cc4a23",
+   "date": 1151876439009
+  },
+  {
+   "type": "add",
+   "id": "af1b013b0a1487cb",
+   "item": {
+    "type": "markdown",
+    "id": "af1b013b0a1487cb",
+    "text": "Noe Noes says: [http://www.irist.com http://www.irist.com] is $7.90/year for registering domains."
+   },
+   "after": "8b35c6b184c2a5ef",
+   "date": 1151876439010
+  },
+  {
+   "type": "add",
+   "id": "83ad9af8ab3f9483",
+   "item": {
+    "type": "markdown",
+    "id": "83ad9af8ab3f9483",
+    "text": "---"
+   },
+   "after": "af1b013b0a1487cb",
+   "date": 1151876439011
+  },
+  {
+   "type": "add",
+   "id": "b0315ba215ec4311",
+   "item": {
+    "type": "markdown",
+    "id": "b0315ba215ec4311",
+    "text": "Spend the extra two bucks for [http://TheRealNIC.com http://TheRealNIC.com] for unsurpassed customer support and a free home page on request."
+   },
+   "after": "83ad9af8ab3f9483",
+   "date": 1151876439012
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "title": "Known Issues",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2ea10694d2898f87",
+   "text": "Please list known problems with the [[PhpWiki2MediaWiki]] conversion below, as well as issues specific to [[MediaWiki]]."
+  },
+  {
+   "type": "markdown",
+   "id": "6a9f8d5d246dabc9",
+   "text": "## DB oddness?"
+  },
+  {
+   "type": "markdown",
+   "id": "22bb57c9c1f70bba",
+   "text": "On the special page, statistics I found the following to be quite odd. Can you guess why?"
+  },
+  {
+   "type": "markdown",
+   "id": "19a4b7522016707a",
+   "text": "> [[WikiWorld]] statistics\n> There are 2,300 total pages in the database. This includes \"talk\" pages, pages about [[WikiWorld]], minimal \"stub\" pages, redirects, and others that probably don't qualify as content pages. Excluding those, there are 18,446,744,073,709,551,610 pages that are probably legitimate content pages. "
+  },
+  {
+   "type": "markdown",
+   "id": "3b80b5d2562f45af",
+   "text": "I think we've started decoding those signals lost in the black holes to have  \"18,446,744,073,709,551,610 pages\", don't you? --StarPilot 16:33, 12 July 2006 (EDT) *KenSchry 16:41, 14 July 2006 (EDT): Humm. Honestly, I'm not sure? I'll have to investigate how [[MediaWiki]] determines what is a \"valid\" content page. I don't think that it's an effect of the port because the values on port were: \"There are 2,262 total pages in the database. This includes \"talk\" pages, pages about [[WikiWorld]], minimal \"stub\" pages, redirects, and others that probably don't qualify as content pages. Excluding those, there are 1 pages that are probably legitimate content pages.\" However, those values don't make sense either, because there were exactly 900 pages when we ported over. I'll look into it..."
+  },
+  {
+   "type": "markdown",
+   "id": "e2191bd93b3494a7",
+   "text": "## Why does Random page often result in \"Bad Title\" pages?"
+  },
+  {
+   "type": "markdown",
+   "id": "34263b25084bc4a2",
+   "text": "Any ideas? Often when I click on Random page I get \"Bad Title\" page. Just how does the Random page pick a title to show? Is it just picking out random [[WikiWord]] (wanted or not)? Just curious. ---StarPilot 14:51, 21 July 2006 (EDT) *KenSchry 21:04, 3 August 2006 (EDT): Apparently, pages with a title that has a symbol in it, such as a tick, were not ported over in the conversion. The pages were registered, the content was just not ported over. I am manually restoring those pages from eies.net now. However, That does not fix the issue, because [[MediaWiki]] appears to be adding characters to the title (for example, trying to load a page with %27 instead of the ' that it should be loading). We may have to edit the database manually to correct this behaviour."
+  },
+  {
+   "type": "markdown",
+   "id": "7709010ce6aa1e04",
+   "text": "## Problems with Link Conversion"
+  },
+  {
+   "type": "markdown",
+   "id": "ef4b79c9fb377725",
+   "text": "This has occured in some, but not all instances. *the _ symbol has been converted to &#x27;&#x27; (That's two tick symbols, not one quote.) *the = sign has been converted to &lt;code&gt;"
+  },
+  {
+   "type": "markdown",
+   "id": "bb5b8a70e4d4d908",
+   "text": "## Tasks"
+  },
+  {
+   "type": "markdown",
+   "id": "22a496e11da5f8b7",
+   "text": "<tasks> [ ] Investigate Wiki statistics problem. [ ] Import pages with character issues. [ ] Inspect the database registry to find the cause of character conversion issues. [ ] Correct links with converted symbols. </tasks>"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Known Issues",
+    "story": []
+   },
+   "date": 1152978773000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "2ea10694d2898f87",
+   "item": {
+    "type": "markdown",
+    "id": "2ea10694d2898f87",
+    "text": "Please list known problems with the [[PhpWiki2MediaWiki]] conversion below, as well as issues specific to [[MediaWiki]]."
+   },
+   "date": 1152978773001
+  },
+  {
+   "type": "add",
+   "id": "6a9f8d5d246dabc9",
+   "item": {
+    "type": "markdown",
+    "id": "6a9f8d5d246dabc9",
+    "text": "## DB oddness?"
+   },
+   "after": "2ea10694d2898f87",
+   "date": 1152978773002
+  },
+  {
+   "type": "add",
+   "id": "22bb57c9c1f70bba",
+   "item": {
+    "type": "markdown",
+    "id": "22bb57c9c1f70bba",
+    "text": "On the special page, statistics I found the following to be quite odd. Can you guess why?"
+   },
+   "after": "6a9f8d5d246dabc9",
+   "date": 1152978773003
+  },
+  {
+   "type": "add",
+   "id": "19a4b7522016707a",
+   "item": {
+    "type": "markdown",
+    "id": "19a4b7522016707a",
+    "text": "> [[WikiWorld]] statistics\n> There are 2,300 total pages in the database. This includes \"talk\" pages, pages about [[WikiWorld]], minimal \"stub\" pages, redirects, and others that probably don't qualify as content pages. Excluding those, there are 18,446,744,073,709,551,610 pages that are probably legitimate content pages. "
+   },
+   "after": "22bb57c9c1f70bba",
+   "date": 1152978773004
+  },
+  {
+   "type": "add",
+   "id": "3b80b5d2562f45af",
+   "item": {
+    "type": "markdown",
+    "id": "3b80b5d2562f45af",
+    "text": "I think we've started decoding those signals lost in the black holes to have  \"18,446,744,073,709,551,610 pages\", don't you? --StarPilot 16:33, 12 July 2006 (EDT) *KenSchry 16:41, 14 July 2006 (EDT): Humm. Honestly, I'm not sure? I'll have to investigate how [[MediaWiki]] determines what is a \"valid\" content page. I don't think that it's an effect of the port because the values on port were: \"There are 2,262 total pages in the database. This includes \"talk\" pages, pages about [[WikiWorld]], minimal \"stub\" pages, redirects, and others that probably don't qualify as content pages. Excluding those, there are 1 pages that are probably legitimate content pages.\" However, those values don't make sense either, because there were exactly 900 pages when we ported over. I'll look into it..."
+   },
+   "after": "19a4b7522016707a",
+   "date": 1152978773005
+  },
+  {
+   "type": "add",
+   "id": "e2191bd93b3494a7",
+   "item": {
+    "type": "markdown",
+    "id": "e2191bd93b3494a7",
+    "text": "## Why does Random page often result in \"Bad Title\" pages?"
+   },
+   "after": "3b80b5d2562f45af",
+   "date": 1153507891000,
+   "author": "StarPilot",
+   "summary": "Why does random page give bad title pages?"
+  },
+  {
+   "type": "add",
+   "id": "34263b25084bc4a2",
+   "item": {
+    "type": "markdown",
+    "id": "34263b25084bc4a2",
+    "text": "Any ideas? Often when I click on Random page I get \"Bad Title\" page. Just how does the Random page pick a title to show? Is it just picking out random [[WikiWord]] (wanted or not)? Just curious."
+   },
+   "after": "e2191bd93b3494a7",
+   "date": 1153507891001
+  },
+  {
+   "type": "add",
+   "id": "7709010ce6aa1e04",
+   "item": {
+    "type": "markdown",
+    "id": "7709010ce6aa1e04",
+    "text": "---StarPilot 14:51, 21 July 2006 (EDT)"
+   },
+   "after": "34263b25084bc4a2",
+   "date": 1153507891002
+  },
+  {
+   "type": "edit",
+   "id": "34263b25084bc4a2",
+   "item": {
+    "type": "markdown",
+    "id": "34263b25084bc4a2",
+    "text": "Any ideas? Often when I click on Random page I get \"Bad Title\" page. Just how does the Random page pick a title to show? Is it just picking out random [[WikiWord]] (wanted or not)? Just curious. ---StarPilot 14:51, 21 July 2006 (EDT) *KenSchry 21:04, 3 August 2006 (EDT): Apparently, pages with a title that has a symbol in it, such as a tick, were not ported over in the conversion. The pages were registered, the content was just not ported over. I am manually restoring those pages from eies.net now. However, That does not fix the issue, because [[MediaWiki]] appears to be adding characters to the title (for example, trying to load a page with %2527 instead of the %27 that it should be loading). We may have to edit the database manually to correct this behaviour."
+   },
+   "date": 1154653479000,
+   "author": "KenSchry",
+   "summary": "known issues"
+  },
+  {
+   "type": "edit",
+   "id": "7709010ce6aa1e04",
+   "item": {
+    "type": "markdown",
+    "id": "7709010ce6aa1e04",
+    "text": "## Problems with Link Conversion"
+   },
+   "date": 1154653479001
+  },
+  {
+   "type": "add",
+   "id": "ef4b79c9fb377725",
+   "item": {
+    "type": "markdown",
+    "id": "ef4b79c9fb377725",
+    "text": "This has occured in some, but not all instances. *the _ symbol has been converted to &#x27;&#x27; (That's two tick symbols, not one quote.) *the = sign has been converted to &lt;code&gt;"
+   },
+   "after": "7709010ce6aa1e04",
+   "date": 1154653479002
+  },
+  {
+   "type": "add",
+   "id": "bb5b8a70e4d4d908",
+   "item": {
+    "type": "markdown",
+    "id": "bb5b8a70e4d4d908",
+    "text": "## Tasks"
+   },
+   "after": "ef4b79c9fb377725",
+   "date": 1154653479003
+  },
+  {
+   "type": "add",
+   "id": "22a496e11da5f8b7",
+   "item": {
+    "type": "markdown",
+    "id": "22a496e11da5f8b7",
+    "text": "<tasks> [ ] Investigate Wiki statistics problem. [ ] Import pages with character issues. [ ] Inspect the database registry to find the cause of character conversion issues. [ ] Correct links with converted symbols. </tasks>"
+   },
+   "after": "bb5b8a70e4d4d908",
+   "date": 1154653479004
+  },
+  {
+   "type": "add",
+   "id": "7b90b8e846b05c98",
+   "item": {
+    "type": "markdown",
+    "id": "7b90b8e846b05c98",
+    "text": "## What the..."
+   },
+   "after": "2ea10694d2898f87",
+   "date": 1163549909000,
+   "author": "Anherosbadday"
+  },
+  {
+   "type": "add",
+   "id": "2eadfea5ce3466ae",
+   "item": {
+    "type": "markdown",
+    "id": "2eadfea5ce3466ae",
+    "text": "Why does the site suck so many donkey balls?"
+   },
+   "after": "7b90b8e846b05c98",
+   "date": 1163549909001
+  },
+  {
+   "type": "remove",
+   "id": "7b90b8e846b05c98",
+   "date": 1163549969000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/Anherosbadday|Anherosbadday]] ([[User_talk:Anherosbadday|Talk]]); changed back to last version by [[User:KenSchry|KenSchry]]"
+  },
+  {
+   "type": "remove",
+   "id": "2eadfea5ce3466ae",
+   "date": 1163549969001
+  },
+  {
+   "type": "edit",
+   "id": "34263b25084bc4a2",
+   "item": {
+    "type": "markdown",
+    "id": "34263b25084bc4a2",
+    "text": "Any ideas? Often when I click on Random page I get \"Bad Title\" page. Just how does the Random page pick a title to show? Is it just picking out random [[WikiWord]] (wanted or not)? Just curious. ---StarPilot 14:51, 21 July 2006 (EDT) *KenSchry 21:04, 3 August 2006 (EDT): Apparently, pages with a title that has a symbol in it, such as a tick, were not ported over in the conversion. The pages were registered, the content was just not ported over. I am manually restoring those pages from eies.net now. However, That does not fix the issue, because [[MediaWiki]] appears to be adding characters to the title (for example, trying to load a page with %27 instead of the ' that it should be loading). We may have to edit the database manually to correct this behaviour."
+   },
+   "date": 1176243397000,
+   "author": "200.238.102.170"
+  }
+ ]
+}

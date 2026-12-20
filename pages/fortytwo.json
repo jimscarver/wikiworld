@@ -1,0 +1,143 @@
+{
+ "title": "FortyTwo",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "525b245fd0f81e2d",
+   "text": "In \"The Hitchhiker's Guide to the Universe\" a collosal computer was built to discover the answer to the universe and everything.  The answer turned out to be 42.  Some interpretations of that are in the link below my own 42 story..."
+  },
+  {
+   "type": "markdown",
+   "id": "23e7ed1b04d4c8a4",
+   "text": "My father often says reading the work of the scientist himself was often more understandable than reading about it in a text book. So, in my teens, I read Einstein's little book, \"The Theory of Special Relativity\". I was amazed that his simple mathematical trick of equating energy in Newton's equations to energy in Maxwell's equations of light yeilded e=mc^2. The fact that nature actually obeyed that trick seemed incomprehensible."
+  },
+  {
+   "type": "markdown",
+   "id": "a83fcc501094781f",
+   "text": "In the appendix, he assume 6 degrees of freedom and employs simple algebra to simplify his equations over a couple pages, I read with interest as all the units canceled nicely, and presto! 42, a dimensionless quantity resulted! To this day I have no idea what the significance of that result is. He went on to assume 12 degrees of freedom, I think, and simplified over several more pages and came up with another dimsentionless number, 136 or something. A few years later \"The Hitchhiker's Guide to the Universe\" came out... I laughed myself silly when the answer came out to 42, it seemed too much of a coincidence. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "7c19aff93d958afe",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a20ed05c869bf0cc",
+   "text": "See also: [http://c2.com/cgi/wiki?FortyTwo http://c2.com/cgi/wiki?FortyTwo]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "FortyTwo",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "525b245fd0f81e2d",
+   "item": {
+    "type": "markdown",
+    "id": "525b245fd0f81e2d",
+    "text": "In \"The Hitchhiker's Guide to the Universe\" a collosal computer was built to discover the answer to the universe and everything.  The answer turned out to be 42.  Some interpretations of that are in the link below my own 42 story..."
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "23e7ed1b04d4c8a4",
+   "item": {
+    "type": "markdown",
+    "id": "23e7ed1b04d4c8a4",
+    "text": "> My father often says reading the work of the scientist himself was often more understandable than reading about it in a text book. So, in my teens, I read Einstein's little book, \"The Theory of Special Relativity\". I was amazed that his simple mathematical trick of equating energy in Newton's equations to energy in Maxwell's equations of light yeilded e=mc^2==== The fact that nature actually obeyed that trick seemed incomprehensible.  "
+   },
+   "after": "525b245fd0f81e2d",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "a83fcc501094781f",
+   "item": {
+    "type": "markdown",
+    "id": "a83fcc501094781f",
+    "text": "## =="
+   },
+   "after": "23e7ed1b04d4c8a4",
+   "date": 1151876427003
+  },
+  {
+   "type": "add",
+   "id": "7c19aff93d958afe",
+   "item": {
+    "type": "markdown",
+    "id": "7c19aff93d958afe",
+    "text": "In the appendix, he assume 6 degrees of freedom and employs simple algebra to simplify his equations over a couple pages, I read with interest as all the units canceled nicely, and presto==== 42, a dimensionless quantity resulted! To this day I have no idea what the significance of that result is. He went on to assume 12 degrees of freedom, I think, and simplified over several more pages and came up with another dimsentionless number, 136 or something. A few years later \"The Hitchhiker's Guide to the Universe\" came out... I laughed myself silly when the answer came out to 42, it seemed too much of a coincidence. -- [[JimScarver]]"
+   },
+   "after": "a83fcc501094781f",
+   "date": 1151876427004
+  },
+  {
+   "type": "add",
+   "id": "cc36d1b52cbfa8ab",
+   "item": {
+    "type": "markdown",
+    "id": "cc36d1b52cbfa8ab",
+    "text": "## =="
+   },
+   "after": "7c19aff93d958afe",
+   "date": 1151876427005
+  },
+  {
+   "type": "add",
+   "id": "a20ed05c869bf0cc",
+   "item": {
+    "type": "markdown",
+    "id": "a20ed05c869bf0cc",
+    "text": "See also: [http://c2.com/cgi/wiki?FortyTwo http://c2.com/cgi/wiki?FortyTwo]"
+   },
+   "after": "cc36d1b52cbfa8ab",
+   "date": 1151876427006
+  },
+  {
+   "type": "edit",
+   "id": "23e7ed1b04d4c8a4",
+   "item": {
+    "type": "markdown",
+    "id": "23e7ed1b04d4c8a4",
+    "text": "My father often says reading the work of the scientist himself was often more understandable than reading about it in a text book. So, in my teens, I read Einstein's little book, \"The Theory of Special Relativity\". I was amazed that his simple mathematical trick of equating energy in Newton's equations to energy in Maxwell's equations of light yeilded e=mc^2. The fact that nature actually obeyed that trick seemed incomprehensible."
+   },
+   "date": 1153856980000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "a83fcc501094781f",
+   "item": {
+    "type": "markdown",
+    "id": "a83fcc501094781f",
+    "text": "In the appendix, he assume 6 degrees of freedom and employs simple algebra to simplify his equations over a couple pages, I read with interest as all the units canceled nicely, and presto! 42, a dimensionless quantity resulted! To this day I have no idea what the significance of that result is. He went on to assume 12 degrees of freedom, I think, and simplified over several more pages and came up with another dimsentionless number, 136 or something. A few years later \"The Hitchhiker's Guide to the Universe\" came out... I laughed myself silly when the answer came out to 42, it seemed too much of a coincidence. -- [[JimScarver]]"
+   },
+   "date": 1153856980001
+  },
+  {
+   "type": "edit",
+   "id": "7c19aff93d958afe",
+   "item": {
+    "type": "markdown",
+    "id": "7c19aff93d958afe",
+    "text": "---"
+   },
+   "date": 1153856980002
+  },
+  {
+   "type": "remove",
+   "id": "cc36d1b52cbfa8ab",
+   "date": 1153856980003
+  }
+ ]
+}

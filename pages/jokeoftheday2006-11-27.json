@@ -1,0 +1,95 @@
+{
+ "title": "JokeOfTheDay.2006-11-27",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "7a384b9033736dac",
+   "text": "Moishe and Sadie are walking on a beach when Moishe stumbles upon a genie's lamp. He rubs it and a genie pops up and says, \"You can have two wishes.\""
+  },
+  {
+   "type": "markdown",
+   "id": "0bac7f329bcf2ae1",
+   "text": "Sadie gets out a map of the Middle East and says, \"I would like peace here in Israel.\""
+  },
+  {
+   "type": "markdown",
+   "id": "685ea855623a699f",
+   "text": "\"Mmm...that won't be easy,\" says the Genie. \"And what's your second wish?\""
+  },
+  {
+   "type": "markdown",
+   "id": "253cb51cc4c7cb3a",
+   "text": "\"I want you to make me the most beautiful woman in the world.\""
+  },
+  {
+   "type": "markdown",
+   "id": "2712244ee39b00f9",
+   "text": "The genie replies, \"Get that map out again.\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2006-11-27",
+    "story": []
+   },
+   "date": 1164666553000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "7a384b9033736dac",
+   "item": {
+    "type": "markdown",
+    "id": "7a384b9033736dac",
+    "text": "Moishe and Sadie are walking on a beach when Moishe stumbles upon a genie's lamp. He rubs it and a genie pops up and says, \"You can have two wishes.\""
+   },
+   "date": 1164666553001
+  },
+  {
+   "type": "add",
+   "id": "0bac7f329bcf2ae1",
+   "item": {
+    "type": "markdown",
+    "id": "0bac7f329bcf2ae1",
+    "text": "Sadie gets out a map of the Middle East and says, \"I would like peace here in Israel.\""
+   },
+   "after": "7a384b9033736dac",
+   "date": 1164666553002
+  },
+  {
+   "type": "add",
+   "id": "685ea855623a699f",
+   "item": {
+    "type": "markdown",
+    "id": "685ea855623a699f",
+    "text": "\"Mmm...that won't be easy,\" says the Genie. \"And what's your second wish?\""
+   },
+   "after": "0bac7f329bcf2ae1",
+   "date": 1164666553003
+  },
+  {
+   "type": "add",
+   "id": "253cb51cc4c7cb3a",
+   "item": {
+    "type": "markdown",
+    "id": "253cb51cc4c7cb3a",
+    "text": "\"I want you to make me the most beautiful woman in the world.\""
+   },
+   "after": "685ea855623a699f",
+   "date": 1164666553004
+  },
+  {
+   "type": "add",
+   "id": "2712244ee39b00f9",
+   "item": {
+    "type": "markdown",
+    "id": "2712244ee39b00f9",
+    "text": "The genie replies, \"Get that map out again.\""
+   },
+   "after": "253cb51cc4c7cb3a",
+   "date": 1164666553005
+  }
+ ]
+}

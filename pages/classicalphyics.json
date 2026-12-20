@@ -1,0 +1,48 @@
+{
+ "title": "ClassicalPhyics",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "47a45a7c4cbe5286",
+   "text": "Describe [[ClassicalPhyics]] here."
+  },
+  {
+   "type": "markdown",
+   "id": "6177cfc6f4ac0cb4",
+   "text": "Exercising to Mozart?"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ClassicalPhyics",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "47a45a7c4cbe5286",
+   "item": {
+    "type": "markdown",
+    "id": "47a45a7c4cbe5286",
+    "text": "Describe [[ClassicalPhyics]] here."
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "6177cfc6f4ac0cb4",
+   "item": {
+    "type": "markdown",
+    "id": "6177cfc6f4ac0cb4",
+    "text": "Exercising to Mozart?"
+   },
+   "after": "47a45a7c4cbe5286",
+   "date": 1151876421002
+  }
+ ]
+}

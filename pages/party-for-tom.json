@@ -1,0 +1,367 @@
+{
+ "title": "Party for Tom",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d369847d91d6e571",
+   "text": "2/14/2009"
+  },
+  {
+   "type": "markdown",
+   "id": "40436ad1ccb0a969",
+   "text": "Dear Family and Friends:"
+  },
+  {
+   "type": "markdown",
+   "id": "a918644a78fde20d",
+   "text": "In order to celebrate the life of Tommy we had an Open House, on Saturday, Feb 7th, from 4:00PM to 10:00PM. Freinds came from Iowa and North Carolina.  Family came from Florida and New Jersey.  The neighbors from Heritage Hunt came in droves.  It was a blast.  Tom would have loved it..."
+  },
+  {
+   "type": "markdown",
+   "id": "f160805d4d5dd33e",
+   "text": "Pics of the PARTY:  [http://www.whitescarver.com/gallery/TomsParty http://www.whitescarver.com/gallery/TomsParty]"
+  },
+  {
+   "type": "markdown",
+   "id": "9e6da2e2dbb9239d",
+   "text": "The following video was prepared for the occasion.  ENJOY!!!"
+  },
+  {
+   "type": "markdown",
+   "id": "f2008b176b35191a",
+   "text": "TomVid1:  [http://video.google.com/videoplay?docid=-3232160995830528717 http://video.google.com/videoplay?docid=-3232160995830528717]"
+  },
+  {
+   "type": "markdown",
+   "id": "2ad04ec4e6bc751d",
+   "text": "UPDATE:  2/21/09"
+  },
+  {
+   "type": "markdown",
+   "id": "d65e1d9841166e38",
+   "text": "More pictures of the party are here thanks to Johanna and Jim: [http://www.whitescarver.com/gallery/More-Party-Pics http://www.whitescarver.com/gallery/More-Party-Pics]"
+  },
+  {
+   "type": "markdown",
+   "id": "37fef9789e5ed947",
+   "text": "With Warmest Regards,"
+  },
+  {
+   "type": "markdown",
+   "id": "2e2dd100c81fd96c",
+   "text": "Bill and Phyllis Whitescarver"
+  },
+  {
+   "type": "markdown",
+   "id": "c5d30978db0ec120",
+   "text": "p.s. Found these short video clips on Tom's old phone."
+  },
+  {
+   "type": "markdown",
+   "id": "55fcedac5d7ce2cd",
+   "text": "Who am I (Chicken Lo Mein): [http://video.google.com/videoplay?docid=-1410477412191426557 http://video.google.com/videoplay?docid=-1410477412191426557]"
+  },
+  {
+   "type": "markdown",
+   "id": "3ab922600e31e281",
+   "text": "Streets:  [http://video.google.com/videoplay?docid=-93313543413565690 http://video.google.com/videoplay?docid=-93313543413565690]"
+  },
+  {
+   "type": "markdown",
+   "id": "3a615d4d5c171c25",
+   "text": "Back to [[Tommy]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Party for Tom",
+    "story": []
+   },
+   "date": 1231642614000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "d369847d91d6e571",
+   "item": {
+    "type": "markdown",
+    "id": "d369847d91d6e571",
+    "text": "Dear Family and Friends: (PLEASE SEE ATTACHMENT INVITATION)"
+   },
+   "date": 1231642614001
+  },
+  {
+   "type": "add",
+   "id": "40436ad1ccb0a969",
+   "item": {
+    "type": "markdown",
+    "id": "40436ad1ccb0a969",
+    "text": "In order to celebrate the life of Tommy we will have an Open House, on Saturday, Feb 7th, from 4:00PM to 10:00PM."
+   },
+   "after": "d369847d91d6e571",
+   "date": 1231642614002
+  },
+  {
+   "type": "add",
+   "id": "f2008b176b35191a",
+   "item": {
+    "type": "markdown",
+    "id": "f2008b176b35191a",
+    "text": "If you can be a part of this special celebration for TOM and require lodging, and/or directions email me for a list of hotels."
+   },
+   "after": "40436ad1ccb0a969",
+   "date": 1231642614003
+  },
+  {
+   "type": "add",
+   "id": "37fef9789e5ed947",
+   "item": {
+    "type": "markdown",
+    "id": "37fef9789e5ed947",
+    "text": "With Warmest Regards,"
+   },
+   "after": "f2008b176b35191a",
+   "date": 1231642614004
+  },
+  {
+   "type": "add",
+   "id": "2e2dd100c81fd96c",
+   "item": {
+    "type": "markdown",
+    "id": "2e2dd100c81fd96c",
+    "text": "Bill and Phyllis Whitescarver"
+   },
+   "after": "37fef9789e5ed947",
+   "date": 1231642614005
+  },
+  {
+   "type": "add",
+   "id": "3a615d4d5c171c25",
+   "item": {
+    "type": "markdown",
+    "id": "3a615d4d5c171c25",
+    "text": "Back to [[Tommy]]"
+   },
+   "after": "2e2dd100c81fd96c",
+   "date": 1231642614006
+  },
+  {
+   "type": "edit",
+   "id": "d369847d91d6e571",
+   "item": {
+    "type": "markdown",
+    "id": "d369847d91d6e571",
+    "text": "Dear Family and Friends:"
+   },
+   "date": 1231644304000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "40436ad1ccb0a969",
+   "item": {
+    "type": "markdown",
+    "id": "40436ad1ccb0a969",
+    "text": "In order to celebrate the life of Tommy we had an Open House, on Saturday, Feb 7th, from 4:00PM to 10:00PM.  The following video was prepared for the occasion.  ENJOY!!!"
+   },
+   "date": 1234655808000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "f2008b176b35191a",
+   "item": {
+    "type": "markdown",
+    "id": "f2008b176b35191a",
+    "text": "TomVid1:  [http://video.google.com/videoplay?docid=-3232160995830528717 http://video.google.com/videoplay?docid=-3232160995830528717]"
+   },
+   "date": 1234655808001
+  },
+  {
+   "type": "add",
+   "id": "2ad04ec4e6bc751d",
+   "item": {
+    "type": "markdown",
+    "id": "2ad04ec4e6bc751d",
+    "text": "More pictures of the party to follow..."
+   },
+   "after": "f2008b176b35191a",
+   "date": 1234655808002
+  },
+  {
+   "type": "edit",
+   "id": "d369847d91d6e571",
+   "item": {
+    "type": "markdown",
+    "id": "d369847d91d6e571",
+    "text": "2/14/2009 Dear Family and Friends:"
+   },
+   "date": 1234656002000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "d369847d91d6e571",
+   "item": {
+    "type": "markdown",
+    "id": "d369847d91d6e571",
+    "text": "2/14/2009"
+   },
+   "date": 1234656797000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "40436ad1ccb0a969",
+   "item": {
+    "type": "markdown",
+    "id": "40436ad1ccb0a969",
+    "text": "Dear Family and Friends:"
+   },
+   "date": 1234656797001
+  },
+  {
+   "type": "add",
+   "id": "a918644a78fde20d",
+   "item": {
+    "type": "markdown",
+    "id": "a918644a78fde20d",
+    "text": "In order to celebrate the life of Tommy we had an Open House, on Saturday, Feb 7th, from 4:00PM to 10:00PM. Freinds came from Iowa and North Carolina.  Family came from Florida and New Jersey.  The neighbors from Heritage Hunt came in droves.  It was a blast.  Tom would have loved it..."
+   },
+   "after": "40436ad1ccb0a969",
+   "date": 1234656797002
+  },
+  {
+   "type": "add",
+   "id": "9e6da2e2dbb9239d",
+   "item": {
+    "type": "markdown",
+    "id": "9e6da2e2dbb9239d",
+    "text": "The following video was prepared for the occasion.  ENJOY!!!"
+   },
+   "after": "a918644a78fde20d",
+   "date": 1234656797003
+  },
+  {
+   "type": "add",
+   "id": "f160805d4d5dd33e",
+   "item": {
+    "type": "markdown",
+    "id": "f160805d4d5dd33e",
+    "text": "Pics of the PARTY:  [http://www.whitescarver.com/gallery/TomsParty http://www.whitescarver.com/gallery/TomsParty]"
+   },
+   "after": "a918644a78fde20d",
+   "date": 1234930360000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "d369847d91d6e571",
+   "item": {
+    "type": "markdown",
+    "id": "d369847d91d6e571",
+    "text": "2/21/2009"
+   },
+   "date": 1235268190000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "2ad04ec4e6bc751d",
+   "item": {
+    "type": "markdown",
+    "id": "2ad04ec4e6bc751d",
+    "text": "UPDATE:"
+   },
+   "date": 1235268190001
+  },
+  {
+   "type": "add",
+   "id": "d65e1d9841166e38",
+   "item": {
+    "type": "markdown",
+    "id": "d65e1d9841166e38",
+    "text": "More pictures of the party are here thanks to Johanna and Jim: [http://www.whitescarver.com/gallery/More-Party-Pics http://www.whitescarver.com/gallery/More-Party-Pics]"
+   },
+   "after": "2ad04ec4e6bc751d",
+   "date": 1235268190002
+  },
+  {
+   "type": "add",
+   "id": "c5d30978db0ec120",
+   "item": {
+    "type": "markdown",
+    "id": "c5d30978db0ec120",
+    "text": "p.s. Found these short video clips on Tom's old phone."
+   },
+   "after": "2e2dd100c81fd96c",
+   "date": 1235270034000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "55fcedac5d7ce2cd",
+   "item": {
+    "type": "markdown",
+    "id": "55fcedac5d7ce2cd",
+    "text": "[http://video.google.com/videoplay?docid=-1410477412191426557 http://video.google.com/videoplay?docid=-1410477412191426557]"
+   },
+   "after": "c5d30978db0ec120",
+   "date": 1235270034001
+  },
+  {
+   "type": "add",
+   "id": "3ab922600e31e281",
+   "item": {
+    "type": "markdown",
+    "id": "3ab922600e31e281",
+    "text": "[http://video.google.com/videoplay?docid=-93313543413565690 http://video.google.com/videoplay?docid=-93313543413565690]"
+   },
+   "after": "55fcedac5d7ce2cd",
+   "date": 1235270034002
+  },
+  {
+   "type": "edit",
+   "id": "d369847d91d6e571",
+   "item": {
+    "type": "markdown",
+    "id": "d369847d91d6e571",
+    "text": "2/14/2009"
+   },
+   "date": 1235272761000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "2ad04ec4e6bc751d",
+   "item": {
+    "type": "markdown",
+    "id": "2ad04ec4e6bc751d",
+    "text": "UPDATE:  2/21/09"
+   },
+   "date": 1235272761001
+  },
+  {
+   "type": "edit",
+   "id": "55fcedac5d7ce2cd",
+   "item": {
+    "type": "markdown",
+    "id": "55fcedac5d7ce2cd",
+    "text": "Who am I (Chicken Lo Mein): [http://video.google.com/videoplay?docid=-1410477412191426557 http://video.google.com/videoplay?docid=-1410477412191426557]"
+   },
+   "date": 1235272761002
+  },
+  {
+   "type": "edit",
+   "id": "3ab922600e31e281",
+   "item": {
+    "type": "markdown",
+    "id": "3ab922600e31e281",
+    "text": "Streets:  [http://video.google.com/videoplay?docid=-93313543413565690 http://video.google.com/videoplay?docid=-93313543413565690]"
+   },
+   "date": 1235272761003
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "title": "LinuxVirtualClassroom",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f2df11a949931492",
+   "text": "## Learn Linux"
+  },
+  {
+   "type": "markdown",
+   "id": "8a12462d3ecf66af",
+   "text": "- See [http://www.linux.org/ http://www.linux.org/]"
+  },
+  {
+   "type": "markdown",
+   "id": "79a5742c1d820e0c",
+   "text": "- Henry White at [http://basiclinux.net/ http://basiclinux.net/] Teaches Basic Linux free, in his own words: \"The course has been online continuously since August 1997. Since then, over thirty thousand have registered.\" I find this use of the internet simply amazing. [[MichaelWhite]]"
+  },
+  {
+   "type": "markdown",
+   "id": "79bf6da5f0a2b421",
+   "text": "- Jump from a wiki to another : i found Http://www.linuxstation.org/ this wiki while searching for informations  on Nvidia graphics boards and linux"
+  },
+  {
+   "type": "markdown",
+   "id": "296565fe09812059",
+   "text": "## Your question here"
+  },
+  {
+   "type": "markdown",
+   "id": "3e0b3a9d53af777a",
+   "text": "your question here...."
+  },
+  {
+   "type": "markdown",
+   "id": "0c456962cbee4de1",
+   "text": "Categories: VirtualClassroom"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "LinuxVirtualClassroom",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f2df11a949931492",
+   "item": {
+    "type": "markdown",
+    "id": "f2df11a949931492",
+    "text": "===Learn Linux"
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "ab7b3734aec2dd80",
+   "item": {
+    "type": "markdown",
+    "id": "ab7b3734aec2dd80",
+    "text": "## ="
+   },
+   "after": "f2df11a949931492",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "8a12462d3ecf66af",
+   "item": {
+    "type": "markdown",
+    "id": "8a12462d3ecf66af",
+    "text": "- See [http://www.linux.org/ http://www.linux.org/]"
+   },
+   "after": "ab7b3734aec2dd80",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "79a5742c1d820e0c",
+   "item": {
+    "type": "markdown",
+    "id": "79a5742c1d820e0c",
+    "text": "- Henry White at [http://basiclinux.net/ http://basiclinux.net/] Teaches Basic Linux free, in his own words: \"The course has been online continuously since August 1997. Since then, over thirty thousand have registered.\" I find this use of the internet simply amazing. [[MichaelWhite]]"
+   },
+   "after": "8a12462d3ecf66af",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "79bf6da5f0a2b421",
+   "item": {
+    "type": "markdown",
+    "id": "79bf6da5f0a2b421",
+    "text": "- Jump from a wiki to another : i found [http://www.linuxstation.org/ http://www.linuxstation.org/] this wiki while searching for informations  on Nvidia graphics boards and linux"
+   },
+   "after": "79a5742c1d820e0c",
+   "date": 1151876433005
+  },
+  {
+   "type": "add",
+   "id": "296565fe09812059",
+   "item": {
+    "type": "markdown",
+    "id": "296565fe09812059",
+    "text": "---"
+   },
+   "after": "79bf6da5f0a2b421",
+   "date": 1151876433006
+  },
+  {
+   "type": "add",
+   "id": "3e0b3a9d53af777a",
+   "item": {
+    "type": "markdown",
+    "id": "3e0b3a9d53af777a",
+    "text": "your question here...."
+   },
+   "after": "296565fe09812059",
+   "date": 1151876433007
+  },
+  {
+   "type": "add",
+   "id": "4748372501fa5764",
+   "item": {
+    "type": "markdown",
+    "id": "4748372501fa5764",
+    "text": "---"
+   },
+   "after": "3e0b3a9d53af777a",
+   "date": 1151876433008
+  },
+  {
+   "type": "add",
+   "id": "0c456962cbee4de1",
+   "item": {
+    "type": "markdown",
+    "id": "0c456962cbee4de1",
+    "text": "[[CategoryVirtualClassroom]]"
+   },
+   "after": "4748372501fa5764",
+   "date": 1151876433009
+  },
+  {
+   "type": "edit",
+   "id": "f2df11a949931492",
+   "item": {
+    "type": "markdown",
+    "id": "f2df11a949931492",
+    "text": "## Learn Linux"
+   },
+   "date": 1152032968000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "remove",
+   "id": "ab7b3734aec2dd80",
+   "date": 1152032968001
+  },
+  {
+   "type": "edit",
+   "id": "79bf6da5f0a2b421",
+   "item": {
+    "type": "markdown",
+    "id": "79bf6da5f0a2b421",
+    "text": "- Jump from a wiki to another : i found Http://www.linuxstation.org/ this wiki while searching for informations  on Nvidia graphics boards and linux"
+   },
+   "date": 1152032968002
+  },
+  {
+   "type": "edit",
+   "id": "0c456962cbee4de1",
+   "item": {
+    "type": "markdown",
+    "id": "0c456962cbee4de1",
+    "text": "Categories: VirtualClassroom"
+   },
+   "date": 1152032968003
+  },
+  {
+   "type": "edit",
+   "id": "296565fe09812059",
+   "item": {
+    "type": "markdown",
+    "id": "296565fe09812059",
+    "text": "## Your question here"
+   },
+   "date": 1153252926000,
+   "author": "StarPilot",
+   "summary": "Sectioned \"Your question\" and moved Category to safety via prior section placement"
+  },
+  {
+   "type": "remove",
+   "id": "4748372501fa5764",
+   "date": 1153252926001
+  }
+ ]
+}

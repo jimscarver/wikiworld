@@ -1,0 +1,80 @@
+{
+ "title": "GregOry",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ce936cd2ecb52637",
+   "text": "Born: 1980"
+  },
+  {
+   "type": "markdown",
+   "id": "dc66c425e01f5086",
+   "text": "Lives: Brooklyn, NY"
+  },
+  {
+   "type": "markdown",
+   "id": "e46c7b3f187d9b3e",
+   "text": "Occupation: computer programmer"
+  },
+  {
+   "type": "markdown",
+   "id": "267a0041c633ed51",
+   "text": "Homepage: [http://www.gregwhitescarver.com http://www.gregwhitescarver.com]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "GregOry",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ce936cd2ecb52637",
+   "item": {
+    "type": "markdown",
+    "id": "ce936cd2ecb52637",
+    "text": "Born: 1980"
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "dc66c425e01f5086",
+   "item": {
+    "type": "markdown",
+    "id": "dc66c425e01f5086",
+    "text": "Lives: Brooklyn, NY"
+   },
+   "after": "ce936cd2ecb52637",
+   "date": 1151876428002
+  },
+  {
+   "type": "add",
+   "id": "e46c7b3f187d9b3e",
+   "item": {
+    "type": "markdown",
+    "id": "e46c7b3f187d9b3e",
+    "text": "Occupation: computer programmer"
+   },
+   "after": "dc66c425e01f5086",
+   "date": 1151876428003
+  },
+  {
+   "type": "add",
+   "id": "267a0041c633ed51",
+   "item": {
+    "type": "markdown",
+    "id": "267a0041c633ed51",
+    "text": "Homepage: [http://www.gregwhitescarver.com http://www.gregwhitescarver.com]"
+   },
+   "after": "e46c7b3f187d9b3e",
+   "date": 1151876428004
+  }
+ ]
+}

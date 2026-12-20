@@ -1,0 +1,128 @@
+{
+ "title": "JimSpeak",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3148ee810d5e2343",
+   "text": "I can only assume that [[JimSpeak]] is \"double-talk\"."
+  },
+  {
+   "type": "markdown",
+   "id": "3d669f7ec5722263",
+   "text": "From my knowledge, busy in english, is \"discovered the [[HyperHelixStructureOfMatter]]. but no time to write it up...\" in [[JimSpeak]]."
+  },
+  {
+   "type": "markdown",
+   "id": "e855cafde449fda0",
+   "text": "There are many other strange things [[JimScarver]] has said to me. I'll have to dig them up. Ho hum."
+  },
+  {
+   "type": "markdown",
+   "id": "499dda3347ce9265",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "24fa8aa5f16b5c29",
+   "text": "[[JimSpeak]] is double talk? I didn't think that when I coined that [[WikiWord]]. I was thinking, at the time, of how Jim crusades for rewarding good behavior, and taxing bad behavior. In accordance with [[SkinnersLaw]], among other things. That's [[JimSpeak]] to me. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "f831446f935d8262",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "5e235c74d701e67a",
+   "text": "You could say [[JimSpeak]] is every word that comes out of [[JimScarver]]'s mouth, but that's not right. If I look at  it, i see that a lot of the strange things he says to me mean another thing (like busy). [[JimSpeak]] means alot to different people."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JimSpeak",
+    "story": []
+   },
+   "date": 1151876431000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3148ee810d5e2343",
+   "item": {
+    "type": "markdown",
+    "id": "3148ee810d5e2343",
+    "text": "I can only assume that [[JimSpeak]] is \"double-talk\"."
+   },
+   "date": 1151876431001
+  },
+  {
+   "type": "add",
+   "id": "3d669f7ec5722263",
+   "item": {
+    "type": "markdown",
+    "id": "3d669f7ec5722263",
+    "text": "From my knowledge, busy in english, is \"discovered the [[HyperHelixStructureOfMatter]]. but no time to write it up...\" in [[JimSpeak]]."
+   },
+   "after": "3148ee810d5e2343",
+   "date": 1151876431002
+  },
+  {
+   "type": "add",
+   "id": "e855cafde449fda0",
+   "item": {
+    "type": "markdown",
+    "id": "e855cafde449fda0",
+    "text": "There are many other strange things [[JimScarver]] has said to me. I'll have to dig them up. Ho hum."
+   },
+   "after": "3d669f7ec5722263",
+   "date": 1151876431003
+  },
+  {
+   "type": "add",
+   "id": "499dda3347ce9265",
+   "item": {
+    "type": "markdown",
+    "id": "499dda3347ce9265",
+    "text": "---"
+   },
+   "after": "e855cafde449fda0",
+   "date": 1151876431004
+  },
+  {
+   "type": "add",
+   "id": "24fa8aa5f16b5c29",
+   "item": {
+    "type": "markdown",
+    "id": "24fa8aa5f16b5c29",
+    "text": "[[JimSpeak]] is double talk? I didn't think that when I coined that [[WikiWord]]. I was thinking, at the time, of how Jim crusades for rewarding good behavior, and taxing bad behavior. In accordance with [[SkinnersLaw]], among other things. That's [[JimSpeak]] to me. ---StarPilot"
+   },
+   "after": "499dda3347ce9265",
+   "date": 1151876431005
+  },
+  {
+   "type": "add",
+   "id": "f831446f935d8262",
+   "item": {
+    "type": "markdown",
+    "id": "f831446f935d8262",
+    "text": "---"
+   },
+   "after": "24fa8aa5f16b5c29",
+   "date": 1151876431006
+  },
+  {
+   "type": "add",
+   "id": "5e235c74d701e67a",
+   "item": {
+    "type": "markdown",
+    "id": "5e235c74d701e67a",
+    "text": "You could say [[JimSpeak]] is every word that comes out of [[JimScarver]]'s mouth, but that's not right. If I look at  it, i see that a lot of the strange things he says to me mean another thing (like busy). [[JimSpeak]] means alot to different people."
+   },
+   "after": "f831446f935d8262",
+   "date": 1151876431007
+  }
+ ]
+}

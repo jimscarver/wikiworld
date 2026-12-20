@@ -1,0 +1,64 @@
+{
+ "title": "AnimeWikiX3Y5",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "fbf0d5b7cb7dbded",
+   "text": "You come to the Entrance of an Icy cave"
+  },
+  {
+   "type": "markdown",
+   "id": "c176667a940994d9",
+   "text": "[http://www.geocities.com/the*tainted*angel/icecave.jpg http://www.geocities.com/the*tainted*angel/icecave.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "f9db89fb354e22b8",
+   "text": "You'd do best to turn around, you think.| ([[AnimeWikiX4Y5]])"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiX3Y5",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "fbf0d5b7cb7dbded",
+   "item": {
+    "type": "markdown",
+    "id": "fbf0d5b7cb7dbded",
+    "text": "You come to the Entrance of an Icy cave"
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "c176667a940994d9",
+   "item": {
+    "type": "markdown",
+    "id": "c176667a940994d9",
+    "text": "[http://www.geocities.com/the*tainted*angel/icecave.jpg http://www.geocities.com/the*tainted*angel/icecave.jpg]"
+   },
+   "after": "fbf0d5b7cb7dbded",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "f9db89fb354e22b8",
+   "item": {
+    "type": "markdown",
+    "id": "f9db89fb354e22b8",
+    "text": "You'd do best to turn around, you think.| ([[AnimeWikiX4Y5]])"
+   },
+   "after": "c176667a940994d9",
+   "date": 1151876419003
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "title": "Consiousness",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0c5f8b62bc412f7c",
+   "text": "This page has been moved to the spell checker approved page name: [[Consciousness]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Consiousness",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0c5f8b62bc412f7c",
+   "item": {
+    "type": "markdown",
+    "id": "0c5f8b62bc412f7c",
+    "text": "This page has been moved to the spell checker approved page name: [[Consciousness]]"
+   },
+   "date": 1151876422001
+  }
+ ]
+}

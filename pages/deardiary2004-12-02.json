@@ -1,0 +1,155 @@
+{
+ "title": "DearDiary.2004-12-02",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f5f45506ed0f5523",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "41cc030a924b785f",
+   "text": "Farewell to Benedict Curtis, Charlotte's Step-Father who died Sunday, Nov. 28th, after a long illness."
+  },
+  {
+   "type": "markdown",
+   "id": "cfafedffc1fbafab",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/041203/DSCN0519a.jpg http://synergy.xanthusinc.com/~jim/images/041203/DSCN0519a.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "4f4c4a9c3a85f7d0",
+   "text": "I think Ben would have been happy that the celebration he planned for us went very well."
+  },
+  {
+   "type": "markdown",
+   "id": "5448c921245f3b9d",
+   "text": "Here are the Http://synergy.xanthusinc.com/~jim/images/041203/thumbs.html pics."
+  },
+  {
+   "type": "markdown",
+   "id": "6bfa9ae376082cbd",
+   "text": "I regret not getting shots of the Police and Navy Honor Guards as they were outstanding."
+  },
+  {
+   "type": "markdown",
+   "id": "023e9aa13b3ddf53",
+   "text": "[[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "fed349761e6f1212",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2004-12-02",
+    "story": []
+   },
+   "date": 1151876425000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f5f45506ed0f5523",
+   "item": {
+    "type": "markdown",
+    "id": "f5f45506ed0f5523",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876425001
+  },
+  {
+   "type": "add",
+   "id": "41cc030a924b785f",
+   "item": {
+    "type": "markdown",
+    "id": "41cc030a924b785f",
+    "text": "Farewell to Benedict Curtis, Charlotte's Step-Father who died Sunday, Nov. 28th, after a long illness."
+   },
+   "after": "f5f45506ed0f5523",
+   "date": 1151876425002
+  },
+  {
+   "type": "add",
+   "id": "cfafedffc1fbafab",
+   "item": {
+    "type": "markdown",
+    "id": "cfafedffc1fbafab",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/041203/DSCN0519a.jpg http://synergy.xanthusinc.com/~jim/images/041203/DSCN0519a.jpg]"
+   },
+   "after": "41cc030a924b785f",
+   "date": 1151876425003
+  },
+  {
+   "type": "add",
+   "id": "4f4c4a9c3a85f7d0",
+   "item": {
+    "type": "markdown",
+    "id": "4f4c4a9c3a85f7d0",
+    "text": "I think Ben would have been happy that the celebration he planned for us went very well."
+   },
+   "after": "cfafedffc1fbafab",
+   "date": 1151876425004
+  },
+  {
+   "type": "add",
+   "id": "5448c921245f3b9d",
+   "item": {
+    "type": "markdown",
+    "id": "5448c921245f3b9d",
+    "text": "Here are the [http://synergy.xanthusinc.com/~jim/images/041203/thumbs.html http://synergy.xanthusinc.com/~jim/images/041203/thumbs.html] pics."
+   },
+   "after": "4f4c4a9c3a85f7d0",
+   "date": 1151876425005
+  },
+  {
+   "type": "add",
+   "id": "6bfa9ae376082cbd",
+   "item": {
+    "type": "markdown",
+    "id": "6bfa9ae376082cbd",
+    "text": "I regret not getting shots of the Police and Navy Honor Guards as they were outstanding."
+   },
+   "after": "5448c921245f3b9d",
+   "date": 1151876425006
+  },
+  {
+   "type": "add",
+   "id": "023e9aa13b3ddf53",
+   "item": {
+    "type": "markdown",
+    "id": "023e9aa13b3ddf53",
+    "text": "[[JimScarver]]"
+   },
+   "after": "6bfa9ae376082cbd",
+   "date": 1151876425007
+  },
+  {
+   "type": "edit",
+   "id": "5448c921245f3b9d",
+   "item": {
+    "type": "markdown",
+    "id": "5448c921245f3b9d",
+    "text": "Here are the Http://synergy.xanthusinc.com/~jim/images/041203/thumbs.html pics."
+   },
+   "date": 1151975010000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "fed349761e6f1212",
+   "item": {
+    "type": "markdown",
+    "id": "fed349761e6f1212",
+    "text": "Categories: DearDiary"
+   },
+   "after": "023e9aa13b3ddf53",
+   "date": 1151975010001
+  }
+ ]
+}

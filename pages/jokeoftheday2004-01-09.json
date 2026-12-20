@@ -1,0 +1,80 @@
+{
+ "title": "JokeOfTheDay.2004-01-09",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f838e197969cf1c5",
+   "text": "A man walks into a bar. He sees a good looking, smartly dressed woman perched on a bar stool. He walks up behind her and says, \"Hi there good looking, how's it going?\""
+  },
+  {
+   "type": "markdown",
+   "id": "edea55f7ff3a8c8a",
+   "text": "She turns around, faces him, looks him straight in the eye and says, \"Listen, I'll screw anybody, anytime, anywhere, your place, my place, it doesn't matter. I've been doing it ever since I got out of college. I just flat out love it.\""
+  },
+  {
+   "type": "markdown",
+   "id": "e79eb1db9dc29c11",
+   "text": "He says, \"No kidding? I'm a lawyer too==== What firm are you with?\""
+  },
+  {
+   "type": "markdown",
+   "id": "6c1fd9f4b60cf382",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2004-01-09",
+    "story": []
+   },
+   "date": 1151876432000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f838e197969cf1c5",
+   "item": {
+    "type": "markdown",
+    "id": "f838e197969cf1c5",
+    "text": "A man walks into a bar. He sees a good looking, smartly dressed woman perched on a bar stool. He walks up behind her and says, \"Hi there good looking, how's it going?\""
+   },
+   "date": 1151876432001
+  },
+  {
+   "type": "add",
+   "id": "edea55f7ff3a8c8a",
+   "item": {
+    "type": "markdown",
+    "id": "edea55f7ff3a8c8a",
+    "text": "She turns around, faces him, looks him straight in the eye and says, \"Listen, I'll screw anybody, anytime, anywhere, your place, my place, it doesn't matter. I've been doing it ever since I got out of college. I just flat out love it.\""
+   },
+   "after": "f838e197969cf1c5",
+   "date": 1151876432002
+  },
+  {
+   "type": "add",
+   "id": "e79eb1db9dc29c11",
+   "item": {
+    "type": "markdown",
+    "id": "e79eb1db9dc29c11",
+    "text": "He says, \"No kidding? I'm a lawyer too==== What firm are you with?\""
+   },
+   "after": "edea55f7ff3a8c8a",
+   "date": 1151876432003
+  },
+  {
+   "type": "add",
+   "id": "6c1fd9f4b60cf382",
+   "item": {
+    "type": "markdown",
+    "id": "6c1fd9f4b60cf382",
+    "text": "## =="
+   },
+   "after": "e79eb1db9dc29c11",
+   "date": 1151876432004
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<p>RELAX NG <a href="http://www.oasis-open.org/committees/relax-ng/compact-20021121.html" target="_blank" rel="noopener nofollow">http://www.oasis-open.org/committees/relax-ng/compact-20021121.html</a></p>
+<p>RELAX NG Compact Syntax Committee Specification 21 November 2002</p>
+<p>Topologi Collaborative Markup Editor Supports RELAX NG. <a href="http://xml.coverpages.org/ni2002-04-05-a.html" target="_blank" rel="noopener nofollow">http://xml.coverpages.org/ni2002-04-05-a.html</a></p>
+<p>RELAX NG: DTDs on Warp Drive A major goal of RELAX NG is that it be easy to learn and easy to use. Schemas can be patterned after the structure of the documents they describe, but need not be: definitions to be composed from other definitions in a variety of ways. Attributes and elements are treated uniformly as much as possible. RELAX NG supports pluggable simple datatype libraries, from a trivial one that describes only strings and tokens to the full XML Schema Part 2; new ones can be readily designed and built as needed. RELAX NG provides full support for namespaces. RELAX NG provides two interconvertible syntaxes, an XML one for processing, and a compact non-XML one for human authoring.</p>
+<p>You will learn how to use the RELAX NG schema language, an alternative schema language for XML. RELAX NG allows easy and intuitive descriptions of just what is and what is not allowed in an XML document. It is simple enough to learn in a few hours, and rich and flexible enough to support the design and validation of every kind of document from the very simple to the very complex. Once RELAX NG's concepts have crossed the blood-brain barrier, you will never be able to take any other schema language seriously again. <a href="http://www.xmlconference.org/xmlusa/2002/mondaypm.asp" target="_blank" rel="noopener nofollow">http://www.xmlconference.org/xmlusa/2002/mondaypm.asp</a></p>
+<p><a href="http://www.oasis-open.org/committees/relax-ng/tutorial-20011203.html" target="_blank" rel="noopener nofollow">http://www.oasis-open.org/committees/relax-ng/tutorial-20011203.html</a></p>
+<pre><code>namespace x = &quot;http://www.example.com&quot;
+external &quot;foo.rng&quot; inherit = x
+
+is equivalent to
+
+&lt;externalRef href=&quot;foo.rng&quot;
+  ns=&quot;http://www.example.com&quot;
+  xmlns=&quot;http://relaxng.org/ns/structure/1.0&quot;/&gt;
+
+and
+
+## Represents a language
+element lang {
+  ## English
+  &quot;en&quot; ||
+  ## Japanese
+  &quot;jp&quot;
+}
+
+turns into
+
+&lt;element name=&quot;lang&quot;
+    xmlns:a=&quot;http://relaxng.org/ns/compatibility/annotations/1.0&quot;
+    xmlns=&quot;http://relaxng.org/ns/structure/1.0&quot;&gt;
+  &lt;a:documentation&gt;Represents a language&lt;/a:documentation&gt;
+  &lt;choice&gt;
+    &lt;value&gt;en&lt;/value&gt;
+    &lt;a:documentation&gt;English&lt;/a:documentation&gt;
+    &lt;value&gt;jp&lt;/value&gt;
+    &lt;a:documentation&gt;Japanese&lt;/a:documentation&gt;
+  &lt;/choice&gt;
+&lt;/element&gt;</code></pre>
+<p>This is very muck like what <a class="internal" href="#/wikitalk" data-slug="wikitalk">WikiTalk</a>.  Is <a class="internal" href="#/wikitalk" data-slug="wikitalk">WikiTalk</a> really necessary anymore?  It is at the very least a place to do RELAX NG and all the other good stuff at <a href="http://www.w3.org/" target="_blank" rel="noopener nofollow">http://www.w3.org/</a> collaboratively,  <a class="internal" href="#/wikiobjects" data-slug="wikiobjects">WikiObjects</a> will be BIG fun toys.</p>
+<p><a href="http://www.oasis-open.org/committees/relax-ng/compact-20021121.html" target="_blank" rel="noopener nofollow">http://www.oasis-open.org/committees/relax-ng/compact-20021121.html</a></p>
+<p class="history">2 revisions, 2006, by Admin, StarPilot.</p>

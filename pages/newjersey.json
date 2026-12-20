@@ -1,0 +1,240 @@
+{
+ "title": "NewJersey",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5090aa484ed30e44",
+   "text": "Most densely populated state in the union but, from the air, largely uninhabited, particularly in the south and north west."
+  },
+  {
+   "type": "markdown",
+   "id": "a27470483db9a934",
+   "text": "====Transportation"
+  },
+  {
+   "type": "markdown",
+   "id": "adff5f42701e9ae7",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "478a4333d95d8a14",
+   "text": "- [[NjTransit]]\n- [[SussexCountyTransit]]"
+  },
+  {
+   "type": "markdown",
+   "id": "41247df8f3645f35",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0fbb199c2e649c82",
+   "text": "Uninhabited? Try to come live in our town =D. You mean to say urban really."
+  },
+  {
+   "type": "markdown",
+   "id": "51ac13226be3010b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b8933d789dea5a34",
+   "text": "[http://a1259.g.akamai.net/f/1259/5586/1d/images.art.com/images/PRODUCTS/large/10092000/10092092.jpg http://a1259.g.akamai.net/f/1259/5586/1d/images.art.com/images/PRODUCTS/large/10092000/10092092.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "d49f6a76994001ee",
+   "text": "As you can see there is little sign of human habitation outside your town."
+  },
+  {
+   "type": "markdown",
+   "id": "c82de1b32ed4a28d",
+   "text": "[http://terraserver-usa.com/image.aspx?t<code>1&s</code>15&x<code>82&y</code>708&z<code>18&w</code>2 http://terraserver-usa.com/image.aspx?t<code>1&s</code>15&x<code>82&y</code>708&z<code>18&w</code>2] Areal photos of where I live"
+  },
+  {
+   "type": "markdown",
+   "id": "7345283e0ba64e35",
+   "text": "[http://terraserver-usa.com/image.aspx?t<code>1&s</code>11&x<code>1370&y</code>11377&z<code>18&w</code>2 http://terraserver-usa.com/image.aspx?t<code>1&s</code>11&x<code>1370&y</code>11377&z<code>18&w</code>2] Areal photo of Ceadar Lake where we had our [[CampOut]].  No signs of human habitation there, much like much of New Jersey. *The place you camped was aslo supposed to be closed to campers to, that might e4xplain the lack of population..."
+  },
+  {
+   "type": "markdown",
+   "id": "7dd6736afc540d03",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "777960e2263ac66f",
+   "text": "Ah. But what does it look like at night? That's when human habitation is truly noticable from low earth orbit==== Remember, very few structures that we build is truly noticable from space. Some effects from human habitation, such as the dumping of our waste water into rivers, light pollution at night, etc, are easily observed from space. But not much else. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "6f175db253161b0c",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "NewJersey",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "5090aa484ed30e44",
+   "item": {
+    "type": "markdown",
+    "id": "5090aa484ed30e44",
+    "text": "Most densely populated state in the union but, from the air, largely uninhabited, particularly in the south and north west."
+   },
+   "date": 1151876435001
+  },
+  {
+   "type": "add",
+   "id": "a27470483db9a934",
+   "item": {
+    "type": "markdown",
+    "id": "a27470483db9a934",
+    "text": "====Transportation"
+   },
+   "after": "5090aa484ed30e44",
+   "date": 1151876435002
+  },
+  {
+   "type": "add",
+   "id": "adff5f42701e9ae7",
+   "item": {
+    "type": "markdown",
+    "id": "adff5f42701e9ae7",
+    "text": "## =="
+   },
+   "after": "a27470483db9a934",
+   "date": 1151876435003
+  },
+  {
+   "type": "add",
+   "id": "478a4333d95d8a14",
+   "item": {
+    "type": "markdown",
+    "id": "478a4333d95d8a14",
+    "text": "- [[NjTransit]]\n- [[SussexCountyTransit]]"
+   },
+   "after": "adff5f42701e9ae7",
+   "date": 1151876435004
+  },
+  {
+   "type": "add",
+   "id": "41247df8f3645f35",
+   "item": {
+    "type": "markdown",
+    "id": "41247df8f3645f35",
+    "text": "---"
+   },
+   "after": "478a4333d95d8a14",
+   "date": 1151876435005
+  },
+  {
+   "type": "add",
+   "id": "0fbb199c2e649c82",
+   "item": {
+    "type": "markdown",
+    "id": "0fbb199c2e649c82",
+    "text": "Uninhabited? Try to come live in our town =D. You mean to say urban really."
+   },
+   "after": "41247df8f3645f35",
+   "date": 1151876435006
+  },
+  {
+   "type": "add",
+   "id": "51ac13226be3010b",
+   "item": {
+    "type": "markdown",
+    "id": "51ac13226be3010b",
+    "text": "---"
+   },
+   "after": "0fbb199c2e649c82",
+   "date": 1151876435007
+  },
+  {
+   "type": "add",
+   "id": "b8933d789dea5a34",
+   "item": {
+    "type": "markdown",
+    "id": "b8933d789dea5a34",
+    "text": "[http://a1259.g.akamai.net/f/1259/5586/1d/images.art.com/images/PRODUCTS/large/10092000/10092092.jpg http://a1259.g.akamai.net/f/1259/5586/1d/images.art.com/images/PRODUCTS/large/10092000/10092092.jpg]"
+   },
+   "after": "51ac13226be3010b",
+   "date": 1151876435008
+  },
+  {
+   "type": "add",
+   "id": "d49f6a76994001ee",
+   "item": {
+    "type": "markdown",
+    "id": "d49f6a76994001ee",
+    "text": "As you can see there is little sign of human habitation outside your town."
+   },
+   "after": "b8933d789dea5a34",
+   "date": 1151876435009
+  },
+  {
+   "type": "add",
+   "id": "c82de1b32ed4a28d",
+   "item": {
+    "type": "markdown",
+    "id": "c82de1b32ed4a28d",
+    "text": "[http://terraserver-usa.com/image.aspx?t<code>1&s</code>15&x<code>82&y</code>708&z<code>18&w</code>2 http://terraserver-usa.com/image.aspx?t<code>1&s</code>15&x<code>82&y</code>708&z<code>18&w</code>2] Areal photos of where I live"
+   },
+   "after": "d49f6a76994001ee",
+   "date": 1151876435010
+  },
+  {
+   "type": "add",
+   "id": "7345283e0ba64e35",
+   "item": {
+    "type": "markdown",
+    "id": "7345283e0ba64e35",
+    "text": "[http://terraserver-usa.com/image.aspx?t<code>1&s</code>11&x<code>1370&y</code>11377&z<code>18&w</code>2 http://terraserver-usa.com/image.aspx?t<code>1&s</code>11&x<code>1370&y</code>11377&z<code>18&w</code>2] Areal photo of Ceadar Lake where we had our [[CampOut]].  No signs of human habitation there, much like much of New Jersey. *The place you camped was aslo supposed to be closed to campers to, that might e4xplain the lack of population..."
+   },
+   "after": "c82de1b32ed4a28d",
+   "date": 1151876435011
+  },
+  {
+   "type": "add",
+   "id": "7dd6736afc540d03",
+   "item": {
+    "type": "markdown",
+    "id": "7dd6736afc540d03",
+    "text": "---"
+   },
+   "after": "7345283e0ba64e35",
+   "date": 1151876435012
+  },
+  {
+   "type": "add",
+   "id": "777960e2263ac66f",
+   "item": {
+    "type": "markdown",
+    "id": "777960e2263ac66f",
+    "text": "Ah. But what does it look like at night? That's when human habitation is truly noticable from low earth orbit==== Remember, very few structures that we build is truly noticable from space. Some effects from human habitation, such as the dumping of our waste water into rivers, light pollution at night, etc, are easily observed from space. But not much else. ---StarPilot"
+   },
+   "after": "7dd6736afc540d03",
+   "date": 1151876435013
+  },
+  {
+   "type": "add",
+   "id": "6f175db253161b0c",
+   "item": {
+    "type": "markdown",
+    "id": "6f175db253161b0c",
+    "text": "## =="
+   },
+   "after": "777960e2263ac66f",
+   "date": 1151876435014
+  }
+ ]
+}

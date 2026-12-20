@@ -1,0 +1,48 @@
+{
+ "title": "OrlandoSeninalArticle",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "11e607e8f67d7d2a",
+   "text": "[http://www.cfwy.com http://www.cfwy.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "46f4fd4ca9294824",
+   "text": "[http://www.whitescarver.com/images/Cf/CFch11pg1.jpg http://www.whitescarver.com/images/Cf/CFch11pg1.jpg] [http://www.whitescarver.com/images/Cf/CFch11pg2.jpg http://www.whitescarver.com/images/Cf/CFch11pg2.jpg]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "OrlandoSeninalArticle",
+    "story": []
+   },
+   "date": 1151876436000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "11e607e8f67d7d2a",
+   "item": {
+    "type": "markdown",
+    "id": "11e607e8f67d7d2a",
+    "text": "[http://www.cfwy.com http://www.cfwy.com]"
+   },
+   "date": 1151876436001
+  },
+  {
+   "type": "add",
+   "id": "46f4fd4ca9294824",
+   "item": {
+    "type": "markdown",
+    "id": "46f4fd4ca9294824",
+    "text": "[http://www.whitescarver.com/images/Cf/CFch11pg1.jpg http://www.whitescarver.com/images/Cf/CFch11pg1.jpg] [http://www.whitescarver.com/images/Cf/CFch11pg2.jpg http://www.whitescarver.com/images/Cf/CFch11pg2.jpg]"
+   },
+   "after": "11e607e8f67d7d2a",
+   "date": 1151876436002
+  }
+ ]
+}

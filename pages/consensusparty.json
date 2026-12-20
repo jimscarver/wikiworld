@@ -1,0 +1,181 @@
+{
+ "title": "ConsensusParty",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "7e9bc42ecabe963d",
+   "text": "## Definition"
+  },
+  {
+   "type": "markdown",
+   "id": "1c949e6fc72189d7",
+   "text": "The [[ConsensusParty]] by experimenting in [[ConsensusByDefault]] has the central tenant of legitimacy of law by consensus. This calls into question the central tenant of the [[MajorityParty]] which the ConcensusParty has characterized as the [[TyrannyOfTheMajority]]."
+  },
+  {
+   "type": "markdown",
+   "id": "d75e030646857d6c",
+   "text": "## Who is the chairman?"
+  },
+  {
+   "type": "markdown",
+   "id": "b3ae4a01514ec99b",
+   "text": "Whatever are you going on about? Parties? Who is the chairman of the [[MajorityParty]]? Who is the chairman of the [[ConsensusParty]]? How can you have parties at this time? That requires some form of actual group versus group politicking, doesn't it? ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "277c8f34674d12c0",
+   "text": "## I am"
+  },
+  {
+   "type": "markdown",
+   "id": "1726d7ee9a652b46",
+   "text": "That may be true. I think you may be experiencing problems with my creative style. These parties may not exist, but by characterising things in this way I have arrived at a tentitive definition of the [[TyrannyOfTheMajority]] which has been in dicussion. I maybe on the wrong track, but It doesn't matter, here in [[AnewGo]] we can try anything, and see what happens."
+  },
+  {
+   "type": "markdown",
+   "id": "d0f88478ec9f1c23",
+   "text": "At the moment I may be the [[ConsensusParty]] until such time as more members join."
+  },
+  {
+   "type": "markdown",
+   "id": "4c98050cc537e65a",
+   "text": "As per changes in the [[AnewGo]] front page [[ConsensusByDefault]] is still \"in force\" so we will see if these ideas are necessary."
+  },
+  {
+   "type": "markdown",
+   "id": "457bca61d3583acb",
+   "text": "Things change in [[AnewGo]] very fast."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ConsensusParty",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1c949e6fc72189d7",
+   "item": {
+    "type": "markdown",
+    "id": "1c949e6fc72189d7",
+    "text": "The [[ConsensusParty]] by experimenting in [[ConsensusByDefault]] has the central tenant of legitimacy of law by consensus. This calls into question the central tenant of the [[MajorityParty]] which the ConcensusParty has characterized as the [[TyrannyOfTheMajority]]."
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "d75e030646857d6c",
+   "item": {
+    "type": "markdown",
+    "id": "d75e030646857d6c",
+    "text": "---"
+   },
+   "after": "1c949e6fc72189d7",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "b3ae4a01514ec99b",
+   "item": {
+    "type": "markdown",
+    "id": "b3ae4a01514ec99b",
+    "text": "Whatever are you going on about? Parties? Who is the chairman of the [[MajorityParty]]? Who is the chairman of the [[ConsensusParty]]? How can you have parties at this time? That requires some form of actual group versus group politicking, doesn't it? ---StarPilot"
+   },
+   "after": "d75e030646857d6c",
+   "date": 1151876422003
+  },
+  {
+   "type": "add",
+   "id": "277c8f34674d12c0",
+   "item": {
+    "type": "markdown",
+    "id": "277c8f34674d12c0",
+    "text": "---"
+   },
+   "after": "b3ae4a01514ec99b",
+   "date": 1151876422004
+  },
+  {
+   "type": "add",
+   "id": "1726d7ee9a652b46",
+   "item": {
+    "type": "markdown",
+    "id": "1726d7ee9a652b46",
+    "text": "That may be true. I think you may be experiencing problems with my creative style. These parties may not exist, but by characterising things in this way I have arrived at a tentitive definition of the [[TyrannyOfTheMajority]] which has been in dicussion. I maybe on the wrong track, but It doesn't matter, here in [[AnewGo]] we can try anything, and see what happens."
+   },
+   "after": "277c8f34674d12c0",
+   "date": 1151876422005
+  },
+  {
+   "type": "add",
+   "id": "d0f88478ec9f1c23",
+   "item": {
+    "type": "markdown",
+    "id": "d0f88478ec9f1c23",
+    "text": "At the moment I may be the [[ConsensusParty]] until such time as more members join."
+   },
+   "after": "1726d7ee9a652b46",
+   "date": 1151876422006
+  },
+  {
+   "type": "add",
+   "id": "4c98050cc537e65a",
+   "item": {
+    "type": "markdown",
+    "id": "4c98050cc537e65a",
+    "text": "As per changes in the [[AnewGo]] front page [[ConsensusByDefault]] is still \"in force\" so we will see if these ideas are necessary."
+   },
+   "after": "d0f88478ec9f1c23",
+   "date": 1151876422007
+  },
+  {
+   "type": "add",
+   "id": "457bca61d3583acb",
+   "item": {
+    "type": "markdown",
+    "id": "457bca61d3583acb",
+    "text": "Things change in [[AnewGo]] very fast."
+   },
+   "after": "4c98050cc537e65a",
+   "date": 1151876422008
+  },
+  {
+   "type": "add",
+   "id": "7e9bc42ecabe963d",
+   "item": {
+    "type": "markdown",
+    "id": "7e9bc42ecabe963d",
+    "text": "## Definition"
+   },
+   "date": 1153173001000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "d75e030646857d6c",
+   "item": {
+    "type": "markdown",
+    "id": "d75e030646857d6c",
+    "text": "## Who is the chairman?"
+   },
+   "date": 1153173001001
+  },
+  {
+   "type": "edit",
+   "id": "277c8f34674d12c0",
+   "item": {
+    "type": "markdown",
+    "id": "277c8f34674d12c0",
+    "text": "## I am"
+   },
+   "date": 1153173001002
+  }
+ ]
+}

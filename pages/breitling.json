@@ -1,0 +1,111 @@
+{
+ "title": "Breitling",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "bf62b840ebe81285",
+   "text": "## Since 1884"
+  },
+  {
+   "type": "markdown",
+   "id": "ec5f3e1b9852ea3f",
+   "text": "Breitling is a Swiss watch brand that survived three generations of the Breitling family, and was subsequently purchased during the quartz watch boom of the 80's. Today, Breitling is characterized by their large cases, and elegant but functional designs. Some models in the line include the Chonomat Evolution, Emergency and Skyracer."
+  },
+  {
+   "type": "markdown",
+   "id": "67d0538d7600c827",
+   "text": "The brand is popular amongst celebrities with names such as Brad Pitt, Jerry Seinfeld and John Travolta sporting these luxury sport watches."
+  },
+  {
+   "type": "markdown",
+   "id": "80d5bc75b1071a41",
+   "text": "## Links"
+  },
+  {
+   "type": "markdown",
+   "id": "9ee7c82bac1ce4a0",
+   "text": "[http://www.breitling.com Breitling Official Site]"
+  },
+  {
+   "type": "markdown",
+   "id": "94bd671b7b11ad6e",
+   "text": "[http://www.breitlingsource.com The Breitling Source Informational Site]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Breitling",
+    "story": []
+   },
+   "date": 1171390473000,
+   "author": "64.114.203.161"
+  },
+  {
+   "type": "add",
+   "id": "bf62b840ebe81285",
+   "item": {
+    "type": "markdown",
+    "id": "bf62b840ebe81285",
+    "text": "## Since 1884"
+   },
+   "date": 1171390473001
+  },
+  {
+   "type": "add",
+   "id": "ec5f3e1b9852ea3f",
+   "item": {
+    "type": "markdown",
+    "id": "ec5f3e1b9852ea3f",
+    "text": "Breitling is a Swiss watch brand that survived three generations of the Breitling family, and was subsequently purchased during the quartz watch boom of the 80's. Today, Breitling is characterized by their large cases, and elegant but functional designs. Some models in the line include the Chonomat Evolution, Emergency and Skyracer."
+   },
+   "after": "bf62b840ebe81285",
+   "date": 1171390473002
+  },
+  {
+   "type": "add",
+   "id": "67d0538d7600c827",
+   "item": {
+    "type": "markdown",
+    "id": "67d0538d7600c827",
+    "text": "The brand is popular amongst celebrities with names such as Brad Pitt, Jerry Seinfeld and John Travolta sporting these luxury sport watches."
+   },
+   "after": "ec5f3e1b9852ea3f",
+   "date": 1171390473003
+  },
+  {
+   "type": "add",
+   "id": "80d5bc75b1071a41",
+   "item": {
+    "type": "markdown",
+    "id": "80d5bc75b1071a41",
+    "text": "## Links"
+   },
+   "after": "67d0538d7600c827",
+   "date": 1171390473004
+  },
+  {
+   "type": "add",
+   "id": "9ee7c82bac1ce4a0",
+   "item": {
+    "type": "markdown",
+    "id": "9ee7c82bac1ce4a0",
+    "text": "[http://www.breitling.com Breitling Official Site]"
+   },
+   "after": "80d5bc75b1071a41",
+   "date": 1171390473005
+  },
+  {
+   "type": "add",
+   "id": "94bd671b7b11ad6e",
+   "item": {
+    "type": "markdown",
+    "id": "94bd671b7b11ad6e",
+    "text": "[http://www.breitlingsource.com The Breitling Source Informational Site]"
+   },
+   "after": "9ee7c82bac1ce4a0",
+   "date": 1171390473006
+  }
+ ]
+}

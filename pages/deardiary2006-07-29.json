@@ -1,0 +1,159 @@
+{
+ "title": "DearDiary.2006-07-29",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f3071ac118509d76",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "e76559222374e1ac",
+   "text": "I have often wanted to control multiple computers with one keyboard and mouse and copy and paste between the two computers."
+  },
+  {
+   "type": "markdown",
+   "id": "d9813ab43cb2c626",
+   "text": "Today I am living that reality at home.  I just move my mouse unto the screen I want to control and the keyboard types there too."
+  },
+  {
+   "type": "markdown",
+   "id": "a807948f33666075",
+   "text": "[http://www.whitescarver.com/albums/060725/S5003002.sized.jpg http://www.whitescarver.com/albums/060725/S5003002.sized.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "d2ff9c515972d0e9",
+   "text": "At work I set it up earier in the week."
+  },
+  {
+   "type": "markdown",
+   "id": "a3f43fbb34787b22",
+   "text": "[http://www.whitescarver.com/albums/060725/S5002996.sized.jpg http://www.whitescarver.com/albums/060725/S5002996.sized.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "6abc4be9f83f7667",
+   "text": "It even works between Window, Linux and Mac machines.  The computers just need to be on the network."
+  },
+  {
+   "type": "markdown",
+   "id": "0930e2f546927612",
+   "text": "[http://synergy2.sourceforge.net/ http://synergy2.sourceforge.net/]"
+  },
+  {
+   "type": "code",
+   "id": "4ad1a34b9fe80f44",
+   "text": "-- JimScarver"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2006-07-29",
+    "story": []
+   },
+   "date": 1154208286000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "f3071ac118509d76",
+   "item": {
+    "type": "markdown",
+    "id": "f3071ac118509d76",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1154208286001
+  },
+  {
+   "type": "add",
+   "id": "e76559222374e1ac",
+   "item": {
+    "type": "markdown",
+    "id": "e76559222374e1ac",
+    "text": "I have often wanted to control multiple computers with one keyboard and mouse and copy and paste between the two computers."
+   },
+   "after": "f3071ac118509d76",
+   "date": 1154208286002
+  },
+  {
+   "type": "add",
+   "id": "d9813ab43cb2c626",
+   "item": {
+    "type": "markdown",
+    "id": "d9813ab43cb2c626",
+    "text": "Today I am living that reality at home.  I just move my mouse unto the screen I want to control and the keyboard types there too."
+   },
+   "after": "e76559222374e1ac",
+   "date": 1154208286003
+  },
+  {
+   "type": "add",
+   "id": "a807948f33666075",
+   "item": {
+    "type": "markdown",
+    "id": "a807948f33666075",
+    "text": "[http://www.whitescarver.com/albums/060725/S5003002.sized.jpg http://www.whitescarver.com/albums/060725/S5003002.sized.jpg]"
+   },
+   "after": "d9813ab43cb2c626",
+   "date": 1154208286004
+  },
+  {
+   "type": "add",
+   "id": "d2ff9c515972d0e9",
+   "item": {
+    "type": "markdown",
+    "id": "d2ff9c515972d0e9",
+    "text": "At work I set it up earier in the week."
+   },
+   "after": "a807948f33666075",
+   "date": 1154208286005
+  },
+  {
+   "type": "add",
+   "id": "a3f43fbb34787b22",
+   "item": {
+    "type": "markdown",
+    "id": "a3f43fbb34787b22",
+    "text": "[http://www.whitescarver.com/albums/060725/S5002996.sized.jpg http://www.whitescarver.com/albums/060725/S5002996.sized.jpg]"
+   },
+   "after": "d2ff9c515972d0e9",
+   "date": 1154208286006
+  },
+  {
+   "type": "add",
+   "id": "6abc4be9f83f7667",
+   "item": {
+    "type": "markdown",
+    "id": "6abc4be9f83f7667",
+    "text": "It even works between Window, Linux and Mac machines.  The computers just need to be on the network."
+   },
+   "after": "a3f43fbb34787b22",
+   "date": 1154208286007
+  },
+  {
+   "type": "add",
+   "id": "0930e2f546927612",
+   "item": {
+    "type": "markdown",
+    "id": "0930e2f546927612",
+    "text": "[http://synergy2.sourceforge.net/ http://synergy2.sourceforge.net/]"
+   },
+   "after": "6abc4be9f83f7667",
+   "date": 1154208286008
+  },
+  {
+   "type": "add",
+   "id": "4ad1a34b9fe80f44",
+   "item": {
+    "type": "code",
+    "id": "4ad1a34b9fe80f44",
+    "text": "-- JimScarver"
+   },
+   "after": "0930e2f546927612",
+   "date": 1154208286009
+  }
+ ]
+}

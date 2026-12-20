@@ -1,0 +1,256 @@
+{
+ "title": "LinkIcons",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "32f19a8493b1d1e9",
+   "text": "[[LinkIcons]] are an optional new feature of [[PhpWiki]]. When activated, icons will be displayed in front of URLs to indicate the type of link."
+  },
+  {
+   "type": "markdown",
+   "id": "0e28c9a71021be15",
+   "text": "- [http://phpwiki.sourceforge.net/alpha/themes/default/images/http.png http://phpwiki.sourceforge.net/alpha/themes/default/images/http.png] http link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/url.png http://phpwiki.sourceforge.net/alpha/themes/default/images/url.png] generic internet link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/interwiki.png http://phpwiki.sourceforge.net/alpha/themes/default/images/interwiki.png] [[InterWiki]] link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/https.png http://phpwiki.sourceforge.net/alpha/themes/default/images/https.png] https link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/mailto.png http://phpwiki.sourceforge.net/alpha/themes/default/images/mailto.png] mailto link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/ftp.png http://phpwiki.sourceforge.net/alpha/themes/default/images/ftp.png] ftp link"
+  },
+  {
+   "type": "markdown",
+   "id": "670d3f52f1fea6ba",
+   "text": "****Note**: Some of the default icons use the alpha channel feature of the [http://www.libpng.org/pub/png/png-sitemap.html http://www.libpng.org/pub/png/png-sitemap.html] PNG image format for smooth rendering on any page color or textured background. Older browsers may not display all the images properly.**"
+  },
+  {
+   "type": "markdown",
+   "id": "5048eaeec674a561",
+   "text": "==Examples == The following examples will display with the above link icons only if the administrator has enabled this feature."
+  },
+  {
+   "type": "markdown",
+   "id": "81dcc33414385951",
+   "text": "=== [[InterWiki]] links"
+  },
+  {
+   "type": "markdown",
+   "id": "fafe29d4dc2c501e",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "4601c421b2fce05d",
+   "text": "- [[InterWiki]] link [[PhpWiki]]:InterWiki %%%\n- A named [[InterWiki]] [[Wiki:WhyWikiWorks|read WhyWikiWorks at c2|]]."
+  },
+  {
+   "type": "markdown",
+   "id": "45edddb802d2c3b0",
+   "text": "===URLs"
+  },
+  {
+   "type": "markdown",
+   "id": "e447b8f405f11ec5",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "44f7871707d44875",
+   "text": "- Email address [[PhpWiki]]-talk mailing list|%%%\n- Normal http link [[|http://phpwiki.sourceforge.net/phpwiki/ [[PhpWiki]]'s Home Page]]%%%\n- Secure http link [[|https://phpwiki.sourceforge.net/phpwiki/ [[PhpWiki]]'s Home Page]] %%%\n- File transfer ftp://ftp.sourceforge.net/ %%%"
+  },
+  {
+   "type": "markdown",
+   "id": "d98a1d4f72da5baa",
+   "text": "*A generic icon is shown for other less common link types.*%%% *News://nntp.news.com %%% *gopher://gopher.caltech.cmu.edu %%%"
+  },
+  {
+   "type": "markdown",
+   "id": "c43a11af3e4da15b",
+   "text": "[[LinkIcons]] will only display when the URL protocol is one which [[PhpWiki]] is allowed to link to. The following examples won't show any icons and [[PhpWiki]] won't automatically provide double-clickable links either, unless the administrator adds them:"
+  },
+  {
+   "type": "markdown",
+   "id": "06fdcb1f61fd6d29",
+   "text": "- bogus://oedipus.nostradamus.com %%%\n- bolo://lgm.cheshire.org"
+  },
+  {
+   "type": "markdown",
+   "id": "d4af638f014c586b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c73d1d7e5ad63c91",
+   "text": "PhpWikiDocumentation"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "LinkIcons",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "32f19a8493b1d1e9",
+   "item": {
+    "type": "markdown",
+    "id": "32f19a8493b1d1e9",
+    "text": "[[LinkIcons]] are an optional new feature of [[PhpWiki]]. When activated, icons will be displayed in front of URLs to indicate the type of link."
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "0e28c9a71021be15",
+   "item": {
+    "type": "markdown",
+    "id": "0e28c9a71021be15",
+    "text": "- [http://phpwiki.sourceforge.net/alpha/themes/default/images/http.png http://phpwiki.sourceforge.net/alpha/themes/default/images/http.png] http link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/url.png http://phpwiki.sourceforge.net/alpha/themes/default/images/url.png] generic internet link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/interwiki.png http://phpwiki.sourceforge.net/alpha/themes/default/images/interwiki.png] [[InterWiki]] link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/https.png http://phpwiki.sourceforge.net/alpha/themes/default/images/https.png] https link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/mailto.png http://phpwiki.sourceforge.net/alpha/themes/default/images/mailto.png] mailto link\n- [http://phpwiki.sourceforge.net/alpha/themes/default/images/ftp.png http://phpwiki.sourceforge.net/alpha/themes/default/images/ftp.png] ftp link"
+   },
+   "after": "32f19a8493b1d1e9",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "670d3f52f1fea6ba",
+   "item": {
+    "type": "markdown",
+    "id": "670d3f52f1fea6ba",
+    "text": "****Note**: Some of the default icons use the alpha channel feature of the [http://www.libpng.org/pub/png/png-sitemap.html http://www.libpng.org/pub/png/png-sitemap.html] PNG image format for smooth rendering on any page color or textured background. Older browsers may not display all the images properly.**"
+   },
+   "after": "0e28c9a71021be15",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "5048eaeec674a561",
+   "item": {
+    "type": "markdown",
+    "id": "5048eaeec674a561",
+    "text": "==Examples == The following examples will display with the above link icons only if the administrator has enabled this feature."
+   },
+   "after": "670d3f52f1fea6ba",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "81dcc33414385951",
+   "item": {
+    "type": "markdown",
+    "id": "81dcc33414385951",
+    "text": "=== [[InterWiki]] links"
+   },
+   "after": "5048eaeec674a561",
+   "date": 1151876433005
+  },
+  {
+   "type": "add",
+   "id": "fafe29d4dc2c501e",
+   "item": {
+    "type": "markdown",
+    "id": "fafe29d4dc2c501e",
+    "text": "## ="
+   },
+   "after": "81dcc33414385951",
+   "date": 1151876433006
+  },
+  {
+   "type": "add",
+   "id": "4601c421b2fce05d",
+   "item": {
+    "type": "markdown",
+    "id": "4601c421b2fce05d",
+    "text": "- [[InterWiki]] link [[PhpWiki]]:InterWiki %%%\n- A named [[InterWiki]] [[Wiki:WhyWikiWorks|read WhyWikiWorks at c2|]]."
+   },
+   "after": "fafe29d4dc2c501e",
+   "date": 1151876433007
+  },
+  {
+   "type": "add",
+   "id": "45edddb802d2c3b0",
+   "item": {
+    "type": "markdown",
+    "id": "45edddb802d2c3b0",
+    "text": "===URLs"
+   },
+   "after": "4601c421b2fce05d",
+   "date": 1151876433008
+  },
+  {
+   "type": "add",
+   "id": "e447b8f405f11ec5",
+   "item": {
+    "type": "markdown",
+    "id": "e447b8f405f11ec5",
+    "text": "## ="
+   },
+   "after": "45edddb802d2c3b0",
+   "date": 1151876433009
+  },
+  {
+   "type": "add",
+   "id": "44f7871707d44875",
+   "item": {
+    "type": "markdown",
+    "id": "44f7871707d44875",
+    "text": "- Email address [[PhpWiki]]-talk mailing list|%%%\n- Normal http link [[|http://phpwiki.sourceforge.net/phpwiki/ [[PhpWiki]]'s Home Page]]%%%\n- Secure http link [[|https://phpwiki.sourceforge.net/phpwiki/ [[PhpWiki]]'s Home Page]] %%%\n- File transfer ftp://ftp.sourceforge.net/ %%%"
+   },
+   "after": "e447b8f405f11ec5",
+   "date": 1151876433010
+  },
+  {
+   "type": "add",
+   "id": "d98a1d4f72da5baa",
+   "item": {
+    "type": "markdown",
+    "id": "d98a1d4f72da5baa",
+    "text": "*A generic icon is shown for other less common link types.*%%% *News://nntp.news.com %%% *gopher://gopher.caltech.cmu.edu %%%"
+   },
+   "after": "44f7871707d44875",
+   "date": 1151876433011
+  },
+  {
+   "type": "add",
+   "id": "c43a11af3e4da15b",
+   "item": {
+    "type": "markdown",
+    "id": "c43a11af3e4da15b",
+    "text": "[[LinkIcons]] will only display when the URL protocol is one which [[PhpWiki]] is allowed to link to. The following examples won't show any icons and [[PhpWiki]] won't automatically provide double-clickable links either, unless the administrator adds them:"
+   },
+   "after": "d98a1d4f72da5baa",
+   "date": 1151876433012
+  },
+  {
+   "type": "add",
+   "id": "06fdcb1f61fd6d29",
+   "item": {
+    "type": "markdown",
+    "id": "06fdcb1f61fd6d29",
+    "text": "- bogus://oedipus.nostradamus.com %%%\n- bolo://lgm.cheshire.org"
+   },
+   "after": "c43a11af3e4da15b",
+   "date": 1151876433013
+  },
+  {
+   "type": "add",
+   "id": "d4af638f014c586b",
+   "item": {
+    "type": "markdown",
+    "id": "d4af638f014c586b",
+    "text": "---"
+   },
+   "after": "06fdcb1f61fd6d29",
+   "date": 1151876433014
+  },
+  {
+   "type": "add",
+   "id": "c73d1d7e5ad63c91",
+   "item": {
+    "type": "markdown",
+    "id": "c73d1d7e5ad63c91",
+    "text": "PhpWikiDocumentation"
+   },
+   "after": "d4af638f014c586b",
+   "date": 1151876433015
+  }
+ ]
+}

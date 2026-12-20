@@ -1,0 +1,176 @@
+{
+ "title": "BelaDona",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "883004b75ce785f6",
+   "text": "actually, my home wiki page is [http://www.voght.com/cgi-bin/pywiki?AsCht http://www.voght.com/cgi-bin/pywiki?AsCht], with the original [[BelaDona]] page at [http://www.voght.com/cgi-bin/pywiki?BelaDona http://www.voght.com/cgi-bin/pywiki?BelaDona] where I tell the story of how I came by my online moniker."
+  },
+  {
+   "type": "markdown",
+   "id": "6bc7f872e65707f9",
+   "text": "Please feel free to read more in my Banking on tomorrow blog at [http://beladona.webassistant.com http://beladona.webassistant.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "bf79e9cba677bf38",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "eddce87947a4161c",
+   "text": "[[KmWiki]] is added to our [[InterWikiMap]] so [[KmWiki]]:BelaDona and [[KmWiki]]:AsCht are your short cut addresses.  Too much cool stuff [[KmWiki]]:StealthKnowledgeManagement and [[KmWiki]]:SpecificallyBankingLinks, etc., are great."
+  },
+  {
+   "type": "markdown",
+   "id": "9afa57dc7505a270",
+   "text": "Welcome [[BelaDona]]====  -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "9554dc7ea24c5ae3",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "9495fca945f8c557",
+   "text": "Welcome [[BelaDona]]==== Have fun here, thanks for the links! And feel free to edit/add whatever you want! ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "73c66b962a21454e",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "e6e07d9a26215bb4",
+   "text": "Welcome [[BelaDona]]==== --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "f671daf292eefd72",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BelaDona",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "883004b75ce785f6",
+   "item": {
+    "type": "markdown",
+    "id": "883004b75ce785f6",
+    "text": "actually, my home wiki page is [http://www.voght.com/cgi-bin/pywiki?AsCht http://www.voght.com/cgi-bin/pywiki?AsCht], with the original [[BelaDona]] page at [http://www.voght.com/cgi-bin/pywiki?BelaDona http://www.voght.com/cgi-bin/pywiki?BelaDona] where I tell the story of how I came by my online moniker."
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "6bc7f872e65707f9",
+   "item": {
+    "type": "markdown",
+    "id": "6bc7f872e65707f9",
+    "text": "Please feel free to read more in my Banking on tomorrow blog at [http://beladona.webassistant.com http://beladona.webassistant.com]"
+   },
+   "after": "883004b75ce785f6",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "bf79e9cba677bf38",
+   "item": {
+    "type": "markdown",
+    "id": "bf79e9cba677bf38",
+    "text": "---"
+   },
+   "after": "6bc7f872e65707f9",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "eddce87947a4161c",
+   "item": {
+    "type": "markdown",
+    "id": "eddce87947a4161c",
+    "text": "[[KmWiki]] is added to our [[InterWikiMap]] so [[KmWiki]]:BelaDona and [[KmWiki]]:AsCht are your short cut addresses.  Too much cool stuff [[KmWiki]]:StealthKnowledgeManagement and [[KmWiki]]:SpecificallyBankingLinks, etc., are great."
+   },
+   "after": "bf79e9cba677bf38",
+   "date": 1151876420004
+  },
+  {
+   "type": "add",
+   "id": "9afa57dc7505a270",
+   "item": {
+    "type": "markdown",
+    "id": "9afa57dc7505a270",
+    "text": "Welcome [[BelaDona]]====  -- [[JimScarver]]"
+   },
+   "after": "eddce87947a4161c",
+   "date": 1151876420005
+  },
+  {
+   "type": "add",
+   "id": "9554dc7ea24c5ae3",
+   "item": {
+    "type": "markdown",
+    "id": "9554dc7ea24c5ae3",
+    "text": "## =="
+   },
+   "after": "9afa57dc7505a270",
+   "date": 1151876420006
+  },
+  {
+   "type": "add",
+   "id": "9495fca945f8c557",
+   "item": {
+    "type": "markdown",
+    "id": "9495fca945f8c557",
+    "text": "Welcome [[BelaDona]]==== Have fun here, thanks for the links! And feel free to edit/add whatever you want! ---StarPilot"
+   },
+   "after": "9554dc7ea24c5ae3",
+   "date": 1151876420007
+  },
+  {
+   "type": "add",
+   "id": "73c66b962a21454e",
+   "item": {
+    "type": "markdown",
+    "id": "73c66b962a21454e",
+    "text": "## =="
+   },
+   "after": "9495fca945f8c557",
+   "date": 1151876420008
+  },
+  {
+   "type": "add",
+   "id": "e6e07d9a26215bb4",
+   "item": {
+    "type": "markdown",
+    "id": "e6e07d9a26215bb4",
+    "text": "Welcome [[BelaDona]]==== --KenSchry"
+   },
+   "after": "73c66b962a21454e",
+   "date": 1151876420009
+  },
+  {
+   "type": "add",
+   "id": "f671daf292eefd72",
+   "item": {
+    "type": "markdown",
+    "id": "f671daf292eefd72",
+    "text": "## =="
+   },
+   "after": "e6e07d9a26215bb4",
+   "date": 1151876420010
+  }
+ ]
+}

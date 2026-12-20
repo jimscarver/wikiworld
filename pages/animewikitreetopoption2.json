@@ -1,0 +1,128 @@
+{
+ "title": "AnimeWikiTreetopOption2",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "258cbd6c8b3be642",
+   "text": "\"Good Choice\", says the liason. \"You will find great joy and happiness in this community\"."
+  },
+  {
+   "type": "markdown",
+   "id": "b227d068303b6946",
+   "text": "He asks you to follow him."
+  },
+  {
+   "type": "markdown",
+   "id": "8af77d60c4a20564",
+   "text": "He says that due to the increase in height, you will need to be pressurized, and you are taken into a plain walled room and asked to stand in the middle. You feel a brushing over you and a slight tingle."
+  },
+  {
+   "type": "markdown",
+   "id": "b3de1fa28675b8a6",
+   "text": "Opening your eyes you realize in a shock of horror you're a StickPerson| like the locals."
+  },
+  {
+   "type": "markdown",
+   "id": "261f06fb9ce42703",
+   "text": "The Liason meets you on the way out. \"Ah, good\" he says. \"The transformation went correctly. Well, you are free to do as you wish up here now, except leave of course. Enjoy====\""
+  },
+  {
+   "type": "markdown",
+   "id": "da4554cc4b08c1b1",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "da66a3ce138e0958",
+   "text": "|- | Options to be added later ||"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiTreetopOption2",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "258cbd6c8b3be642",
+   "item": {
+    "type": "markdown",
+    "id": "258cbd6c8b3be642",
+    "text": "\"Good Choice\", says the liason. \"You will find great joy and happiness in this community\"."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "b227d068303b6946",
+   "item": {
+    "type": "markdown",
+    "id": "b227d068303b6946",
+    "text": "He asks you to follow him."
+   },
+   "after": "258cbd6c8b3be642",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "8af77d60c4a20564",
+   "item": {
+    "type": "markdown",
+    "id": "8af77d60c4a20564",
+    "text": "He says that due to the increase in height, you will need to be pressurized, and you are taken into a plain walled room and asked to stand in the middle. You feel a brushing over you and a slight tingle."
+   },
+   "after": "b227d068303b6946",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "b3de1fa28675b8a6",
+   "item": {
+    "type": "markdown",
+    "id": "b3de1fa28675b8a6",
+    "text": "Opening your eyes you realize in a shock of horror you're a StickPerson| like the locals."
+   },
+   "after": "8af77d60c4a20564",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "261f06fb9ce42703",
+   "item": {
+    "type": "markdown",
+    "id": "261f06fb9ce42703",
+    "text": "The Liason meets you on the way out. \"Ah, good\" he says. \"The transformation went correctly. Well, you are free to do as you wish up here now, except leave of course. Enjoy====\""
+   },
+   "after": "b3de1fa28675b8a6",
+   "date": 1151876419005
+  },
+  {
+   "type": "add",
+   "id": "da4554cc4b08c1b1",
+   "item": {
+    "type": "markdown",
+    "id": "da4554cc4b08c1b1",
+    "text": "## =="
+   },
+   "after": "261f06fb9ce42703",
+   "date": 1151876419006
+  },
+  {
+   "type": "add",
+   "id": "da66a3ce138e0958",
+   "item": {
+    "type": "markdown",
+    "id": "da66a3ce138e0958",
+    "text": "|- | Options to be added later ||"
+   },
+   "after": "da4554cc4b08c1b1",
+   "date": 1151876419007
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "title": "ReferenceFrame",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0a02390aed6f5884",
+   "text": "In the [[ExperienceModel]], perspectives are called reference frames. These may be represented as [[LightCones]]. A light cone consist of a past cone and future cone joined at the point of the here and now. The past maps the space and time of possible events we can receive (at the speed of light) in the present. The future cone maps the time and space (at the speed of light) we can effect in the future. They are our window of observation and effect. As we move through time and space our cone moves with us, changing our observational window and future possibilities."
+  },
+  {
+   "type": "markdown",
+   "id": "f7113d8be9dcc97d",
+   "text": "Every point in space at any time may be represented by a light cone. But only those cones representing actual participants in the universe can be said to exist. In addition, the cones represent possibilities, the only part of the cones that are actually manifest are the discrete change communication event spikes that actually occur where the cones of two objects intersect. The event spikes themselves are all that we actually perceive and are sufficient to understand all that we perceive including space and time."
+  },
+  {
+   "type": "markdown",
+   "id": "87d7da8e1abc400b",
+   "text": "Further, when change information is received, it is annihilated and no longer exists manifesting the attraction of two reference frames because space and time are composed of these events. And when the change is propagated into the future space and time are created manifesting a repulsion of the reference frame of the sender and receiver and the creation of time and space for the interval until it is received and annihilated."
+  },
+  {
+   "type": "markdown",
+   "id": "f4959831a196f553",
+   "text": "[[TheCaseOfTheElectronCollision]] shows that reference frame determines whether differences are perceived in parallel as space or in serial as changes manifesting time. The exchange of photons does not inherently have a specific direction in time. This begs the question of how time itself emerges and how the speed of light emerges as a constant."
+  },
+  {
+   "type": "markdown",
+   "id": "7120e859048113cb",
+   "text": "Consider a set of primitive exchange of discrete state change information among some number of participants generating a directed unit graph of events for each participant. Each participant experiences and propagates change information in a particular order, the received signal is annihilated before the translated signal is propagated and events occur in a particular order. In this way each participant is a discrete independent clock. At the same time, independent events occurring between independent participants have no definite time ordering with respect to these events. But the ordering perceived by any participant cannot be contradicted by any other participant as the received information is annihilated before the propagated information is generated."
+  },
+  {
+   "type": "markdown",
+   "id": "0c3538fc26bfc54a",
+   "text": "In [[TheCaseOfTheElectronCollision]], a spike, or spoke of timespace is generated. The imaginary light cones of the two electrons seem to repel each other as each shifts across into a receding reference frame. Although they share a tick of the cosmic clock they then manifest their independence in a linear increasing fashion. These velocities create space by separating light cones."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ReferenceFrame",
+    "story": []
+   },
+   "date": 1151876438000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0a02390aed6f5884",
+   "item": {
+    "type": "markdown",
+    "id": "0a02390aed6f5884",
+    "text": "In the [[ExperienceModel]], perspectives are called reference frames. These may be represented as [[LightCones]]. A light cone consist of a past cone and future cone joined at the point of the here and now. The past maps the space and time of possible events we can receive (at the speed of light) in the present. The future cone maps the time and space (at the speed of light) we can effect in the future. They are our window of observation and effect. As we move through time and space our cone moves with us, changing our observational window and future possibilities."
+   },
+   "date": 1151876438001
+  },
+  {
+   "type": "add",
+   "id": "f7113d8be9dcc97d",
+   "item": {
+    "type": "markdown",
+    "id": "f7113d8be9dcc97d",
+    "text": "Every point in space at any time may be represented by a light cone. But only those cones representing actual participants in the universe can be said to exist. In addition, the cones represent possibilities, the only part of the cones that are actually manifest are the discrete change communication event spikes that actually occur where the cones of two objects intersect. The event spikes themselves are all that we actually perceive and are sufficient to understand all that we perceive including space and time."
+   },
+   "after": "0a02390aed6f5884",
+   "date": 1151876438002
+  },
+  {
+   "type": "add",
+   "id": "87d7da8e1abc400b",
+   "item": {
+    "type": "markdown",
+    "id": "87d7da8e1abc400b",
+    "text": "Further, when change information is received, it is annihilated and no longer exists manifesting the attraction of two reference frames because space and time are composed of these events. And when the change is propagated into the future space and time are created manifesting a repulsion of the reference frame of the sender and receiver and the creation of time and space for the interval until it is received and annihilated."
+   },
+   "after": "f7113d8be9dcc97d",
+   "date": 1151876438003
+  },
+  {
+   "type": "add",
+   "id": "f4959831a196f553",
+   "item": {
+    "type": "markdown",
+    "id": "f4959831a196f553",
+    "text": "[[TheCaseOfTheElectronCollision]] shows that reference frame determines whether differences are perceived in parallel as space or in serial as changes manifesting time. The exchange of photons does not inherently have a specific direction in time. This begs the question of how time itself emerges and how the speed of light emerges as a constant."
+   },
+   "after": "87d7da8e1abc400b",
+   "date": 1151876438004
+  },
+  {
+   "type": "add",
+   "id": "7120e859048113cb",
+   "item": {
+    "type": "markdown",
+    "id": "7120e859048113cb",
+    "text": "Consider a set of primitive exchange of discrete state change information among some number of participants generating a directed unit graph of events for each participant. Each participant experiences and propagates change information in a particular order, the received signal is annihilated before the translated signal is propagated and events occur in a particular order. In this way each participant is a discrete independent clock. At the same time, independent events occurring between independent participants have no definite time ordering with respect to these events. But the ordering perceived by any participant cannot be contradicted by any other participant as the received information is annihilated before the propagated information is generated."
+   },
+   "after": "f4959831a196f553",
+   "date": 1151876438005
+  },
+  {
+   "type": "add",
+   "id": "0c3538fc26bfc54a",
+   "item": {
+    "type": "markdown",
+    "id": "0c3538fc26bfc54a",
+    "text": "In [[TheCaseOfTheElectronCollision]], a spike, or spoke of timespace is generated. The imaginary light cones of the two electrons seem to repel each other as each shifts across into a receding reference frame. Although they share a tick of the cosmic clock they then manifest their independence in a linear increasing fashion. These velocities create space by separating light cones."
+   },
+   "after": "7120e859048113cb",
+   "date": 1151876438006
+  }
+ ]
+}

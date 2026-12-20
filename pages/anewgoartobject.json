@@ -1,0 +1,80 @@
+{
+ "title": "AnewGoArtObject",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9673ed2ee016abe9",
+   "text": "As of the moment 4/13/03 [[AnewGo]] is comprised of 5 individuals contributing to common wiki pages. This is the design of this sculpture of literature. The audience can contribute, if they wish, at least correct some spelling, (the most common comment so far ;) )."
+  },
+  {
+   "type": "markdown",
+   "id": "671505baf911bd1a",
+   "text": "If they wish to go further, they may choose to stay and write something, therefore becoming an [[AnewGoResident]]."
+  },
+  {
+   "type": "markdown",
+   "id": "f54114771dd448cd",
+   "text": "Even deeper still choose to become a [[AnewGoCitizen]], thereby inching [[AnewGo]] closer to reality subtley shifting the Art/Reality interface."
+  },
+  {
+   "type": "markdown",
+   "id": "2e89eeb5930c734b",
+   "text": "I am currently negotiating exhibition strategies, and it is currently being advertised in journals and ezines."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoArtObject",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "9673ed2ee016abe9",
+   "item": {
+    "type": "markdown",
+    "id": "9673ed2ee016abe9",
+    "text": "As of the moment 4/13/03 [[AnewGo]] is comprised of 5 individuals contributing to common wiki pages. This is the design of this sculpture of literature. The audience can contribute, if they wish, at least correct some spelling, (the most common comment so far ;) )."
+   },
+   "date": 1151876418001
+  },
+  {
+   "type": "add",
+   "id": "671505baf911bd1a",
+   "item": {
+    "type": "markdown",
+    "id": "671505baf911bd1a",
+    "text": "If they wish to go further, they may choose to stay and write something, therefore becoming an [[AnewGoResident]]."
+   },
+   "after": "9673ed2ee016abe9",
+   "date": 1151876418002
+  },
+  {
+   "type": "add",
+   "id": "f54114771dd448cd",
+   "item": {
+    "type": "markdown",
+    "id": "f54114771dd448cd",
+    "text": "Even deeper still choose to become a [[AnewGoCitizen]], thereby inching [[AnewGo]] closer to reality subtley shifting the Art/Reality interface."
+   },
+   "after": "671505baf911bd1a",
+   "date": 1151876418003
+  },
+  {
+   "type": "add",
+   "id": "2e89eeb5930c734b",
+   "item": {
+    "type": "markdown",
+    "id": "2e89eeb5930c734b",
+    "text": "I am currently negotiating exhibition strategies, and it is currently being advertised in journals and ezines."
+   },
+   "after": "f54114771dd448cd",
+   "date": 1151876418004
+  }
+ ]
+}

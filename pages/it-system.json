@@ -1,0 +1,331 @@
+{
+ "title": "IT System",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "72cff71cc24c85fa",
+   "text": "### Familiar IT Software Systems and Applications"
+  },
+  {
+   "type": "markdown",
+   "id": "ed777c5f42ca4dd9",
+   "text": "Windows9x NT W2K XP VISTA WIN7 DOS UNIX LUNIX CP/M Operating Systems."
+  },
+  {
+   "type": "markdown",
+   "id": "e304042e9e25f255",
+   "text": "Microsoft IE, Excel, PowerPoint, Publish, Project, Word and Outlook 2010, Notes"
+  },
+  {
+   "type": "markdown",
+   "id": "dea50c3e81aa252e",
+   "text": "Access, SQL and DBaseV data base applications."
+  },
+  {
+   "type": "markdown",
+   "id": "71a21ab8ba162012",
+   "text": "FrontPage and DreamWeaverIV and other web publishing applications."
+  },
+  {
+   "type": "markdown",
+   "id": "cdfea6bef3e5557d",
+   "text": "Open Source environment applications availability."
+  },
+  {
+   "type": "markdown",
+   "id": "4bfe22629b694a72",
+   "text": "Teamviewer, VNC, and other remote client/server applications."
+  },
+  {
+   "type": "markdown",
+   "id": "9b1dd9aac317ebbf",
+   "text": "SmartDraw visual processor / BizAgi Process Modeler (BPML/BPMN)"
+  },
+  {
+   "type": "markdown",
+   "id": "15f50bb0c1679107",
+   "text": "VolP and WAP clients and Palm PDA/PIM applications."
+  },
+  {
+   "type": "markdown",
+   "id": "e335af5f8bf68d3f",
+   "text": "Intel Create and Share images suite and .pdf  file applications."
+  },
+  {
+   "type": "markdown",
+   "id": "c4d61d94edaa431a",
+   "text": "Visioneer PaperPort document management suite including OCR."
+  },
+  {
+   "type": "markdown",
+   "id": "446c0e72caf774c1",
+   "text": "CD/DVD Writer and Sound and Video editing suites."
+  },
+  {
+   "type": "markdown",
+   "id": "d34891a0e9c8d949",
+   "text": "Money Counts, TurboTax, QuickBooks and Netscape Communicator,"
+  },
+  {
+   "type": "markdown",
+   "id": "f19ebccd9078dc2f",
+   "text": "Instant Messaging and Voice Express voice recognition application."
+  },
+  {
+   "type": "markdown",
+   "id": "0b99016995217a80",
+   "text": "Network monitoring and administration applications for wired and wireless."
+  },
+  {
+   "type": "markdown",
+   "id": "6e123e9b60793c97",
+   "text": "Various backup scenarios and best practices, file conversions and ISO file usage."
+  },
+  {
+   "type": "markdown",
+   "id": "a773307335efc995",
+   "text": "Computer and network security applications and best practices."
+  },
+  {
+   "type": "markdown",
+   "id": "0004a94622b7b4a0",
+   "text": "Cloud Computing environments and recent video conferencing applications."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "IT System",
+    "story": []
+   },
+   "date": 1285286906000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "72cff71cc24c85fa",
+   "item": {
+    "type": "markdown",
+    "id": "72cff71cc24c85fa",
+    "text": "### Familliar IT Software Systems and Applications"
+   },
+   "date": 1285286906001
+  },
+  {
+   "type": "add",
+   "id": "59c0383ff6769d01",
+   "item": {
+    "type": "markdown",
+    "id": "59c0383ff6769d01",
+    "text": "Familliar IT Software Systems and Applications"
+   },
+   "after": "72cff71cc24c85fa",
+   "date": 1285286906002
+  },
+  {
+   "type": "add",
+   "id": "ed777c5f42ca4dd9",
+   "item": {
+    "type": "markdown",
+    "id": "ed777c5f42ca4dd9",
+    "text": "Windows9x NT W2K XP VISTA WIN7 DOS UNIX LUNIX CP/M Operating Systems."
+   },
+   "after": "59c0383ff6769d01",
+   "date": 1285286906003
+  },
+  {
+   "type": "add",
+   "id": "e304042e9e25f255",
+   "item": {
+    "type": "markdown",
+    "id": "e304042e9e25f255",
+    "text": "Microsoft IE, Excel, PowerPoint, Publish, Project, Word and Outlook 2010, Notes"
+   },
+   "after": "ed777c5f42ca4dd9",
+   "date": 1285286906004
+  },
+  {
+   "type": "add",
+   "id": "dea50c3e81aa252e",
+   "item": {
+    "type": "markdown",
+    "id": "dea50c3e81aa252e",
+    "text": "Access, SQL and DBaseV data base applications."
+   },
+   "after": "e304042e9e25f255",
+   "date": 1285286906005
+  },
+  {
+   "type": "add",
+   "id": "71a21ab8ba162012",
+   "item": {
+    "type": "markdown",
+    "id": "71a21ab8ba162012",
+    "text": "FrontPage and DreamWeaverIV and other web publishing applications."
+   },
+   "after": "dea50c3e81aa252e",
+   "date": 1285286906006
+  },
+  {
+   "type": "add",
+   "id": "cdfea6bef3e5557d",
+   "item": {
+    "type": "markdown",
+    "id": "cdfea6bef3e5557d",
+    "text": "Open Source environment applications availability."
+   },
+   "after": "71a21ab8ba162012",
+   "date": 1285286906007
+  },
+  {
+   "type": "add",
+   "id": "4bfe22629b694a72",
+   "item": {
+    "type": "markdown",
+    "id": "4bfe22629b694a72",
+    "text": "Teamviewer, VNC, and other remote client/server applications."
+   },
+   "after": "cdfea6bef3e5557d",
+   "date": 1285286906008
+  },
+  {
+   "type": "add",
+   "id": "9b1dd9aac317ebbf",
+   "item": {
+    "type": "markdown",
+    "id": "9b1dd9aac317ebbf",
+    "text": "SmartDraw visual processor / BizAgi Process Modeler (BPML/BPMN)"
+   },
+   "after": "4bfe22629b694a72",
+   "date": 1285286906009
+  },
+  {
+   "type": "add",
+   "id": "15f50bb0c1679107",
+   "item": {
+    "type": "markdown",
+    "id": "15f50bb0c1679107",
+    "text": "VolP and WAP clients and Palm PDA/PIM applications."
+   },
+   "after": "9b1dd9aac317ebbf",
+   "date": 1285286906010
+  },
+  {
+   "type": "add",
+   "id": "e335af5f8bf68d3f",
+   "item": {
+    "type": "markdown",
+    "id": "e335af5f8bf68d3f",
+    "text": "Intel Create and Share images suite and .pdf  file applications."
+   },
+   "after": "15f50bb0c1679107",
+   "date": 1285286906011
+  },
+  {
+   "type": "add",
+   "id": "c4d61d94edaa431a",
+   "item": {
+    "type": "markdown",
+    "id": "c4d61d94edaa431a",
+    "text": "Visioneer PaperPort document management suite including OCR."
+   },
+   "after": "e335af5f8bf68d3f",
+   "date": 1285286906012
+  },
+  {
+   "type": "add",
+   "id": "446c0e72caf774c1",
+   "item": {
+    "type": "markdown",
+    "id": "446c0e72caf774c1",
+    "text": "CD/DVD Writer and Sound and Video editing suites."
+   },
+   "after": "c4d61d94edaa431a",
+   "date": 1285286906013
+  },
+  {
+   "type": "add",
+   "id": "d34891a0e9c8d949",
+   "item": {
+    "type": "markdown",
+    "id": "d34891a0e9c8d949",
+    "text": "Money Counts, TurboTax, QuickBooks and Netscape Communicator,"
+   },
+   "after": "446c0e72caf774c1",
+   "date": 1285286906014
+  },
+  {
+   "type": "add",
+   "id": "f19ebccd9078dc2f",
+   "item": {
+    "type": "markdown",
+    "id": "f19ebccd9078dc2f",
+    "text": "Instant Messaging and Voice Express voice recognition application."
+   },
+   "after": "d34891a0e9c8d949",
+   "date": 1285286906015
+  },
+  {
+   "type": "add",
+   "id": "0b99016995217a80",
+   "item": {
+    "type": "markdown",
+    "id": "0b99016995217a80",
+    "text": "Network monitoring and administration applications for wired and wireless."
+   },
+   "after": "f19ebccd9078dc2f",
+   "date": 1285286906016
+  },
+  {
+   "type": "add",
+   "id": "6e123e9b60793c97",
+   "item": {
+    "type": "markdown",
+    "id": "6e123e9b60793c97",
+    "text": "Various backup scenarios and best practices, file conversions and ISO file usage."
+   },
+   "after": "0b99016995217a80",
+   "date": 1285286906017
+  },
+  {
+   "type": "add",
+   "id": "a773307335efc995",
+   "item": {
+    "type": "markdown",
+    "id": "a773307335efc995",
+    "text": "Computer and network security applications and best practices."
+   },
+   "after": "6e123e9b60793c97",
+   "date": 1285286906018
+  },
+  {
+   "type": "add",
+   "id": "0004a94622b7b4a0",
+   "item": {
+    "type": "markdown",
+    "id": "0004a94622b7b4a0",
+    "text": "Cloud Computing environments and recent video conferencing applications."
+   },
+   "after": "a773307335efc995",
+   "date": 1285286906019
+  },
+  {
+   "type": "edit",
+   "id": "72cff71cc24c85fa",
+   "item": {
+    "type": "markdown",
+    "id": "72cff71cc24c85fa",
+    "text": "### Familiar IT Software Systems and Applications"
+   },
+   "date": 1285287054000,
+   "author": "BillScarver",
+   "summary": "/* Familliar IT Software Systems and Applications */"
+  },
+  {
+   "type": "remove",
+   "id": "59c0383ff6769d01",
+   "date": 1285287054001
+  }
+ ]
+}

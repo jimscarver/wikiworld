@@ -1,0 +1,199 @@
+{
+ "title": "Talk:Learning site",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1741853e73973ef0",
+   "text": "### Learning"
+  },
+  {
+   "type": "markdown",
+   "id": "0af63c14b16830af",
+   "text": "#### Alle van Meeteren 03:12, 12 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "b82f95a746500e10",
+   "text": "StarPilot,"
+  },
+  {
+   "type": "markdown",
+   "id": "4ba5c260afacdd52",
+   "text": "I noticed [[WikiWorld]] is not [[WikiPedia]], not an objective site. Dialog is important for [[WikiWorld]], but we have to learn to have a good dialog together. A good dialog is not the same as putting texts together. One have to understand what the partner in the dialog wanted to say, and to show what one understands."
+  },
+  {
+   "type": "markdown",
+   "id": "30086303179c34f0",
+   "text": "What I am doing here is learning, is thinking about our dialog. To learn is to look to things in another way than you used to do, to try to do things in a better way. Why don't you refact the pages, so that I can learn from your vision? Why don't you try to follow my changes, to look if the work as I think they work?"
+  },
+  {
+   "type": "markdown",
+   "id": "80f5965b6d2b79e9",
+   "text": "#### StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "2ce68d99c4b553c6",
+   "text": "Alle van Meeteren, [[WikiWorld]] is not an objective site. It's a learning and philosophy site. Both require dialog if people are to actually learn them. Somewhere between 75% to 90% of [[WikiWorld]] is nothing more then individual people having a dialog. That's the entire article. This is important, as most users are not going to link to the discussion on, say, [[SocialContract]], by using [[SocialContract]]. Indeed, I think the main meat of this article is the discussions itself."
+  },
+  {
+   "type": "markdown",
+   "id": "2de3d197abbedeaa",
+   "text": "On the logic and anal-retentative scales for humans, I'm fairly up there. I have a fairly good understanding of when a \"typical\" human just won't care if things are made neater--- they only care how easily they can use something, how easy it is to find what they want, and that what they want to learn isn't too difficult to do so. [[WikiWorld]] is currently leaving that world very far behind. I see this as counter to the purposes of [[WikiWorld]]. As KenSchry has said to me repeatily, this isn't Wikipedia."
+  },
+  {
+   "type": "markdown",
+   "id": "168baca0d2018a5c",
+   "text": "I hope this series of postings will communicate to you the information you seek from me. But if there is anything I forgot about because I lost track of the matter with the refactoring you do, please feel free to call it to my attention. New viewpoints only enrich [[WikiWorld]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:Learning site",
+    "story": []
+   },
+   "date": 1152687290000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "2108ede614760eb7",
+   "item": {
+    "type": "markdown",
+    "id": "2108ede614760eb7",
+    "text": "Alle van Meeteren, [[WikiWorld]] is not an objective site. It's a learning and philosophy site. DiscussionBoth require dialog if people are to actually learn them. Somewhere between 75% to 90% of [[WikiWorld]] is nothing more then individual people having a dialog. That's the entire article. This is important, as most users are not going to link to the discussion on, say, [[SocialContract]], by using [[SocialContract]]. Indeed, I think the main meat of this article is the discussions itself."
+   },
+   "date": 1152687394000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "2de3d197abbedeaa",
+   "item": {
+    "type": "markdown",
+    "id": "2de3d197abbedeaa",
+    "text": "On the logic and anal-retentative scales for humans, I'm fairly up there. I have a fairly good understanding of when a \"typical\" human just won't care if things are made neater--- they only care how easily they can use something, how easy it is to find what they want, and that what they want to learn isn't too difficult to do so. [[WikiWorld]] is currently leaving that world very far behind. I see this as counter to the purposes of [[WikiWorld]]. As KenSchry has said to me repeatily, this isn't Wikipedia."
+   },
+   "after": "2108ede614760eb7",
+   "date": 1152687394001
+  },
+  {
+   "type": "add",
+   "id": "168baca0d2018a5c",
+   "item": {
+    "type": "markdown",
+    "id": "168baca0d2018a5c",
+    "text": "I hope this series of postings will communicate to you the information you seek from me. But if there is anything I forgot about because I lost track of the matter with the refactoring you do, please feel free to call it to my attention. New viewpoints only enrich [[WikiWorld]]."
+   },
+   "after": "2de3d197abbedeaa",
+   "date": 1152687394002
+  },
+  {
+   "type": "edit",
+   "id": "2108ede614760eb7",
+   "item": {
+    "type": "markdown",
+    "id": "2108ede614760eb7",
+    "text": "Alle van Meeteren 03:12, 12 July 2006 (EDT)"
+   },
+   "date": 1152688361000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "b82f95a746500e10",
+   "item": {
+    "type": "markdown",
+    "id": "b82f95a746500e10",
+    "text": "StarPilot,"
+   },
+   "after": "2108ede614760eb7",
+   "date": 1152688361001
+  },
+  {
+   "type": "add",
+   "id": "4ba5c260afacdd52",
+   "item": {
+    "type": "markdown",
+    "id": "4ba5c260afacdd52",
+    "text": "I noticed [[WikiWorld]] is not [[WikiPedia]], not an objective site. Dialog is important for [[WikiWorld]], but we have to learn to have a good dialog together. A good dialog is not the same as putting texts together. One have to understand what the partner in the dialog wanted to say, and to show what one understands."
+   },
+   "after": "b82f95a746500e10",
+   "date": 1152688361002
+  },
+  {
+   "type": "add",
+   "id": "30086303179c34f0",
+   "item": {
+    "type": "markdown",
+    "id": "30086303179c34f0",
+    "text": "What I am doing here is learning, is thinking about our dialog. To learn is to look to things in another way than you used to do, to try to do things in a better way. Why don't you refact the pages, so that I can learn from your vision? Why don't you try to follow my changes, to look if the work as I think they work?"
+   },
+   "after": "4ba5c260afacdd52",
+   "date": 1152688361003
+  },
+  {
+   "type": "add",
+   "id": "80f5965b6d2b79e9",
+   "item": {
+    "type": "markdown",
+    "id": "80f5965b6d2b79e9",
+    "text": "StarPilot"
+   },
+   "after": "30086303179c34f0",
+   "date": 1152688361004
+  },
+  {
+   "type": "add",
+   "id": "2ce68d99c4b553c6",
+   "item": {
+    "type": "markdown",
+    "id": "2ce68d99c4b553c6",
+    "text": "Alle van Meeteren, [[WikiWorld]] is not an objective site. It's a learning and philosophy site. Both require dialog if people are to actually learn them. Somewhere between 75% to 90% of [[WikiWorld]] is nothing more then individual people having a dialog. That's the entire article. This is important, as most users are not going to link to the discussion on, say, [[SocialContract]], by using [[SocialContract]]. Indeed, I think the main meat of this article is the discussions itself."
+   },
+   "after": "80f5965b6d2b79e9",
+   "date": 1152688361005
+  },
+  {
+   "type": "add",
+   "id": "1741853e73973ef0",
+   "item": {
+    "type": "markdown",
+    "id": "1741853e73973ef0",
+    "text": "### Learning"
+   },
+   "after": "2108ede614760eb7",
+   "date": 1152697736000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "remove",
+   "id": "2108ede614760eb7",
+   "date": 1152697922000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "0af63c14b16830af",
+   "item": {
+    "type": "markdown",
+    "id": "0af63c14b16830af",
+    "text": "#### Alle van Meeteren 03:12, 12 July 2006 (EDT)"
+   },
+   "after": "1741853e73973ef0",
+   "date": 1152697922001
+  },
+  {
+   "type": "edit",
+   "id": "80f5965b6d2b79e9",
+   "item": {
+    "type": "markdown",
+    "id": "80f5965b6d2b79e9",
+    "text": "#### StarPilot"
+   },
+   "date": 1152697922002
+  }
+ ]
+}

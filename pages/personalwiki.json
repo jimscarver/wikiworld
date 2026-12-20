@@ -1,0 +1,32 @@
+{
+ "title": "PersonalWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3c5ad7bc11b95ee1",
+   "text": "See [http://c2.com/cgi/wiki?PersonalWiki http://c2.com/cgi/wiki?PersonalWiki]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PersonalWiki",
+    "story": []
+   },
+   "date": 1151876436000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3c5ad7bc11b95ee1",
+   "item": {
+    "type": "markdown",
+    "id": "3c5ad7bc11b95ee1",
+    "text": "See [http://c2.com/cgi/wiki?PersonalWiki http://c2.com/cgi/wiki?PersonalWiki]"
+   },
+   "date": 1151876436001
+  }
+ ]
+}

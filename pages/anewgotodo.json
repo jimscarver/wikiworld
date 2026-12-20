@@ -1,0 +1,32 @@
+{
+ "title": "AnewGoToDo",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ea653a1d492d2b57",
+   "text": "Scratch that. Just use the regular ([[ToDo]]) system for [[AnewGo]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoToDo",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ea653a1d492d2b57",
+   "item": {
+    "type": "markdown",
+    "id": "ea653a1d492d2b57",
+    "text": "Scratch that. Just use the regular ([[ToDo]]) system for [[AnewGo]]."
+   },
+   "date": 1151876419001
+  }
+ ]
+}

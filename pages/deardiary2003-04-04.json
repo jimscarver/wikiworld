@@ -1,0 +1,235 @@
+{
+ "title": "DearDiary.2003-04-04",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ebca70cdca29ea9b",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "849715efcd856640",
+   "text": "Been a while since we talked.  Times have been busy and money short.  Working twice as hard for half the pay."
+  },
+  {
+   "type": "markdown",
+   "id": "1c4b63f7a012ac2a",
+   "text": "Spring is sprung, The grass is ris. I wonder where the birdies is?"
+  },
+  {
+   "type": "markdown",
+   "id": "6ab48491cdfa3597",
+   "text": "Wow, they answered immediately.... [http://synergy.xanthusinc.com/~jim/images/april002.jpg http://synergy.xanthusinc.com/~jim/images/april002.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "e9cef708bb535f9c",
+   "text": "On the train this morning I saw turkey, beaver lodge, heron, swan... isn't life grand."
+  },
+  {
+   "type": "markdown",
+   "id": "7202ce04b53bbd89",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/trainride.jpg http://synergy.xanthusinc.com/~jim/images/trainride.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "9e5bf2e42ddc8a60",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/april001.jpg http://synergy.xanthusinc.com/~jim/images/april001.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "6fe601920d380ee7",
+   "text": "I want to train this mustang this spring."
+  },
+  {
+   "type": "markdown",
+   "id": "19fe0bcd345a1d40",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/horse.jpg http://synergy.xanthusinc.com/~jim/images/horse.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "78e208d4a1d02926",
+   "text": "Got to finish the house (jungle?) still...."
+  },
+  {
+   "type": "markdown",
+   "id": "77f8b69ad3485675",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/muspot.jpg http://synergy.xanthusinc.com/~jim/images/muspot.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "453fdce66fb69c91",
+   "text": "I don't have a chance of keeping up with all the Wikiworld activity.  But I'll try...."
+  },
+  {
+   "type": "markdown",
+   "id": "3eea3d229705a38d",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2003-04-04",
+    "story": []
+   },
+   "date": 1151876423000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ebca70cdca29ea9b",
+   "item": {
+    "type": "markdown",
+    "id": "ebca70cdca29ea9b",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876423001
+  },
+  {
+   "type": "add",
+   "id": "849715efcd856640",
+   "item": {
+    "type": "markdown",
+    "id": "849715efcd856640",
+    "text": "Been a while since we talked.  Times have been busy and money short.  Working twice as hard for half the pay."
+   },
+   "after": "ebca70cdca29ea9b",
+   "date": 1151876423002
+  },
+  {
+   "type": "add",
+   "id": "1c4b63f7a012ac2a",
+   "item": {
+    "type": "markdown",
+    "id": "1c4b63f7a012ac2a",
+    "text": "Spring is sprung, %%%The grass is ris. %%%I wonder where the birdies is?"
+   },
+   "after": "849715efcd856640",
+   "date": 1151876423003
+  },
+  {
+   "type": "add",
+   "id": "6ab48491cdfa3597",
+   "item": {
+    "type": "markdown",
+    "id": "6ab48491cdfa3597",
+    "text": "Wow, they answered immediately.... [http://synergy.xanthusinc.com/~jim/images/april002.jpg http://synergy.xanthusinc.com/~jim/images/april002.jpg]"
+   },
+   "after": "1c4b63f7a012ac2a",
+   "date": 1151876423004
+  },
+  {
+   "type": "add",
+   "id": "e9cef708bb535f9c",
+   "item": {
+    "type": "markdown",
+    "id": "e9cef708bb535f9c",
+    "text": "On the train this morning I saw turkey, beaver lodge, heron, swan... isn't life grand."
+   },
+   "after": "6ab48491cdfa3597",
+   "date": 1151876423005
+  },
+  {
+   "type": "add",
+   "id": "7202ce04b53bbd89",
+   "item": {
+    "type": "markdown",
+    "id": "7202ce04b53bbd89",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/trainride.jpg http://synergy.xanthusinc.com/~jim/images/trainride.jpg]"
+   },
+   "after": "e9cef708bb535f9c",
+   "date": 1151876423006
+  },
+  {
+   "type": "add",
+   "id": "9e5bf2e42ddc8a60",
+   "item": {
+    "type": "markdown",
+    "id": "9e5bf2e42ddc8a60",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/april001.jpg http://synergy.xanthusinc.com/~jim/images/april001.jpg]"
+   },
+   "after": "7202ce04b53bbd89",
+   "date": 1151876423007
+  },
+  {
+   "type": "add",
+   "id": "6fe601920d380ee7",
+   "item": {
+    "type": "markdown",
+    "id": "6fe601920d380ee7",
+    "text": "I want to train this mustang this spring."
+   },
+   "after": "9e5bf2e42ddc8a60",
+   "date": 1151876423008
+  },
+  {
+   "type": "add",
+   "id": "19fe0bcd345a1d40",
+   "item": {
+    "type": "markdown",
+    "id": "19fe0bcd345a1d40",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/horse.jpg http://synergy.xanthusinc.com/~jim/images/horse.jpg]"
+   },
+   "after": "6fe601920d380ee7",
+   "date": 1151876423009
+  },
+  {
+   "type": "add",
+   "id": "78e208d4a1d02926",
+   "item": {
+    "type": "markdown",
+    "id": "78e208d4a1d02926",
+    "text": "Got to finish the house (jungle?) still...."
+   },
+   "after": "19fe0bcd345a1d40",
+   "date": 1151876423010
+  },
+  {
+   "type": "add",
+   "id": "77f8b69ad3485675",
+   "item": {
+    "type": "markdown",
+    "id": "77f8b69ad3485675",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/muspot.jpg http://synergy.xanthusinc.com/~jim/images/muspot.jpg]"
+   },
+   "after": "78e208d4a1d02926",
+   "date": 1151876423011
+  },
+  {
+   "type": "add",
+   "id": "453fdce66fb69c91",
+   "item": {
+    "type": "markdown",
+    "id": "453fdce66fb69c91",
+    "text": "I don't have a chance of keeping up with all the Wikiworld activity.  But I'll try...."
+   },
+   "after": "77f8b69ad3485675",
+   "date": 1151876423012
+  },
+  {
+   "type": "edit",
+   "id": "1c4b63f7a012ac2a",
+   "item": {
+    "type": "markdown",
+    "id": "1c4b63f7a012ac2a",
+    "text": "Spring is sprung, The grass is ris. I wonder where the birdies is?"
+   },
+   "date": 1151972850000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "3eea3d229705a38d",
+   "item": {
+    "type": "markdown",
+    "id": "3eea3d229705a38d",
+    "text": "Categories: DearDiary"
+   },
+   "after": "453fdce66fb69c91",
+   "date": 1151972850001
+  }
+ ]
+}

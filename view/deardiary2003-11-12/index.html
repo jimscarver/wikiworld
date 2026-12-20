@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DearDiary.2003-11-12 — WikiWorld</title>
+    <meta name="description" content="Friday we lost the main disk partician on synergy, our main office server. I&#x27;ve been working like a madman since then trying to recover our files." />
+    <link rel="canonical" href="https://wikiworld.com/view/deardiary2003-11-12/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/deardiary2003-11-12.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>DearDiary.2003-11-12</h1>
+      <article class="article"><p><a class="internal" href="/view/deardiary/" data-slug="deardiary">DearDiary</a>,</p>
+<p>Friday we lost the main disk partician on synergy, our main office server.  I've been working like a madman since then trying to recover our files.</p>
+<p>Everyone said is was impossible, but, being a unix god, I thought I could do it.  No luck, <a class="internal" href="/view/iamanasshole/" data-slug="iamanasshole">IamAnAsshole</a> and all the hair fell off my face....</p>
+<p><a href="http://xanthus.net/jim/images/nobeard.jpg" target="_blank" rel="noopener nofollow">http://xanthus.net/jim/images/nobeard.jpg</a></p>
+<p>Actually, Charlotte made me take it off, but now she won't speak to me until it grows back.</p>
+<p>I did get 7 gigs of text off it with a little c program I wrote and we found in it many of the most important program source code that was lost.  The experts tell me this is the best that can be done.  Much of my effort was fruitless. The UFS freebsd file system lost its partician information and sysinstall ran a mkfs when we recreated it wiping out all the inodes.  Here is the code if anyone needs it.</p>
+<pre><code>cat lines.c
+#include &lt;stdio.h&gt;
+main(){
+        char line[1000],*p,c;
+        char * e=line+999;
+        int i=0;
+        p=line;
+        while ( c=getchar(), !feof(stdin) ) {
+                if ( isprint(c) || c==&#x27;\t&#x27; || c==&#x27;\n&#x27; ) {
+                        *p++=c;
+                        if ( p &gt;=e ) p=line;
+                        if ( c==&#x27;\n&#x27; ) {
+                                *p=0; i++;
+                                if ( i &gt; 2 ) {
+                                        printf(&quot;%s&quot;,line);
+                                        p=line;
+                                }
+                        }
+                } else {
+                        p=line; i=0;
+                }
+        }
+}</code></pre>
+<hr />
+<p><strong>Who are you?</strong> --KenSchry</p>
+<p>LOL, I don't know the guy in the mirror anymore either, -- <a class="internal" href="/view/jimscarver/" data-slug="jimscarver">JimScarver</a></p>
+<p>Categories: DearDiary</p></article><footer class="page-foot"><p>3 revisions, 2006, by Admin, KenSchry.</p><p class="meta"><a href="/deardiary2003-11-12.json">Page JSON</a> · <a href="/#/deardiary2003-11-12">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20DearDiary.2003-11-12">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,128 @@
+{
+ "title": "CrossLinks",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "97414b7658616d07",
+   "text": "This page is where you can add your link to improve your search engine rankings so that more people find your web page."
+  },
+  {
+   "type": "markdown",
+   "id": "c96ad1e59ea35218",
+   "text": "[[WikiWorld]], and hence this page is displayed of a group of domains"
+  },
+  {
+   "type": "markdown",
+   "id": "e88c52ade8d2613c",
+   "text": "- [http://WikiWorld.com/CrossLinks http://WikiWorld.com/CrossLinks]\n- [http://Xanthus.Net/wiki/index.php/CrossLinks http://Xanthus.Net/wiki/index.php/CrossLinks]\n- [http://InformationPhysics.com/wiki/index.php/CrossLinks http://InformationPhysics.com/wiki/index.php/CrossLinks]\n- [http://EIES.Net/wiki/index.php/CrossLinks http://EIES.Net/wiki/index.php/CrossLinks]\n- [http://Whitescarver.com/wiki/index.php/CrossLinks http://Whitescarver.com/wiki/index.php/CrossLinks]\n- [http://aNewGo.org/wiki/index.php/CrossLinks http://aNewGo.org/wiki/index.php/CrossLinks]"
+  },
+  {
+   "type": "markdown",
+   "id": "23b5eaf1afc7a9d4",
+   "text": "Please add your link below and be sure to add a reference to [http://Xanthus.net http://Xanthus.net] (or one of the others above) on your page.  Thanks."
+  },
+  {
+   "type": "markdown",
+   "id": "15be7f746c53a433",
+   "text": "- [http://MediaNowAV.com http://MediaNowAV.com] for the latest in BIG screen displays and digital signage"
+  },
+  {
+   "type": "markdown",
+   "id": "f35c875e3cffb861",
+   "text": "- http:www.warwickdata.com Warwick Data Systems, Used Cisco Routers, Switches and Other Equipment Used Cisco routers, switches and other networking equipment are a speciality of Warwick Data Systems. See how much you can save and how we ensure your used Cisco and other brand name equipment is tested and refurbished to ensure your satisfaction."
+  },
+  {
+   "type": "markdown",
+   "id": "6a129acf4a028b3a",
+   "text": "- [http://SITG.us http://SITG.us] High level IT consulting - ERP/CRM selection/utilization/implementation, Strategic Planning, Disaster Recovery Planning, Business Continuity Planning, etc."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "CrossLinks",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "97414b7658616d07",
+   "item": {
+    "type": "markdown",
+    "id": "97414b7658616d07",
+    "text": "This page is where you can add your link to improve your search engine rankings so that more people find your web page."
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "c96ad1e59ea35218",
+   "item": {
+    "type": "markdown",
+    "id": "c96ad1e59ea35218",
+    "text": "[[WikiWorld]], and hence this page is displayed of a group of domains"
+   },
+   "after": "97414b7658616d07",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "e88c52ade8d2613c",
+   "item": {
+    "type": "markdown",
+    "id": "e88c52ade8d2613c",
+    "text": "- [http://WikiWorld.com/CrossLinks http://WikiWorld.com/CrossLinks]\n- [http://Xanthus.Net/wiki/index.php/CrossLinks http://Xanthus.Net/wiki/index.php/CrossLinks]\n- [http://InformationPhysics.com/wiki/index.php/CrossLinks http://InformationPhysics.com/wiki/index.php/CrossLinks]\n- [http://EIES.Net/wiki/index.php/CrossLinks http://EIES.Net/wiki/index.php/CrossLinks]\n- [http://Whitescarver.com/wiki/index.php/CrossLinks http://Whitescarver.com/wiki/index.php/CrossLinks]\n- [http://aNewGo.org/wiki/index.php/CrossLinks http://aNewGo.org/wiki/index.php/CrossLinks]"
+   },
+   "after": "c96ad1e59ea35218",
+   "date": 1151876422003
+  },
+  {
+   "type": "add",
+   "id": "23b5eaf1afc7a9d4",
+   "item": {
+    "type": "markdown",
+    "id": "23b5eaf1afc7a9d4",
+    "text": "Please add your link below and be sure to add a reference to [http://Xanthus.net http://Xanthus.net] (or one of the others above) on your page.  Thanks."
+   },
+   "after": "e88c52ade8d2613c",
+   "date": 1151876422004
+  },
+  {
+   "type": "add",
+   "id": "15be7f746c53a433",
+   "item": {
+    "type": "markdown",
+    "id": "15be7f746c53a433",
+    "text": "- [http://MediaNowAV.com http://MediaNowAV.com] for the latest in BIG screen displays and digital signage"
+   },
+   "after": "23b5eaf1afc7a9d4",
+   "date": 1151876422005
+  },
+  {
+   "type": "add",
+   "id": "f35c875e3cffb861",
+   "item": {
+    "type": "markdown",
+    "id": "f35c875e3cffb861",
+    "text": "- http:www.warwickdata.com Warwick Data Systems, Used Cisco Routers, Switches and Other Equipment Used Cisco routers, switches and other networking equipment are a speciality of Warwick Data Systems. See how much you can save and how we ensure your used Cisco and other brand name equipment is tested and refurbished to ensure your satisfaction."
+   },
+   "after": "15be7f746c53a433",
+   "date": 1151876422006
+  },
+  {
+   "type": "add",
+   "id": "6a129acf4a028b3a",
+   "item": {
+    "type": "markdown",
+    "id": "6a129acf4a028b3a",
+    "text": "- [http://SITG.us http://SITG.us] High level IT consulting - ERP/CRM selection/utilization/implementation, Strategic Planning, Disaster Recovery Planning, Business Continuity Planning, etc."
+   },
+   "after": "f35c875e3cffb861",
+   "date": 1151876422007
+  }
+ ]
+}

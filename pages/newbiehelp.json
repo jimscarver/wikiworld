@@ -1,0 +1,403 @@
+{
+ "title": "NewbieHelp",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "549990880bf90826",
+   "text": "**NOTE**: This page was for the old PhpWikiDocumentation. Much of this has changed or no longer works. This page could do with a good rewrite. Currently, our best help file is located here"
+  },
+  {
+   "type": "markdown",
+   "id": "d18d0048b6e25de2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "36b9a250a62a4921",
+   "text": "Are you new to [[WikiWorld]]? Need to find help on the basics? Well then, don't feel bad, just click [[WikiWorldVirtualClassroom]]."
+  },
+  {
+   "type": "markdown",
+   "id": "955b980302d1a517",
+   "text": "Who'd have thought Help on [[WikiWorld]] would be found there? ;-)"
+  },
+  {
+   "type": "markdown",
+   "id": "e75fba10e3a4e833",
+   "text": "**Quick Jumps** *Formatting tricks can be found at: [[TextFormattingRules]]<br> **Note:** It's pretty long."
+  },
+  {
+   "type": "markdown",
+   "id": "e3b4b386785e7a53",
+   "text": "- Most Popular/Most Read page list: MostPopular<br>"
+  },
+  {
+   "type": "markdown",
+   "id": "db9ff29a3fb0e78f",
+   "text": "**Note:** Just in case you want to see what everyone is looking at."
+  },
+  {
+   "type": "markdown",
+   "id": "42d558d8d5c23878",
+   "text": "- To jump to a ramdom page of this Wiki, try: RandomPage"
+  },
+  {
+   "type": "markdown",
+   "id": "7dcc5fc77bc5f2da",
+   "text": "- Easy way to find pages without any links to them: OrphanedPages<br>"
+  },
+  {
+   "type": "markdown",
+   "id": "0f9ccf5fd42a01a0",
+   "text": "**Note:** Just in case you like having the full range of pages to look at."
+  },
+  {
+   "type": "markdown",
+   "id": "38e5dc5af02134f4",
+   "text": "- Complete Index of all Pages: AllPages"
+  },
+  {
+   "type": "markdown",
+   "id": "a10f059d8a9f84af",
+   "text": "- Complete list of Wiki Documentation: PhpWikiDocumentation<br>"
+  },
+  {
+   "type": "markdown",
+   "id": "aa1e875c52d32e87",
+   "text": "**Note:** This is the documentation the people that made Wiki developed for Wiki users. Recommended browsing for current and future Wiki Power Users."
+  },
+  {
+   "type": "markdown",
+   "id": "5d47f0c6e3f103c0",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "288569f9c12cd695",
+   "text": "Gee wiz, I didn't know this wiki could do all that, cool, thanks. -- [[JimScarver]] - a wiki newbie"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "NewbieHelp",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "36b9a250a62a4921",
+   "item": {
+    "type": "markdown",
+    "id": "36b9a250a62a4921",
+    "text": "Are you new to [[WikiWorld]]? Need to find help on the basics? Well then, don't feel bad, just click [[WikiWorldVirtualClassroom]]."
+   },
+   "date": 1151876435001
+  },
+  {
+   "type": "add",
+   "id": "955b980302d1a517",
+   "item": {
+    "type": "markdown",
+    "id": "955b980302d1a517",
+    "text": "Who'd have thought Help on [[WikiWorld]] would be found there? ;-)"
+   },
+   "after": "36b9a250a62a4921",
+   "date": 1151876435002
+  },
+  {
+   "type": "add",
+   "id": "e75fba10e3a4e833",
+   "item": {
+    "type": "markdown",
+    "id": "e75fba10e3a4e833",
+    "text": "**Quick Jumps**"
+   },
+   "after": "955b980302d1a517",
+   "date": 1151876435003
+  },
+  {
+   "type": "add",
+   "id": "83961d77af73f0d4",
+   "item": {
+    "type": "markdown",
+    "id": "83961d77af73f0d4",
+    "text": "- How to add new pages can be found at: AddingPages%%%"
+   },
+   "after": "e75fba10e3a4e833",
+   "date": 1151876435004
+  },
+  {
+   "type": "add",
+   "id": "012d2f9f9f7381bb",
+   "item": {
+    "type": "markdown",
+    "id": "012d2f9f9f7381bb",
+    "text": "**Note:** The trick to making new pages is that you have to enter the new page name somewhere first before you can create the new page."
+   },
+   "after": "83961d77af73f0d4",
+   "date": 1151876435005
+  },
+  {
+   "type": "add",
+   "id": "536eb2e1423e86f0",
+   "item": {
+    "type": "markdown",
+    "id": "536eb2e1423e86f0",
+    "text": "- Formatting tricks can be found at: [[TextFormattingRules]]%%%"
+   },
+   "after": "012d2f9f9f7381bb",
+   "date": 1151876435006
+  },
+  {
+   "type": "add",
+   "id": "e807e6a2e5c86c57",
+   "item": {
+    "type": "markdown",
+    "id": "e807e6a2e5c86c57",
+    "text": "**Note:** It's pretty long."
+   },
+   "after": "536eb2e1423e86f0",
+   "date": 1151876435007
+  },
+  {
+   "type": "add",
+   "id": "e3b4b386785e7a53",
+   "item": {
+    "type": "markdown",
+    "id": "e3b4b386785e7a53",
+    "text": "- Most Popular/Most Read page list: MostPopular%%%"
+   },
+   "after": "e807e6a2e5c86c57",
+   "date": 1151876435008
+  },
+  {
+   "type": "add",
+   "id": "db9ff29a3fb0e78f",
+   "item": {
+    "type": "markdown",
+    "id": "db9ff29a3fb0e78f",
+    "text": "**Note:** Just in case you want to see what everyone is looking at."
+   },
+   "after": "e3b4b386785e7a53",
+   "date": 1151876435009
+  },
+  {
+   "type": "add",
+   "id": "42d558d8d5c23878",
+   "item": {
+    "type": "markdown",
+    "id": "42d558d8d5c23878",
+    "text": "- To see a list for random exploration of this Wiki, try: RandomPage"
+   },
+   "after": "db9ff29a3fb0e78f",
+   "date": 1151876435010
+  },
+  {
+   "type": "add",
+   "id": "7dcc5fc77bc5f2da",
+   "item": {
+    "type": "markdown",
+    "id": "7dcc5fc77bc5f2da",
+    "text": "- Easy way to find pages without any links to them: OrphanedPages%%%"
+   },
+   "after": "42d558d8d5c23878",
+   "date": 1151876435011
+  },
+  {
+   "type": "add",
+   "id": "0f9ccf5fd42a01a0",
+   "item": {
+    "type": "markdown",
+    "id": "0f9ccf5fd42a01a0",
+    "text": "**Note:** Just in case you like having the full range of pages to look at."
+   },
+   "after": "7dcc5fc77bc5f2da",
+   "date": 1151876435012
+  },
+  {
+   "type": "add",
+   "id": "38e5dc5af02134f4",
+   "item": {
+    "type": "markdown",
+    "id": "38e5dc5af02134f4",
+    "text": "- Complete Index of all Pages: AllPages%%%"
+   },
+   "after": "0f9ccf5fd42a01a0",
+   "date": 1151876435013
+  },
+  {
+   "type": "add",
+   "id": "a10f059d8a9f84af",
+   "item": {
+    "type": "markdown",
+    "id": "a10f059d8a9f84af",
+    "text": "- Complete list of Wiki Documentation: PhpWikiDocumentation%%%"
+   },
+   "after": "38e5dc5af02134f4",
+   "date": 1151876435014
+  },
+  {
+   "type": "add",
+   "id": "aa1e875c52d32e87",
+   "item": {
+    "type": "markdown",
+    "id": "aa1e875c52d32e87",
+    "text": "**Note:** This is the documentation the people that made Wiki developed for Wiki users. Recommended browsing for current and future Wiki Power Users."
+   },
+   "after": "a10f059d8a9f84af",
+   "date": 1151876435015
+  },
+  {
+   "type": "add",
+   "id": "5d47f0c6e3f103c0",
+   "item": {
+    "type": "markdown",
+    "id": "5d47f0c6e3f103c0",
+    "text": "---"
+   },
+   "after": "aa1e875c52d32e87",
+   "date": 1151876435016
+  },
+  {
+   "type": "add",
+   "id": "288569f9c12cd695",
+   "item": {
+    "type": "markdown",
+    "id": "288569f9c12cd695",
+    "text": "Gee wiz, I didn't know this wiki could do all that, cool, thanks. -- [[JimScarver]] - a wiki newbie"
+   },
+   "after": "5d47f0c6e3f103c0",
+   "date": 1151876435017
+  },
+  {
+   "type": "add",
+   "id": "549990880bf90826",
+   "item": {
+    "type": "markdown",
+    "id": "549990880bf90826",
+    "text": "**NOTE**: This page was for the old PhpWikiDocumentation. Much of this has changed or no longer works. This page could do with a good rewrite. Currently, our best help file is located here"
+   },
+   "date": 1153252460000,
+   "author": "StarPilot",
+   "summary": "Noted this page is out of date"
+  },
+  {
+   "type": "add",
+   "id": "d18d0048b6e25de2",
+   "item": {
+    "type": "markdown",
+    "id": "d18d0048b6e25de2",
+    "text": "---"
+   },
+   "after": "549990880bf90826",
+   "date": 1153252460001
+  },
+  {
+   "type": "edit",
+   "id": "83961d77af73f0d4",
+   "item": {
+    "type": "markdown",
+    "id": "83961d77af73f0d4",
+    "text": "- How to add new pages can be found at: AddingPages<br>"
+   },
+   "date": 1153252460002
+  },
+  {
+   "type": "edit",
+   "id": "536eb2e1423e86f0",
+   "item": {
+    "type": "markdown",
+    "id": "536eb2e1423e86f0",
+    "text": "- Formatting tricks can be found at: [[TextFormattingRules]]<br>"
+   },
+   "date": 1153252460003
+  },
+  {
+   "type": "edit",
+   "id": "e3b4b386785e7a53",
+   "item": {
+    "type": "markdown",
+    "id": "e3b4b386785e7a53",
+    "text": "- Most Popular/Most Read page list: MostPopular<br>"
+   },
+   "date": 1153252460004
+  },
+  {
+   "type": "edit",
+   "id": "7dcc5fc77bc5f2da",
+   "item": {
+    "type": "markdown",
+    "id": "7dcc5fc77bc5f2da",
+    "text": "- Easy way to find pages without any links to them: OrphanedPages<br>"
+   },
+   "date": 1153252460005
+  },
+  {
+   "type": "edit",
+   "id": "38e5dc5af02134f4",
+   "item": {
+    "type": "markdown",
+    "id": "38e5dc5af02134f4",
+    "text": "- Complete Index of all Pages: AllPages"
+   },
+   "date": 1153252460006
+  },
+  {
+   "type": "edit",
+   "id": "a10f059d8a9f84af",
+   "item": {
+    "type": "markdown",
+    "id": "a10f059d8a9f84af",
+    "text": "- Complete list of Wiki Documentation: PhpWikiDocumentation<br>"
+   },
+   "date": 1153252460007
+  },
+  {
+   "type": "edit",
+   "id": "e75fba10e3a4e833",
+   "item": {
+    "type": "markdown",
+    "id": "e75fba10e3a4e833",
+    "text": "**Quick Jumps** *Formatting tricks can be found at: [[TextFormattingRules]]<br> **Note:** It's pretty long."
+   },
+   "date": 1153252799000,
+   "author": "StarPilot",
+   "summary": "Refactored new page instructions to Help contents"
+  },
+  {
+   "type": "remove",
+   "id": "83961d77af73f0d4",
+   "date": 1153252799001
+  },
+  {
+   "type": "remove",
+   "id": "012d2f9f9f7381bb",
+   "date": 1153252799002
+  },
+  {
+   "type": "remove",
+   "id": "536eb2e1423e86f0",
+   "date": 1153252799003
+  },
+  {
+   "type": "remove",
+   "id": "e807e6a2e5c86c57",
+   "date": 1153252799004
+  },
+  {
+   "type": "edit",
+   "id": "42d558d8d5c23878",
+   "item": {
+    "type": "markdown",
+    "id": "42d558d8d5c23878",
+    "text": "- To jump to a ramdom page of this Wiki, try: RandomPage"
+   },
+   "date": 1153252799005
+  }
+ ]
+}

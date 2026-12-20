@@ -1,0 +1,176 @@
+{
+ "title": "AnewGoErasureAct",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "22aa6b13566a16a5",
+   "text": "By invoking the [[AnewGoErasureAct]], a citizen can delete material that is :"
+  },
+  {
+   "type": "markdown",
+   "id": "c31b6361a3ac9868",
+   "text": "1. no longer relevant."
+  },
+  {
+   "type": "markdown",
+   "id": "81dd2580b4aee1ef",
+   "text": "2. deemed illegal (under Geographical nation laws) and could lead to litigation."
+  },
+  {
+   "type": "markdown",
+   "id": "6ec57bfdf42ac74e",
+   "text": "That particular action will need to be recorded in [[AnewGoCourt]] format as follows:"
+  },
+  {
+   "type": "markdown",
+   "id": "1cb2a3532b0e7381",
+   "text": "<Page Edited> date <citizen who edited> <stated reason for edit>"
+  },
+  {
+   "type": "markdown",
+   "id": "0e0b8ab6a9b476b7",
+   "text": "=== Appealing and conflict resolution"
+  },
+  {
+   "type": "markdown",
+   "id": "28bbd8d2d81f383f",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "65571f2cbe007112",
+   "text": "An appeal will take the form of returning to a previous version of the page and reinstating that, format:-"
+  },
+  {
+   "type": "markdown",
+   "id": "de8b58b155fa9a9a",
+   "text": "<Page Appealed> date <citizen making the appeal> <stated reason for the appeal>"
+  },
+  {
+   "type": "markdown",
+   "id": "6acca6adc3498033",
+   "text": "If a particular page finds itself repeatedly invoking the Act. That page will be deemed to be in [[AnewGoCourt]] and a citizen not concerned with the page, will need to be nominated as a mediator to help a resolution to be reached."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoErasureAct",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "22aa6b13566a16a5",
+   "item": {
+    "type": "markdown",
+    "id": "22aa6b13566a16a5",
+    "text": "By invoking the [[AnewGoErasureAct]], a citizen can delete material that is :"
+   },
+   "date": 1151876418001
+  },
+  {
+   "type": "add",
+   "id": "c31b6361a3ac9868",
+   "item": {
+    "type": "markdown",
+    "id": "c31b6361a3ac9868",
+    "text": "1. no longer relevant."
+   },
+   "after": "22aa6b13566a16a5",
+   "date": 1151876418002
+  },
+  {
+   "type": "add",
+   "id": "81dd2580b4aee1ef",
+   "item": {
+    "type": "markdown",
+    "id": "81dd2580b4aee1ef",
+    "text": "2. deemed illegal (under Geographical nation laws) and could lead to litigation."
+   },
+   "after": "c31b6361a3ac9868",
+   "date": 1151876418003
+  },
+  {
+   "type": "add",
+   "id": "6ec57bfdf42ac74e",
+   "item": {
+    "type": "markdown",
+    "id": "6ec57bfdf42ac74e",
+    "text": "That particular action will need to be recorded in [[AnewGoCourt]] format as follows:"
+   },
+   "after": "81dd2580b4aee1ef",
+   "date": 1151876418004
+  },
+  {
+   "type": "add",
+   "id": "1cb2a3532b0e7381",
+   "item": {
+    "type": "markdown",
+    "id": "1cb2a3532b0e7381",
+    "text": "<Page Edited> date <citizen who edited> <stated reason for edit>"
+   },
+   "after": "6ec57bfdf42ac74e",
+   "date": 1151876418005
+  },
+  {
+   "type": "add",
+   "id": "0e0b8ab6a9b476b7",
+   "item": {
+    "type": "markdown",
+    "id": "0e0b8ab6a9b476b7",
+    "text": "=== Appealing and conflict resolution"
+   },
+   "after": "1cb2a3532b0e7381",
+   "date": 1151876418006
+  },
+  {
+   "type": "add",
+   "id": "28bbd8d2d81f383f",
+   "item": {
+    "type": "markdown",
+    "id": "28bbd8d2d81f383f",
+    "text": "## ="
+   },
+   "after": "0e0b8ab6a9b476b7",
+   "date": 1151876418007
+  },
+  {
+   "type": "add",
+   "id": "65571f2cbe007112",
+   "item": {
+    "type": "markdown",
+    "id": "65571f2cbe007112",
+    "text": "An appeal will take the form of returning to a previous version of the page and reinstating that, format:-"
+   },
+   "after": "28bbd8d2d81f383f",
+   "date": 1151876418008
+  },
+  {
+   "type": "add",
+   "id": "de8b58b155fa9a9a",
+   "item": {
+    "type": "markdown",
+    "id": "de8b58b155fa9a9a",
+    "text": "<Page Appealed> date <citizen making the appeal> <stated reason for the appeal>"
+   },
+   "after": "65571f2cbe007112",
+   "date": 1151876418009
+  },
+  {
+   "type": "add",
+   "id": "6acca6adc3498033",
+   "item": {
+    "type": "markdown",
+    "id": "6acca6adc3498033",
+    "text": "If a particular page finds itself repeatedly invoking the Act. That page will be deemed to be in [[AnewGoCourt]] and a citizen not concerned with the page, will need to be nominated as a mediator to help a resolution to be reached."
+   },
+   "after": "de8b58b155fa9a9a",
+   "date": 1151876418010
+  }
+ ]
+}

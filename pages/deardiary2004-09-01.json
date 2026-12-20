@@ -1,0 +1,209 @@
+{
+ "title": "DearDiary.2004-09-01",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2c32dfb25a724d31",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "cfb6df056f01da67",
+   "text": "Here are some interior shots of Starship Njerprize,"
+  },
+  {
+   "type": "markdown",
+   "id": "c043d163e9f126f0",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize011.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize011.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "cab23782c6a4c065",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize012.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize012.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "a4650e25f97ffa1e",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize013.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize013.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "89957dbdbe72865f",
+   "text": "This must be the mass replicator...."
+  },
+  {
+   "type": "markdown",
+   "id": "5021cb1c6be90b27",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize014.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize014.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "d47e7d53ac283334",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize015.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize015.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "73698565740b3147",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize016.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize016.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "4ce12143254fac21",
+   "text": "Peoples reactions: Wow, Awesome, they did it right...."
+  },
+  {
+   "type": "markdown",
+   "id": "18da91f1f4c19202",
+   "text": "[[DearDiary.2004-08-31]] has the cool external pics."
+  },
+  {
+   "type": "markdown",
+   "id": "23710b444ca8d589",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2004-09-01",
+    "story": []
+   },
+   "date": 1151876425000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2c32dfb25a724d31",
+   "item": {
+    "type": "markdown",
+    "id": "2c32dfb25a724d31",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876425001
+  },
+  {
+   "type": "add",
+   "id": "cfb6df056f01da67",
+   "item": {
+    "type": "markdown",
+    "id": "cfb6df056f01da67",
+    "text": "Here are some interior shots of Starship Njerprize,"
+   },
+   "after": "2c32dfb25a724d31",
+   "date": 1151876425002
+  },
+  {
+   "type": "add",
+   "id": "c043d163e9f126f0",
+   "item": {
+    "type": "markdown",
+    "id": "c043d163e9f126f0",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize011.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize011.jpg]"
+   },
+   "after": "cfb6df056f01da67",
+   "date": 1151876425003
+  },
+  {
+   "type": "add",
+   "id": "cab23782c6a4c065",
+   "item": {
+    "type": "markdown",
+    "id": "cab23782c6a4c065",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize012.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize012.jpg]"
+   },
+   "after": "c043d163e9f126f0",
+   "date": 1151876425004
+  },
+  {
+   "type": "add",
+   "id": "a4650e25f97ffa1e",
+   "item": {
+    "type": "markdown",
+    "id": "a4650e25f97ffa1e",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize013.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize013.jpg]"
+   },
+   "after": "cab23782c6a4c065",
+   "date": 1151876425005
+  },
+  {
+   "type": "add",
+   "id": "89957dbdbe72865f",
+   "item": {
+    "type": "markdown",
+    "id": "89957dbdbe72865f",
+    "text": "This must be the mass replicator...."
+   },
+   "after": "a4650e25f97ffa1e",
+   "date": 1151876425006
+  },
+  {
+   "type": "add",
+   "id": "5021cb1c6be90b27",
+   "item": {
+    "type": "markdown",
+    "id": "5021cb1c6be90b27",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize014.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize014.jpg]"
+   },
+   "after": "89957dbdbe72865f",
+   "date": 1151876425007
+  },
+  {
+   "type": "add",
+   "id": "d47e7d53ac283334",
+   "item": {
+    "type": "markdown",
+    "id": "d47e7d53ac283334",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize015.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize015.jpg]"
+   },
+   "after": "5021cb1c6be90b27",
+   "date": 1151876425008
+  },
+  {
+   "type": "add",
+   "id": "73698565740b3147",
+   "item": {
+    "type": "markdown",
+    "id": "73698565740b3147",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/njit/njerprize016.jpg http://synergy.xanthusinc.com/~jim/images/njit/njerprize016.jpg]"
+   },
+   "after": "d47e7d53ac283334",
+   "date": 1151876425009
+  },
+  {
+   "type": "add",
+   "id": "4ce12143254fac21",
+   "item": {
+    "type": "markdown",
+    "id": "4ce12143254fac21",
+    "text": "Peoples reactions: Wow, Awesome, they did it right...."
+   },
+   "after": "73698565740b3147",
+   "date": 1151876425010
+  },
+  {
+   "type": "add",
+   "id": "18da91f1f4c19202",
+   "item": {
+    "type": "markdown",
+    "id": "18da91f1f4c19202",
+    "text": "[[DearDiary.2004-08-31]] has the cool external pics."
+   },
+   "after": "4ce12143254fac21",
+   "date": 1151876425011
+  },
+  {
+   "type": "add",
+   "id": "23710b444ca8d589",
+   "item": {
+    "type": "markdown",
+    "id": "23710b444ca8d589",
+    "text": "Categories: DearDiary"
+   },
+   "after": "18da91f1f4c19202",
+   "date": 1151974637000,
+   "author": "KenSchry"
+  }
+ ]
+}

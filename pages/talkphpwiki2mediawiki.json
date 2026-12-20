@@ -1,0 +1,48 @@
+{
+ "title": "Talk:PhpWiki2MediaWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "201a20182c71236f",
+   "text": "A conversion note. I've noticed that a lot of the http references that use the _ (underscore) character have been converted to ' ' (twin single ticks, no space between). This makes the links bad, and it messes with their display. We will need to find them and fix them eventually."
+  },
+  {
+   "type": "markdown",
+   "id": "f45c19daccf735bf",
+   "text": "--StarPilot 17:51, 7 July 2006 (EDT)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:PhpWiki2MediaWiki",
+    "story": []
+   },
+   "date": 1152309072000,
+   "author": "StarPilot",
+   "summary": "Discussion on formatting mistranslating http links"
+  },
+  {
+   "type": "add",
+   "id": "201a20182c71236f",
+   "item": {
+    "type": "markdown",
+    "id": "201a20182c71236f",
+    "text": "A conversion note. I've noticed that a lot of the http references that use the _ (underscore) character have been converted to ' ' (twin single ticks, no space between). This makes the links bad, and it messes with their display. We will need to find them and fix them eventually."
+   },
+   "date": 1152309072001
+  },
+  {
+   "type": "add",
+   "id": "f45c19daccf735bf",
+   "item": {
+    "type": "markdown",
+    "id": "f45c19daccf735bf",
+    "text": "--StarPilot 17:51, 7 July 2006 (EDT)"
+   },
+   "after": "201a20182c71236f",
+   "date": 1152309072002
+  }
+ ]
+}

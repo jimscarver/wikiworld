@@ -1,0 +1,284 @@
+{
+ "title": "Talk:TourOfWikiWorld",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "74f5f0f2143f2098",
+   "text": "## Content Page:[[TourOfWikiWorld]]"
+  },
+  {
+   "type": "markdown",
+   "id": "de70aba57010473e",
+   "text": "## Purpose"
+  },
+  {
+   "type": "markdown",
+   "id": "22cd12bd135ece43",
+   "text": "- Provide a list of [[WikiWorld]] pages that generally introduce basic topics of interest in the collective.\n- Answer the question, What is [[WikiWorld]] all about?"
+  },
+  {
+   "type": "markdown",
+   "id": "997508e1ca0cb392",
+   "text": "## Objective"
+  },
+  {
+   "type": "markdown",
+   "id": "b4493da4abb1695b",
+   "text": "- Create a user experience that will encourage the addition of new members to [[WikiWorld]].\n- Give new collaborators a quick feel for what this site is, and the spirit of the site."
+  },
+  {
+   "type": "markdown",
+   "id": "769c90fdc1a59e12",
+   "text": "## Norms"
+  },
+  {
+   "type": "markdown",
+   "id": "c89c1e2b3111f5a3",
+   "text": "- Keep this page clean.\n- Post any comments about the page here."
+  },
+  {
+   "type": "markdown",
+   "id": "0dcbb2444806014e",
+   "text": "## Tasks"
+  },
+  {
+   "type": "markdown",
+   "id": "670099cd832a64cc",
+   "text": "<tasks> [ ] Add a reference to the intro page on other pages. [3] Create a manual list of pages with short descriptions. </tasks>"
+  },
+  {
+   "type": "markdown",
+   "id": "7e607c61b01e5892",
+   "text": "## Discuss Content Page"
+  },
+  {
+   "type": "markdown",
+   "id": "e06c26e287eab608",
+   "text": "### What else should be on this page?"
+  },
+  {
+   "type": "markdown",
+   "id": "17cf7201b729470a",
+   "text": "- Any more quotes?  I love that quote I added.  Every time I read it I get happy.  It seems to sum up the [[WikiWorld]] in a nutshell.  And Jim, don't even think about taking your name off of it :-)  --DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "0eb54841a1fc3c06",
+   "text": "- You should add links to the [[NewbieHelp]] and other basic 'How To Use Wiki' at the end of the tour listing. After you tour the place, you need a few tips on quickly using Wiki."
+  },
+  {
+   "type": "markdown",
+   "id": "04ab1039d4725db3",
+   "text": "- Is the tour on the Home page? It should be about topmost listing. A sort of \"What is [[WikiWorld]]? Take this tour to find out ([[TourOfWikiWorld]])\" deal. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "56b6d49a63900e25",
+   "text": "## See also"
+  },
+  {
+   "type": "markdown",
+   "id": "332edf5f4bb5dd63",
+   "text": "See [[MetaPage]] for a discussion on how and when to use a page like this one."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:TourOfWikiWorld",
+    "story": []
+   },
+   "date": 1152906283000,
+   "author": "StarPilot",
+   "summary": "Moved old [[WikiWorld]] discussion to new place"
+  },
+  {
+   "type": "add",
+   "id": "74f5f0f2143f2098",
+   "item": {
+    "type": "markdown",
+    "id": "74f5f0f2143f2098",
+    "text": "## Content Page:[[TourOfWikiWorld]]"
+   },
+   "date": 1152906283001
+  },
+  {
+   "type": "add",
+   "id": "de70aba57010473e",
+   "item": {
+    "type": "markdown",
+    "id": "de70aba57010473e",
+    "text": "## Purpose"
+   },
+   "after": "74f5f0f2143f2098",
+   "date": 1152906283002
+  },
+  {
+   "type": "add",
+   "id": "22cd12bd135ece43",
+   "item": {
+    "type": "markdown",
+    "id": "22cd12bd135ece43",
+    "text": "- Provide a list of [[WikiWorld]] pages that generally introduce basic topics of interest in the collective.\n- Answer the question, What is [[WikiWorld]] all about?"
+   },
+   "after": "de70aba57010473e",
+   "date": 1152906283003
+  },
+  {
+   "type": "add",
+   "id": "997508e1ca0cb392",
+   "item": {
+    "type": "markdown",
+    "id": "997508e1ca0cb392",
+    "text": "## Objective"
+   },
+   "after": "22cd12bd135ece43",
+   "date": 1152906283004
+  },
+  {
+   "type": "add",
+   "id": "b4493da4abb1695b",
+   "item": {
+    "type": "markdown",
+    "id": "b4493da4abb1695b",
+    "text": "- Create a user experience that will encourage the addition of new members to [[WikiWorld]].\n- Give new collaborators a quick feel for what this site is, and the spirit of the site."
+   },
+   "after": "997508e1ca0cb392",
+   "date": 1152906283005
+  },
+  {
+   "type": "add",
+   "id": "769c90fdc1a59e12",
+   "item": {
+    "type": "markdown",
+    "id": "769c90fdc1a59e12",
+    "text": "## Norms"
+   },
+   "after": "b4493da4abb1695b",
+   "date": 1152906283006
+  },
+  {
+   "type": "add",
+   "id": "c89c1e2b3111f5a3",
+   "item": {
+    "type": "markdown",
+    "id": "c89c1e2b3111f5a3",
+    "text": "- Keep this page clean.\n- Post any comments about the page here."
+   },
+   "after": "769c90fdc1a59e12",
+   "date": 1152906283007
+  },
+  {
+   "type": "add",
+   "id": "0dcbb2444806014e",
+   "item": {
+    "type": "markdown",
+    "id": "0dcbb2444806014e",
+    "text": "## Tasks"
+   },
+   "after": "c89c1e2b3111f5a3",
+   "date": 1152906283008
+  },
+  {
+   "type": "add",
+   "id": "670099cd832a64cc",
+   "item": {
+    "type": "markdown",
+    "id": "670099cd832a64cc",
+    "text": "- Old To Do: Add a reference to the intro page on other pages.\n- [[ToDo]]: Create a manual list of pages with short descriptions."
+   },
+   "after": "0dcbb2444806014e",
+   "date": 1152906283009
+  },
+  {
+   "type": "add",
+   "id": "7e607c61b01e5892",
+   "item": {
+    "type": "markdown",
+    "id": "7e607c61b01e5892",
+    "text": "## Discuss Content Page"
+   },
+   "after": "670099cd832a64cc",
+   "date": 1152906283010
+  },
+  {
+   "type": "add",
+   "id": "e06c26e287eab608",
+   "item": {
+    "type": "markdown",
+    "id": "e06c26e287eab608",
+    "text": "### What else should be on this page?"
+   },
+   "after": "7e607c61b01e5892",
+   "date": 1152906283011
+  },
+  {
+   "type": "add",
+   "id": "17cf7201b729470a",
+   "item": {
+    "type": "markdown",
+    "id": "17cf7201b729470a",
+    "text": "- Any more quotes?  I love that quote I added.  Every time I read it I get happy.  It seems to sum up the [[WikiWorld]] in a nutshell.  And Jim, don't even think about taking your name off of it :-)  --DavidSiegel"
+   },
+   "after": "e06c26e287eab608",
+   "date": 1152906283012
+  },
+  {
+   "type": "add",
+   "id": "0eb54841a1fc3c06",
+   "item": {
+    "type": "markdown",
+    "id": "0eb54841a1fc3c06",
+    "text": "- You should add links to the [[NewbieHelp]] and other basic 'How To Use Wiki' at the end of the tour listing. After you tour the place, you need a few tips on quickly using Wiki."
+   },
+   "after": "17cf7201b729470a",
+   "date": 1152906283013
+  },
+  {
+   "type": "add",
+   "id": "04ab1039d4725db3",
+   "item": {
+    "type": "markdown",
+    "id": "04ab1039d4725db3",
+    "text": "- Is the tour on the Home page? It should be about topmost listing. A sort of \"What is [[WikiWorld]]? Take this tour to find out ([[TourOfWikiWorld]])\" deal. ---StarPilot"
+   },
+   "after": "0eb54841a1fc3c06",
+   "date": 1152906283014
+  },
+  {
+   "type": "add",
+   "id": "56b6d49a63900e25",
+   "item": {
+    "type": "markdown",
+    "id": "56b6d49a63900e25",
+    "text": "## See also"
+   },
+   "after": "04ab1039d4725db3",
+   "date": 1152906283015
+  },
+  {
+   "type": "add",
+   "id": "332edf5f4bb5dd63",
+   "item": {
+    "type": "markdown",
+    "id": "332edf5f4bb5dd63",
+    "text": "See [[MetaPage]] for a discussion on how and when to use a page like this one."
+   },
+   "after": "56b6d49a63900e25",
+   "date": 1152906283016
+  },
+  {
+   "type": "edit",
+   "id": "670099cd832a64cc",
+   "item": {
+    "type": "markdown",
+    "id": "670099cd832a64cc",
+    "text": "<tasks> [ ] Add a reference to the intro page on other pages. [3] Create a manual list of pages with short descriptions. </tasks>"
+   },
+   "date": 1154203147000,
+   "author": "KenSchry",
+   "summary": "ToDo update"
+  }
+ ]
+}

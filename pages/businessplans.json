@@ -1,0 +1,129 @@
+{
+ "title": "BusinessPlans",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "7a561ab8afec7dee",
+   "text": "ConexusMutual"
+  },
+  {
+   "type": "markdown",
+   "id": "c519d9f92bc65237",
+   "text": "[[NectarEnergy]]"
+  },
+  {
+   "type": "markdown",
+   "id": "5da6f2d263c040a3",
+   "text": "Project [[ScarvNet]]"
+  },
+  {
+   "type": "markdown",
+   "id": "ae50f4e9469934bf",
+   "text": "[http://www.scarvnet.com/ ScarvNet Home]"
+  },
+  {
+   "type": "markdown",
+   "id": "cdc08553474551b9",
+   "text": "[[BillScarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BusinessPlans",
+    "story": []
+   },
+   "date": 1261260876000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "7a561ab8afec7dee",
+   "item": {
+    "type": "markdown",
+    "id": "7a561ab8afec7dee",
+    "text": "ConnexusMutual"
+   },
+   "date": 1261260876001
+  },
+  {
+   "type": "add",
+   "id": "c519d9f92bc65237",
+   "item": {
+    "type": "markdown",
+    "id": "c519d9f92bc65237",
+    "text": "[[NectarEnergy]]"
+   },
+   "after": "7a561ab8afec7dee",
+   "date": 1261260876002
+  },
+  {
+   "type": "add",
+   "id": "5da6f2d263c040a3",
+   "item": {
+    "type": "markdown",
+    "id": "5da6f2d263c040a3",
+    "text": "[[ScarvNet]]"
+   },
+   "after": "c519d9f92bc65237",
+   "date": 1261260876003
+  },
+  {
+   "type": "edit",
+   "id": "7a561ab8afec7dee",
+   "item": {
+    "type": "markdown",
+    "id": "7a561ab8afec7dee",
+    "text": "ConexusMutual"
+   },
+   "date": 1261347738000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "cdc08553474551b9",
+   "item": {
+    "type": "markdown",
+    "id": "cdc08553474551b9",
+    "text": "[[BillScarver]]"
+   },
+   "after": "5da6f2d263c040a3",
+   "date": 1261347799000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "5da6f2d263c040a3",
+   "item": {
+    "type": "markdown",
+    "id": "5da6f2d263c040a3",
+    "text": "Project [[ScarvNet]]"
+   },
+   "date": 1261541373000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "ae50f4e9469934bf",
+   "item": {
+    "type": "markdown",
+    "id": "ae50f4e9469934bf",
+    "text": "[ [http://www.scarvnet.com/ http://www.scarvnet.com/] [[ScarvNet]] Home]"
+   },
+   "after": "5da6f2d263c040a3",
+   "date": 1261541373001
+  },
+  {
+   "type": "edit",
+   "id": "ae50f4e9469934bf",
+   "item": {
+    "type": "markdown",
+    "id": "ae50f4e9469934bf",
+    "text": "[http://www.scarvnet.com/ ScarvNet Home]"
+   },
+   "date": 1261541416000,
+   "author": "BillScarver"
+  }
+ ]
+}

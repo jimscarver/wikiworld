@@ -1,0 +1,1248 @@
+{
+ "title": "WikiNorms",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ab771d59b149044b",
+   "text": "==WikiNorm| ([[WikiNorms]]) Usage =="
+  },
+  {
+   "type": "markdown",
+   "id": "e03a1ddf37c8fabd",
+   "text": "Successful [[CollectiveIntelligence]] requires facilitation.  Communications software  enables the group process but it does not define the process.  The facilitation process involves the meta process defining GroupNorms, and their specific employment toward the group objectives as well as the problem domain facilitation."
+  },
+  {
+   "type": "markdown",
+   "id": "69db2800a048015e",
+   "text": "There are norms for Wiki, both spoken, and unspoken.  There are PhpWikiNorms and WikiWorldNorms"
+  },
+  {
+   "type": "markdown",
+   "id": "26018a1f501b4349",
+   "text": "See Wiki:WikiSocialNorms"
+  },
+  {
+   "type": "markdown",
+   "id": "50f5183bf4a9420d",
+   "text": "[[WikiWorld]] does not observe the standard Wiki norms of MeatBall:UseRealNames and is looser about most restrictions.  There is also a wiki norm to not modify the [[HomePage]] of someone elses wiki.  [[WE]] own this wiki and encorage people to improve any page, including the [[HomePage]] which can become rather stale."
+  },
+  {
+   "type": "markdown",
+   "id": "6a78ef832db43511",
+   "text": "Our norms are what WE do.  To minimize entropy Consistent GroupNorms can be helpful."
+  },
+  {
+   "type": "markdown",
+   "id": "0d55029f25ada11b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7ee6518c862bae4e",
+   "text": "==Generally Adopted [[WikiNorms]] =="
+  },
+  {
+   "type": "markdown",
+   "id": "d629fd23e3310567",
+   "text": "====Discussion Threads"
+  },
+  {
+   "type": "markdown",
+   "id": "af82a10aa87374f5",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "21e4fae2a58b1616",
+   "text": "- Discussion happens spontaneously throughout most pages.  Most discussion type comments are signed."
+  },
+  {
+   "type": "markdown",
+   "id": "fa31af58285d9dd3",
+   "text": "====Authorship/Ownership"
+  },
+  {
+   "type": "markdown",
+   "id": "aad5c07e598447a7",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "0a79c5aaf234fbb9",
+   "text": "- Pages generally are not signed or labeled with an author.\n- Individuals *sign* content by using the --UserName convention.  Real names or nick names are both used.\n- The system assigns ownership to content based on the sign in name used.\n- Anyone can use any sign in name."
+  },
+  {
+   "type": "markdown",
+   "id": "46bf69323cd2f249",
+   "text": "====Individual Home Pages"
+  },
+  {
+   "type": "markdown",
+   "id": "16b95888b982a489",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "c7c4381691f41cd3",
+   "text": "- "
+  },
+  {
+   "type": "markdown",
+   "id": "85bec2d967e96a5f",
+   "text": "====<more topics>"
+  },
+  {
+   "type": "markdown",
+   "id": "1190db1b6f2848d9",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "5576ee2aa12f76aa",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "118408b2c0f11f27",
+   "text": "==WikiNorm| ([[WikiNorms]])Workshop =="
+  },
+  {
+   "type": "markdown",
+   "id": "2eab95a24b568249",
+   "text": "Add a new topic for discussion."
+  },
+  {
+   "type": "markdown",
+   "id": "d94bccb0da7cfc26",
+   "text": "===How sould summary sections be used?"
+  },
+  {
+   "type": "markdown",
+   "id": "5d9333b8cba9391d",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "c0c2306a41094483",
+   "text": "<enter view points here>"
+  },
+  {
+   "type": "markdown",
+   "id": "b09f74a4cbe07898",
+   "text": "===Should new pages be labeled with an author?"
+  },
+  {
+   "type": "markdown",
+   "id": "bea0ac106da32f34",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "0d12492bd5392087",
+   "text": "==== Every new page is labeled with an author."
+  },
+  {
+   "type": "markdown",
+   "id": "c131cc9ab976167b",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "3ed6372dc20daad2",
+   "text": "If the originator of the page wants it to be a collaborative page, the author should be [[WikiWorld]] or whatever designation we decide best represents [[WE]].  If the originator wants to maintain credit and control over the content of that page then, the author should equal the originator.  When the author is not specified the author is assumed to be the collective and therefore free game to any and all editors."
+  },
+  {
+   "type": "markdown",
+   "id": "137d0abdf05c7128",
+   "text": "- [[WikiWorld]] is fascinating and compelling because the tool itself does not enforce authorship or ownership.  However authorship and ownership are felt, on certain pages, very strongly.  Members/users of [[WikiWorld]] may not feel comfortable with directly manipulating a page that has a strong *feeling* of ownership, especially when they aren’t comfortable they understand the originators intent.  (It seems, the cooperative personality may be overly prone to PoliteIdice.) --DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "705d1c22919baa30",
+   "text": "====Pages should not be labeled with an author."
+  },
+  {
+   "type": "markdown",
+   "id": "f07ee66925137d92",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "697e4d2ae68582cb",
+   "text": "Individuals may sign paragraphs or not but all content of every WikiPage should be considered the domain of the [[WE]] and therefore all members/users of [[WikiWorld]] can and should modify them directly as they each see fit."
+  },
+  {
+   "type": "markdown",
+   "id": "4550f057c894d138",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "5e6045b4874bd4ed",
+   "text": "===Discussion Threads in [[WikiWorld]]"
+  },
+  {
+   "type": "markdown",
+   "id": "6ca9f354fadde8cf",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "4463406de39affc2",
+   "text": "====Having a separate page for discussion can be useful."
+  },
+  {
+   "type": "markdown",
+   "id": "f3d6188e95d5ae52",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "b0cfad30bf92cc3e",
+   "text": "- [[WikiPedia]]: uses the suffix Talk for a discussion about a page.  We might discuss this in WikiNormsTalk."
+  },
+  {
+   "type": "markdown",
+   "id": "eb55f9b23ef5d553",
+   "text": "*'*In Wikipedia the major use for the talk pages seems to be PointOfView containment.  Would that be the purpose of such pages here? --LorraineLee"
+  },
+  {
+   "type": "markdown",
+   "id": "0227cf5e383043f9",
+   "text": "*'*There are other Wikis... such as [[KmWiki]]. It does not use 'Talk' to denote a discussion. The [[WikiPedia]] needs that to prevent people from posting discussions in the entries. They have set up a whole system just for that."
+  },
+  {
+   "type": "markdown",
+   "id": "894b3b0e022e4536",
+   "text": "*'*Some pages may have a specific purpose, introducing new members/users to [[WikiWorld]] for example.  In these cases a separate discussion page may be useful.  Once a consensus of some sort is reached then [[WE]] can solidify it and post it on the main page.  A good example of this might be the [[DeclarationOfInterdependence]].  [[WE]] could edit this main page freely and anonymously and then post specific supporting statements in a separate discussion page.  Some pages might be assertions about how things are and what should be done in general terms.  These pages would be designed to represent the collective opinion.  The discussion page would be a history of how [[WE]] got there, or another way to put it, they would represent the collective thought process we used to arrive at a conclusion. --DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "5d0e0f548953c6ba",
+   "text": "**As a website devoted to showing the Collective **WE**, is not what we do by definition WikiWorldNorms? At this time, there are only a handful of actual **users*. Therefore, the small number of us, we, form (the disproportional) voice of the **WE**.  --StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "2ceb54fbbdec2ff5",
+   "text": "===Authorship Ownership Issues"
+  },
+  {
+   "type": "markdown",
+   "id": "09b562e5aa362ffb",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "4df57bc43b8d459d",
+   "text": "- What's in a name? As long as we use the same Avatar consistently here, does it matter if you sign your contributions as GeorgeWashington, or StarPilot? Nope. Some have used nicknames based on their real name rather then their digital handle. Besides, some of us have difficulty with spelling, proving just how unnecessary, at this time, such things really are. We can tell who they meant to say they were, cannot we? --StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "6d4b97582feb5b86",
+   "text": "- Now... who is the Voice of the WE| ([[RecentVisitors]])? Check it and see.---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "a8a994f854de4aac",
+   "text": "and many others have written here all here represent all their networks in a collective [[WE]] that includes everybody."
+  },
+  {
+   "type": "markdown",
+   "id": "dd55b62928322651",
+   "text": "See the following searches for more discussion. *[http://www.wikiworld.com/wiki/index.php/FullTextSearch?s=copyright http://www.wikiworld.com/wiki/index.php/FullTextSearch?s=copyright] a search for copyright *[http://www.wikiworld.com/wiki/index.php/FullTextSearch?s=ownership http://www.wikiworld.com/wiki/index.php/FullTextSearch?s=ownership] a search for ownership"
+  },
+  {
+   "type": "markdown",
+   "id": "2277533a25b79bdb",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "16385a91967aed4d",
+   "text": "===WikiNorms General"
+  },
+  {
+   "type": "markdown",
+   "id": "e15cdf75a8510965",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "3a1bbd82fe452cee",
+   "text": "- I live in the future SP, WE may be nobody or EveryBody.  Among other things, what I'd like to see happen here is the creation of books-- [[WikiPedia]]: is a book, on-line and potentially offline.  [[ObjectWiki]] The Book by EveryBody and Understanding [[InformationPhysics]] are two of the books I hope WE can produce.  If WE do something like that, norms, or standard ways we employ Wiki will be needed. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "98a91634fc12cd4a",
+   "text": "Then shouldn't we open up a VirtualClassroomWikiWorldNorms?"
+  },
+  {
+   "type": "markdown",
+   "id": "2de28c8118beff74",
+   "text": "And who is going to explain to everyone that no **nicknames** are allowed? A nickname is not a real name."
+  },
+  {
+   "type": "markdown",
+   "id": "b0bad528319ead46",
+   "text": "I never use my real name in such a public place. I've been stalked before... I prefer to make it more difficult for stalkers to find me, while still being able to participate. You get stalked and they try to kill you, it changes your outlook on just providing real data that make it easy for them to find you again."
+  },
+  {
+   "type": "markdown",
+   "id": "0dac86cd0627439c",
+   "text": "Norm: people do not use real names. People use nicknames. That's standard in the **WE**. Are you going to change that here? In the true [[CollectiveIntelligence]] that already exists? I think not. Want a Wiki example where real names aren't important? [[WikiPedia]]."
+  },
+  {
+   "type": "markdown",
+   "id": "226127c2b1f60677",
+   "text": "So what other norms aren't we following? Right now, we are not making a book. That's not WikiNorm, but that's alright. We are civil people, and willing to cooperate."
+  },
+  {
+   "type": "markdown",
+   "id": "abd6feaff2170ab5",
+   "text": "<offTopic><moveTo [[WikiWorld]] purpose, objective, inititives> So... is this a discussion-debate-re-factor type of site? A factual entries only?"
+  },
+  {
+   "type": "markdown",
+   "id": "8f4e1d4fd38fc165",
+   "text": "If this is meant to truly be the [[CollectiveIntelligence]], then its going to be centered on our **primary** interests through our collaboration. That collaboration will form the active focus of the site. As individual members, we hang out our thoughts and ideas... those that are of interest to others here, will be picked up on and carried along. Those that aren't..."
+  },
+  {
+   "type": "markdown",
+   "id": "09a44a79cefcc407",
+   "text": "Look at the [[InformationPhysics]]. [[PubWan]]. We have primary instigators, and an interest in those. But this [[CollectiveIntelligence]] is quite small. We need more people. But more people means more new instigators... and the Internet shows up what the true [[CollectiveIntelligence]] is focused on. Getting more... sex and goods. Biological and Personal materialism. Expand this small collective too far, and that will most like become its focus as well. With everything else filling in between those two main foci."
+  },
+  {
+   "type": "markdown",
+   "id": "ffeae01dc624ab7d",
+   "text": "If this is meant to be '[[InformationPhysics]] for Dummies', we need to get to work on keeping it focused. If it's meant to be 'Our Guide To Ways To Improve The World' or whatever else, we need to get to work. You only need 'norms' if this is supposed to be a very focused site with a very focuses goal."
+  },
+  {
+   "type": "markdown",
+   "id": "f24772ce3bcd3e9b",
+   "text": "Which is this site? [[WikiPedia]] is a focused site... meant to be a free/open encyclopedia for the World. That's why it has the norms it has."
+  },
+  {
+   "type": "markdown",
+   "id": "ced1c4cba3b77bda",
+   "text": "Are we an expression of the world Collective? Or merely a single thought or three of it? --StarPilot </offTopic>"
+  },
+  {
+   "type": "markdown",
+   "id": "7876701e50409216",
+   "text": "Just a few StarPilot thoughts..."
+  },
+  {
+   "type": "markdown",
+   "id": "8ff9329ecbc19297",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "876f80e43de8ace6",
+   "text": "And Form Follows Function, and Function Follows Form... We don't seem to have the Function, so are you trying to create the Function by enforcing the Form? ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "3219121b895b565d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "46a6479c9d6d8694",
+   "text": "I want to do everything Star, my mother spoiled me with unconditional love and my father taught me that the impossible just takes longer."
+  },
+  {
+   "type": "markdown",
+   "id": "04659e7afa796aa8",
+   "text": "[[WikiWorld]] for me is a place where I can fulfill my desire to do everything.  I get so many ideas and sometimes it seem futile to just be recording the ones that happen to strike my fancy when I am at the computer and have time on my hands or am obsessed by the idea."
+  },
+  {
+   "type": "markdown",
+   "id": "281b7aa6942d484d",
+   "text": "I am not good with order and organization.  I want my system ([[ObjectWiki]]) ultimately to facilitate the norms that make the system usable and self evident.  Intelligence is solutions.  It is processes not just information."
+  },
+  {
+   "type": "markdown",
+   "id": "55c1804cb4477a0f",
+   "text": "We can have many worlds here.  WE can use any rules we want any time we want and where we want.  But to actualize our [[CollectiveIntelligence]] there must be self evident or simple well defined processes."
+  },
+  {
+   "type": "markdown",
+   "id": "09f244ab6af29d4c",
+   "text": "Indeed, each purpose will have it's own norms.  Some norms may be reusable for many purposes across much of [[WikiWorld]].  In any area more usable and effective norms might be found."
+  },
+  {
+   "type": "markdown",
+   "id": "ff95cff274807807",
+   "text": "Norms are not the Law of [[WikiWorld]], they are templates for processes that WE can all employ and recognize. ---JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "89e7ac9761dd593d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8d13d348f0967723",
+   "text": "[[TourOfWikiWorld]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiNorms",
+    "story": []
+   },
+   "date": 1151876446000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ab771d59b149044b",
+   "item": {
+    "type": "markdown",
+    "id": "ab771d59b149044b",
+    "text": "==WikiNorm| ([[WikiNorms]]) Usage =="
+   },
+   "date": 1151876446001
+  },
+  {
+   "type": "add",
+   "id": "e03a1ddf37c8fabd",
+   "item": {
+    "type": "markdown",
+    "id": "e03a1ddf37c8fabd",
+    "text": "Successful [[CollectiveIntelligence]] requires facilitation.  Communications software  enables the group process but it does not define the process.  The facilitation process involves the meta process defining GroupNorms, and their specific employment toward the group objectives as well as the problem domain facilitation."
+   },
+   "after": "ab771d59b149044b",
+   "date": 1151876446002
+  },
+  {
+   "type": "add",
+   "id": "69db2800a048015e",
+   "item": {
+    "type": "markdown",
+    "id": "69db2800a048015e",
+    "text": "There are norms for Wiki, both spoken, and unspoken.  There are PhpWikiNorms and WikiWorldNorms"
+   },
+   "after": "e03a1ddf37c8fabd",
+   "date": 1151876446003
+  },
+  {
+   "type": "add",
+   "id": "26018a1f501b4349",
+   "item": {
+    "type": "markdown",
+    "id": "26018a1f501b4349",
+    "text": "See Wiki:WikiSocialNorms"
+   },
+   "after": "69db2800a048015e",
+   "date": 1151876446004
+  },
+  {
+   "type": "add",
+   "id": "50f5183bf4a9420d",
+   "item": {
+    "type": "markdown",
+    "id": "50f5183bf4a9420d",
+    "text": "[[WikiWorld]] does not observe the standard Wiki norms of MeatBall:UseRealNames and is looser about most restrictions.  There is also a wiki norm to not modify the [[HomePage]] of someone elses wiki.  [[WE]] own this wiki and encorage people to improve any page, including the [[HomePage]] which can become rather stale."
+   },
+   "after": "26018a1f501b4349",
+   "date": 1151876446005
+  },
+  {
+   "type": "add",
+   "id": "6a78ef832db43511",
+   "item": {
+    "type": "markdown",
+    "id": "6a78ef832db43511",
+    "text": "Our norms are what WE do.  To minimize entropy Consistent GroupNorms can be helpful."
+   },
+   "after": "50f5183bf4a9420d",
+   "date": 1151876446006
+  },
+  {
+   "type": "add",
+   "id": "0d55029f25ada11b",
+   "item": {
+    "type": "markdown",
+    "id": "0d55029f25ada11b",
+    "text": "---"
+   },
+   "after": "6a78ef832db43511",
+   "date": 1151876446007
+  },
+  {
+   "type": "add",
+   "id": "7ee6518c862bae4e",
+   "item": {
+    "type": "markdown",
+    "id": "7ee6518c862bae4e",
+    "text": "==Generally Adopted [[WikiNorms]] =="
+   },
+   "after": "0d55029f25ada11b",
+   "date": 1151876446008
+  },
+  {
+   "type": "add",
+   "id": "d629fd23e3310567",
+   "item": {
+    "type": "markdown",
+    "id": "d629fd23e3310567",
+    "text": "====Discussion Threads"
+   },
+   "after": "7ee6518c862bae4e",
+   "date": 1151876446009
+  },
+  {
+   "type": "add",
+   "id": "af82a10aa87374f5",
+   "item": {
+    "type": "markdown",
+    "id": "af82a10aa87374f5",
+    "text": "## =="
+   },
+   "after": "d629fd23e3310567",
+   "date": 1151876446010
+  },
+  {
+   "type": "add",
+   "id": "21e4fae2a58b1616",
+   "item": {
+    "type": "markdown",
+    "id": "21e4fae2a58b1616",
+    "text": "- Discussion happens spontaneously throughout most pages.  Most discussion type comments are signed."
+   },
+   "after": "af82a10aa87374f5",
+   "date": 1151876446011
+  },
+  {
+   "type": "add",
+   "id": "fa31af58285d9dd3",
+   "item": {
+    "type": "markdown",
+    "id": "fa31af58285d9dd3",
+    "text": "====Authorship/Ownership"
+   },
+   "after": "21e4fae2a58b1616",
+   "date": 1151876446012
+  },
+  {
+   "type": "add",
+   "id": "aad5c07e598447a7",
+   "item": {
+    "type": "markdown",
+    "id": "aad5c07e598447a7",
+    "text": "## =="
+   },
+   "after": "fa31af58285d9dd3",
+   "date": 1151876446013
+  },
+  {
+   "type": "add",
+   "id": "0a79c5aaf234fbb9",
+   "item": {
+    "type": "markdown",
+    "id": "0a79c5aaf234fbb9",
+    "text": "- Pages generally are not signed or labeled with an author.\n- Individuals *sign* content by using the --UserName convention.  Real names or nick names are both used.\n- The system assigns ownership to content based on the sign in name used.\n- Anyone can use any sign in name."
+   },
+   "after": "aad5c07e598447a7",
+   "date": 1151876446014
+  },
+  {
+   "type": "add",
+   "id": "46bf69323cd2f249",
+   "item": {
+    "type": "markdown",
+    "id": "46bf69323cd2f249",
+    "text": "====Individual Home Pages"
+   },
+   "after": "0a79c5aaf234fbb9",
+   "date": 1151876446015
+  },
+  {
+   "type": "add",
+   "id": "16b95888b982a489",
+   "item": {
+    "type": "markdown",
+    "id": "16b95888b982a489",
+    "text": "## =="
+   },
+   "after": "46bf69323cd2f249",
+   "date": 1151876446016
+  },
+  {
+   "type": "add",
+   "id": "c7c4381691f41cd3",
+   "item": {
+    "type": "markdown",
+    "id": "c7c4381691f41cd3",
+    "text": "- "
+   },
+   "after": "16b95888b982a489",
+   "date": 1151876446017
+  },
+  {
+   "type": "add",
+   "id": "85bec2d967e96a5f",
+   "item": {
+    "type": "markdown",
+    "id": "85bec2d967e96a5f",
+    "text": "====<more topics>"
+   },
+   "after": "c7c4381691f41cd3",
+   "date": 1151876446018
+  },
+  {
+   "type": "add",
+   "id": "1190db1b6f2848d9",
+   "item": {
+    "type": "markdown",
+    "id": "1190db1b6f2848d9",
+    "text": "## =="
+   },
+   "after": "85bec2d967e96a5f",
+   "date": 1151876446019
+  },
+  {
+   "type": "add",
+   "id": "5576ee2aa12f76aa",
+   "item": {
+    "type": "markdown",
+    "id": "5576ee2aa12f76aa",
+    "text": "---"
+   },
+   "after": "1190db1b6f2848d9",
+   "date": 1151876446020
+  },
+  {
+   "type": "add",
+   "id": "118408b2c0f11f27",
+   "item": {
+    "type": "markdown",
+    "id": "118408b2c0f11f27",
+    "text": "==WikiNorm| ([[WikiNorms]])Workshop =="
+   },
+   "after": "5576ee2aa12f76aa",
+   "date": 1151876446021
+  },
+  {
+   "type": "add",
+   "id": "2eab95a24b568249",
+   "item": {
+    "type": "markdown",
+    "id": "2eab95a24b568249",
+    "text": "Add a new topic for discussion."
+   },
+   "after": "118408b2c0f11f27",
+   "date": 1151876446022
+  },
+  {
+   "type": "add",
+   "id": "d94bccb0da7cfc26",
+   "item": {
+    "type": "markdown",
+    "id": "d94bccb0da7cfc26",
+    "text": "===How sould summary sections be used?"
+   },
+   "after": "2eab95a24b568249",
+   "date": 1151876446023
+  },
+  {
+   "type": "add",
+   "id": "5d9333b8cba9391d",
+   "item": {
+    "type": "markdown",
+    "id": "5d9333b8cba9391d",
+    "text": "## ="
+   },
+   "after": "d94bccb0da7cfc26",
+   "date": 1151876446024
+  },
+  {
+   "type": "add",
+   "id": "c0c2306a41094483",
+   "item": {
+    "type": "markdown",
+    "id": "c0c2306a41094483",
+    "text": "<enter view points here>"
+   },
+   "after": "5d9333b8cba9391d",
+   "date": 1151876446025
+  },
+  {
+   "type": "add",
+   "id": "b09f74a4cbe07898",
+   "item": {
+    "type": "markdown",
+    "id": "b09f74a4cbe07898",
+    "text": "===Should new pages be labeled with an author?"
+   },
+   "after": "c0c2306a41094483",
+   "date": 1151876446026
+  },
+  {
+   "type": "add",
+   "id": "bea0ac106da32f34",
+   "item": {
+    "type": "markdown",
+    "id": "bea0ac106da32f34",
+    "text": "## ="
+   },
+   "after": "b09f74a4cbe07898",
+   "date": 1151876446027
+  },
+  {
+   "type": "add",
+   "id": "0d12492bd5392087",
+   "item": {
+    "type": "markdown",
+    "id": "0d12492bd5392087",
+    "text": "==== Every new page is labeled with an author."
+   },
+   "after": "bea0ac106da32f34",
+   "date": 1151876446028
+  },
+  {
+   "type": "add",
+   "id": "c131cc9ab976167b",
+   "item": {
+    "type": "markdown",
+    "id": "c131cc9ab976167b",
+    "text": "## =="
+   },
+   "after": "0d12492bd5392087",
+   "date": 1151876446029
+  },
+  {
+   "type": "add",
+   "id": "3ed6372dc20daad2",
+   "item": {
+    "type": "markdown",
+    "id": "3ed6372dc20daad2",
+    "text": "If the originator of the page wants it to be a collaborative page, the author should be [[WikiWorld]] or whatever designation we decide best represents [[WE]].  If the originator wants to maintain credit and control over the content of that page then, the author should equal the originator.  When the author is not specified the author is assumed to be the collective and therefore free game to any and all editors."
+   },
+   "after": "c131cc9ab976167b",
+   "date": 1151876446030
+  },
+  {
+   "type": "add",
+   "id": "137d0abdf05c7128",
+   "item": {
+    "type": "markdown",
+    "id": "137d0abdf05c7128",
+    "text": "- [[WikiWorld]] is fascinating and compelling because the tool itself does not enforce authorship or ownership.  However authorship and ownership are felt, on certain pages, very strongly.  Members/users of [[WikiWorld]] may not feel comfortable with directly manipulating a page that has a strong *feeling* of ownership, especially when they aren’t comfortable they understand the originators intent.  (It seems, the cooperative personality may be overly prone to PoliteIdice.) --DavidSiegel"
+   },
+   "after": "3ed6372dc20daad2",
+   "date": 1151876446031
+  },
+  {
+   "type": "add",
+   "id": "705d1c22919baa30",
+   "item": {
+    "type": "markdown",
+    "id": "705d1c22919baa30",
+    "text": "====Pages should not be labeled with an author."
+   },
+   "after": "137d0abdf05c7128",
+   "date": 1151876446032
+  },
+  {
+   "type": "add",
+   "id": "f07ee66925137d92",
+   "item": {
+    "type": "markdown",
+    "id": "f07ee66925137d92",
+    "text": "## =="
+   },
+   "after": "705d1c22919baa30",
+   "date": 1151876446033
+  },
+  {
+   "type": "add",
+   "id": "697e4d2ae68582cb",
+   "item": {
+    "type": "markdown",
+    "id": "697e4d2ae68582cb",
+    "text": "Individuals may sign paragraphs or not but all content of every WikiPage should be considered the domain of the [[WE]] and therefore all members/users of [[WikiWorld]] can and should modify them directly as they each see fit."
+   },
+   "after": "f07ee66925137d92",
+   "date": 1151876446034
+  },
+  {
+   "type": "add",
+   "id": "4550f057c894d138",
+   "item": {
+    "type": "markdown",
+    "id": "4550f057c894d138",
+    "text": "---"
+   },
+   "after": "697e4d2ae68582cb",
+   "date": 1151876446035
+  },
+  {
+   "type": "add",
+   "id": "5e6045b4874bd4ed",
+   "item": {
+    "type": "markdown",
+    "id": "5e6045b4874bd4ed",
+    "text": "===Discussion Threads in [[WikiWorld]]"
+   },
+   "after": "4550f057c894d138",
+   "date": 1151876446036
+  },
+  {
+   "type": "add",
+   "id": "6ca9f354fadde8cf",
+   "item": {
+    "type": "markdown",
+    "id": "6ca9f354fadde8cf",
+    "text": "## ="
+   },
+   "after": "5e6045b4874bd4ed",
+   "date": 1151876446037
+  },
+  {
+   "type": "add",
+   "id": "4463406de39affc2",
+   "item": {
+    "type": "markdown",
+    "id": "4463406de39affc2",
+    "text": "====Having a separate page for discussion can be useful."
+   },
+   "after": "6ca9f354fadde8cf",
+   "date": 1151876446038
+  },
+  {
+   "type": "add",
+   "id": "f3d6188e95d5ae52",
+   "item": {
+    "type": "markdown",
+    "id": "f3d6188e95d5ae52",
+    "text": "## =="
+   },
+   "after": "4463406de39affc2",
+   "date": 1151876446039
+  },
+  {
+   "type": "add",
+   "id": "b0cfad30bf92cc3e",
+   "item": {
+    "type": "markdown",
+    "id": "b0cfad30bf92cc3e",
+    "text": "- [[WikiPedia]]: uses the suffix Talk for a discussion about a page.  We might discuss this in WikiNormsTalk."
+   },
+   "after": "f3d6188e95d5ae52",
+   "date": 1151876446040
+  },
+  {
+   "type": "add",
+   "id": "eb55f9b23ef5d553",
+   "item": {
+    "type": "markdown",
+    "id": "eb55f9b23ef5d553",
+    "text": "*'*In Wikipedia the major use for the talk pages seems to be PointOfView containment.  Would that be the purpose of such pages here? --LorraineLee"
+   },
+   "after": "b0cfad30bf92cc3e",
+   "date": 1151876446041
+  },
+  {
+   "type": "add",
+   "id": "0227cf5e383043f9",
+   "item": {
+    "type": "markdown",
+    "id": "0227cf5e383043f9",
+    "text": "*'*There are other Wikis... such as [[KmWiki]]. It does not use 'Talk' to denote a discussion. The [[WikiPedia]] needs that to prevent people from posting discussions in the entries. They have set up a whole system just for that."
+   },
+   "after": "eb55f9b23ef5d553",
+   "date": 1151876446042
+  },
+  {
+   "type": "add",
+   "id": "894b3b0e022e4536",
+   "item": {
+    "type": "markdown",
+    "id": "894b3b0e022e4536",
+    "text": "*'*Some pages may have a specific purpose, introducing new members/users to [[WikiWorld]] for example.  In these cases a separate discussion page may be useful.  Once a consensus of some sort is reached then [[WE]] can solidify it and post it on the main page.  A good example of this might be the [[DeclarationOfInterdependence]].  [[WE]] could edit this main page freely and anonymously and then post specific supporting statements in a separate discussion page.  Some pages might be assertions about how things are and what should be done in general terms.  These pages would be designed to represent the collective opinion.  The discussion page would be a history of how [[WE]] got there, or another way to put it, they would represent the collective thought process we used to arrive at a conclusion. --DavidSiegel"
+   },
+   "after": "0227cf5e383043f9",
+   "date": 1151876446043
+  },
+  {
+   "type": "add",
+   "id": "5d0e0f548953c6ba",
+   "item": {
+    "type": "markdown",
+    "id": "5d0e0f548953c6ba",
+    "text": "**As a website devoted to showing the Collective **WE**, is not what we do by definition WikiWorldNorms? At this time, there are only a handful of actual **users*. Therefore, the small number of us, we, form (the disproportional) voice of the **WE**.  --StarPilot"
+   },
+   "after": "894b3b0e022e4536",
+   "date": 1151876446044
+  },
+  {
+   "type": "add",
+   "id": "2ceb54fbbdec2ff5",
+   "item": {
+    "type": "markdown",
+    "id": "2ceb54fbbdec2ff5",
+    "text": "===Authorship Ownership Issues"
+   },
+   "after": "5d0e0f548953c6ba",
+   "date": 1151876446045
+  },
+  {
+   "type": "add",
+   "id": "09b562e5aa362ffb",
+   "item": {
+    "type": "markdown",
+    "id": "09b562e5aa362ffb",
+    "text": "## ="
+   },
+   "after": "2ceb54fbbdec2ff5",
+   "date": 1151876446046
+  },
+  {
+   "type": "add",
+   "id": "4df57bc43b8d459d",
+   "item": {
+    "type": "markdown",
+    "id": "4df57bc43b8d459d",
+    "text": "- What's in a name? As long as we use the same Avatar consistently here, does it matter if you sign your contributions as GeorgeWashington, or StarPilot? Nope. Some have used nicknames based on their real name rather then their digital handle. Besides, some of us have difficulty with spelling, proving just how unnecessary, at this time, such things really are. We can tell who they meant to say they were, cannot we? --StarPilot"
+   },
+   "after": "09b562e5aa362ffb",
+   "date": 1151876446047
+  },
+  {
+   "type": "add",
+   "id": "6d4b97582feb5b86",
+   "item": {
+    "type": "markdown",
+    "id": "6d4b97582feb5b86",
+    "text": "- Now... who is the Voice of the WE| ([[RecentVisitors]])? Check it and see.---StarPilot"
+   },
+   "after": "4df57bc43b8d459d",
+   "date": 1151876446048
+  },
+  {
+   "type": "add",
+   "id": "a8a994f854de4aac",
+   "item": {
+    "type": "markdown",
+    "id": "a8a994f854de4aac",
+    "text": "and many others have written here all here represent all their networks in a collective [[WE]] that includes everybody."
+   },
+   "after": "6d4b97582feb5b86",
+   "date": 1151876446049
+  },
+  {
+   "type": "add",
+   "id": "dd55b62928322651",
+   "item": {
+    "type": "markdown",
+    "id": "dd55b62928322651",
+    "text": "See the following searches for more discussion. *[http://www.wikiworld.com/wiki/index.php/FullTextSearch?s=copyright http://www.wikiworld.com/wiki/index.php/FullTextSearch?s=copyright] a search for copyright *[http://www.wikiworld.com/wiki/index.php/FullTextSearch?s=ownership http://www.wikiworld.com/wiki/index.php/FullTextSearch?s=ownership] a search for ownership"
+   },
+   "after": "a8a994f854de4aac",
+   "date": 1151876446050
+  },
+  {
+   "type": "add",
+   "id": "2277533a25b79bdb",
+   "item": {
+    "type": "markdown",
+    "id": "2277533a25b79bdb",
+    "text": "---"
+   },
+   "after": "dd55b62928322651",
+   "date": 1151876446051
+  },
+  {
+   "type": "add",
+   "id": "16385a91967aed4d",
+   "item": {
+    "type": "markdown",
+    "id": "16385a91967aed4d",
+    "text": "===WikiNorms General"
+   },
+   "after": "2277533a25b79bdb",
+   "date": 1151876446052
+  },
+  {
+   "type": "add",
+   "id": "e15cdf75a8510965",
+   "item": {
+    "type": "markdown",
+    "id": "e15cdf75a8510965",
+    "text": "## ="
+   },
+   "after": "16385a91967aed4d",
+   "date": 1151876446053
+  },
+  {
+   "type": "add",
+   "id": "3a1bbd82fe452cee",
+   "item": {
+    "type": "markdown",
+    "id": "3a1bbd82fe452cee",
+    "text": "- I live in the future SP, WE may be nobody or EveryBody.  Among other things, what I'd like to see happen here is the creation of books-- [[WikiPedia]]: is a book, on-line and potentially offline.  [[ObjectWiki]] The Book by EveryBody and Understanding [[InformationPhysics]] are two of the books I hope WE can produce.  If WE do something like that, norms, or standard ways we employ Wiki will be needed. -- [[JimScarver]]"
+   },
+   "after": "e15cdf75a8510965",
+   "date": 1151876446054
+  },
+  {
+   "type": "add",
+   "id": "98a91634fc12cd4a",
+   "item": {
+    "type": "markdown",
+    "id": "98a91634fc12cd4a",
+    "text": "Then shouldn't we open up a VirtualClassroomWikiWorldNorms?"
+   },
+   "after": "3a1bbd82fe452cee",
+   "date": 1151876446055
+  },
+  {
+   "type": "add",
+   "id": "2de28c8118beff74",
+   "item": {
+    "type": "markdown",
+    "id": "2de28c8118beff74",
+    "text": "And who is going to explain to everyone that no **nicknames** are allowed? A nickname is not a real name."
+   },
+   "after": "98a91634fc12cd4a",
+   "date": 1151876446056
+  },
+  {
+   "type": "add",
+   "id": "b0bad528319ead46",
+   "item": {
+    "type": "markdown",
+    "id": "b0bad528319ead46",
+    "text": "I never use my real name in such a public place. I've been stalked before... I prefer to make it more difficult for stalkers to find me, while still being able to participate. You get stalked and they try to kill you, it changes your outlook on just providing real data that make it easy for them to find you again."
+   },
+   "after": "2de28c8118beff74",
+   "date": 1151876446057
+  },
+  {
+   "type": "add",
+   "id": "0dac86cd0627439c",
+   "item": {
+    "type": "markdown",
+    "id": "0dac86cd0627439c",
+    "text": "Norm: people do not use real names. People use nicknames. That's standard in the **WE**. Are you going to change that here? In the true [[CollectiveIntelligence]] that already exists? I think not. Want a Wiki example where real names aren't important? [[WikiPedia]]."
+   },
+   "after": "b0bad528319ead46",
+   "date": 1151876446058
+  },
+  {
+   "type": "add",
+   "id": "226127c2b1f60677",
+   "item": {
+    "type": "markdown",
+    "id": "226127c2b1f60677",
+    "text": "So what other norms aren't we following? Right now, we are not making a book. That's not WikiNorm, but that's alright. We are civil people, and willing to cooperate."
+   },
+   "after": "0dac86cd0627439c",
+   "date": 1151876446059
+  },
+  {
+   "type": "add",
+   "id": "abd6feaff2170ab5",
+   "item": {
+    "type": "markdown",
+    "id": "abd6feaff2170ab5",
+    "text": "<offTopic><moveTo [[WikiWorld]] purpose, objective, inititives> So... is this a discussion-debate-re-factor type of site? A factual entries only?"
+   },
+   "after": "226127c2b1f60677",
+   "date": 1151876446060
+  },
+  {
+   "type": "add",
+   "id": "8f4e1d4fd38fc165",
+   "item": {
+    "type": "markdown",
+    "id": "8f4e1d4fd38fc165",
+    "text": "If this is meant to truly be the [[CollectiveIntelligence]], then its going to be centered on our **primary** interests through our collaboration. That collaboration will form the active focus of the site. As individual members, we hang out our thoughts and ideas... those that are of interest to others here, will be picked up on and carried along. Those that aren't..."
+   },
+   "after": "abd6feaff2170ab5",
+   "date": 1151876446061
+  },
+  {
+   "type": "add",
+   "id": "09a44a79cefcc407",
+   "item": {
+    "type": "markdown",
+    "id": "09a44a79cefcc407",
+    "text": "Look at the [[InformationPhysics]]. [[PubWan]]. We have primary instigators, and an interest in those. But this [[CollectiveIntelligence]] is quite small. We need more people. But more people means more new instigators... and the Internet shows up what the true [[CollectiveIntelligence]] is focused on. Getting more... sex and goods. Biological and Personal materialism. Expand this small collective too far, and that will most like become its focus as well. With everything else filling in between those two main foci."
+   },
+   "after": "8f4e1d4fd38fc165",
+   "date": 1151876446062
+  },
+  {
+   "type": "add",
+   "id": "ffeae01dc624ab7d",
+   "item": {
+    "type": "markdown",
+    "id": "ffeae01dc624ab7d",
+    "text": "If this is meant to be '[[InformationPhysics]] for Dummies', we need to get to work on keeping it focused. If it's meant to be 'Our Guide To Ways To Improve The World' or whatever else, we need to get to work. You only need 'norms' if this is supposed to be a very focused site with a very focuses goal."
+   },
+   "after": "09a44a79cefcc407",
+   "date": 1151876446063
+  },
+  {
+   "type": "add",
+   "id": "f24772ce3bcd3e9b",
+   "item": {
+    "type": "markdown",
+    "id": "f24772ce3bcd3e9b",
+    "text": "Which is this site? [[WikiPedia]] is a focused site... meant to be a free/open encyclopedia for the World. That's why it has the norms it has."
+   },
+   "after": "ffeae01dc624ab7d",
+   "date": 1151876446064
+  },
+  {
+   "type": "add",
+   "id": "ced1c4cba3b77bda",
+   "item": {
+    "type": "markdown",
+    "id": "ced1c4cba3b77bda",
+    "text": "Are we an expression of the world Collective? Or merely a single thought or three of it? --StarPilot </offTopic>"
+   },
+   "after": "f24772ce3bcd3e9b",
+   "date": 1151876446065
+  },
+  {
+   "type": "add",
+   "id": "7876701e50409216",
+   "item": {
+    "type": "markdown",
+    "id": "7876701e50409216",
+    "text": "Just a few StarPilot thoughts..."
+   },
+   "after": "ced1c4cba3b77bda",
+   "date": 1151876446066
+  },
+  {
+   "type": "add",
+   "id": "8ff9329ecbc19297",
+   "item": {
+    "type": "markdown",
+    "id": "8ff9329ecbc19297",
+    "text": "---"
+   },
+   "after": "7876701e50409216",
+   "date": 1151876446067
+  },
+  {
+   "type": "add",
+   "id": "876f80e43de8ace6",
+   "item": {
+    "type": "markdown",
+    "id": "876f80e43de8ace6",
+    "text": "And Form Follows Function, and Function Follows Form... We don't seem to have the Function, so are you trying to create the Function by enforcing the Form? ---StarPilot"
+   },
+   "after": "8ff9329ecbc19297",
+   "date": 1151876446068
+  },
+  {
+   "type": "add",
+   "id": "3219121b895b565d",
+   "item": {
+    "type": "markdown",
+    "id": "3219121b895b565d",
+    "text": "---"
+   },
+   "after": "876f80e43de8ace6",
+   "date": 1151876446069
+  },
+  {
+   "type": "add",
+   "id": "46a6479c9d6d8694",
+   "item": {
+    "type": "markdown",
+    "id": "46a6479c9d6d8694",
+    "text": "I want to do everything Star, my mother spoiled me with unconditional love and my father taught me that the impossible just takes longer."
+   },
+   "after": "3219121b895b565d",
+   "date": 1151876446070
+  },
+  {
+   "type": "add",
+   "id": "04659e7afa796aa8",
+   "item": {
+    "type": "markdown",
+    "id": "04659e7afa796aa8",
+    "text": "[[WikiWorld]] for me is a place where I can fulfill my desire to do everything.  I get so many ideas and sometimes it seem futile to just be recording the ones that happen to strike my fancy when I am at the computer and have time on my hands or am obsessed by the idea."
+   },
+   "after": "46a6479c9d6d8694",
+   "date": 1151876446071
+  },
+  {
+   "type": "add",
+   "id": "281b7aa6942d484d",
+   "item": {
+    "type": "markdown",
+    "id": "281b7aa6942d484d",
+    "text": "I am not good with order and organization.  I want my system ([[ObjectWiki]]) ultimately to facilitate the norms that make the system usable and self evident.  Intelligence is solutions.  It is processes not just information."
+   },
+   "after": "04659e7afa796aa8",
+   "date": 1151876446072
+  },
+  {
+   "type": "add",
+   "id": "55c1804cb4477a0f",
+   "item": {
+    "type": "markdown",
+    "id": "55c1804cb4477a0f",
+    "text": "We can have many worlds here.  WE can use any rules we want any time we want and where we want.  But to actualize our [[CollectiveIntelligence]] there must be self evident or simple well defined processes."
+   },
+   "after": "281b7aa6942d484d",
+   "date": 1151876446073
+  },
+  {
+   "type": "add",
+   "id": "09f244ab6af29d4c",
+   "item": {
+    "type": "markdown",
+    "id": "09f244ab6af29d4c",
+    "text": "Indeed, each purpose will have it's own norms.  Some norms may be reusable for many purposes across much of [[WikiWorld]].  In any area more usable and effective norms might be found."
+   },
+   "after": "55c1804cb4477a0f",
+   "date": 1151876446074
+  },
+  {
+   "type": "add",
+   "id": "ff95cff274807807",
+   "item": {
+    "type": "markdown",
+    "id": "ff95cff274807807",
+    "text": "Norms are not the Law of [[WikiWorld]], they are templates for processes that WE can all employ and recognize. ---JimScarver"
+   },
+   "after": "09f244ab6af29d4c",
+   "date": 1151876446075
+  },
+  {
+   "type": "add",
+   "id": "89e7ac9761dd593d",
+   "item": {
+    "type": "markdown",
+    "id": "89e7ac9761dd593d",
+    "text": "---"
+   },
+   "after": "ff95cff274807807",
+   "date": 1151876446076
+  },
+  {
+   "type": "add",
+   "id": "8d13d348f0967723",
+   "item": {
+    "type": "markdown",
+    "id": "8d13d348f0967723",
+    "text": "[[TourOfWikiWorld]]"
+   },
+   "after": "89e7ac9761dd593d",
+   "date": 1151876446077
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "title": "Game Renegades",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "388ea3f169b76351",
+   "text": "Game Renegades is an online gaming discussion site created in August 2004 by moethelawn from an older forum called VideoGame HQ.  The community is friendly and consists more than several countries around the world."
+  },
+  {
+   "type": "markdown",
+   "id": "88f2ef8bedf02498",
+   "text": "Game Renegades - [http://www.gamerenegades.com/ http://www.gamerenegades.com/]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Game Renegades",
+    "story": []
+   },
+   "date": 1175030930000,
+   "author": "129.186.66.33"
+  },
+  {
+   "type": "add",
+   "id": "388ea3f169b76351",
+   "item": {
+    "type": "markdown",
+    "id": "388ea3f169b76351",
+    "text": "Game Renegades is an online gaming discussion site created in August 2004 by moethelawn from an older forum called VideoGame HQ.  The community is friendly and consists more than several countries around the world."
+   },
+   "date": 1175030930001
+  },
+  {
+   "type": "add",
+   "id": "88f2ef8bedf02498",
+   "item": {
+    "type": "markdown",
+    "id": "88f2ef8bedf02498",
+    "text": "[[Game Renegades]http://www.gamerenegades.com/]"
+   },
+   "after": "388ea3f169b76351",
+   "date": 1175030930002
+  },
+  {
+   "type": "edit",
+   "id": "88f2ef8bedf02498",
+   "item": {
+    "type": "markdown",
+    "id": "88f2ef8bedf02498",
+    "text": "Game Renegades - [http://www.gamerenegades.com/ http://www.gamerenegades.com/]"
+   },
+   "date": 1175031085000,
+   "author": "129.186.66.33"
+  }
+ ]
+}

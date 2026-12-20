@@ -1,0 +1,176 @@
+{
+ "title": "GetRich",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5681a15275bbac5a",
+   "text": "I don't care much for money| ([[DearDiary.2003-01-05]]), but it takes money to make money and WE don't have enough to make a significant difference in this world we live in."
+  },
+  {
+   "type": "markdown",
+   "id": "cae92813c22d051f",
+   "text": "Those only willing to try 99 times will not succeed.  Only those who will try 100 times succeed.  -- GrampScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "8ac1ff4d78e7843b",
+   "text": "In any gamble, (zero sum game| ([[EvolutionaryGameTheory]])), whoever has the most money wins.  -- GrampScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "d5ceee8b96ec85d1",
+   "text": "Saving money is moronic, knowing how to spend money is the real challenge. -- GrampScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "c6ce134a61cb401c",
+   "text": "Can WE build a network to realize some [[MillionDollarIdea]]?"
+  },
+  {
+   "type": "markdown",
+   "id": "8e68516e35f2af1a",
+   "text": "Success is only limited by the wealth of our customers.  Our success depends on our customers success."
+  },
+  {
+   "type": "markdown",
+   "id": "91f8ff93300364f3",
+   "text": "Every problem is an opportunity to make money and create real value."
+  },
+  {
+   "type": "markdown",
+   "id": "5788482bd4ac87a2",
+   "text": "Doing right is ultimately profitable."
+  },
+  {
+   "type": "markdown",
+   "id": "1231dcc177fa16cb",
+   "text": "The is no limit to the value, or capital, we can create.  If you take from the rich and give to the poor then everyone will be poor.  Let us seek, instead, to create sufficient value so that everyone is rich."
+  },
+  {
+   "type": "markdown",
+   "id": "ac97aa40ed75b4a5",
+   "text": "How do we capitalize on [[FutureValue]]?"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "GetRich",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "5681a15275bbac5a",
+   "item": {
+    "type": "markdown",
+    "id": "5681a15275bbac5a",
+    "text": "I don't care much for money| ([[DearDiary.2003-01-05]]), but it takes money to make money and WE don't have enough to make a significant difference in this world we live in."
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "cae92813c22d051f",
+   "item": {
+    "type": "markdown",
+    "id": "cae92813c22d051f",
+    "text": "Those only willing to try 99 times will not succeed.  Only those who will try 100 times succeed.  -- GrampScarver"
+   },
+   "after": "5681a15275bbac5a",
+   "date": 1151876428002
+  },
+  {
+   "type": "add",
+   "id": "8ac1ff4d78e7843b",
+   "item": {
+    "type": "markdown",
+    "id": "8ac1ff4d78e7843b",
+    "text": "In any gamble, (zero sum game| ([[EvolutionaryGameTheory]])), whoever has the most money wins.  -- GrampScarver"
+   },
+   "after": "cae92813c22d051f",
+   "date": 1151876428003
+  },
+  {
+   "type": "add",
+   "id": "d5ceee8b96ec85d1",
+   "item": {
+    "type": "markdown",
+    "id": "d5ceee8b96ec85d1",
+    "text": "Saving money is moronic, knowing how to spend money is the real challenge. -- GrampScarver"
+   },
+   "after": "8ac1ff4d78e7843b",
+   "date": 1151876428004
+  },
+  {
+   "type": "add",
+   "id": "c6ce134a61cb401c",
+   "item": {
+    "type": "markdown",
+    "id": "c6ce134a61cb401c",
+    "text": "Can WE build a network to realize some [[MillionDollarIdea]]?"
+   },
+   "after": "d5ceee8b96ec85d1",
+   "date": 1151876428005
+  },
+  {
+   "type": "add",
+   "id": "8e68516e35f2af1a",
+   "item": {
+    "type": "markdown",
+    "id": "8e68516e35f2af1a",
+    "text": "Success is only limited by the wealth of our customers.  Our success depends on our customers success."
+   },
+   "after": "c6ce134a61cb401c",
+   "date": 1151876428006
+  },
+  {
+   "type": "add",
+   "id": "91f8ff93300364f3",
+   "item": {
+    "type": "markdown",
+    "id": "91f8ff93300364f3",
+    "text": "Every problem is an opportunity to make money and create real value."
+   },
+   "after": "8e68516e35f2af1a",
+   "date": 1151876428007
+  },
+  {
+   "type": "add",
+   "id": "5788482bd4ac87a2",
+   "item": {
+    "type": "markdown",
+    "id": "5788482bd4ac87a2",
+    "text": "Doing right is ultimately profitable."
+   },
+   "after": "91f8ff93300364f3",
+   "date": 1151876428008
+  },
+  {
+   "type": "add",
+   "id": "1231dcc177fa16cb",
+   "item": {
+    "type": "markdown",
+    "id": "1231dcc177fa16cb",
+    "text": "The is no limit to the value, or capital, we can create.  If you take from the rich and give to the poor then everyone will be poor.  Let us seek, instead, to create sufficient value so that everyone is rich."
+   },
+   "after": "5788482bd4ac87a2",
+   "date": 1151876428009
+  },
+  {
+   "type": "add",
+   "id": "ac97aa40ed75b4a5",
+   "item": {
+    "type": "markdown",
+    "id": "ac97aa40ed75b4a5",
+    "text": "How do we capitalize on [[FutureValue]]?"
+   },
+   "after": "1231dcc177fa16cb",
+   "date": 1151876428010
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "title": "NJCST",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "160eaffab6cc00d4",
+   "text": "%%%Subject: NEW JERSEY COMMISSION OF SCIENCE AND TECHNOLOGY THREATENED - A CALL TO ACTION==="
+  },
+  {
+   "type": "markdown",
+   "id": "6e1c75f349aeee66",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "babe81b7cc71dc89",
+   "text": "%%%Importance: High"
+  },
+  {
+   "type": "markdown",
+   "id": "5ab40c17033dc4bd",
+   "text": "To Govenor McGreevey"
+  },
+  {
+   "type": "markdown",
+   "id": "c9bbbdee9560c797",
+   "text": "NJCST has done a magnificant job supporting research in New Jersey and making this almost a perfect place for innovating new business.  I have seen the value of the program from both the academic side, as a researcher, and the business side and it is a great program all around."
+  },
+  {
+   "type": "markdown",
+   "id": "f577c1910c0489ec",
+   "text": "The program should be extended to also support public research.  This missing peice limits the value of the existing existing program where public results are often delayed for years and only then the periferal benifits are manifest."
+  },
+  {
+   "type": "markdown",
+   "id": "eef7fb22c8a8b9fd",
+   "text": "A public research allocation, say 25% of the budget would do a lot to making New Jersey the best place to innovate."
+  },
+  {
+   "type": "markdown",
+   "id": "6b6f9d04e00d8f2c",
+   "text": "Keep the commission on Science and Technology alive and give NJ the chance to lead in Technology.  Building on the success of so many great projects should only lead to a successful program."
+  },
+  {
+   "type": "markdown",
+   "id": "f5e4f29ba30a900e",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "567df9c19aa8de9b",
+   "text": "%%%To: jim@xanthus.net %%%Subject: NEW JERSEY TECHNOLOGY EXECUTIVES - A CALL TO ACTION==="
+  },
+  {
+   "type": "markdown",
+   "id": "cf62a79b7a3b8b47",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "9c4426c3a05e60cd",
+   "text": "%%%Importance: High"
+  },
+  {
+   "type": "markdown",
+   "id": "8398d14a1e84071a",
+   "text": "New Jersey Technology Executives - At 4:40, Thursday afternoon, the New Jersey Technology Council received information that the current draft of the New Jersey State Budget has no funds in the coming fiscal year to support the office and staff of the New Jersey Commission on Science and Technology. This budget line equals $633,000. This budget is scheduled for a final vote on Friday, June 28th."
+  },
+  {
+   "type": "markdown",
+   "id": "cad8455b3b148d0f",
+   "text": "The New Jersey Commission on Science and Technology is dedicated to the enhancement of New Jersey's academic research capacity; the transfer of technologies from the laboratory to the marketplace; the encouragement of technology business development and the support of a technology literate workforce. In the more than fifteen years of the Commission's existence, their annual investments in NJ Technology and Science programs have generated three dollars in federal and industrial funding for every dollar they have invested. Their Technology Transfer and Commercialization Program has assisted over sixty companies to expand their operations in New Jersey."
+  },
+  {
+   "type": "markdown",
+   "id": "33a5aa1632a22416",
+   "text": "To find out more about the Commission and their past success we encourage you to visit their website at <http://www.njcst.com/> We urge all of you to call or if necessary, e-mail your legislators, both in the State Senate and Assembly and the Governor immediately TODAY, otherwise the Commission will be forced to close their doors this coming Monday, July 1st."
+  },
+  {
+   "type": "markdown",
+   "id": "a27254962252a9a0",
+   "text": "A list of these leaders and their phone and e-mail addresses is available at <http://www.njleg.state.nj.us/>. Just click on Members and Find Your Legislator on the left side of the page. The Governor's phone number is 609-292-6000 or you can e-mail him by going to <http://www.state.nj.us/governor/govmail.html>. Thank you in advance for your help in keeping this vital state agency alive."
+  },
+  {
+   "type": "markdown",
+   "id": "40bf767693fed9db",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4026fbd28b538858",
+   "text": "Subject: NJ Commission on Science and Technology Budget Reinstated %%%From: \"Paul Frank @ NJTC\" <pfrank@njtc.org> %%%Date: Mon, 1 Jul 2002 10:04:18 -0400"
+  },
+  {
+   "type": "markdown",
+   "id": "92f8ff5c1158d1a2",
+   "text": "NJTC Members: Great News==== On Friday afternoon, the Governor's Office recognizing"
+  },
+  {
+   "type": "markdown",
+   "id": "7f90b1f6b701d5be",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "74c06262219c8489",
+   "text": "the importance of the New Jersey Commission on Science and Technology has committed to it's ongoing funding and operations. Thanks to the Governor, the legislature and the advocates to technology. And many thanks for all of your help in communicating the views neccesary to justify this valuable state organization."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "NJCST",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "160eaffab6cc00d4",
+   "item": {
+    "type": "markdown",
+    "id": "160eaffab6cc00d4",
+    "text": "%%%Subject: NEW JERSEY COMMISSION OF SCIENCE AND TECHNOLOGY THREATENED - A CALL TO ACTION==="
+   },
+   "date": 1151876435001
+  },
+  {
+   "type": "add",
+   "id": "6e1c75f349aeee66",
+   "item": {
+    "type": "markdown",
+    "id": "6e1c75f349aeee66",
+    "text": "## ="
+   },
+   "after": "160eaffab6cc00d4",
+   "date": 1151876435002
+  },
+  {
+   "type": "add",
+   "id": "babe81b7cc71dc89",
+   "item": {
+    "type": "markdown",
+    "id": "babe81b7cc71dc89",
+    "text": "%%%Importance: High"
+   },
+   "after": "6e1c75f349aeee66",
+   "date": 1151876435003
+  },
+  {
+   "type": "add",
+   "id": "5ab40c17033dc4bd",
+   "item": {
+    "type": "markdown",
+    "id": "5ab40c17033dc4bd",
+    "text": "To Govenor McGreevey"
+   },
+   "after": "babe81b7cc71dc89",
+   "date": 1151876435004
+  },
+  {
+   "type": "add",
+   "id": "c9bbbdee9560c797",
+   "item": {
+    "type": "markdown",
+    "id": "c9bbbdee9560c797",
+    "text": "NJCST has done a magnificant job supporting research in New Jersey and making this almost a perfect place for innovating new business.  I have seen the value of the program from both the academic side, as a researcher, and the business side and it is a great program all around."
+   },
+   "after": "5ab40c17033dc4bd",
+   "date": 1151876435005
+  },
+  {
+   "type": "add",
+   "id": "f577c1910c0489ec",
+   "item": {
+    "type": "markdown",
+    "id": "f577c1910c0489ec",
+    "text": "The program should be extended to also support public research.  This missing peice limits the value of the existing existing program where public results are often delayed for years and only then the periferal benifits are manifest."
+   },
+   "after": "c9bbbdee9560c797",
+   "date": 1151876435006
+  },
+  {
+   "type": "add",
+   "id": "eef7fb22c8a8b9fd",
+   "item": {
+    "type": "markdown",
+    "id": "eef7fb22c8a8b9fd",
+    "text": "A public research allocation, say 25% of the budget would do a lot to making New Jersey the best place to innovate."
+   },
+   "after": "f577c1910c0489ec",
+   "date": 1151876435007
+  },
+  {
+   "type": "add",
+   "id": "6b6f9d04e00d8f2c",
+   "item": {
+    "type": "markdown",
+    "id": "6b6f9d04e00d8f2c",
+    "text": "Keep the commission on Science and Technology alive and give NJ the chance to lead in Technology.  Building on the success of so many great projects should only lead to a successful program."
+   },
+   "after": "eef7fb22c8a8b9fd",
+   "date": 1151876435008
+  },
+  {
+   "type": "add",
+   "id": "f5e4f29ba30a900e",
+   "item": {
+    "type": "markdown",
+    "id": "f5e4f29ba30a900e",
+    "text": "---"
+   },
+   "after": "6b6f9d04e00d8f2c",
+   "date": 1151876435009
+  },
+  {
+   "type": "add",
+   "id": "567df9c19aa8de9b",
+   "item": {
+    "type": "markdown",
+    "id": "567df9c19aa8de9b",
+    "text": "%%%To: jim@xanthus.net %%%Subject: NEW JERSEY TECHNOLOGY EXECUTIVES - A CALL TO ACTION==="
+   },
+   "after": "f5e4f29ba30a900e",
+   "date": 1151876435010
+  },
+  {
+   "type": "add",
+   "id": "cf62a79b7a3b8b47",
+   "item": {
+    "type": "markdown",
+    "id": "cf62a79b7a3b8b47",
+    "text": "## ="
+   },
+   "after": "567df9c19aa8de9b",
+   "date": 1151876435011
+  },
+  {
+   "type": "add",
+   "id": "9c4426c3a05e60cd",
+   "item": {
+    "type": "markdown",
+    "id": "9c4426c3a05e60cd",
+    "text": "%%%Importance: High"
+   },
+   "after": "cf62a79b7a3b8b47",
+   "date": 1151876435012
+  },
+  {
+   "type": "add",
+   "id": "8398d14a1e84071a",
+   "item": {
+    "type": "markdown",
+    "id": "8398d14a1e84071a",
+    "text": "New Jersey Technology Executives - At 4:40, Thursday afternoon, the New Jersey Technology Council received information that the current draft of the New Jersey State Budget has no funds in the coming fiscal year to support the office and staff of the New Jersey Commission on Science and Technology. This budget line equals $633,000. This budget is scheduled for a final vote on Friday, June 28th."
+   },
+   "after": "9c4426c3a05e60cd",
+   "date": 1151876435013
+  },
+  {
+   "type": "add",
+   "id": "cad8455b3b148d0f",
+   "item": {
+    "type": "markdown",
+    "id": "cad8455b3b148d0f",
+    "text": "The New Jersey Commission on Science and Technology is dedicated to the enhancement of New Jersey's academic research capacity; the transfer of technologies from the laboratory to the marketplace; the encouragement of technology business development and the support of a technology literate workforce. In the more than fifteen years of the Commission's existence, their annual investments in NJ Technology and Science programs have generated three dollars in federal and industrial funding for every dollar they have invested. Their Technology Transfer and Commercialization Program has assisted over sixty companies to expand their operations in New Jersey."
+   },
+   "after": "8398d14a1e84071a",
+   "date": 1151876435014
+  },
+  {
+   "type": "add",
+   "id": "33a5aa1632a22416",
+   "item": {
+    "type": "markdown",
+    "id": "33a5aa1632a22416",
+    "text": "To find out more about the Commission and their past success we encourage you to visit their website at <http://www.njcst.com/> We urge all of you to call or if necessary, e-mail your legislators, both in the State Senate and Assembly and the Governor immediately TODAY, otherwise the Commission will be forced to close their doors this coming Monday, July 1st."
+   },
+   "after": "cad8455b3b148d0f",
+   "date": 1151876435015
+  },
+  {
+   "type": "add",
+   "id": "a27254962252a9a0",
+   "item": {
+    "type": "markdown",
+    "id": "a27254962252a9a0",
+    "text": "A list of these leaders and their phone and e-mail addresses is available at <http://www.njleg.state.nj.us/>. Just click on Members and Find Your Legislator on the left side of the page. The Governor's phone number is 609-292-6000 or you can e-mail him by going to <http://www.state.nj.us/governor/govmail.html>. Thank you in advance for your help in keeping this vital state agency alive."
+   },
+   "after": "33a5aa1632a22416",
+   "date": 1151876435016
+  },
+  {
+   "type": "add",
+   "id": "40bf767693fed9db",
+   "item": {
+    "type": "markdown",
+    "id": "40bf767693fed9db",
+    "text": "---"
+   },
+   "after": "a27254962252a9a0",
+   "date": 1151876435017
+  },
+  {
+   "type": "add",
+   "id": "4026fbd28b538858",
+   "item": {
+    "type": "markdown",
+    "id": "4026fbd28b538858",
+    "text": "Subject: NJ Commission on Science and Technology Budget Reinstated %%%From: \"Paul Frank @ NJTC\" <pfrank@njtc.org> %%%Date: Mon, 1 Jul 2002 10:04:18 -0400"
+   },
+   "after": "40bf767693fed9db",
+   "date": 1151876435018
+  },
+  {
+   "type": "add",
+   "id": "92f8ff5c1158d1a2",
+   "item": {
+    "type": "markdown",
+    "id": "92f8ff5c1158d1a2",
+    "text": "NJTC Members: Great News==== On Friday afternoon, the Governor's Office recognizing"
+   },
+   "after": "4026fbd28b538858",
+   "date": 1151876435019
+  },
+  {
+   "type": "add",
+   "id": "7f90b1f6b701d5be",
+   "item": {
+    "type": "markdown",
+    "id": "7f90b1f6b701d5be",
+    "text": "## =="
+   },
+   "after": "92f8ff5c1158d1a2",
+   "date": 1151876435020
+  },
+  {
+   "type": "add",
+   "id": "74c06262219c8489",
+   "item": {
+    "type": "markdown",
+    "id": "74c06262219c8489",
+    "text": "the importance of the New Jersey Commission on Science and Technology has committed to it's ongoing funding and operations. Thanks to the Governor, the legislature and the advocates to technology. And many thanks for all of your help in communicating the views neccesary to justify this valuable state organization."
+   },
+   "after": "7f90b1f6b701d5be",
+   "date": 1151876435021
+  }
+ ]
+}

@@ -1,0 +1,880 @@
+{
+ "title": "SR",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c0fd7c8ee4d69d96",
+   "text": "Einsteins Theory of special relativity"
+  },
+  {
+   "type": "markdown",
+   "id": "24a610a71fede331",
+   "text": "[http://www.physics.nyu.edu/courses/V85.0020/node38.html http://www.physics.nyu.edu/courses/V85.0020/node38.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "43c5a7d75d9a99df",
+   "text": "[http://RelativityCalculator.com http://RelativityCalculator.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "76e23fe748737407",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "2cae8533e6dada21",
+   "text": "See [[LightCones]], [[ClockParadox]], [[SpeedOfLight]], [[UnitarianSpaceTravelExperience]], [[ExperienceModel]], [[FortyTwo]], [[QuantumRelativity]], [[DiscreteRelativity]]."
+  },
+  {
+   "type": "markdown",
+   "id": "d2cbc2f9ca534849",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "310712dde2fa5152",
+   "text": "### The (somewhat updated) Postulates of Special Relativity"
+  },
+  {
+   "type": "markdown",
+   "id": "a8bea8b75d7e303e",
+   "text": "[http://casa.colorado.edu/~ajsh/sr/postulate.html http://casa.colorado.edu/~ajsh/sr/postulate.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "8e01845357246e86",
+   "text": "#### 1. The Geometry of Spacetime"
+  },
+  {
+   "type": "markdown",
+   "id": "6a7ed6952eebf9ac",
+   "text": "Statement: \"Space and time form a 4-dimensional spacetime\"."
+  },
+  {
+   "type": "markdown",
+   "id": "cfcad3b1c37dc09e",
+   "text": "#### 2. The Existence of Globally Inertial Frames"
+  },
+  {
+   "type": "markdown",
+   "id": "1c58db4c1ec452e5",
+   "text": "Statement: \"There exist global spacetime frames with respect to which unaccelerated objects move in straight lines at constant velocity\"."
+  },
+  {
+   "type": "markdown",
+   "id": "e453c9db63f78326",
+   "text": "#### 3. The Speed of Light is Constant"
+  },
+  {
+   "type": "markdown",
+   "id": "92ac7106773e292f",
+   "text": "Statement: \"The speed of light c is a universal constant, the same in any inertial frame\"."
+  },
+  {
+   "type": "markdown",
+   "id": "12d9438df3f60ad8",
+   "text": "#### 4. The Principle of Special Relativity"
+  },
+  {
+   "type": "markdown",
+   "id": "b87ae250067c752c",
+   "text": "Statement: \"The laws of physics are the same in any inertial frame, regardless of position or velocity\"."
+  },
+  {
+   "type": "markdown",
+   "id": "75e4f1fc2e7f53e2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "83d4f8949c4d46c6",
+   "text": "#### Example"
+  },
+  {
+   "type": "markdown",
+   "id": "cca281dbff2ebb87",
+   "text": "A fast ship is coming into port. (0.5c) The instant the stern of the ship is adjacent a buoy, a light on the ship's stern flashes coincident with a light on the buoy."
+  },
+  {
+   "type": "markdown",
+   "id": "2533bd7f6547a200",
+   "text": "While at sea some guests named Fizeau and Michelson and Morely conducted some experiments on the ship's 300 meter deck.They found that light would traverse the length in 1 microsecond.  Even with \"warp drive thrusters\" pushing the ship sideways at 0.5c  there was no evidence of a bent or angled path and the spectra of the stern-light, observed at the bow, was always the same the same as radiated."
+  },
+  {
+   "type": "markdown",
+   "id": "179c00e50042c45d",
+   "text": "Since some have a problem with FTL propagation (over water?)  and the paths on the deck have been tested for invariance:"
+  },
+  {
+   "type": "markdown",
+   "id": "99b73b552508d3df",
+   "text": "> The buoy has been placed 450 meters from the harbor-master.  \n> A bow lookout will know of the stern lights flash 1us after it occurs (by the ships clock)  \n> The ships bow will have moved 150 meters during the interval so the bow lookout can tap the harbormaster on the shoulder.  "
+  },
+  {
+   "type": "markdown",
+   "id": "a3e57c0c1edf96d4",
+   "text": "But But But it takes 1.5 us for the harbor-master to see the buoy flash He has news of the event faster than light could convey it  -- builttobongbabe"
+  },
+  {
+   "type": "markdown",
+   "id": "71e87823bbf905c5",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "67fb07e7e238822a",
+   "text": "not really..."
+  },
+  {
+   "type": "markdown",
+   "id": "36f0579fa0c03523",
+   "text": "[http://www.xanthus.net/jim/images/relativeship1.gif http://www.xanthus.net/jim/images/relativeship1.gif]"
+  },
+  {
+   "type": "markdown",
+   "id": "650c6ecb36b4fd2c",
+   "text": "Michelson&Morley  proves that the light from the stern light and buoy light arrive at the harbor master at the same time and every one measures the same speed of light.  This seemingly impossible set of requirements is met easily if we assume space and time are relative such that at the velocity of light,  c, space becomes time."
+  },
+  {
+   "type": "markdown",
+   "id": "1aa49fffef1fa6c7",
+   "text": "At .75c the space and time axis of the ship are tilted at 45 degrees such that half  the time they disagree on the time like or space like nature of events due to the ships high relative velocity. The docks time dimension is horizontal (not shown) for easy reckoning."
+  },
+  {
+   "type": "markdown",
+   "id": "fac1ea40e3f604c0",
+   "text": "The 300 foot ship only appears shortened to 225 feet because only 75% of its space map to the space of the harbor master.  Similarly the harbor master only sees 75% of the time like events seen by the bowman."
+  },
+  {
+   "type": "markdown",
+   "id": "c4a738dc74ee5332",
+   "text": "It is not possible that either of them measure light speed differently or that light speed is dependent on the motion of the source."
+  },
+  {
+   "type": "markdown",
+   "id": "a780bdde00974d0e",
+   "text": "At time one (t1) the stern light and buoy light flash.  At t2 the ship has moved 150 feet relative to the dock and the stern light traveled 150 to the center of the deck. In the same time the buoy light has traveled 225 feet by dock coordinates, exactly half way. But the bowman still cannot reach the harbor master since he is still 150 feet away (according to harbor master).  Relative to the dock the ship seems only 150 feet long.   At t3 the buoy light and stern light reach the bowman and harbor master at the same time.  The harbor master sees the light from the stern light at double the frequency such that they both agree exactly on the number of times it waved between t1 and t3."
+  },
+  {
+   "type": "markdown",
+   "id": "451721fa0710ce57",
+   "text": "If the buoy light and stern light did not arrive at the same time and the stern light frequency  was doubled as expected, the bowman and harbor master would disagree on the number of oscillations from start to finish.  Clearly the number of oscillations cannot change depending on who is looking."
+  },
+  {
+   "type": "markdown",
+   "id": "95657f65ff2582a2",
+   "text": "Due to symmetry we can tilt the diagram so that the ships space axes is horizontal and the docks frame is tilted to see the ship perspective and get the same result."
+  },
+  {
+   "type": "markdown",
+   "id": "a0bc957492a2fb5a",
+   "text": "the actual number or count of ocsilations.&nbsp; Consider the folowing to be an interaction between two electrons"
+  },
+  {
+   "type": "markdown",
+   "id": "706562dccda04981",
+   "text": "//////"
+  },
+  {
+   "type": "markdown",
+   "id": "99dfbe1fb695a02e",
+   "text": "It has 12 ocsilations (6 full waves) Suppose there are x ocsilations from the back of the boat to the front of the boat. Although the harbor mastes sees double the frequence and half the distance the count of ocsilations, x is identical. The number of ocsillation cannot be changed by who is looking."
+  },
+  {
+   "type": "markdown",
+   "id": "01b74ea642e63969",
+   "text": "The actual data proving clocks slow down is a lot better than this diagram. The diagram shows 300 feet in the ship frame equals 450 in the dock frame, *'*(Pythagoras would be happier with 318->450, our speed of light is a bit off). But constant speed of light means the stern light and buoy light must travel together down the deck independent of movement of the source and to the dock in about the same time (the same if our numbers were right).* * We can see how this happens. If we project the ship on the Buoy-Dock axis it seems half size although we can see it is clearly normal size in its own frame. The shortened apparent length plus its movement makes all the light get where it should together at the right speed for everything."
+  },
+  {
+   "type": "markdown",
+   "id": "830914c039a89dcc",
+   "text": "Differences can be left, right, up, down, forward, back, or time which is no movement at all, or change back to the original, tick-tock. We can think of it like a pendulum, left-right, back to the same position. We can think of an electron or atom being batted in every direction by vacuum energy to stay where it is and each time it fails to make progress in any particular direction it move ahead in time. In one dimension discrete expansions on the left (el) plus the expansions of the right (er) equal time, el+er=t and velocity equals el-er."
+  },
+  {
+   "type": "markdown",
+   "id": "e45ed486444776ef",
+   "text": "a stationary object goes, left right, left right, or tick tock, tick tock, whereas at .5c it goes tick tick tick tock, tick tick tick tock. This is an area where discrete effects become evident and Einstein has errors, I call this area discrete relativity where only discrete speeds such as 0,... 1/4, 1/3, .5c, 2/3, 3/4, 4/5 ... and c exist. It is one step above binary relativity where only speed of 0 or c exist. We can of course add any number of ticks before a tock to get unlimited higher rapidity. But I believe this discrete area is where the galactic scale anomalies come from. *'*Pythagoras is not a God in the discrete world where the angles of a triangle may all be like 90 degrees due to binary discrimination.* * You dont get the missing clocks back on the way home, in fact tock tock tock tick, tock tock tock tick, clocks just as slowly as tick tick tick tock. Staying still is the fastest your clock can go. Changing reference frames can only delay you into the future, you can never get it back. Our universe includes only delays there is no undelays."
+  },
+  {
+   "type": "markdown",
+   "id": "1db67d8fa3225ea2",
+   "text": "If space and time are not relative, what is the alternative? Discrete effects should \"break\" special relativity, but is plenty good enough for understanding this example."
+  },
+  {
+   "type": "markdown",
+   "id": "6179bb098dc199fe",
+   "text": "See [[LightCones]], [[ClockParadox]], [[SpeedOfLight]], [[UnitarianSpaceTravelExperience]], [[ExperienceModel]], [[FortyTwo]], [[QuantumRelativity]], [[QuantumSpecialRelativity]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SR",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c0fd7c8ee4d69d96",
+   "item": {
+    "type": "markdown",
+    "id": "c0fd7c8ee4d69d96",
+    "text": "Einsteins Theory of special relativity"
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "24a610a71fede331",
+   "item": {
+    "type": "markdown",
+    "id": "24a610a71fede331",
+    "text": "[http://www.physics.nyu.edu/courses/V85.0020/node38.html http://www.physics.nyu.edu/courses/V85.0020/node38.html]"
+   },
+   "after": "c0fd7c8ee4d69d96",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "76e23fe748737407",
+   "item": {
+    "type": "markdown",
+    "id": "76e23fe748737407",
+    "text": "---"
+   },
+   "after": "24a610a71fede331",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "2cae8533e6dada21",
+   "item": {
+    "type": "markdown",
+    "id": "2cae8533e6dada21",
+    "text": "See [[LightCones]], [[ClockParadox]], [[SpeedOfLight]], [[UnitarianSpaceTravelExperience]], [[ExperienceModel]], [[FortyTwo]], [[QuantumRelativity]]."
+   },
+   "after": "76e23fe748737407",
+   "date": 1151876441004
+  },
+  {
+   "type": "add",
+   "id": "d2cbc2f9ca534849",
+   "item": {
+    "type": "markdown",
+    "id": "d2cbc2f9ca534849",
+    "text": "---"
+   },
+   "after": "2cae8533e6dada21",
+   "date": 1151876441005
+  },
+  {
+   "type": "add",
+   "id": "310712dde2fa5152",
+   "item": {
+    "type": "markdown",
+    "id": "310712dde2fa5152",
+    "text": "===The (somewhat updated) Postulates of Special Relativity"
+   },
+   "after": "d2cbc2f9ca534849",
+   "date": 1151876441006
+  },
+  {
+   "type": "add",
+   "id": "7cfc5fec1e1e5bec",
+   "item": {
+    "type": "markdown",
+    "id": "7cfc5fec1e1e5bec",
+    "text": "## ="
+   },
+   "after": "310712dde2fa5152",
+   "date": 1151876441007
+  },
+  {
+   "type": "add",
+   "id": "a8bea8b75d7e303e",
+   "item": {
+    "type": "markdown",
+    "id": "a8bea8b75d7e303e",
+    "text": "[http://casa.colorado.edu/~ajsh/sr/postulate.html http://casa.colorado.edu/~ajsh/sr/postulate.html]"
+   },
+   "after": "7cfc5fec1e1e5bec",
+   "date": 1151876441008
+  },
+  {
+   "type": "add",
+   "id": "8e01845357246e86",
+   "item": {
+    "type": "markdown",
+    "id": "8e01845357246e86",
+    "text": "====1. The Geometry of Spacetime"
+   },
+   "after": "a8bea8b75d7e303e",
+   "date": 1151876441009
+  },
+  {
+   "type": "add",
+   "id": "f7b121d37928965b",
+   "item": {
+    "type": "markdown",
+    "id": "f7b121d37928965b",
+    "text": "## =="
+   },
+   "after": "8e01845357246e86",
+   "date": 1151876441010
+  },
+  {
+   "type": "add",
+   "id": "6a7ed6952eebf9ac",
+   "item": {
+    "type": "markdown",
+    "id": "6a7ed6952eebf9ac",
+    "text": "Statement: \"Space and time form a 4-dimensional spacetime\"."
+   },
+   "after": "f7b121d37928965b",
+   "date": 1151876441011
+  },
+  {
+   "type": "add",
+   "id": "cfcad3b1c37dc09e",
+   "item": {
+    "type": "markdown",
+    "id": "cfcad3b1c37dc09e",
+    "text": "====2. The Existence of Globally Inertial Frames"
+   },
+   "after": "6a7ed6952eebf9ac",
+   "date": 1151876441012
+  },
+  {
+   "type": "add",
+   "id": "dac05a79a33d5645",
+   "item": {
+    "type": "markdown",
+    "id": "dac05a79a33d5645",
+    "text": "## =="
+   },
+   "after": "cfcad3b1c37dc09e",
+   "date": 1151876441013
+  },
+  {
+   "type": "add",
+   "id": "1c58db4c1ec452e5",
+   "item": {
+    "type": "markdown",
+    "id": "1c58db4c1ec452e5",
+    "text": "Statement: \"There exist global spacetime frames with respect to which unaccelerated objects move in straight lines at constant velocity\"."
+   },
+   "after": "dac05a79a33d5645",
+   "date": 1151876441014
+  },
+  {
+   "type": "add",
+   "id": "e453c9db63f78326",
+   "item": {
+    "type": "markdown",
+    "id": "e453c9db63f78326",
+    "text": "====3. The Speed of Light is Constant"
+   },
+   "after": "1c58db4c1ec452e5",
+   "date": 1151876441015
+  },
+  {
+   "type": "add",
+   "id": "626ae208e85d75dc",
+   "item": {
+    "type": "markdown",
+    "id": "626ae208e85d75dc",
+    "text": "## =="
+   },
+   "after": "e453c9db63f78326",
+   "date": 1151876441016
+  },
+  {
+   "type": "add",
+   "id": "92ac7106773e292f",
+   "item": {
+    "type": "markdown",
+    "id": "92ac7106773e292f",
+    "text": "Statement: \"The speed of light c is a universal constant, the same in any inertial frame\"."
+   },
+   "after": "626ae208e85d75dc",
+   "date": 1151876441017
+  },
+  {
+   "type": "add",
+   "id": "12d9438df3f60ad8",
+   "item": {
+    "type": "markdown",
+    "id": "12d9438df3f60ad8",
+    "text": "====4. The Principle of Special Relativity"
+   },
+   "after": "92ac7106773e292f",
+   "date": 1151876441018
+  },
+  {
+   "type": "add",
+   "id": "c1963318df4e01d5",
+   "item": {
+    "type": "markdown",
+    "id": "c1963318df4e01d5",
+    "text": "## =="
+   },
+   "after": "12d9438df3f60ad8",
+   "date": 1151876441019
+  },
+  {
+   "type": "add",
+   "id": "b87ae250067c752c",
+   "item": {
+    "type": "markdown",
+    "id": "b87ae250067c752c",
+    "text": "Statement: \"The laws of physics are the same in any inertial frame, regardless of position or velocity\"."
+   },
+   "after": "c1963318df4e01d5",
+   "date": 1151876441020
+  },
+  {
+   "type": "add",
+   "id": "75e4f1fc2e7f53e2",
+   "item": {
+    "type": "markdown",
+    "id": "75e4f1fc2e7f53e2",
+    "text": "---"
+   },
+   "after": "b87ae250067c752c",
+   "date": 1151876441021
+  },
+  {
+   "type": "add",
+   "id": "83d4f8949c4d46c6",
+   "item": {
+    "type": "markdown",
+    "id": "83d4f8949c4d46c6",
+    "text": "====Example"
+   },
+   "after": "75e4f1fc2e7f53e2",
+   "date": 1151876441022
+  },
+  {
+   "type": "add",
+   "id": "d2ddaf1310fa5ca0",
+   "item": {
+    "type": "markdown",
+    "id": "d2ddaf1310fa5ca0",
+    "text": "## =="
+   },
+   "after": "83d4f8949c4d46c6",
+   "date": 1151876441023
+  },
+  {
+   "type": "add",
+   "id": "cca281dbff2ebb87",
+   "item": {
+    "type": "markdown",
+    "id": "cca281dbff2ebb87",
+    "text": "A fast ship is coming into port. (0.5c) The instant the stern of the ship is adjacent a buoy, a light on the ship's stern flashes coincident with a light on the buoy."
+   },
+   "after": "d2ddaf1310fa5ca0",
+   "date": 1151876441024
+  },
+  {
+   "type": "add",
+   "id": "2533bd7f6547a200",
+   "item": {
+    "type": "markdown",
+    "id": "2533bd7f6547a200",
+    "text": "While at sea some guests named Fizeau and Michelson and Morely conducted some experiments on the ship's 300 meter deck.They found that light would traverse the length in 1 microsecond.  Even with \"warp drive thrusters\" pushing the ship sideways at 0.5c  there was no evidence of a bent or angled path and the spectra of the stern-light, observed at the bow, was always the same the same as radiated."
+   },
+   "after": "cca281dbff2ebb87",
+   "date": 1151876441025
+  },
+  {
+   "type": "add",
+   "id": "179c00e50042c45d",
+   "item": {
+    "type": "markdown",
+    "id": "179c00e50042c45d",
+    "text": "Since some have a problem with FTL propagation (over water?)  and the paths on the deck have been tested for invariance:"
+   },
+   "after": "2533bd7f6547a200",
+   "date": 1151876441026
+  },
+  {
+   "type": "add",
+   "id": "99b73b552508d3df",
+   "item": {
+    "type": "markdown",
+    "id": "99b73b552508d3df",
+    "text": "> The buoy has been placed 450 meters from the harbor-master.  \n> A bow lookout will know of the stern lights flash 1us after it occurs (by the ships clock)  \n> The ships bow will have moved 150 meters during the interval so the bow lookout can tap the harbormaster on the shoulder.  "
+   },
+   "after": "179c00e50042c45d",
+   "date": 1151876441027
+  },
+  {
+   "type": "add",
+   "id": "a3e57c0c1edf96d4",
+   "item": {
+    "type": "markdown",
+    "id": "a3e57c0c1edf96d4",
+    "text": "But But But it takes 1.5 us for the harbor-master to see the buoy flash He has news of the event faster than light could convey it====  -- builttobongbabe"
+   },
+   "after": "99b73b552508d3df",
+   "date": 1151876441028
+  },
+  {
+   "type": "add",
+   "id": "f0a7a02134597ad3",
+   "item": {
+    "type": "markdown",
+    "id": "f0a7a02134597ad3",
+    "text": "## =="
+   },
+   "after": "a3e57c0c1edf96d4",
+   "date": 1151876441029
+  },
+  {
+   "type": "add",
+   "id": "71e87823bbf905c5",
+   "item": {
+    "type": "markdown",
+    "id": "71e87823bbf905c5",
+    "text": "---"
+   },
+   "after": "f0a7a02134597ad3",
+   "date": 1151876441030
+  },
+  {
+   "type": "add",
+   "id": "67fb07e7e238822a",
+   "item": {
+    "type": "markdown",
+    "id": "67fb07e7e238822a",
+    "text": "not really..."
+   },
+   "after": "71e87823bbf905c5",
+   "date": 1151876441031
+  },
+  {
+   "type": "add",
+   "id": "36f0579fa0c03523",
+   "item": {
+    "type": "markdown",
+    "id": "36f0579fa0c03523",
+    "text": "[http://www.xanthus.net/jim/images/relativeship1.gif http://www.xanthus.net/jim/images/relativeship1.gif]"
+   },
+   "after": "67fb07e7e238822a",
+   "date": 1151876441032
+  },
+  {
+   "type": "add",
+   "id": "650c6ecb36b4fd2c",
+   "item": {
+    "type": "markdown",
+    "id": "650c6ecb36b4fd2c",
+    "text": "Michelson&Morley  proves that the light from the stern light and buoy light arrive at the harbor master at the same time and every one measures the same speed of light.  This seemingly impossible set of requirements is met easily if we assume space and time are relative such that at the velocity of light,  c, space becomes time."
+   },
+   "after": "36f0579fa0c03523",
+   "date": 1151876441033
+  },
+  {
+   "type": "add",
+   "id": "1aa49fffef1fa6c7",
+   "item": {
+    "type": "markdown",
+    "id": "1aa49fffef1fa6c7",
+    "text": "At .75c the space and time axis of the ship are tilted at 45 degrees such that half  the time they disagree on the time like or space like nature of events due to the ships high relative velocity. The docks time dimension is horizontal (not shown) for easy reckoning."
+   },
+   "after": "650c6ecb36b4fd2c",
+   "date": 1151876441034
+  },
+  {
+   "type": "add",
+   "id": "fac1ea40e3f604c0",
+   "item": {
+    "type": "markdown",
+    "id": "fac1ea40e3f604c0",
+    "text": "The 300 foot ship only appears shortened to 225 feet because only 75% of its space map to the space of the harbor master.  Similarly the harbor master only sees 75% of the time like events seen by the bowman."
+   },
+   "after": "1aa49fffef1fa6c7",
+   "date": 1151876441035
+  },
+  {
+   "type": "add",
+   "id": "c4a738dc74ee5332",
+   "item": {
+    "type": "markdown",
+    "id": "c4a738dc74ee5332",
+    "text": "It is not possible that either of them measure light speed differently or that light speed is dependent on the motion of the source."
+   },
+   "after": "fac1ea40e3f604c0",
+   "date": 1151876441036
+  },
+  {
+   "type": "add",
+   "id": "a780bdde00974d0e",
+   "item": {
+    "type": "markdown",
+    "id": "a780bdde00974d0e",
+    "text": "At time one (t1) the stern light and buoy light flash.  At t2 the ship has moved 150 feet relative to the dock and the stern light traveled 150 to the center of the deck. In the same time the buoy light has traveled 225 feet by dock coordinates, exactly half way. But the bowman still cannot reach the harbor master since he is still 150 feet away (according to harbor master).  Relative to the dock the ship seems only 150 feet long.   At t3 the buoy light and stern light reach the bowman and harbor master at the same time.  The harbor master sees the light from the stern light at double the frequency such that they both agree exactly on the number of times it waved between t1 and t3."
+   },
+   "after": "c4a738dc74ee5332",
+   "date": 1151876441037
+  },
+  {
+   "type": "add",
+   "id": "451721fa0710ce57",
+   "item": {
+    "type": "markdown",
+    "id": "451721fa0710ce57",
+    "text": "If the buoy light and stern light did not arrive at the same time and the stern light frequency  was doubled as expected, the bowman and harbor master would disagree on the number of oscillations from start to finish.  Clearly the number of oscillations cannot change depending on who is looking."
+   },
+   "after": "a780bdde00974d0e",
+   "date": 1151876441038
+  },
+  {
+   "type": "add",
+   "id": "95657f65ff2582a2",
+   "item": {
+    "type": "markdown",
+    "id": "95657f65ff2582a2",
+    "text": "Due to symmetry we can tilt the diagram so that the ships space axes is horizontal and the docks frame is tilted to see the ship perspective and get the same result."
+   },
+   "after": "451721fa0710ce57",
+   "date": 1151876441039
+  },
+  {
+   "type": "add",
+   "id": "a0bc957492a2fb5a",
+   "item": {
+    "type": "markdown",
+    "id": "a0bc957492a2fb5a",
+    "text": "the actual number or count of ocsilations.&nbsp; Consider the folowing to be an interaction between two electrons"
+   },
+   "after": "95657f65ff2582a2",
+   "date": 1151876441040
+  },
+  {
+   "type": "add",
+   "id": "706562dccda04981",
+   "item": {
+    "type": "markdown",
+    "id": "706562dccda04981",
+    "text": "//////"
+   },
+   "after": "a0bc957492a2fb5a",
+   "date": 1151876441041
+  },
+  {
+   "type": "add",
+   "id": "99dfbe1fb695a02e",
+   "item": {
+    "type": "markdown",
+    "id": "99dfbe1fb695a02e",
+    "text": "It has 12 ocsilations (6 full waves) Suppose there are x ocsilations from the back of the boat to the front of the boat. Although the harbor mastes sees double the frequence and half the distance the count of ocsilations, x is identical. The number of ocsillation cannot be changed by who is looking."
+   },
+   "after": "706562dccda04981",
+   "date": 1151876441042
+  },
+  {
+   "type": "add",
+   "id": "01b74ea642e63969",
+   "item": {
+    "type": "markdown",
+    "id": "01b74ea642e63969",
+    "text": "The actual data proving clocks slow down is a lot better than this diagram. The diagram shows 300 feet in the ship frame equals 450 in the dock frame, *'*(Pythagoras would be happier with 318->450, our speed of light is a bit off). But constant speed of light means the stern light and buoy light must travel together down the deck independent of movement of the source and to the dock in about the same time (the same if our numbers were right).* * We can see how this happens. If we project the ship on the Buoy-Dock axis it seems half size although we can see it is clearly normal size in its own frame. The shortened apparent length plus its movement makes all the light get where it should together at the right speed for everything."
+   },
+   "after": "99dfbe1fb695a02e",
+   "date": 1151876441043
+  },
+  {
+   "type": "add",
+   "id": "830914c039a89dcc",
+   "item": {
+    "type": "markdown",
+    "id": "830914c039a89dcc",
+    "text": "Differences can be left, right, up, down, forward, back, or time which is no movement at all, or change back to the original, tick-tock. We can think of it like a pendulum, left-right, back to the same position. We can think of an electron or atom being batted in every direction by vacuum energy to stay where it is and each time it fails to make progress in any particular direction it move ahead in time. In one dimension discrete expansions on the left (el) plus the expansions of the right (er) equal time, el+er=t and velocity equals el-er."
+   },
+   "after": "01b74ea642e63969",
+   "date": 1151876441044
+  },
+  {
+   "type": "add",
+   "id": "e45ed486444776ef",
+   "item": {
+    "type": "markdown",
+    "id": "e45ed486444776ef",
+    "text": "a stationary object goes, left right, left right, or tick tock, tick tock, whereas at .5c it goes tick tick tick tock, tick tick tick tock. This is an area where discrete effects become evident and Einstein has errors, I call this area discrete relativity where only discrete speeds such as 0,... 1/4, 1/3, .5c, 2/3, 3/4, 4/5 ... and c exist. It is one step above binary relativity where only speed of 0 or c exist. We can of course add any number of ticks before a tock to get unlimited higher rapidity. But I believe this discrete area is where the galactic scale anomalies come from. *'*Pythagoras is not a God in the discrete world where the angles of a triangle may all be like 90 degrees due to binary discrimination.* * You dont get the missing clocks back on the way home, in fact tock tock tock tick, tock tock tock tick, clocks just as slowly as tick tick tick tock. Staying still is the fastest your clock can go. Changing reference frames can only delay you into the future, you can never get it back. Our universe includes only delays there is no undelays."
+   },
+   "after": "830914c039a89dcc",
+   "date": 1151876441045
+  },
+  {
+   "type": "add",
+   "id": "1db67d8fa3225ea2",
+   "item": {
+    "type": "markdown",
+    "id": "1db67d8fa3225ea2",
+    "text": "If space and time are not relative, what is the alternative? Discrete effects should \"break\" special relativity, but is plenty good enough for understanding this example."
+   },
+   "after": "e45ed486444776ef",
+   "date": 1151876441046
+  },
+  {
+   "type": "add",
+   "id": "6179bb098dc199fe",
+   "item": {
+    "type": "markdown",
+    "id": "6179bb098dc199fe",
+    "text": "See [[LightCones]], [[ClockParadox]], [[SpeedOfLight]], [[UnitarianSpaceTravelExperience]], [[ExperienceModel]], [[FortyTwo]], [[QuantumRelativity]]."
+   },
+   "after": "1db67d8fa3225ea2",
+   "date": 1151876441047
+  },
+  {
+   "type": "edit",
+   "id": "6179bb098dc199fe",
+   "item": {
+    "type": "markdown",
+    "id": "6179bb098dc199fe",
+    "text": "See [[LightCones]], [[ClockParadox]], [[SpeedOfLight]], [[UnitarianSpaceTravelExperience]], [[ExperienceModel]], [[FortyTwo]], [[QuantumRelativity]], [[QuantumSpecialRelativity]]."
+   },
+   "date": 1167676037000,
+   "author": "69.115.53.232",
+   "summary": "link new page"
+  },
+  {
+   "type": "add",
+   "id": "43c5a7d75d9a99df",
+   "item": {
+    "type": "markdown",
+    "id": "43c5a7d75d9a99df",
+    "text": "[http://RelativityCalculator.com http://RelativityCalculator.com]"
+   },
+   "after": "24a610a71fede331",
+   "date": 1171050830000,
+   "author": "JimScarver",
+   "summary": "link and heading fix"
+  },
+  {
+   "type": "edit",
+   "id": "310712dde2fa5152",
+   "item": {
+    "type": "markdown",
+    "id": "310712dde2fa5152",
+    "text": "### The (somewhat updated) Postulates of Special Relativity"
+   },
+   "date": 1171050830001
+  },
+  {
+   "type": "remove",
+   "id": "7cfc5fec1e1e5bec",
+   "date": 1171050830002
+  },
+  {
+   "type": "edit",
+   "id": "8e01845357246e86",
+   "item": {
+    "type": "markdown",
+    "id": "8e01845357246e86",
+    "text": "#### 1. The Geometry of Spacetime"
+   },
+   "date": 1171050830003
+  },
+  {
+   "type": "remove",
+   "id": "f7b121d37928965b",
+   "date": 1171050830004
+  },
+  {
+   "type": "edit",
+   "id": "cfcad3b1c37dc09e",
+   "item": {
+    "type": "markdown",
+    "id": "cfcad3b1c37dc09e",
+    "text": "#### 2. The Existence of Globally Inertial Frames"
+   },
+   "date": 1171050830005
+  },
+  {
+   "type": "remove",
+   "id": "dac05a79a33d5645",
+   "date": 1171050830006
+  },
+  {
+   "type": "edit",
+   "id": "e453c9db63f78326",
+   "item": {
+    "type": "markdown",
+    "id": "e453c9db63f78326",
+    "text": "#### 3. The Speed of Light is Constant"
+   },
+   "date": 1171050830007
+  },
+  {
+   "type": "remove",
+   "id": "626ae208e85d75dc",
+   "date": 1171050830008
+  },
+  {
+   "type": "edit",
+   "id": "12d9438df3f60ad8",
+   "item": {
+    "type": "markdown",
+    "id": "12d9438df3f60ad8",
+    "text": "#### 4. The Principle of Special Relativity"
+   },
+   "date": 1171050830009
+  },
+  {
+   "type": "remove",
+   "id": "c1963318df4e01d5",
+   "date": 1171050830010
+  },
+  {
+   "type": "edit",
+   "id": "83d4f8949c4d46c6",
+   "item": {
+    "type": "markdown",
+    "id": "83d4f8949c4d46c6",
+    "text": "#### Example"
+   },
+   "date": 1171050830011
+  },
+  {
+   "type": "remove",
+   "id": "d2ddaf1310fa5ca0",
+   "date": 1171050830012
+  },
+  {
+   "type": "edit",
+   "id": "a3e57c0c1edf96d4",
+   "item": {
+    "type": "markdown",
+    "id": "a3e57c0c1edf96d4",
+    "text": "But But But it takes 1.5 us for the harbor-master to see the buoy flash He has news of the event faster than light could convey it  -- builttobongbabe"
+   },
+   "date": 1171050830013
+  },
+  {
+   "type": "remove",
+   "id": "f0a7a02134597ad3",
+   "date": 1171050830014
+  },
+  {
+   "type": "edit",
+   "id": "2cae8533e6dada21",
+   "item": {
+    "type": "markdown",
+    "id": "2cae8533e6dada21",
+    "text": "See [[LightCones]], [[ClockParadox]], [[SpeedOfLight]], [[UnitarianSpaceTravelExperience]], [[ExperienceModel]], [[FortyTwo]], [[QuantumRelativity]], [[DiscreteRelativity]]."
+   },
+   "date": 1171051079000,
+   "author": "JimScarver",
+   "summary": "link"
+  }
+ ]
+}

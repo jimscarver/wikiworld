@@ -1,0 +1,32 @@
+{
+ "title": "FloKo",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "6dc3c20ea6cdf8cd",
+   "text": "please see [[FlorianKonnertz]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "FloKo",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "6dc3c20ea6cdf8cd",
+   "item": {
+    "type": "markdown",
+    "id": "6dc3c20ea6cdf8cd",
+    "text": "please see [[FlorianKonnertz]]"
+   },
+   "date": 1151876427001
+  }
+ ]
+}

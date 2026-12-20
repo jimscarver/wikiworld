@@ -1,0 +1,85 @@
+{
+ "title": "Al",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "06e68efa7ab7dc00",
+   "text": "Al is a turkey.  Gobble Gobble Gobble!"
+  },
+  {
+   "type": "markdown",
+   "id": "011b190c22c32dfc",
+   "text": "Actually he is just about the most professional person you can find.  He is interested in facts and practical solutions, with backgroup in many application areas and a strong computer science foundation.  He is CTO/CFO for [[XanthusInc]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Al",
+    "story": []
+   },
+   "date": 1151876417000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "06e68efa7ab7dc00",
+   "item": {
+    "type": "markdown",
+    "id": "06e68efa7ab7dc00",
+    "text": "Al is a turkey.  Gobble Gobble Gobble===="
+   },
+   "date": 1151876417001
+  },
+  {
+   "type": "add",
+   "id": "011b190c22c32dfc",
+   "item": {
+    "type": "markdown",
+    "id": "011b190c22c32dfc",
+    "text": "## =="
+   },
+   "after": "06e68efa7ab7dc00",
+   "date": 1151876417002
+  },
+  {
+   "type": "add",
+   "id": "0ca1c85942615f58",
+   "item": {
+    "type": "markdown",
+    "id": "0ca1c85942615f58",
+    "text": "Actually he is just about the most professional person you can find.  He is interested in facts and practical solutions with backgroup in many application areas and a strong computer science foundation.  He is CTO/CFO for [[XanthusInc]]."
+   },
+   "after": "011b190c22c32dfc",
+   "date": 1151876417003
+  },
+  {
+   "type": "edit",
+   "id": "06e68efa7ab7dc00",
+   "item": {
+    "type": "markdown",
+    "id": "06e68efa7ab7dc00",
+    "text": "Al is a turkey.  Gobble Gobble Gobble!"
+   },
+   "date": 1152068441000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "011b190c22c32dfc",
+   "item": {
+    "type": "markdown",
+    "id": "011b190c22c32dfc",
+    "text": "Actually he is just about the most professional person you can find.  He is interested in facts and practical solutions, with backgroup in many application areas and a strong computer science foundation.  He is CTO/CFO for [[XanthusInc]]."
+   },
+   "date": 1152068441001
+  },
+  {
+   "type": "remove",
+   "id": "0ca1c85942615f58",
+   "date": 1152068441002
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "title": "JokeOfTheDay.2008-12-17",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f781bc78054750dd",
+   "text": "One sunny day in 2009, an old man approached the White House from across Pennsylvania Avenue, where he'd been sitting on a park bench. He spoke to the Marine standing guard and said, \"I would like to go in and meet with President George W. Bush.\""
+  },
+  {
+   "type": "markdown",
+   "id": "ee441d1d3406a5ed",
+   "text": "The Marine replied, \"Sir, Mr. Bush is no longer President and doesn't reside here.\"  The old man said, \"Okay,\" and walked away."
+  },
+  {
+   "type": "markdown",
+   "id": "17a693774068defe",
+   "text": "The following day, the same man approached the White House and said to the same Marine, \"I would like to go in and meet with President George W. Bush\"."
+  },
+  {
+   "type": "markdown",
+   "id": "4b25ff9cffbf1c7b",
+   "text": "The Marine again told the man, \"Sir, as I said yesterday, Mr. Bush is no longer President and doesn't reside here.\" The man thanked him and again walked away . . ."
+  },
+  {
+   "type": "markdown",
+   "id": "f720b00dff0e35d9",
+   "text": "The third day, the same man approached the White House and spoke to the very same Marine, saying \"I would like to go in and meet with President George W. Bush.\""
+  },
+  {
+   "type": "markdown",
+   "id": "0337984ca6e7fb2e",
+   "text": "The Marine, understandably agitated at this point, looked at the man and said, \"Sir, this is the third day in a row you have been here asking to speak to Mr. Bush. I've told you already several times that Mr. Bush is not the President anymore and doesn't reside here. Don't you understand?\""
+  },
+  {
+   "type": "markdown",
+   "id": "6733d7752d414141",
+   "text": "The old man answered, \"Oh, I understand you fine, I just love hearing your answer!\""
+  },
+  {
+   "type": "markdown",
+   "id": "6968567615493da2",
+   "text": "The Marine snapped to attention, saluted, and said, \"See you tomorrow\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2008-12-17",
+    "story": []
+   },
+   "date": 1229553616000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "f781bc78054750dd",
+   "item": {
+    "type": "markdown",
+    "id": "f781bc78054750dd",
+    "text": "One sunny day in 2009, an old man approached the White House from across Pennsylvania Avenue, where he'd been sitting on a park bench. He spoke to the Marine standing guard and said, \"I would like to go in and meet with President George W. Bush.\""
+   },
+   "date": 1229553616001
+  },
+  {
+   "type": "add",
+   "id": "ee441d1d3406a5ed",
+   "item": {
+    "type": "markdown",
+    "id": "ee441d1d3406a5ed",
+    "text": "The Marine replied, \"Sir, Mr. Bush is no longer President and doesn't reside here.\"  The old man said, \"Okay,\" and walked away."
+   },
+   "after": "f781bc78054750dd",
+   "date": 1229553616002
+  },
+  {
+   "type": "add",
+   "id": "17a693774068defe",
+   "item": {
+    "type": "markdown",
+    "id": "17a693774068defe",
+    "text": "The following day, the same man approached the White House and said to the same Marine, \"I would like to go in and meet with President George W. Bush\"."
+   },
+   "after": "ee441d1d3406a5ed",
+   "date": 1229553616003
+  },
+  {
+   "type": "add",
+   "id": "4b25ff9cffbf1c7b",
+   "item": {
+    "type": "markdown",
+    "id": "4b25ff9cffbf1c7b",
+    "text": "The Marine again told the man, \"Sir, as I said yesterday, Mr. Bush is no longer President and doesn't reside here.\" The man thanked him and again walked away . . ."
+   },
+   "after": "17a693774068defe",
+   "date": 1229553616004
+  },
+  {
+   "type": "add",
+   "id": "f720b00dff0e35d9",
+   "item": {
+    "type": "markdown",
+    "id": "f720b00dff0e35d9",
+    "text": "The third day, the same man approached the White House and spoke to the very same Marine, saying \"I would like to go in and meet with President George W. Bush.\""
+   },
+   "after": "4b25ff9cffbf1c7b",
+   "date": 1229553616005
+  },
+  {
+   "type": "add",
+   "id": "0337984ca6e7fb2e",
+   "item": {
+    "type": "markdown",
+    "id": "0337984ca6e7fb2e",
+    "text": "The Marine, understandably agitated at this point, looked at the man and said, \"Sir, this is the third day in a row you have been here asking to speak to Mr. Bush. I've told you already several times that Mr. Bush is not the President anymore and doesn't reside here. Don't you understand?\""
+   },
+   "after": "f720b00dff0e35d9",
+   "date": 1229553616006
+  },
+  {
+   "type": "add",
+   "id": "6733d7752d414141",
+   "item": {
+    "type": "markdown",
+    "id": "6733d7752d414141",
+    "text": "The old man answered, \"Oh, I understand you fine, I just love hearing your answer!\""
+   },
+   "after": "0337984ca6e7fb2e",
+   "date": 1229553616007
+  },
+  {
+   "type": "add",
+   "id": "6968567615493da2",
+   "item": {
+    "type": "markdown",
+    "id": "6968567615493da2",
+    "text": "The Marine snapped to attention, saluted, and said, \"See you tomorrow\""
+   },
+   "after": "6733d7752d414141",
+   "date": 1229553616008
+  }
+ ]
+}

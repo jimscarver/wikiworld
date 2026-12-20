@@ -1,0 +1,249 @@
+{
+ "title": "EndGame",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b1d40b1a0cee1662",
+   "text": "## Is this the end?"
+  },
+  {
+   "type": "markdown",
+   "id": "5fc333338cf521f0",
+   "text": "Is this how it will finish? A final [[EndGame]], either between Humans V. Humans, or Humans V. Nature? Will the Humans WipeThemselvesOut? Or will Nature draw it's course, as it has done for other species? I am eager to hear other thoughts on this, it is an extremely interesting topic. --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "06c9a8d350a16f7b",
+   "text": "Pardon? How can it be Human versus Nature? We shall always be members of the physical world, to some degree. If my brain, personality, and knowledge was digitized tomorrow, and put into a super computer to run it, I'd still be part of nature. Not a biological living being, but I'd still have a physical form in the natural world."
+  },
+  {
+   "type": "markdown",
+   "id": "6654198d743d45e3",
+   "text": "Waging war on Nature is like trying to push water around in a full bathtub with your hand. You might be able to make a small change, but in the end, the water gets its way, and adapts to you until then."
+  },
+  {
+   "type": "markdown",
+   "id": "64c21b8df462749d",
+   "text": "We won't know the [[EndGame]]. We won't survive it to know that it was the end. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "b2a96b14a4d83691",
+   "text": "## Not [[War]] on Nature"
+  },
+  {
+   "type": "markdown",
+   "id": "a50e6a4c7eb6ae27",
+   "text": "Not waging [[War]] on nature. I should have defined it more clearly, I meant that nature's processes may destroy humans, not Human's waging war on Nature. We can only guess how life for [[HumanAnimal]]s will end.... --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "b5d90dff16ae79fc",
+   "text": "Ah. In that cause, Nature will destroy us. Nature includes time and all things physical, after all. If we don't get off this pretty little speck in the universe, for instance, our star will consume our planet. Even if we got off it, we will eventually die out, at some point in the future. Nothing lasts forever."
+  },
+  {
+   "type": "markdown",
+   "id": "b503d34264617980",
+   "text": "If some bio terror weapon is unleashed, it will still be Nature that wipes us out. A nuclear exchange? Nature. The natural events following whatever we start."
+  },
+  {
+   "type": "markdown",
+   "id": "045e0587a8277193",
+   "text": "Just my viewpoint. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "9f65bcf59cadea15",
+   "text": "## There will be more life"
+  },
+  {
+   "type": "markdown",
+   "id": "e94993157ae36a6e",
+   "text": "Your viewpoint is true (at least in my opinion). An interesting topic mye friend brought up, Humans can die, but the world cannot. If all life was destroyed on this planet (and we didn't settle the [[MarsFrontier]] yet), after many, many years life would begin to grow. As Humans began after the dinosaurs, a new form of life will emerge after Humans."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "EndGame",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "5fc333338cf521f0",
+   "item": {
+    "type": "markdown",
+    "id": "5fc333338cf521f0",
+    "text": "Is this how it will finish? A final [[EndGame]], either between Humans V. Humans, or Humans V. Nature? Will the Humans WipeThemselvesOut? Or will Nature draw it's course, as it has done for other species? I am eager to hear other thoughts on this, it is an extremely interesting topic. --KenSchry"
+   },
+   "date": 1151876426001
+  },
+  {
+   "type": "add",
+   "id": "06c9a8d350a16f7b",
+   "item": {
+    "type": "markdown",
+    "id": "06c9a8d350a16f7b",
+    "text": "Pardon? How can it be Human versus Nature? We shall always be members of the physical world, to some degree. If my brain, personality, and knowledge was digitized tomorrow, and put into a super computer to run it, I'd still be part of nature. Not a biological living being, but I'd still have a physical form in the natural world."
+   },
+   "after": "5fc333338cf521f0",
+   "date": 1151876426002
+  },
+  {
+   "type": "add",
+   "id": "6654198d743d45e3",
+   "item": {
+    "type": "markdown",
+    "id": "6654198d743d45e3",
+    "text": "Waging war on Nature is like trying to push water around in a full bathtub with your hand. You might be able to make a small change, but in the end, the water gets its way, and adapts to you until then."
+   },
+   "after": "06c9a8d350a16f7b",
+   "date": 1151876426003
+  },
+  {
+   "type": "add",
+   "id": "64c21b8df462749d",
+   "item": {
+    "type": "markdown",
+    "id": "64c21b8df462749d",
+    "text": "We won't know the [[EndGame]]. We won't survive it to know that it was the end. ---StarPilot"
+   },
+   "after": "6654198d743d45e3",
+   "date": 1151876426004
+  },
+  {
+   "type": "add",
+   "id": "b2a96b14a4d83691",
+   "item": {
+    "type": "markdown",
+    "id": "b2a96b14a4d83691",
+    "text": "---"
+   },
+   "after": "64c21b8df462749d",
+   "date": 1151876426005
+  },
+  {
+   "type": "add",
+   "id": "a50e6a4c7eb6ae27",
+   "item": {
+    "type": "markdown",
+    "id": "a50e6a4c7eb6ae27",
+    "text": "Not waging [[War]] on nature. I should have defined it more clearly, I meant that nature's processes may destroy humans, not Human's waging war on Nature. We can only guess how life for [[HumanAnimal]]s will end.... --KenSchry"
+   },
+   "after": "b2a96b14a4d83691",
+   "date": 1151876426006
+  },
+  {
+   "type": "add",
+   "id": "b5d90dff16ae79fc",
+   "item": {
+    "type": "markdown",
+    "id": "b5d90dff16ae79fc",
+    "text": "Ah. In that cause, Nature will destroy us. Nature includes time and all things physical, after all. If we don't get off this pretty little speck in the universe, for instance, our star will consume our planet. Even if we got off it, we will eventually die out, at some point in the future. Nothing lasts forever."
+   },
+   "after": "a50e6a4c7eb6ae27",
+   "date": 1151876426007
+  },
+  {
+   "type": "add",
+   "id": "b503d34264617980",
+   "item": {
+    "type": "markdown",
+    "id": "b503d34264617980",
+    "text": "If some bio terror weapon is unlessed, it will still be Nature that wipes us out. A nuclear exchange? Nature. The natural events following whatever we start."
+   },
+   "after": "b5d90dff16ae79fc",
+   "date": 1151876426008
+  },
+  {
+   "type": "add",
+   "id": "045e0587a8277193",
+   "item": {
+    "type": "markdown",
+    "id": "045e0587a8277193",
+    "text": "Just my viewpoint. ---StarPilot"
+   },
+   "after": "b503d34264617980",
+   "date": 1151876426009
+  },
+  {
+   "type": "add",
+   "id": "9f65bcf59cadea15",
+   "item": {
+    "type": "markdown",
+    "id": "9f65bcf59cadea15",
+    "text": "---"
+   },
+   "after": "045e0587a8277193",
+   "date": 1151876426010
+  },
+  {
+   "type": "add",
+   "id": "e94993157ae36a6e",
+   "item": {
+    "type": "markdown",
+    "id": "e94993157ae36a6e",
+    "text": "Your viewpoint is true (at least in my opinion). An interesting topic me friend brought up, Humans can die, but the world cannot. If all life was destroyed on this planet (and we didn't settle the [[MarsFrontier]] yet), after many, many years life would begin to grow. Then as Humans began, a new form of life will emerge."
+   },
+   "after": "9f65bcf59cadea15",
+   "date": 1151876426011
+  },
+  {
+   "type": "add",
+   "id": "b1d40b1a0cee1662",
+   "item": {
+    "type": "markdown",
+    "id": "b1d40b1a0cee1662",
+    "text": "## Is this the end?"
+   },
+   "date": 1152726925000,
+   "author": "StarPilot",
+   "summary": "Sectionized"
+  },
+  {
+   "type": "edit",
+   "id": "b2a96b14a4d83691",
+   "item": {
+    "type": "markdown",
+    "id": "b2a96b14a4d83691",
+    "text": "## Not [[War]] on Nature"
+   },
+   "date": 1152726925001
+  },
+  {
+   "type": "edit",
+   "id": "b503d34264617980",
+   "item": {
+    "type": "markdown",
+    "id": "b503d34264617980",
+    "text": "If some bio terror weapon is unleashed, it will still be Nature that wipes us out. A nuclear exchange? Nature. The natural events following whatever we start."
+   },
+   "date": 1152726925002
+  },
+  {
+   "type": "edit",
+   "id": "9f65bcf59cadea15",
+   "item": {
+    "type": "markdown",
+    "id": "9f65bcf59cadea15",
+    "text": "## There will be more life"
+   },
+   "date": 1152726925003
+  },
+  {
+   "type": "edit",
+   "id": "e94993157ae36a6e",
+   "item": {
+    "type": "markdown",
+    "id": "e94993157ae36a6e",
+    "text": "Your viewpoint is true (at least in my opinion). An interesting topic mye friend brought up, Humans can die, but the world cannot. If all life was destroyed on this planet (and we didn't settle the [[MarsFrontier]] yet), after many, many years life would begin to grow. As Humans began after the dinosaurs, a new form of life will emerge after Humans."
+   },
+   "date": 1152726925004
+  }
+ ]
+}

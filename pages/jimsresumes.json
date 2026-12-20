@@ -1,0 +1,134 @@
+{
+ "title": "JimsResumes",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0964bbe4f9218b91",
+   "text": "[http://www.whitescarver.com/billscarver/JimResWeb/JimResRiv.doc Jim's] Hypertext Condensed Version (doc file - ok to download)."
+  },
+  {
+   "type": "markdown",
+   "id": "16bf4f28ad779c92",
+   "text": "[http://www.whitescarver.com/jim/ JimsWikiRes] Long Version (html)."
+  },
+  {
+   "type": "markdown",
+   "id": "ec6649524c6ecf13",
+   "text": "[http://www.whitescarver.com/jim/JimResWeb/ Jim's] Condensed Versoin (html)"
+  },
+  {
+   "type": "markdown",
+   "id": "2edd25ad7436c3bf",
+   "text": "Back to [[JimScarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JimsResumes",
+    "story": []
+   },
+   "date": 1257129784000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "0964bbe4f9218b91",
+   "item": {
+    "type": "markdown",
+    "id": "0964bbe4f9218b91",
+    "text": "[http://www.whitescarver.com/jim/ JimsWikiRes]"
+   },
+   "date": 1257129784001
+  },
+  {
+   "type": "add",
+   "id": "16bf4f28ad779c92",
+   "item": {
+    "type": "markdown",
+    "id": "16bf4f28ad779c92",
+    "text": "[[JimShortRes]]"
+   },
+   "after": "0964bbe4f9218b91",
+   "date": 1257129784002
+  },
+  {
+   "type": "add",
+   "id": "ec6649524c6ecf13",
+   "item": {
+    "type": "markdown",
+    "id": "ec6649524c6ecf13",
+    "text": "-JimsLongRes"
+   },
+   "after": "16bf4f28ad779c92",
+   "date": 1257129784003
+  },
+  {
+   "type": "edit",
+   "id": "0964bbe4f9218b91",
+   "item": {
+    "type": "markdown",
+    "id": "0964bbe4f9218b91",
+    "text": "[http://www.whitescarver.com/billscarver/JimResWeb/JimResRiv.doc Jim's] Hypertext Condensed Version (doc file - ok to download)."
+   },
+   "date": 1257147623000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "16bf4f28ad779c92",
+   "item": {
+    "type": "markdown",
+    "id": "16bf4f28ad779c92",
+    "text": "[http://www.whitescarver.com/jim/ JimsWikiRes] Long Version (html)."
+   },
+   "date": 1257147623001
+  },
+  {
+   "type": "edit",
+   "id": "ec6649524c6ecf13",
+   "item": {
+    "type": "markdown",
+    "id": "ec6649524c6ecf13",
+    "text": "[http://www.whitescarver.com/billscarver/JimResWeb/ Jim's] Condenced Versoin (html)"
+   },
+   "date": 1257147623002
+  },
+  {
+   "type": "add",
+   "id": "2edd25ad7436c3bf",
+   "item": {
+    "type": "markdown",
+    "id": "2edd25ad7436c3bf",
+    "text": "Back to [[JimScarver]]"
+   },
+   "after": "ec6649524c6ecf13",
+   "date": 1257148054000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "ec6649524c6ecf13",
+   "item": {
+    "type": "markdown",
+    "id": "ec6649524c6ecf13",
+    "text": "[http://www.whitescarver.com/jim/JimResWeb/ Jim's] Condenced Versoin (html)"
+   },
+   "date": 1257221008000,
+   "author": "JimScarver",
+   "summary": "moved link"
+  },
+  {
+   "type": "edit",
+   "id": "ec6649524c6ecf13",
+   "item": {
+    "type": "markdown",
+    "id": "ec6649524c6ecf13",
+    "text": "[http://www.whitescarver.com/jim/JimResWeb/ Jim's] Condensed Versoin (html)"
+   },
+   "date": 1262058738000,
+   "author": "BillScarver"
+  }
+ ]
+}

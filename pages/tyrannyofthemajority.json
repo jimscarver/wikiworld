@@ -1,0 +1,32 @@
+{
+ "title": "TyrannyOfTheMajority",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "cf8daab4ce7c4256",
+   "text": "This what the [[ConsensusParty]] calls the period of rule when the [[MajorityParty]] is in power."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "TyrannyOfTheMajority",
+    "story": []
+   },
+   "date": 1151876443000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "cf8daab4ce7c4256",
+   "item": {
+    "type": "markdown",
+    "id": "cf8daab4ce7c4256",
+    "text": "This what the [[ConsensusParty]] calls the period of rule when the [[MajorityParty]] is in power."
+   },
+   "date": 1151876443001
+  }
+ ]
+}

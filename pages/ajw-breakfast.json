@@ -1,0 +1,63 @@
+{
+ "title": "AJW Breakfast",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "58306e20ea3d04d5",
+   "text": "AJW Breakfast"
+  },
+  {
+   "type": "markdown",
+   "id": "ec24ed2ed91b0d08",
+   "text": "[http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a1.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a1.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a2.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a2.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a3.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a3.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a4.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a4.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a5.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a5.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a6.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a6.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a7.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a7.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a8.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a8.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a9.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a9.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a10.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a10.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "60dd3f57a9184b28",
+   "text": "Back to [[Adam and Johanna]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AJW Breakfast",
+    "story": []
+   },
+   "date": 1239476230000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "58306e20ea3d04d5",
+   "item": {
+    "type": "markdown",
+    "id": "58306e20ea3d04d5",
+    "text": "AJW Breakfast"
+   },
+   "date": 1239476230001
+  },
+  {
+   "type": "add",
+   "id": "ec24ed2ed91b0d08",
+   "item": {
+    "type": "markdown",
+    "id": "ec24ed2ed91b0d08",
+    "text": "[http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a1.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a1.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a2.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a2.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a3.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a3.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a4.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a4.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a5.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a5.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a6.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a6.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a7.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a7.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a8.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a8.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a9.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a9.jpg] [http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a10.jpg http://www.whitescarver.com/images/The%20Wedding%20Week/Breakfast/0602a10.jpg]"
+   },
+   "after": "58306e20ea3d04d5",
+   "date": 1239476230002
+  },
+  {
+   "type": "add",
+   "id": "60dd3f57a9184b28",
+   "item": {
+    "type": "markdown",
+    "id": "60dd3f57a9184b28",
+    "text": "Back to [[Adam and Johanna]]"
+   },
+   "after": "ec24ed2ed91b0d08",
+   "date": 1239476230003
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "title": "MetaProblem",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2d71430a50505fcc",
+   "text": "[[MetaProblem]]: The set of all problems that make up a single problem -- the one you have to solve."
+  },
+  {
+   "type": "markdown",
+   "id": "a03f46c70b9ba41a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "618b53099b8783f7",
+   "text": "Main Entry: meta %%%Function: adjective %%%Definition: self-referential; referring to itself or its characteristics, esp. as a parody; about %%%Example: That book is so meta. %%%Etymology: meta `beyond'"
+  },
+  {
+   "type": "markdown",
+   "id": "4743fe9ff1eea1b1",
+   "text": "Source: Webster's New Millennium™ Dictionary of English, Preview Edition (v 0.9.5)"
+  },
+  {
+   "type": "markdown",
+   "id": "f93e52f325700f55",
+   "text": "A meta movie is a movie about making a movie."
+  },
+  {
+   "type": "markdown",
+   "id": "718e025b8f99e7fb",
+   "text": "A meta problem is the problem with the problem, no?"
+  },
+  {
+   "type": "markdown",
+   "id": "f2887a4dfb1b3114",
+   "text": "Pehaps the root problem behind a set of problems is more the meaning suggested here."
+  },
+  {
+   "type": "markdown",
+   "id": "44bda719288b71d9",
+   "text": "This is where the obvious problems are the result of some root problem which must be solved first since the symtomatic problems may not be fixable otherwise."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "MetaProblem",
+    "story": []
+   },
+   "date": 1151876434000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2d71430a50505fcc",
+   "item": {
+    "type": "markdown",
+    "id": "2d71430a50505fcc",
+    "text": "[[MetaProblem]]: The set of all problems that make up a single problem -- the one you have to solve."
+   },
+   "date": 1151876434001
+  },
+  {
+   "type": "add",
+   "id": "a03f46c70b9ba41a",
+   "item": {
+    "type": "markdown",
+    "id": "a03f46c70b9ba41a",
+    "text": "---"
+   },
+   "after": "2d71430a50505fcc",
+   "date": 1151876434002
+  },
+  {
+   "type": "add",
+   "id": "618b53099b8783f7",
+   "item": {
+    "type": "markdown",
+    "id": "618b53099b8783f7",
+    "text": "Main Entry: meta %%%Function: adjective %%%Definition: self-referential; referring to itself or its characteristics, esp. as a parody; about %%%Example: That book is so meta. %%%Etymology: meta `beyond'"
+   },
+   "after": "a03f46c70b9ba41a",
+   "date": 1151876434003
+  },
+  {
+   "type": "add",
+   "id": "4743fe9ff1eea1b1",
+   "item": {
+    "type": "markdown",
+    "id": "4743fe9ff1eea1b1",
+    "text": "Source: Webster's New Millennium™ Dictionary of English, Preview Edition (v 0.9.5)"
+   },
+   "after": "618b53099b8783f7",
+   "date": 1151876434004
+  },
+  {
+   "type": "add",
+   "id": "f93e52f325700f55",
+   "item": {
+    "type": "markdown",
+    "id": "f93e52f325700f55",
+    "text": "A meta movie is a movie about making a movie."
+   },
+   "after": "4743fe9ff1eea1b1",
+   "date": 1151876434005
+  },
+  {
+   "type": "add",
+   "id": "718e025b8f99e7fb",
+   "item": {
+    "type": "markdown",
+    "id": "718e025b8f99e7fb",
+    "text": "A meta problem is the problem with the problem, no?"
+   },
+   "after": "f93e52f325700f55",
+   "date": 1151876434006
+  },
+  {
+   "type": "add",
+   "id": "f2887a4dfb1b3114",
+   "item": {
+    "type": "markdown",
+    "id": "f2887a4dfb1b3114",
+    "text": "Pehaps the root problem behind a set of problems is more the meaning suggested here."
+   },
+   "after": "718e025b8f99e7fb",
+   "date": 1151876434007
+  },
+  {
+   "type": "add",
+   "id": "44bda719288b71d9",
+   "item": {
+    "type": "markdown",
+    "id": "44bda719288b71d9",
+    "text": "This is where the obvious problems are the result of some root problem which must be solved first since the symtomatic problems may not be fixable otherwise."
+   },
+   "after": "f2887a4dfb1b3114",
+   "date": 1151876434008
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "title": "ExampleMotionThree",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "649fac1df8ba1ca9",
+   "text": "This page is an example of a [[MainMotion]]."
+  },
+  {
+   "type": "markdown",
+   "id": "71a9cdab6d520127",
+   "text": "Whereas that blah blah blah, it is resolved that blah blah blah."
+  },
+  {
+   "type": "markdown",
+   "id": "8462526a2308d073",
+   "text": "Moved by ExamplePersonOne."
+  },
+  {
+   "type": "markdown",
+   "id": "1e770d08978d85b8",
+   "text": "Seconded by ExamplePersonTwo, ExamplePersonThree."
+  },
+  {
+   "type": "markdown",
+   "id": "e47de78ccc3036cf",
+   "text": "## Discussion"
+  },
+  {
+   "type": "markdown",
+   "id": "51a05a3b75bd56fc",
+   "text": "I think \"blah\" should be changed to \"blarg\".  -- RandomExamplePerson"
+  },
+  {
+   "type": "markdown",
+   "id": "28578c25edb0d9b8",
+   "text": "I don't, too bad -- ExamplePersonOne (the mover of this motion)."
+  },
+  {
+   "type": "markdown",
+   "id": "d6c678c811e18b5e",
+   "text": "I think there should be three blahs at the end -- AnotherRandomExamplePerson"
+  },
+  {
+   "type": "markdown",
+   "id": "63e8a38dec4b40bc",
+   "text": "OK, i changed it -- ExamplePersonOne"
+  },
+  {
+   "type": "markdown",
+   "id": "49f868a8eb44424c",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c170644100212024",
+   "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ExampleMotionThree",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "649fac1df8ba1ca9",
+   "item": {
+    "type": "markdown",
+    "id": "649fac1df8ba1ca9",
+    "text": "This page is an example of a [[MainMotion]]."
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "71a9cdab6d520127",
+   "item": {
+    "type": "markdown",
+    "id": "71a9cdab6d520127",
+    "text": "Whereas that blah blah blah, it is resolved that blah blah blah."
+   },
+   "after": "649fac1df8ba1ca9",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "8462526a2308d073",
+   "item": {
+    "type": "markdown",
+    "id": "8462526a2308d073",
+    "text": "Moved by ExamplePersonOne."
+   },
+   "after": "71a9cdab6d520127",
+   "date": 1151876427003
+  },
+  {
+   "type": "add",
+   "id": "1e770d08978d85b8",
+   "item": {
+    "type": "markdown",
+    "id": "1e770d08978d85b8",
+    "text": "Seconded by ExamplePersonTwo, ExamplePersonThree."
+   },
+   "after": "8462526a2308d073",
+   "date": 1151876427004
+  },
+  {
+   "type": "add",
+   "id": "ec3d57e62cdd0b84",
+   "item": {
+    "type": "markdown",
+    "id": "ec3d57e62cdd0b84",
+    "text": "---"
+   },
+   "after": "1e770d08978d85b8",
+   "date": 1151876427005
+  },
+  {
+   "type": "add",
+   "id": "e47de78ccc3036cf",
+   "item": {
+    "type": "markdown",
+    "id": "e47de78ccc3036cf",
+    "text": "=== Discussion"
+   },
+   "after": "ec3d57e62cdd0b84",
+   "date": 1151876427006
+  },
+  {
+   "type": "add",
+   "id": "28f41e7e87f5aab4",
+   "item": {
+    "type": "markdown",
+    "id": "28f41e7e87f5aab4",
+    "text": "## ="
+   },
+   "after": "e47de78ccc3036cf",
+   "date": 1151876427007
+  },
+  {
+   "type": "add",
+   "id": "51a05a3b75bd56fc",
+   "item": {
+    "type": "markdown",
+    "id": "51a05a3b75bd56fc",
+    "text": "I think \"blah\" should be changed to \"blarg\".  -- RandomExamplePerson"
+   },
+   "after": "28f41e7e87f5aab4",
+   "date": 1151876427008
+  },
+  {
+   "type": "add",
+   "id": "28578c25edb0d9b8",
+   "item": {
+    "type": "markdown",
+    "id": "28578c25edb0d9b8",
+    "text": "I don't, too bad -- ExamplePersonOne (the mover of this motion)."
+   },
+   "after": "51a05a3b75bd56fc",
+   "date": 1151876427009
+  },
+  {
+   "type": "add",
+   "id": "d6c678c811e18b5e",
+   "item": {
+    "type": "markdown",
+    "id": "d6c678c811e18b5e",
+    "text": "I think there should be three blahs at the end -- AnotherRandomExamplePerson"
+   },
+   "after": "28578c25edb0d9b8",
+   "date": 1151876427010
+  },
+  {
+   "type": "add",
+   "id": "63e8a38dec4b40bc",
+   "item": {
+    "type": "markdown",
+    "id": "63e8a38dec4b40bc",
+    "text": "OK, i changed it -- ExamplePersonOne"
+   },
+   "after": "d6c678c811e18b5e",
+   "date": 1151876427011
+  },
+  {
+   "type": "add",
+   "id": "49f868a8eb44424c",
+   "item": {
+    "type": "markdown",
+    "id": "49f868a8eb44424c",
+    "text": "---"
+   },
+   "after": "63e8a38dec4b40bc",
+   "date": 1151876427012
+  },
+  {
+   "type": "add",
+   "id": "c170644100212024",
+   "item": {
+    "type": "markdown",
+    "id": "c170644100212024",
+    "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+   },
+   "after": "49f868a8eb44424c",
+   "date": 1151876427013
+  },
+  {
+   "type": "edit",
+   "id": "e47de78ccc3036cf",
+   "item": {
+    "type": "markdown",
+    "id": "e47de78ccc3036cf",
+    "text": "## Discussion"
+   },
+   "date": 1151976604000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "remove",
+   "id": "28f41e7e87f5aab4",
+   "date": 1151976604001
+  },
+  {
+   "type": "remove",
+   "id": "ec3d57e62cdd0b84",
+   "date": 1151976617000,
+   "author": "KenSchry"
+  }
+ ]
+}

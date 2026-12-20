@@ -1,0 +1,203 @@
+{
+ "title": "DearDiary.2005-09-25",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "50f30082ccee1a73",
+   "text": "Jim Whitescarver<br> 23 Bucknell Way<br> Hopatcong, NJ  07843<br> September 23, 2005<br>"
+  },
+  {
+   "type": "markdown",
+   "id": "cd531f1641b73c28",
+   "text": "Re: Kenneth Schreihofer, Eagle Scout Candidate"
+  },
+  {
+   "type": "markdown",
+   "id": "26afa8f9943c9a05",
+   "text": "Dear Eagle Scout Review committee,"
+  },
+  {
+   "type": "markdown",
+   "id": "7604e0869d16a9ba",
+   "text": "It gives my great pleasure to recommend Kenneth Schreihofer unconditionally for acceptance as an Eagle Scout in the Boy Scouts of America."
+  },
+  {
+   "type": "markdown",
+   "id": "fddf0250ffb8534f",
+   "text": "As a long term friend, colleague and coworker of Kenneth's parents, I have watched Kenneth grow into the man he has become.  My father is man of great character and an Eagle Scout.  Kenneth  is one of the few people I have met in my lifetime that I strongly feel is of a comparable character which makes him an ideal candidate for the honored position and exemplary role which an Eagle Scout represents."
+  },
+  {
+   "type": "markdown",
+   "id": "553b632696d7e1dd",
+   "text": "In the last few years I have had the pleasure of interacting with Kenneth on-line regularly where we have participated in on-line communities together, and Kenneth has exhibited great thoughtfulness and humanitarianism uncharacteristic of someone his age.  I have seen his dedication to scouting in his tireless efforts building the website for his troupe singlehandedly,  He learned the technology primarily through his own research for the purpose of supporting his scout troupe.  Kenneth had occasion to apply his technology skill to assisting a business entrepreneur (entcent.com) develop his online system.  When asked how he would like to be compensated for his efforts, Kenneth requested that a donation be made to the Boy Scouts.  His dedication to scouting is truly exemplary."
+  },
+  {
+   "type": "markdown",
+   "id": "417864d3df00daa5",
+   "text": "As I remember from my own scouting days, a scout is trustworthy, loyal, helpful, friendly, courteous, kind, obedient, cheerful, thrifty, brave, clean and reverent.  I may not have these correct, but Kenneth certainly has, and his exemplification of these virtues will most certainly bring honor to the Boy Scouts and honor to the role of being an Eagle Scout."
+  },
+  {
+   "type": "markdown",
+   "id": "0abf470f961c824f",
+   "text": "I trust your review of Kenneth will be favorable as it is difficult to imagine a more qualified candidate."
+  },
+  {
+   "type": "markdown",
+   "id": "261e848c77b40e70",
+   "text": "Sincerely,"
+  },
+  {
+   "type": "markdown",
+   "id": "09dcb5aa27f234e3",
+   "text": "Jim Whitescarver"
+  },
+  {
+   "type": "markdown",
+   "id": "9f0cd97ee263a84b",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2005-09-25",
+    "story": []
+   },
+   "date": 1151876425000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "50f30082ccee1a73",
+   "item": {
+    "type": "markdown",
+    "id": "50f30082ccee1a73",
+    "text": "Jim Whitescarver %%%23 Bucknell Way %%%Hopatcong, NJ  07843 %%%September 23, 2005"
+   },
+   "date": 1151876425001
+  },
+  {
+   "type": "add",
+   "id": "cd531f1641b73c28",
+   "item": {
+    "type": "markdown",
+    "id": "cd531f1641b73c28",
+    "text": "Re: Kenneth Schreihofer, Eagle Scout Candidate"
+   },
+   "after": "50f30082ccee1a73",
+   "date": 1151876425002
+  },
+  {
+   "type": "add",
+   "id": "26afa8f9943c9a05",
+   "item": {
+    "type": "markdown",
+    "id": "26afa8f9943c9a05",
+    "text": "Dear Eagle Scout Review committee,"
+   },
+   "after": "cd531f1641b73c28",
+   "date": 1151876425003
+  },
+  {
+   "type": "add",
+   "id": "7604e0869d16a9ba",
+   "item": {
+    "type": "markdown",
+    "id": "7604e0869d16a9ba",
+    "text": "It gives my great pleasure to recommend Kenneth Schreihofer unconditionally for acceptance as an Eagle Scout in the Boy Scouts of America."
+   },
+   "after": "26afa8f9943c9a05",
+   "date": 1151876425004
+  },
+  {
+   "type": "add",
+   "id": "fddf0250ffb8534f",
+   "item": {
+    "type": "markdown",
+    "id": "fddf0250ffb8534f",
+    "text": "As a long term friend, colleague and coworker of Kenneth's parents, I have watched Kenneth grow into the man he has become.  My father is man of great character and an Eagle Scout.  Kenneth  is one of the few people I have met in my lifetime that I strongly feel is of a comparable character which makes him an ideal candidate for the honored position and exemplary role which an Eagle Scout represents."
+   },
+   "after": "7604e0869d16a9ba",
+   "date": 1151876425005
+  },
+  {
+   "type": "add",
+   "id": "553b632696d7e1dd",
+   "item": {
+    "type": "markdown",
+    "id": "553b632696d7e1dd",
+    "text": "In the last few years I have had the pleasure of interacting with Kenneth on-line regularly where we have participated in on-line communities together, and Kenneth has exhibited great thoughtfulness and humanitarianism uncharacteristic of someone his age.  I have seen his dedication to scouting in his tireless efforts building the website for his troupe singlehandedly,  He learned the technology primarily through his own research for the purpose of supporting his scout troupe.  Kenneth had occasion to apply his technology skill to assisting a business entrepreneur (entcent.com) develop his online system.  When asked how he would like to be compensated for his efforts, Kenneth requested that a donation be made to the Boy Scouts.  His dedication to scouting is truly exemplary."
+   },
+   "after": "fddf0250ffb8534f",
+   "date": 1151876425006
+  },
+  {
+   "type": "add",
+   "id": "417864d3df00daa5",
+   "item": {
+    "type": "markdown",
+    "id": "417864d3df00daa5",
+    "text": "As I remember from my own scouting days, a scout is trustworthy, loyal, helpful, friendly, courteous, kind, obedient, cheerful, thrifty, brave, clean and reverent.  I may not have these correct, but Kenneth certainly has, and his exemplification of these virtues will most certainly bring honor to the Boy Scouts and honor to the role of being an Eagle Scout."
+   },
+   "after": "553b632696d7e1dd",
+   "date": 1151876425007
+  },
+  {
+   "type": "add",
+   "id": "0abf470f961c824f",
+   "item": {
+    "type": "markdown",
+    "id": "0abf470f961c824f",
+    "text": "I trust your review of Kenneth will be favorable as it is difficult to imagine a more qualified candidate."
+   },
+   "after": "417864d3df00daa5",
+   "date": 1151876425008
+  },
+  {
+   "type": "add",
+   "id": "261e848c77b40e70",
+   "item": {
+    "type": "markdown",
+    "id": "261e848c77b40e70",
+    "text": "Sincerely,"
+   },
+   "after": "0abf470f961c824f",
+   "date": 1151876425009
+  },
+  {
+   "type": "add",
+   "id": "09dcb5aa27f234e3",
+   "item": {
+    "type": "markdown",
+    "id": "09dcb5aa27f234e3",
+    "text": "Jim Whitescarver"
+   },
+   "after": "261e848c77b40e70",
+   "date": 1151876425010
+  },
+  {
+   "type": "edit",
+   "id": "50f30082ccee1a73",
+   "item": {
+    "type": "markdown",
+    "id": "50f30082ccee1a73",
+    "text": "Jim Whitescarver<br> 23 Bucknell Way<br> Hopatcong, NJ  07843<br> September 23, 2005<br>"
+   },
+   "date": 1151975506000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "9f0cd97ee263a84b",
+   "item": {
+    "type": "markdown",
+    "id": "9f0cd97ee263a84b",
+    "text": "Categories: DearDiary"
+   },
+   "after": "09dcb5aa27f234e3",
+   "date": 1151975506001
+  }
+ ]
+}

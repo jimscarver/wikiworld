@@ -1,0 +1,80 @@
+{
+ "title": "WikiInfoInXml",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "52219e278b88fd78",
+   "text": "Is there yet an XML DTD for describing Wiki instances?  If not, lets invent one collaboratively.  The idea is that we can create a (possibly distributed) data base for wiki instances that becomes a source of navigational information for [[WikiObjects]]."
+  },
+  {
+   "type": "markdown",
+   "id": "e299a018f1c6d316",
+   "text": "The information I'm most interested in is the location (url) of the page name list.  Why?  Because this is central to integrating information across multiple wikis.  With this information I could provide a service which adds the iconic 'sister-sites' links, like the ones on Ward's wiki, to any wiki I visit - and moreover I can choose which sister-sites I wish to see.  It's a step in allowing [[WikiObjects]] to extend basic wiki."
+  },
+  {
+   "type": "markdown",
+   "id": "45492830adab55ad",
+   "text": "First then what information would it be nice to have about each wiki (please edit/modify).  Note that not all sysadmins will opt to provide info for all fields."
+  },
+  {
+   "type": "markdown",
+   "id": "aad2f156cfb67961",
+   "text": "- List moved to [[WikiWikiObject]]\n- Discussion of whether we want to support Xml moved to [[WikiObjectsXmlSupport]]\n- Discussion of how to use WikiWikiOvbject moved to [[WikiObjectUseCases]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiInfoInXml",
+    "story": []
+   },
+   "date": 1151876446000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "52219e278b88fd78",
+   "item": {
+    "type": "markdown",
+    "id": "52219e278b88fd78",
+    "text": "Is there yet an XML DTD for describing Wiki instances?  If not, lets invent one collaboratively.  The idea is that we can create a (possibly distributed) data base for wiki instances that becomes a source of navigational information for [[WikiObjects]]."
+   },
+   "date": 1151876446001
+  },
+  {
+   "type": "add",
+   "id": "e299a018f1c6d316",
+   "item": {
+    "type": "markdown",
+    "id": "e299a018f1c6d316",
+    "text": "The information I'm most interested in is the location (url) of the page name list.  Why?  Because this is central to integrating information across multiple wikis.  With this information I could provide a service which adds the iconic 'sister-sites' links, like the ones on Ward's wiki, to any wiki I visit - and moreover I can choose which sister-sites I wish to see.  It's a step in allowing [[WikiObjects]] to extend basic wiki."
+   },
+   "after": "52219e278b88fd78",
+   "date": 1151876446002
+  },
+  {
+   "type": "add",
+   "id": "45492830adab55ad",
+   "item": {
+    "type": "markdown",
+    "id": "45492830adab55ad",
+    "text": "First then what information would it be nice to have about each wiki (please edit/modify).  Note that not all sysadmins will opt to provide info for all fields."
+   },
+   "after": "e299a018f1c6d316",
+   "date": 1151876446003
+  },
+  {
+   "type": "add",
+   "id": "aad2f156cfb67961",
+   "item": {
+    "type": "markdown",
+    "id": "aad2f156cfb67961",
+    "text": "- List moved to [[WikiWikiObject]]\n- Discussion of whether we want to support Xml moved to [[WikiObjectsXmlSupport]]\n- Discussion of how to use WikiWikiOvbject moved to [[WikiObjectUseCases]]"
+   },
+   "after": "45492830adab55ad",
+   "date": 1151876446004
+  }
+ ]
+}

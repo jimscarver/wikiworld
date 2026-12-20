@@ -1,0 +1,144 @@
+{
+ "title": "WikiObjectsXmlSupport",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1e0215b3d2a13bea",
+   "text": "Q: How relevant is Xml technology for [[WikiObjects]]?"
+  },
+  {
+   "type": "markdown",
+   "id": "619598d0bf986d12",
+   "text": "This discussion started on [[WikiInfoInXml]]."
+  },
+  {
+   "type": "markdown",
+   "id": "0e1db9fa110fa06a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "9ab52dacc5a264bb",
+   "text": "[[WikiObjects]] will benefit from a list of Wikis and information about them, but is it worth putting energy into supporting an Xml version of such a list?"
+  },
+  {
+   "type": "markdown",
+   "id": "96b61c0b4805db26",
+   "text": "It looks as if the page [[WikiWikiObject]] will itself provide the equivalent of an Xml DTD for [[WikiInfoInXml]], which is cool.  This means we might not want to or need to go down the Xml route at all===="
+  },
+  {
+   "type": "markdown",
+   "id": "b21d5f09b03f1d31",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "b29a327d7424b92c",
+   "text": "==Against supporting Xml: == * There is no need to.  [[WikiObjects]] can be made general enough. * We don't want to be 'tied' to a particular technology. * Xml is rather verbose. * Someone has to understand Xml and write those perl scripts to re-present WikiObject definitions as DTDs and Wiki Object Instances in Xml format."
+  },
+  {
+   "type": "markdown",
+   "id": "387fdb78dec2cf62",
+   "text": "==For supporting Xml: == * Xml support is built in to people's browsers, so we leverage existing technology rather than re-invent it. * Xml could give object users a mini-database facility from within their browsers without downloading any code.  (e.g. sorting, searching filtering and formatting lists). * We don't need all of the Xml technology to get something useful.  For example we can provide data in xml format almost as easily as already provided in html format - if we don't bother with making the DTD's work right to start out with. * Xml is becoming an established technology.  Features it already has may point us towards things we need to think about for [[WikiObjects]].  (for example 'do we need a standard for distinguishing instances of wiki class objects from the class definitions?'.  'What structural information is needed in a wiki object class definition?') * **We could provide it as an option without being 'tied' to it e.g. [[WikiWikiObject]].asXML could express a [[WikiWikiObject]] as XML**"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiObjectsXmlSupport",
+    "story": []
+   },
+   "date": 1151876446000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1e0215b3d2a13bea",
+   "item": {
+    "type": "markdown",
+    "id": "1e0215b3d2a13bea",
+    "text": "Q: How relevant is Xml technology for [[WikiObjects]]?"
+   },
+   "date": 1151876446001
+  },
+  {
+   "type": "add",
+   "id": "619598d0bf986d12",
+   "item": {
+    "type": "markdown",
+    "id": "619598d0bf986d12",
+    "text": "This discussion started on [[WikiInfoInXml]]."
+   },
+   "after": "1e0215b3d2a13bea",
+   "date": 1151876446002
+  },
+  {
+   "type": "add",
+   "id": "0e1db9fa110fa06a",
+   "item": {
+    "type": "markdown",
+    "id": "0e1db9fa110fa06a",
+    "text": "---"
+   },
+   "after": "619598d0bf986d12",
+   "date": 1151876446003
+  },
+  {
+   "type": "add",
+   "id": "9ab52dacc5a264bb",
+   "item": {
+    "type": "markdown",
+    "id": "9ab52dacc5a264bb",
+    "text": "[[WikiObjects]] will benefit from a list of Wikis and information about them, but is it worth putting energy into supporting an Xml version of such a list?"
+   },
+   "after": "0e1db9fa110fa06a",
+   "date": 1151876446004
+  },
+  {
+   "type": "add",
+   "id": "96b61c0b4805db26",
+   "item": {
+    "type": "markdown",
+    "id": "96b61c0b4805db26",
+    "text": "It looks as if the page [[WikiWikiObject]] will itself provide the equivalent of an Xml DTD for [[WikiInfoInXml]], which is cool.  This means we might not want to or need to go down the Xml route at all===="
+   },
+   "after": "9ab52dacc5a264bb",
+   "date": 1151876446005
+  },
+  {
+   "type": "add",
+   "id": "b21d5f09b03f1d31",
+   "item": {
+    "type": "markdown",
+    "id": "b21d5f09b03f1d31",
+    "text": "## =="
+   },
+   "after": "96b61c0b4805db26",
+   "date": 1151876446006
+  },
+  {
+   "type": "add",
+   "id": "b29a327d7424b92c",
+   "item": {
+    "type": "markdown",
+    "id": "b29a327d7424b92c",
+    "text": "==Against supporting Xml: == * There is no need to.  [[WikiObjects]] can be made general enough. * We don't want to be 'tied' to a particular technology. * Xml is rather verbose. * Someone has to understand Xml and write those perl scripts to re-present WikiObject definitions as DTDs and Wiki Object Instances in Xml format."
+   },
+   "after": "b21d5f09b03f1d31",
+   "date": 1151876446007
+  },
+  {
+   "type": "add",
+   "id": "387fdb78dec2cf62",
+   "item": {
+    "type": "markdown",
+    "id": "387fdb78dec2cf62",
+    "text": "==For supporting Xml: == * Xml support is built in to people's browsers, so we leverage existing technology rather than re-invent it. * Xml could give object users a mini-database facility from within their browsers without downloading any code.  (e.g. sorting, searching filtering and formatting lists). * We don't need all of the Xml technology to get something useful.  For example we can provide data in xml format almost as easily as already provided in html format - if we don't bother with making the DTD's work right to start out with. * Xml is becoming an established technology.  Features it already has may point us towards things we need to think about for [[WikiObjects]].  (for example 'do we need a standard for distinguishing instances of wiki class objects from the class definitions?'.  'What structural information is needed in a wiki object class definition?') * **We could provide it as an option without being 'tied' to it e.g. [[WikiWikiObject]].asXML could express a [[WikiWikiObject]] as XML**"
+   },
+   "after": "b29a327d7424b92c",
+   "date": 1151876446008
+  }
+ ]
+}

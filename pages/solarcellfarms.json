@@ -1,0 +1,1797 @@
+{
+ "title": "SolarCellFarms",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "11dd94fcba04d59d",
+   "text": "## Let's make Solar Cell Farms"
+  },
+  {
+   "type": "markdown",
+   "id": "3a4995a1fed4a9d1",
+   "text": "Why not use the excess energy from Hoover dam to start a solar cell farm in the desert.  Once we have a few square miles of solar cells we can make lots more from sand and sunshine.  At the same time we can create shade in the desert with power to support a thriving desert community."
+  },
+  {
+   "type": "markdown",
+   "id": "baf0d4d5a159ea79",
+   "text": "As solar power technology improves we sell the prior generation cells and excess production to provide solar power roofing for home and businesses."
+  },
+  {
+   "type": "markdown",
+   "id": "838460988df5cf21",
+   "text": "Ultimately through efficiency and solar power most of our homes and businesses can be energy self-sufficient and many can supply power back to the grid."
+  },
+  {
+   "type": "markdown",
+   "id": "f68a234f465a43eb",
+   "text": "Energy being a large part of much of the products and services we buy will become almost free, increasing the quality of life for us all."
+  },
+  {
+   "type": "markdown",
+   "id": "64384f0f33b992dd",
+   "text": "The farm can be replicated in the Sahara and other desert areas and extended beyond our planet to the moon and the [[MarsFrontier]]."
+  },
+  {
+   "type": "markdown",
+   "id": "ccdfe83bb8012924",
+   "text": "(Why not? What would the energy suppliers do if there was no more need for the Hoover dam?)"
+  },
+  {
+   "type": "markdown",
+   "id": "caea675e2a44b3d9",
+   "text": "## Not allowed"
+  },
+  {
+   "type": "markdown",
+   "id": "23e8e665fc289c8c",
+   "text": "Answer: The Power Baron Bullies would never allow it. Remember the [[GoldenRule]]."
+  },
+  {
+   "type": "markdown",
+   "id": "403488a27241b111",
+   "text": "## It's just a lack of will"
+  },
+  {
+   "type": "markdown",
+   "id": "952849f3a000629e",
+   "text": "It is more an economic problem and lack of vision than a technological one.  Every year solar cells gets cheaper and more efficient."
+  },
+  {
+   "type": "markdown",
+   "id": "30e142e24155864a",
+   "text": "Electricity from solar cell farms can provide local power and make hydrogen by electrolysis for storage, automotive and aircraft usage."
+  },
+  {
+   "type": "markdown",
+   "id": "8e23f1ad24f72d71",
+   "text": "Energy efficiency could be rewarded with energy credits, energy gluttony can be taxed to make energy virtually free when used wisely and help make a [[SustainableFuture]]."
+  },
+  {
+   "type": "markdown",
+   "id": "4d8dcb96385239aa",
+   "text": "--[[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "f8b20985651dc340",
+   "text": "## No room for it"
+  },
+  {
+   "type": "markdown",
+   "id": "40b1931a97cef21a",
+   "text": "Many of the technically knowledgeable claim that there isn't enough land area on the planet to provide power to the world, directly or just for electrolysis. Not even with 60% efficient solar cells (which is significantly higher then current photovotaic cells)."
+  },
+  {
+   "type": "markdown",
+   "id": "b62b7ca496265687",
+   "text": "Now, if we put huge orbital solar power plants in place, and beam down the power, that could be an answer to usable area issues. Space is big, and mostly empty. ;-)"
+  },
+  {
+   "type": "markdown",
+   "id": "616f4d1cc73bd1d2",
+   "text": "--StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "c2fdd175f6765891",
+   "text": "## Lots of room"
+  },
+  {
+   "type": "markdown",
+   "id": "0919350fc55dc586",
+   "text": "A 100 watt panel is about 10 square feet, that is about 500 kilowatts per acre or 278,784 kilowatts per square mile (almost 3 million 100 watt bulbs). 2 square miles would support over a billion kilowatt hours per year, meeting all the energy needs of about 100,000 people. The Sahara desert alone is 3.5 million square miles, enough for 175 billion people! I figure well under 5% of our desert areas and rooftops will be more than enough for the current world population in the foreseeable future. A rooftop alone is enough for responsible usage of electricity for the household in a temperate area."
+  },
+  {
+   "type": "markdown",
+   "id": "51e3e968d55b7b3b",
+   "text": "The primary cost of solar cell power is the energy required to grow the cells."
+  },
+  {
+   "type": "markdown",
+   "id": "f97f0fcbdb2c6132",
+   "text": "Fuel cells would also be needed to utilize energy stored as hydrogen when and where they are cost effective.  In the mean time, stored hydrogen can used directly as a fuel."
+  },
+  {
+   "type": "markdown",
+   "id": "f1106e58042fb3d0",
+   "text": "The initial investment in solar cell farms is a one time cost using the power your inventory of cells to make new cells.  Off peak excess power is a public resource we could use to create the required critical mass of cells needed."
+  },
+  {
+   "type": "markdown",
+   "id": "0ddf11caef4f387d",
+   "text": "We have a lot of technology to make efficient systems, and have tried many incentives, but unless we invest in core facilities to manufacture solar cells using solar energy, the economics will be marginal, not compelling."
+  },
+  {
+   "type": "markdown",
+   "id": "b327f09c215b17c0",
+   "text": "It may sound silly, but I see no logical reason it could not work, except we lack the will to do it."
+  },
+  {
+   "type": "markdown",
+   "id": "9250fb5619d01e2e",
+   "text": "## Power demands are going to jump largely"
+  },
+  {
+   "type": "markdown",
+   "id": "73b8c4f5fb80ed01",
+   "text": "That sounds interesting, but the world's current power needs are going to seriously skyrocket as India and China continue to modernize their lifestyle, and catch up with the Modern American or European lifestyle. That's our current power needs, increased by about 3 billion times. And as the world population grows, so will our energy usage."
+  },
+  {
+   "type": "markdown",
+   "id": "7d4d27807ffbdfcd",
+   "text": "> *the calculations are based on american usage levels*"
+  },
+  {
+   "type": "markdown",
+   "id": "7b99eb4e85427c08",
+   "text": "Moore's Law can be seen at work on our future power requirements as well. As we continue to advance our usage of electronics, and as our electronics continue to grow more sophisticated, we need to supply those electronics with more and more power. Until we top out at the ubiquitous network, our power demands will continue to grow beyond the rate of human population increase. That is certainly not the \"reasonable\" usage refer to in your prior posting."
+  },
+  {
+   "type": "markdown",
+   "id": "df5920ec1e6dd4ec",
+   "text": "> *the power requirement go down inversely with moore's law.  the increased use of electronics is balanced by lower energy requirements.*"
+  },
+  {
+   "type": "markdown",
+   "id": "458df6c5c3258563",
+   "text": "As for hydrogen, it's a dangerous item. You have to store it very cold, under high pressure. This means you have to allow for it to warm and expand. That means you have to let it vent, or you get an explosion. If you let it vent, you have to do special things to make sure you don't vent too much hydrogen at once, or you can easily get an extremely dangerous burn, which in turn could set off your storage bottle/facility. I've worked with cryogenics. You couldn't just have a tank of hydrogen lieing around your house. You cannot just have a bottle of hydrogen sitting in the trunk of your car (as your fuel source). You realize that the number of hydrogen cars that have blown, because they sat for a couple of days and their stored hydrogen vented, is a very significant percentage (last I read, it was almost 5%!). Consider that. If you don't **drive** your hydrogen powered car for a period of 2 or 3 days (ie, long weekend that you spend at home), your car blows up! Hydrogen is quite an explosive. Even a small tank of hydrogen can do significant damage. Hydrogen has to be handled very carefully."
+  },
+  {
+   "type": "markdown",
+   "id": "27049d51ac7b577e",
+   "text": "> *this applys only to liquified hydrogen, which can be handeled safely but indeed has issues, your car won't blow up, but the hydroden must be vented somewhere if you don't use it, and releasing it into the atmosphere could be detrimental to the ozone layer.  Presurized hydrogen tanks are less dangerous than gasoline and comparable to methane and propane storage in safety.  Metal hydride and nano storage are much safer than gasoline.*"
+  },
+  {
+   "type": "markdown",
+   "id": "bf5b1521beafa83d",
+   "text": "There is one very common substance that provides the same power as hydrogen. Do you know what that is? It's oil. Oil is a lot safer to handle. This is what makes swapping over to hydrogen from oil so difficult. Oil is easier to store, easier to handle, provides the same power, and cheaper to create or process into a usable form. If hydrogen generated 10 times the power of oil, we'd have swapped over to it long ago. But just generating the same amount of energy, being more dangerous, not storing as well... it is not going to happen by natural human behavior. Someone, such as large government, would have to force a change."
+  },
+  {
+   "type": "markdown",
+   "id": "d47c446e23b1f02c",
+   "text": "> *oil is much to valuable to burn.  hydrogen storage solutions are larger and heavier so tax on fuel oil is needed to encourage hydrogen usage.  not only does burning oil ruin our planet, we and denying future generations the valuable petrochemical potential we have only begun to discover.  the chemical richness of cude oil is wasted when we refine it to make fuel oil.*"
+  },
+  {
+   "type": "markdown",
+   "id": "f2cfea813f20452c",
+   "text": "On an industrial scale, we can safely handle hydrogen. But if you try to miniturize it to power individual houses, you are going to have serious problems, and the costs to handle and safeguard the hydrogen is going to reduce the value.  It's only in large scale, such as in power plants, that we will see efficency to make the system work."
+  },
+  {
+   "type": "markdown",
+   "id": "865d3b29d53f31a8",
+   "text": "> *yes, liquid hydrogen han only be handeled on an industrial scale except for limited applications involving continuous usage. but lower volume presurized storage is safe.  hydrogen from storage facilities can be piped at modest pressure much as natural gas is now.   hydrogen molecules are so small they would leak from most existing pipes, but much of the existing natural gas infastructure could be sealed and refitted to hold and transport hydrogen or at least hydrogen gas mixtures.  hydrogen also is hard to pipe because it it so light, but on the up side hydrogen piplines also store a lot of hydrogen for the same reason.  what many consider a big problem can actually help solve two problems at the same time.*"
+  },
+  {
+   "type": "markdown",
+   "id": "a87880fc7cdbd8cd",
+   "text": "Replace the coal, oil, and gas burning power stations with hydrogen burning power stations, that seem logical to me. But until we advance significantly in the handling of hydrogen itself, I'm not going to have a solar celled roof powering a hydrogen/oxygen generation system to power my house. If we concentrate on improving our hydrogen handling tech, maybe in 20 years. That seems doable to me. And it is worth doing, as the tech would be very useful for other places (such as Moon or Mars colonies). ;)"
+  },
+  {
+   "type": "markdown",
+   "id": "c059c9e75db2262d",
+   "text": "> today it may be easier to use an array of car batteries to store solar energy for night time use.  hydrogen is one of many alternatives for power storage which may not be viable for many application for a number of years. however, we have a lot of time before solar cell farms produce any excess energy at all since all the power will go into making more cells at low cost for quite some time."
+  },
+  {
+   "type": "markdown",
+   "id": "11139f989d09ec06",
+   "text": "However, a little published fact is that water itself is not a long-term sustainable/renewable resource. The earth loses a little bit of its water every day. Precisely how much is not known, but current science considers it to be more then the amount of water we gain from asteriods and bits of comets that the earth consumes everyday (obviously, further studies should be done to better quantify this). If we start splitting our H20, at what rate do we accelerate the loss of our water?"
+  },
+  {
+   "type": "markdown",
+   "id": "ed64800b18a39b0f",
+   "text": "Of course, in the early years, we wouldn't need to worry about the drying out of our world. Indeed, what to do with the freed oxygen, and how to safeguard the hydrogen better."
+  },
+  {
+   "type": "markdown",
+   "id": "890f2fcde186641b",
+   "text": "> *hydrogen only borrows the water while we store the hydrogen, we get all the water back when we use the hydrogen to make energy.  transporting the hydrogen in will be a greater issue initially*"
+  },
+  {
+   "type": "markdown",
+   "id": "1558288e5e3afb76",
+   "text": "Solar power is a better alternative then hydrogen or oil. It's free energy. But using it for a hydrogen powered world, that I disagree with. Hydrogen as a burnt fuel is not the answer. However, there are other things you can do with hydrogen then burn it. Many of those things could improve our power generation, reduce our pollution generation, and so would be a win. Also, remember that nothing is more permanent, then something temporary (especially if it involves a human government)."
+  },
+  {
+   "type": "markdown",
+   "id": "7c78f588e03dbbe2",
+   "text": "Fuel cells using hydrogen are also not the answer. But there are plenty of other fuel cell technologies that are quite promising."
+  },
+  {
+   "type": "markdown",
+   "id": "0c14bd83cbf0468b",
+   "text": "> *there is no one answer, hydrogen fuel cell work very well with metal hysride storage technologies and are being used succefully in vehicles and other applications. we can only expect their utility will improve.*"
+  },
+  {
+   "type": "markdown",
+   "id": "9ff0a8283105a042",
+   "text": "I'm for improving and advancing our power generation. But hydrogen won't be the answer for small on-site efforts (ie, cars, houses, garages, irrigation pumps, etc)."
+  },
+  {
+   "type": "markdown",
+   "id": "814d27b38253c98e",
+   "text": "> *i think you underestimate the value of hydrogen, but it is only part of the answer for using solar energy effectively.*"
+  },
+  {
+   "type": "markdown",
+   "id": "e93d34b689ba49cf",
+   "text": "Solar cells are getting better. Indeed, our solar cells already convert more light to energy then any plant. But solar cells are dependant on location and the local meteorology for how well they power. Unless, that is, we place the solar cells above the meteorology. And if we do that, we can even pick locations for those solar farms that are always lighted. Free power, much more consistant results, and working 100% of the time at converting sunlight to power (except for maintainence). That sounds the way for meeting our power needs."
+  },
+  {
+   "type": "markdown",
+   "id": "d5c64f6c583e9aa1",
+   "text": "> *unfortunately there is no sand (silicon) in nearby space (except on the moon) to make solar cells from.*"
+  },
+  {
+   "type": "markdown",
+   "id": "c5f2924632e3109f",
+   "text": "I don't think turning the Sahara into a solar cell farm is the long term answer. I don't think it's a short term answer, because you'd have to find some way of keeping your solar panels protected and functional despite the hazards (sand, sandstorms marring the protective surface of your cells, etc). The maintainence nightmare would be extreme. This is not to say that all deserts would be bad. There are other deserts that are much better suited for solar cell farms."
+  },
+  {
+   "type": "markdown",
+   "id": "6496189202623565",
+   "text": "> *wind storms are an issue, susspending the cells high above ground can help and allow habitation and transportation below in addition to chosing suitable areas.*"
+  },
+  {
+   "type": "markdown",
+   "id": "a46c78b5118069ee",
+   "text": "--StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "da37354964131a34",
+   "text": "> *[[JimScarver]]*"
+  },
+  {
+   "type": "markdown",
+   "id": "b8b7094092b9e4da",
+   "text": "## What's the correlation?"
+  },
+  {
+   "type": "markdown",
+   "id": "e383b9c2b03d9d2d",
+   "text": "I don't see that expanding technology has a direct correlation to rising global energy usage. While the global average may rise as countries enter the NewTechnologyAge, I don't believe that it will be as dramatic as you are describing. While additions to existing technology will raise energy usage, it seems to me that *further* advances make existing technology more efficient."
+  },
+  {
+   "type": "markdown",
+   "id": "fefd7c553df3c47a",
+   "text": "Solar Power is **not** a free energy source. Development, Construction, Maintenance, and Employment costs add up to quite a large sum. While it may be true that solar cells are getting more efficient, reliable, and cheaper; solar farms need their funding from somewhere, and it won't be from your average Joe citizen. Realistic funding will come from either federal or private repositories, and neither side is going to invest that sizable amount out of the goodness of their heart. Individual units powering separate houses are unrealistic as well, especially in industrial areas prone to acid rain corrosion. It would be naive to expect people to adopt individual solar units to power their houses, when the general costs outweigh that of conventional energy means. --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "eea88a02648b4055",
+   "text": "The energy needed to make the cells is the major cost.  If we had cheap cells the rest comes easy.  The average citizen backed the building of the golden gate bride, why not solar cell farms?  The energy required to jump start the process can be, almost free, off peak publicly owned hydroelectric. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "f038be969c090c30",
+   "text": "## Moore's Law"
+  },
+  {
+   "type": "markdown",
+   "id": "d3da3ddbacc934a5",
+   "text": "1) American and European usage of energy is growing at a fairly steep rate. As the rest of the world's population \"Americanizes\" their lifestyle, their usage of energy is increasing extremely. In 20 years, we will be using the energy that it would take 100 billion humans to use right now. Guess what it will be in 40 or 100 years, presuming we can make that kind of energy and nothing else changes?"
+  },
+  {
+   "type": "markdown",
+   "id": "95dd34bf877758d8",
+   "text": "2) Moore's Law is increasing, not decreasing, electricity usage. It's doing so through 2 aspects: a) More waste heat per circuit: The smaller you make your electronics, the more waste heat is being produced. As the circuitry gets smaller, it converts more of the power that passes through it into heat, versus larger circuitry. This means you need to supply **more**, not less, power to get the circuit to do useful work. This heat issue has become a critical issue for electrical engineers who are always looking at adding more transistors to increase computing capability. b) As computing power increases, computers are being added to more and more things. Like shoes, shirts, pants, cars, air filters, water heaters, toilets, etc etc etc. For a device like your car, which generates its own power via an IC engine, this doesn't draw from the main power grid. However, for a car that is battery powered, it does draw from the main power grid. Chips are going into everything, and most of those devices are drawing their power off the main grid. That means the main grid needs to create more power for them. This is why our power needs, per person, for those living in the Computer World, are growing faster then ever before. This trend will continue until we top out at some form of ubiquetious network."
+  },
+  {
+   "type": "markdown",
+   "id": "5a322cf029b2cdaa",
+   "text": "3) Any hydrogen stored must be made ventable. For cars, this is death and destruction to whatever is around them. Why? Because 50% of all cars are parked in a contained structure, or poorly ventilated areas! Think of all the commercial garages in a metro area. Then there's the car owner, who actually parks their car in their personal garage. It's well documented how several hydrogen powered test cars, when taken home and parked in the researchers own garages over the weekend, vented hydrogen (for various reasons), and that vented hydrogen, then exploded (destroying much property, including the car). It has been studied what effect hydrogen powered cars being parked in car parks, such as Logan Airport's Long Term Parking, would have. And that too was explosive due to too many vehicles venting hydrogen at once. Any system in which hydrogen is free at any point, is highly dangerous and has serious potentional for spontenaious burning that includes explosive risk or results. In addition, we can only store hydrogen efficently (at this time) in cold bottles. The initial studies of the US Transportation Department has determined that the amount of life and property damage would go up by at least tenfold if all cars were changed to use hydrogen, with their hydrogen cold stored. Why? Because the amount of energy that is unleashed in many accidents are enough to damage a cold storage tank, if not rupture it (with sparks). Those damaged bottles would eventually result in an explosive event. I've followed hydrogen for a long time. I've wondered most of my life why we couldn't set up a simple windmill farm or solar cell farm to process sea water into hydrogen and oxygen and use that to meet our energy needs. Our hydrogen handling knowledge and technology just isn't ready for stepping up to that level. Not yet. We need better materials, new construction techniques, and more reseach overall. This doesn't mean we could not look into these avenues for future possibilities. But hydrogen is not now, and I believe it will not be for at least 50 years, the answer to our earth bound needs. Not on a personal or small, on-site level."
+  },
+  {
+   "type": "markdown",
+   "id": "da928d832c4b0522",
+   "text": "Stored hydrogen is not as safe as methane or propane. It is much more dangerous. There are more issues of material degradation, as well as safe venting, to deal with. When a tank is first built, it's as safe. But as the tick-tocks go by, it becomes more dangerous. To safely handle hydrogen, you have to replace your equipment much more often... making hydrogen very pricy on maintainence, just for installition issues. Then there are the other issues around hydrogen that are unique to it. Methane and propane are significantly safer and easier to store and safely use."
+  },
+  {
+   "type": "markdown",
+   "id": "c56525f8934baba7",
+   "text": "Metal hydrides and nano-storage may prove to be effective. But considering how much sunshine people try to blow about hydrogen, I'll have to choose to not be very hopeful. Of course, you know what Benjamen Franklin said... expect the worst, and then you'll always be pleasantly surprised. ;-)"
+  },
+  {
+   "type": "markdown",
+   "id": "eae7012381d708fa",
+   "text": "4) What would you prefer to use oil for? And taxing oil? Why? Besides, you are against taxing on everything else. Why do you approve of taxing oil in this one instance? That isn't a consistant position."
+  },
+  {
+   "type": "markdown",
+   "id": "4fa885a89ce46b0b",
+   "text": "We can make all the oil we want. We can reclaim all the oil in all things. Check out: [http://www.changingworldtech.com/ http://www.changingworldtech.com/]"
+  },
+  {
+   "type": "markdown",
+   "id": "c533a54c161f83b3",
+   "text": "They have perfected the means to reduce anything into its interesting components. This means that we can reclaim all the hydrocarbons (oil!) out of anything. For instance:"
+  },
+  {
+   "type": "markdown",
+   "id": "0aa6df0425c6c1dd",
+   "text": "100 POUNDS OF: * PLASTIC BOTTLES: Clear (polyethylene terephthalate) and translucent (high-density polyethylene). Yields: 70 pounds oil, 16 pounds gas, 6 pounds carbon solids, 8 pounds water"
+  },
+  {
+   "type": "markdown",
+   "id": "d078d86594eb5d57",
+   "text": "- MUNICIPAL LIQUID WASTE: 75% sewage sludge, 25% grease-trap refuse. Yields: 26 pounds oil, 9 pounds gas, 8 pounds carbon and mineral solids, 57 pounds water."
+  },
+  {
+   "type": "markdown",
+   "id": "e2c03e29ce7eeac2",
+   "text": "- HEAVY OIL: Refinery residues, heavy crudes, and tar sands. Yields: 74 pounds oil, 17 pounds gas, 9 pounds carbon solids."
+  },
+  {
+   "type": "markdown",
+   "id": "ed222067db57192f",
+   "text": "- TIRES: all kinds, including standard rubber and steel-belted radials. Yields: 44 pounds oil, 10 pounds gas, 12 pounds carbon and metal solids, 4 pounds water"
+  },
+  {
+   "type": "markdown",
+   "id": "7dd61c1ea2e8c6d8",
+   "text": "- MEDICAL WASTE: Transfusion bags, needles and razor blades, and wet human waste. Yields: 65 pounds oil, 10 pounds gas, 5 pounds carbon and metal solids, 20 pounds water."
+  },
+  {
+   "type": "markdown",
+   "id": "623ba70197cfcf6e",
+   "text": "Everything is a carbon sink. And now we can economically unlock the power in it. ;-)"
+  },
+  {
+   "type": "markdown",
+   "id": "730a98831d6e98c6",
+   "text": "Also, you are making a logical mistake. Nothing is valuable, unless we know what we can do with it. I like to preserve and minimize our impact so that in the future, something that is valueless to us might be of value to our future selves or our future descendants. I feel that we should take the approach of archeologists, and preserve (leave alone) half of everything for the future. But a rock is only a rock until you discover it is actually coal and figure out that it burns well. We cannot allow fantastic images and visions of the future possibilities prevent us from doing anything. We have a responsibility to current selves, as well as our future selves and our future descendants, to live well and healthy, now and into the future. It is a difficult balance to strike, preserving our future potentional and health while living our present. But it is something we must do, as we are the parents of our future selves. Every parent has that duty: to look after themselves and their current charges while protecting and husbanding the future for our future children (selves and descendants)."
+  },
+  {
+   "type": "markdown",
+   "id": "7dd87a198ed61326",
+   "text": "5) (re: Industrial) There is no reason to pipe hydrogen to individual sites of usage, such as a house. The current power grid is more than capable of distributing the power, as is. For those generation sites that are not situated near a convinent water source, it is much safer to ship water then it is to ship hydrogen. Ship in the water via tankers or aqueducts, and split it at the major power generator station. Use standard electrical grids to distribute. Minimizes cost, and has the upside of not having to replace the majority of the infrastructure."
+  },
+  {
+   "type": "markdown",
+   "id": "241f4bafa903983c",
+   "text": "As I've said, I've thought about this for years. Ever since I learned that water is H20, and that if you split water, you get 2 things that burn nicely, making power, and results in (mostly) pure water."
+  },
+  {
+   "type": "markdown",
+   "id": "a7134bae414fb2f4",
+   "text": "6) (re: Solar Powered Cars) The problem with solar powered cars is that they would need batteries just to drive around. Most urban settings don't allow for significant sunlight. Much of city parking is sheltered from the sunlight. So many city dwellers that use electrical cars with solar celled skins would need to plug their cars in anyways, because where they park their cars at home or at work, would be too shaded to be effective for charging up their car. I do look forward to solar powered cars in the future, but not only do they need more effective solar skinning, we really need better batteries to hold the power they generate."
+  },
+  {
+   "type": "markdown",
+   "id": "e31ff43eafb66e36",
+   "text": "7) (re: Water) We do not get back all the water we use in a water - hydrogen - power - water cycle. Not all the hydrogen burned turns back into water. It is not a 100% efficent sustainable cycle. That's something that is always hidden away in the footnotes. Consider all the forms that hydrogen and oxygen can take, just by themselves. When you burn hydrogen (ie, let it rebond with oxygen), the majority of what you get, is water. But not all of it. The understanding I've been given is that you always lose a bit to other things, and some of that cannot be recovered. Ever. When you burn hydrogen in open air (ie, a shuttle launch), it gets worse on the amount of hydrogen that returns to water, as other chemicals get into the mix, resulting in by products/pollutions other then just water. I am not familiar with the full chemical chains that result, but we permanently lose water every time hydrogen is burnt in the open air. On the small scale we are currently doing, it isn't a noticable loss. But if we went over to a pure hydrogen economy, it would become measurable at some point in the future. This means that hydrogen can never be a permanent answer to man's power generation problems. And if it doesn't have the potential to be a permanent answer, then we should move on to something that does. Not everything has to generate the power of hydrogen to be a viable path. It helps, but we could accept a less powerful answer."
+  },
+  {
+   "type": "markdown",
+   "id": "65c996e7282cd76b",
+   "text": "8) I don't think solar power needs to use any hydrogen at all, other then the hydrogen that our handy star is fusing. I think hydrogen takes away from developing solar power into a more useful option, as it provides a distraction and offers the false promise of emptying our oceans of their water to power our modern convinences."
+  },
+  {
+   "type": "markdown",
+   "id": "d481b31a5aac4a2c",
+   "text": "9) There is loads of silicon around! Asteriods, comets, planetary bodies, floating free in space. Silicon, like oxygen, is everywhere in our universe."
+  },
+  {
+   "type": "markdown",
+   "id": "9d35b819c9f04e0a",
+   "text": "10) Free energy: Guess what, Ken! Solar power is free energy! Look at the states that haven't outlawed, through their regulations, private ownership of solar power generation. You will see that while it typically adds between 10K to 20K to a house's construction cost, the typical modern solar home recoups that cost between 3 to 5 years. It can pay for the entire house in 8 years (for close to optimal siting) to 14 years (for average siting). Consider that... by installing solar power on your house (to generate heat/hot water and power), it will pay for your new house in 14 years. Indeed, many solar powered friendly states will cut your mortage in half, for including solar heat and solar power on your new home. That isn't due to their desire to incentive you--- it's because in a well working home, you will be able to pay off the mortage sooner as you aren't wasting money on heating or power (and in a few states, you are getting paid for your excess energy by the local power company). Come to think of it, Ken, that isn't free energy. That's a revenue generator for you, or at least, a debt reduction energy. :-)"
+  },
+  {
+   "type": "markdown",
+   "id": "f0fe77a18f512150",
+   "text": "See, I'm not completely down. I just don't think we should detour through hydrogen. I think there are better answers, lurking about. Using hydrogen is at least as bad as using oil. And we aren't going to stop using oil, if we go for a world wide usage of hydrogen, because most of the world's hydrogen is generated by the world's oil companies! With them offering to source the hydrogen, we won't be able to get governments to buy into solar power farms. The world governments are already in the oil business (for the oil suppliers), or have such close ties to the world oil companies, that they aren't going to be willing to throw out their oil buddies. Therefore, it seems to me that hydrogen is not an answer, regardless if you plan on it being temporary or permanent."
+  },
+  {
+   "type": "markdown",
+   "id": "6257957b0c250403",
+   "text": "--StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "a1e29312a9471cdc",
+   "text": "## Articles"
+  },
+  {
+   "type": "markdown",
+   "id": "7e5c6a930715335a",
+   "text": "[http://www.njit.edu/publicinfo/pressreleases/release_720.php NJIT Campus Center Solar Technology]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SolarCellFarms",
+    "story": []
+   },
+   "date": 1151876440000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3a4995a1fed4a9d1",
+   "item": {
+    "type": "markdown",
+    "id": "3a4995a1fed4a9d1",
+    "text": "Why not use the excess energy from Hoover dam to start a solar cell farm in the desert.  Once we have a few square miles of solar cells we can make lots more from sand and sunshine.  At the same time we can create shade in the desert with power to support a thriving desert community."
+   },
+   "date": 1151876440001
+  },
+  {
+   "type": "add",
+   "id": "baf0d4d5a159ea79",
+   "item": {
+    "type": "markdown",
+    "id": "baf0d4d5a159ea79",
+    "text": "As solar power technology improves we sell the prior generation cells and excess production to provide solar power roofing for home and businesses."
+   },
+   "after": "3a4995a1fed4a9d1",
+   "date": 1151876440002
+  },
+  {
+   "type": "add",
+   "id": "838460988df5cf21",
+   "item": {
+    "type": "markdown",
+    "id": "838460988df5cf21",
+    "text": "Ultimately through efficiency and solar power most of our homes and businesses can be energy self-sufficient and many can supply power back to the grid."
+   },
+   "after": "baf0d4d5a159ea79",
+   "date": 1151876440003
+  },
+  {
+   "type": "add",
+   "id": "f68a234f465a43eb",
+   "item": {
+    "type": "markdown",
+    "id": "f68a234f465a43eb",
+    "text": "Energy being a large part of much of the products and services we buy will become almost free, increasing the quality of life for us all."
+   },
+   "after": "838460988df5cf21",
+   "date": 1151876440004
+  },
+  {
+   "type": "add",
+   "id": "64384f0f33b992dd",
+   "item": {
+    "type": "markdown",
+    "id": "64384f0f33b992dd",
+    "text": "The farm can be replicated in the Sahara and other desert areas and extended beyond our planet to the moon and the [[MarsFrontier]]."
+   },
+   "after": "f68a234f465a43eb",
+   "date": 1151876440005
+  },
+  {
+   "type": "add",
+   "id": "ccdfe83bb8012924",
+   "item": {
+    "type": "markdown",
+    "id": "ccdfe83bb8012924",
+    "text": "(Why not? What would the energy suppliers do if there was no more need for the Hoover dam?)"
+   },
+   "after": "64384f0f33b992dd",
+   "date": 1151876440006
+  },
+  {
+   "type": "add",
+   "id": "caea675e2a44b3d9",
+   "item": {
+    "type": "markdown",
+    "id": "caea675e2a44b3d9",
+    "text": "---"
+   },
+   "after": "ccdfe83bb8012924",
+   "date": 1151876440007
+  },
+  {
+   "type": "add",
+   "id": "23e8e665fc289c8c",
+   "item": {
+    "type": "markdown",
+    "id": "23e8e665fc289c8c",
+    "text": "Answer: The Power Baron Bullies would never allow it. Remember the [[GoldenRule]]."
+   },
+   "after": "caea675e2a44b3d9",
+   "date": 1151876440008
+  },
+  {
+   "type": "add",
+   "id": "403488a27241b111",
+   "item": {
+    "type": "markdown",
+    "id": "403488a27241b111",
+    "text": "---"
+   },
+   "after": "23e8e665fc289c8c",
+   "date": 1151876440009
+  },
+  {
+   "type": "add",
+   "id": "952849f3a000629e",
+   "item": {
+    "type": "markdown",
+    "id": "952849f3a000629e",
+    "text": "It is more an economic problem and lack of vision than a technological one.  Every year solar cells gets cheaper and more efficient."
+   },
+   "after": "403488a27241b111",
+   "date": 1151876440010
+  },
+  {
+   "type": "add",
+   "id": "30e142e24155864a",
+   "item": {
+    "type": "markdown",
+    "id": "30e142e24155864a",
+    "text": "Electricity from solar cell farms can provide local power and make hydrogen by electrolysis for storage, automotive and aircraft usage."
+   },
+   "after": "952849f3a000629e",
+   "date": 1151876440011
+  },
+  {
+   "type": "add",
+   "id": "8e23f1ad24f72d71",
+   "item": {
+    "type": "markdown",
+    "id": "8e23f1ad24f72d71",
+    "text": "Energy efficiency could be rewarded with energy credits, energy gluttony can be taxed to make energy virtually free when used wisely and help make a [[SustainableFuture]]."
+   },
+   "after": "30e142e24155864a",
+   "date": 1151876440012
+  },
+  {
+   "type": "add",
+   "id": "4d8dcb96385239aa",
+   "item": {
+    "type": "markdown",
+    "id": "4d8dcb96385239aa",
+    "text": "--JimScarver"
+   },
+   "after": "8e23f1ad24f72d71",
+   "date": 1151876440013
+  },
+  {
+   "type": "add",
+   "id": "f8b20985651dc340",
+   "item": {
+    "type": "markdown",
+    "id": "f8b20985651dc340",
+    "text": "---"
+   },
+   "after": "4d8dcb96385239aa",
+   "date": 1151876440014
+  },
+  {
+   "type": "add",
+   "id": "40b1931a97cef21a",
+   "item": {
+    "type": "markdown",
+    "id": "40b1931a97cef21a",
+    "text": "Many of the technically knowledgeable claim that there isn't enough land area on the planet to provide power to the world, directly or just for electrolysis. Not even with 60% efficient solar cells (which is significantly higher then current photovotaic cells)."
+   },
+   "after": "f8b20985651dc340",
+   "date": 1151876440015
+  },
+  {
+   "type": "add",
+   "id": "b62b7ca496265687",
+   "item": {
+    "type": "markdown",
+    "id": "b62b7ca496265687",
+    "text": "Now, if we put huge orbital solar power plants in place, and beam down the power, that could be an answer to usable area issues. Space is big, and mostly empty. ;-)"
+   },
+   "after": "40b1931a97cef21a",
+   "date": 1151876440016
+  },
+  {
+   "type": "add",
+   "id": "616f4d1cc73bd1d2",
+   "item": {
+    "type": "markdown",
+    "id": "616f4d1cc73bd1d2",
+    "text": "--StarPilot"
+   },
+   "after": "b62b7ca496265687",
+   "date": 1151876440017
+  },
+  {
+   "type": "add",
+   "id": "c2fdd175f6765891",
+   "item": {
+    "type": "markdown",
+    "id": "c2fdd175f6765891",
+    "text": "---"
+   },
+   "after": "616f4d1cc73bd1d2",
+   "date": 1151876440018
+  },
+  {
+   "type": "add",
+   "id": "0919350fc55dc586",
+   "item": {
+    "type": "markdown",
+    "id": "0919350fc55dc586",
+    "text": "A 100 watt panel is about 10 square feet, that is about 500 kilowatts per acre or 278,784 kilowatts per square mile (almost 3 million 100 watt bulbs). 2 square miles would support over a billion kilowatt hours per year, meeting all the energy needs of about 100,000 people. The Sahara desert alone id 3.5 million square miles, enough for 175 billion people==== I figure well under 5% of our desert areas and rooftops will be more than enough for the current world population in the foreseeable future. A rooftop alone is enough for responsible usage of electricity for the household in a temperate area."
+   },
+   "after": "c2fdd175f6765891",
+   "date": 1151876440019
+  },
+  {
+   "type": "add",
+   "id": "929d59252c823575",
+   "item": {
+    "type": "markdown",
+    "id": "929d59252c823575",
+    "text": "## =="
+   },
+   "after": "0919350fc55dc586",
+   "date": 1151876440020
+  },
+  {
+   "type": "add",
+   "id": "51e3e968d55b7b3b",
+   "item": {
+    "type": "markdown",
+    "id": "51e3e968d55b7b3b",
+    "text": "The primary cost of solar cell power is the energy required to grow the cells."
+   },
+   "after": "929d59252c823575",
+   "date": 1151876440021
+  },
+  {
+   "type": "add",
+   "id": "f97f0fcbdb2c6132",
+   "item": {
+    "type": "markdown",
+    "id": "f97f0fcbdb2c6132",
+    "text": "Fuel cells would also be needed to utilize energy stored as hydrogen when and where they are cost effective.  In the mean time, stored hydrogen can used directly as a fuel."
+   },
+   "after": "51e3e968d55b7b3b",
+   "date": 1151876440022
+  },
+  {
+   "type": "add",
+   "id": "f1106e58042fb3d0",
+   "item": {
+    "type": "markdown",
+    "id": "f1106e58042fb3d0",
+    "text": "The initial investment in solar cell farms is a one time cost using the power your inventory of cells to make new cells.  Off peak excess power is a public resource we could use to create the required critical mass of cells needed."
+   },
+   "after": "f97f0fcbdb2c6132",
+   "date": 1151876440023
+  },
+  {
+   "type": "add",
+   "id": "0ddf11caef4f387d",
+   "item": {
+    "type": "markdown",
+    "id": "0ddf11caef4f387d",
+    "text": "We have a lot of technology to to make efficient systems, and have tried many incentives, but unless we invest in core facilities to manufacture solar cells using solar energy, the economics will be marginal, not compelling."
+   },
+   "after": "f1106e58042fb3d0",
+   "date": 1151876440024
+  },
+  {
+   "type": "add",
+   "id": "b327f09c215b17c0",
+   "item": {
+    "type": "markdown",
+    "id": "b327f09c215b17c0",
+    "text": "It may sound silly, but  I see no logical reason it could not work, except we lack the will to do it."
+   },
+   "after": "0ddf11caef4f387d",
+   "date": 1151876440025
+  },
+  {
+   "type": "add",
+   "id": "9250fb5619d01e2e",
+   "item": {
+    "type": "markdown",
+    "id": "9250fb5619d01e2e",
+    "text": "---"
+   },
+   "after": "b327f09c215b17c0",
+   "date": 1151876440026
+  },
+  {
+   "type": "add",
+   "id": "73b8c4f5fb80ed01",
+   "item": {
+    "type": "markdown",
+    "id": "73b8c4f5fb80ed01",
+    "text": "That sounds interesting, but the world's current power needs are going to seriously skyrocket as India and China continue to modernize their lifestyle, and catch up with the Modern American or European lifestyle. That's our current power needs, increased by about 3 billion times. And as the world population grows, so will our energy usage. *the calculations are based on american usage levels*"
+   },
+   "after": "9250fb5619d01e2e",
+   "date": 1151876440027
+  },
+  {
+   "type": "add",
+   "id": "7d4d27807ffbdfcd",
+   "item": {
+    "type": "markdown",
+    "id": "7d4d27807ffbdfcd",
+    "text": "Moore's Law can be seen at work on our future power requirements as well. As we continue to advance our usage of electronics, and as our electronics continue to grow more sophisticated, we need to supply those electronics with more and more power. Until we top out at the ubiquitous network, our power demands will continue to grow beyond the rate of human population increase. That is certainly not the \"reasonable\" usage refer to in your prior posting. *the power requirement go down inversely with moore's law.  the increased use of electronics is balanced by lower energy requirements.*"
+   },
+   "after": "73b8c4f5fb80ed01",
+   "date": 1151876440028
+  },
+  {
+   "type": "add",
+   "id": "7b99eb4e85427c08",
+   "item": {
+    "type": "markdown",
+    "id": "7b99eb4e85427c08",
+    "text": "As for hydrogen, it's a dangerous item. You have to store it very cold, under high pressure. This means you have to allow for it to warm and expand. That means you have to let it vent, or you get an explosion. If you let it vent, you have to do special things to make sure you don't vent too much hydrogen at once, or you can easily get an extremely dangerous burn, which in turn could set off your storage bottle/facility. I've worked with cryogenics. You couldn't just have a tank of hydrogen lieing around your house. You cannot just have a bottle of hydrogen sitting in the trunk of your car (as your fuel source). You realize that the number of hydrogen cars that have blown, because they sat for a couple of days and their stored hydrogen vented, is a very significant percentage (last I read, it was almost 5%====). Consider that. If you don't **drive** your hydrogen powered car for a period of 2 or 3 days (ie, long weekend that you spend at home), your car blows up! Hydrogen is quite an explosive. Even a small tank of hydrogen can do significant damage. Hydrogen has to be handled very carefully."
+   },
+   "after": "7d4d27807ffbdfcd",
+   "date": 1151876440029
+  },
+  {
+   "type": "add",
+   "id": "df5920ec1e6dd4ec",
+   "item": {
+    "type": "markdown",
+    "id": "df5920ec1e6dd4ec",
+    "text": "## =="
+   },
+   "after": "7b99eb4e85427c08",
+   "date": 1151876440030
+  },
+  {
+   "type": "add",
+   "id": "458df6c5c3258563",
+   "item": {
+    "type": "markdown",
+    "id": "458df6c5c3258563",
+    "text": "> *this applys only to liquified hydrogen, which can be handeled safely but indeed has issues, your car won't blow up, but the hydroden must be vented somewhere if you don't use it, and releasing it into the atmosphere could be detrimental to the ozone layer.  Presurized hydrogen tanks are less dangerous than gasoline and comparable to methane and propane storage in safety.  Metal hydride and nano storage are much safer than gasoline.*  "
+   },
+   "after": "df5920ec1e6dd4ec",
+   "date": 1151876440031
+  },
+  {
+   "type": "add",
+   "id": "27049d51ac7b577e",
+   "item": {
+    "type": "markdown",
+    "id": "27049d51ac7b577e",
+    "text": "There is one very common substance that provides the same power as hydrogen. Do you know what that is? It's oil. Oil is a lot safer to handle. This is what makes swapping over to hydrogen from oil so difficult. Oil is easier to store, easier to handle, provides the same power, and cheaper to create or process into a usable form. If hydrogen generated 10 times the power of oil, we'd have swapped over to it long ago. But just generating the same amount of energy, being more dangerous, not storing as well... it is not going to happen by natural human behavior. Someone, such as large government, would have to force a change. *oil is much to valuable to burn.  hydrogen storage solutions are larger and heavier so tax on fuel oil is needed to encourage hydrogen usage.  not only does burning oil ruin our planet, we and denying future generations the valuable petrochemical potential we have only being to discover.  the chemical richness of cude oil is wasted when we refine it to make fuel oil.*"
+   },
+   "after": "458df6c5c3258563",
+   "date": 1151876440032
+  },
+  {
+   "type": "add",
+   "id": "bf5b1521beafa83d",
+   "item": {
+    "type": "markdown",
+    "id": "bf5b1521beafa83d",
+    "text": "On an industrial scale, we can safely handle hydrogen. But if you try to miniturize it to power individual houses, you are going to have serious problems, and the costs to handle and safeguard the hydrogen is going to reduce the value.  It's only in large scale, such as in power plants, that we will see efficency to make the system work. *yes, liquid hydrogen han only be handeled on an industrial scale except for limited applications involving continuous usage. but lower volume presurized storage is safe.  hydrogen from storage facilities can be piped at modest pressure mush as natural gas is now.   hydrogen molecules are so small they would leak from most existing pipes, but much of the existing natural gas infastructure could be sealed and refitted to hold and transport hydrogen or at least hydrogen gas mixtures.  hydrogen also is hard to pipe because it it so light, but on the up side hydrogen piplines also store a lot of hydrogen for the same reason.  what many consider a big problem can actually help solve two problems at the same time.*"
+   },
+   "after": "27049d51ac7b577e",
+   "date": 1151876440033
+  },
+  {
+   "type": "add",
+   "id": "d47c446e23b1f02c",
+   "item": {
+    "type": "markdown",
+    "id": "d47c446e23b1f02c",
+    "text": "Replace the coal, oil, and gas burning power stations with hydrogen burning power stations, that seem logical to me. But until we advance significantly in the handling of hydrogen itself, I'm not going to have a solar celled roof powering a hydrogen/oxygen generation system to power my house. If we concentrate on improving our hydrogen handling tech, maybe in 20 years. That seems doable to me. And it is worth doing, as the tech would be very useful for other places (such as Moon or Mars colonies). ;) today it may be easier to use an array of car batteries to store solar energy for night time use.  hydrogen is one of many alternatives for power storage which may not be viable for many application for a number of years. however, we have a lot of time before solar cell farms produce any excess energy at all since all the power will go into making more cells at low cost for quite some time._"
+   },
+   "after": "bf5b1521beafa83d",
+   "date": 1151876440034
+  },
+  {
+   "type": "add",
+   "id": "11139f989d09ec06",
+   "item": {
+    "type": "markdown",
+    "id": "11139f989d09ec06",
+    "text": "However, a little published fact is that water itself is not a long-term sustainable/renewable resource. The earth loses a little bit of its water every day. Precisely how much is not known, but current science considers it to be more then the amount of water we gain from asteriods and bits of comets that the earth consumes everyday (obviously, further studies should be done to better quantify this). If we start splitting our H20, at what rate do we accelerate the loss of our water?"
+   },
+   "after": "d47c446e23b1f02c",
+   "date": 1151876440035
+  },
+  {
+   "type": "add",
+   "id": "ed64800b18a39b0f",
+   "item": {
+    "type": "markdown",
+    "id": "ed64800b18a39b0f",
+    "text": "Of course, in the early years, we wouldn't need to worry about the drying out of our world. Indeed, what to do with the freed oxygen, and how to safeguard the hydrogen better. *hydrogen only borrows the water while we store the hydrogen, we get all the water back when we use the hydrogen to make energy.  transporting the hydrogen in will be a greater issue initially*"
+   },
+   "after": "11139f989d09ec06",
+   "date": 1151876440036
+  },
+  {
+   "type": "add",
+   "id": "1558288e5e3afb76",
+   "item": {
+    "type": "markdown",
+    "id": "1558288e5e3afb76",
+    "text": "Solar power is a better alternative then hydrogen or oil. It's free energy. But using it for a hydrogen powered world, that I disagree with. Hydrogen as a burnt fuel is not the answer. However, there are other things you can do with hydrogen then burn it. Many of those things could improve our power generation, reduce our pollution generation, and so would be a win. Also, remember that nothing is more permanent, then something temporary (especially if it involves a human government)."
+   },
+   "after": "ed64800b18a39b0f",
+   "date": 1151876440037
+  },
+  {
+   "type": "add",
+   "id": "7c78f588e03dbbe2",
+   "item": {
+    "type": "markdown",
+    "id": "7c78f588e03dbbe2",
+    "text": "Fuel cells using hydrogen are also not the answer. But there are plenty of other fuel cell technologies that are quite promising. *there is no one answer, hydrogen fuel cell work very well with metal hysride storage technologies and are being used succefully in vehicles and other applications. we can only expect their utility will improve.*"
+   },
+   "after": "1558288e5e3afb76",
+   "date": 1151876440038
+  },
+  {
+   "type": "add",
+   "id": "0c14bd83cbf0468b",
+   "item": {
+    "type": "markdown",
+    "id": "0c14bd83cbf0468b",
+    "text": "I'm for improving and advancing our power generation. But hydrogen won't be the answer for small on-site efforts (ie, cars, houses, garages, irrigation pumps, etc). *i think you underestimate the value of hydrogen, but it is only part of the answer for using solar energy effectively.*"
+   },
+   "after": "7c78f588e03dbbe2",
+   "date": 1151876440039
+  },
+  {
+   "type": "add",
+   "id": "9ff0a8283105a042",
+   "item": {
+    "type": "markdown",
+    "id": "9ff0a8283105a042",
+    "text": "Solar cells are getting better. Indeed, our solar cells already convert more light to energy then any plant. But solar cells are dependant on location and the local meteorology for how well they power. Unless, that is, we place the solar cells above the meteorology. And if we do that, we can even pick locations for those solar farms that are always lighted. Free power, much more consistant results, and working 100% of the time at converting sunlight to power (except for maintainence). That sounds the way for meeting our power needs. *unfortunately there is no sand (silicon) in nearby space (except on the moon) to make solar cells from.*"
+   },
+   "after": "0c14bd83cbf0468b",
+   "date": 1151876440040
+  },
+  {
+   "type": "add",
+   "id": "814d27b38253c98e",
+   "item": {
+    "type": "markdown",
+    "id": "814d27b38253c98e",
+    "text": "I don't think turning the Sahara into a solar cell farm is the long term answer. I don't think it's a short term answer, because you'd have to find some way of keeping your solar panels protected and functional despite the hazards (sand, sandstorms marring the protective surface of your cells, etc). The maintainence nightmare would be extreme. This is not to say that all deserts would be bad. There are other deserts that are much better suited for solar cell farms. *wind storms are an issue, susspending the cells high above ground can help and allow habitation and transportation below in addition to chosing suiable areas.* --StarPilot *[[JimScarver]]*"
+   },
+   "after": "9ff0a8283105a042",
+   "date": 1151876440041
+  },
+  {
+   "type": "add",
+   "id": "e93d34b689ba49cf",
+   "item": {
+    "type": "markdown",
+    "id": "e93d34b689ba49cf",
+    "text": "---"
+   },
+   "after": "814d27b38253c98e",
+   "date": 1151876440042
+  },
+  {
+   "type": "add",
+   "id": "e383b9c2b03d9d2d",
+   "item": {
+    "type": "markdown",
+    "id": "e383b9c2b03d9d2d",
+    "text": "I don't see that expanding technology has a direct correlation to rising global energy usage. While the global average may rise as countries enter the NewTechnologyAge, I don't believe that it will be as dramatic as you are describing. While additions to existing technology will raise energy usage, it seems to me that *further* advances make existing technology more efficient."
+   },
+   "after": "e93d34b689ba49cf",
+   "date": 1151876440043
+  },
+  {
+   "type": "add",
+   "id": "fefd7c553df3c47a",
+   "item": {
+    "type": "markdown",
+    "id": "fefd7c553df3c47a",
+    "text": "Solar Power is **not** a free energy source. Development, Construction, Maintenance, and Employment costs add up to quite a large sum. While it may be true that solar cells are getting more efficient, reliable, and cheaper; solar farms need their funding from somewhere, and it won't be from your average Joe citizen. Realistic funding will come from either federal or private repositories, and neither side is going to invest that sizable amount out of the goodness of their heart. Individual units powering separate houses are unrealistic as well, especially in industrial areas prone to acid rain corrosion. It would be naive to expect people to adopt individual solar units to power their houses, when the general costs outweigh that of conventional energy means. --KenSchry"
+   },
+   "after": "e383b9c2b03d9d2d",
+   "date": 1151876440044
+  },
+  {
+   "type": "add",
+   "id": "eea88a02648b4055",
+   "item": {
+    "type": "markdown",
+    "id": "eea88a02648b4055",
+    "text": "The energy needed to make the cells is the major cost.  If we had cheap cells the rest comes easy.  The average citizen backed the building of the golden gate bride, why not solar cell farms?  The energy required to jump start the process can be, almost free, off peak publicly owned hydroelectric. -- [[JimScarver]]"
+   },
+   "after": "fefd7c553df3c47a",
+   "date": 1151876440045
+  },
+  {
+   "type": "add",
+   "id": "f038be969c090c30",
+   "item": {
+    "type": "markdown",
+    "id": "f038be969c090c30",
+    "text": "---"
+   },
+   "after": "eea88a02648b4055",
+   "date": 1151876440046
+  },
+  {
+   "type": "add",
+   "id": "d3da3ddbacc934a5",
+   "item": {
+    "type": "markdown",
+    "id": "d3da3ddbacc934a5",
+    "text": "1) American and European usage of energy is growing at a fairly steep rate. As the rest of the world's population \"Americanizes\" their lifestyle, their usage of energy is increasing extremely. In 20 years, we will be using the energy that it would take 100 billion humans to use right now. Guess what it will be in 40 or 100 years, presuming we can make that kind of energy and nothing else changes?"
+   },
+   "after": "f038be969c090c30",
+   "date": 1151876440047
+  },
+  {
+   "type": "add",
+   "id": "95dd34bf877758d8",
+   "item": {
+    "type": "markdown",
+    "id": "95dd34bf877758d8",
+    "text": "2) Moore's Law is increasing, not decreasing, electricity usage. It's doing so through 2 aspects: a) More waste heat per circuit: The smaller you make your electronics, the more waste heat is being produced==== As the circuitry gets smaller, it converts more of the power that passes through it into heat, versus larger circuitry. This means you need to supply **more**, not less, power to get the circuit to do useful work. This heat issue has become a critical issue for electrical engineers who are always looking at adding more transistors to increase computing capability."
+   },
+   "after": "d3da3ddbacc934a5",
+   "date": 1151876440048
+  },
+  {
+   "type": "add",
+   "id": "5a322cf029b2cdaa",
+   "item": {
+    "type": "markdown",
+    "id": "5a322cf029b2cdaa",
+    "text": "## =="
+   },
+   "after": "95dd34bf877758d8",
+   "date": 1151876440049
+  },
+  {
+   "type": "add",
+   "id": "7ef1550c13a6fd7e",
+   "item": {
+    "type": "markdown",
+    "id": "7ef1550c13a6fd7e",
+    "text": "b) As computing power increases, computers are being added to more and more things. Like shoes, shirts, pants, cars, air filters, water heaters, toilets, etc etc etc. For a device like your car, which generates its own power via an IC engine, this doesn't draw from the main power grid. However, for a car that is battery powered, it does draw from the main power grid. Chips are going into everything, and most of those devices are drawing their power off the main grid. That means the main grid needs to create more power for them. This is why our power needs, per person, for those living in the Computer World, are growing faster then ever before. This trend will continue until we top out at some form of ubiquetious network."
+   },
+   "after": "5a322cf029b2cdaa",
+   "date": 1151876440050
+  },
+  {
+   "type": "add",
+   "id": "17d82573909ff0a8",
+   "item": {
+    "type": "markdown",
+    "id": "17d82573909ff0a8",
+    "text": "3) Any hydrogen stored must be made ventable. For cars, this is death and destruction to whatever is around them. Why? Because 50% of all cars are parked in a contained structure, or poorly ventilated areas==== Think of all the commercial garages in a metro area. Then there's the car owner, who actually parks their car in their personal garage. It's well documented how several hydrogen powered test cars, when taken home and parked in the researchers own garages over the weekend, vented hydrogen (for various reasons), and that vented hydrogen, then exploded (destroying much property, including the car). It has been studied what effect hydrogen powered cars being parked in car parks, such as Logan Airport's Long Term Parking, would have. And that too was explosive due to too many vehicles venting hydrogen at once. Any system in which hydrogen is free at any point, is highly dangerous and has serious potentional for spontenaious burning that includes explosive risk or results. In addition, we can only store hydrogen efficently (at this time) in cold bottles. The initial studies of the US Transportation Department has determined that the amount of life and property damage would go up by at least tenfold if all cars were changed to use hydrogen, with their hydrogen cold stored. Why? Because the amount of energy that is unleashed in many accidents are enough to damage a cold storage tank, if not rupture it (with sparks). Those damaged bottles would eventually result in an explosive event. I've followed hydrogen for a long time. I've wondered most of my life why we couldn't set up a simple windmill farm or solar cell farm to process sea water into hydrogen and oxygen and use that to meet our energy needs. Our hydrogen handling knowledge and technology just isn't ready for stepping up to that level. Not yet. We need better materials, new construction techniques, and more reseach overall. This doesn't mean we could not look into these avenues for future possibilities. But hydrogen is not now, and I believe it will not be for at least 50 years, the answer to our earth bound needs. Not on a personal or small, on-site level."
+   },
+   "after": "7ef1550c13a6fd7e",
+   "date": 1151876440051
+  },
+  {
+   "type": "add",
+   "id": "ceebfb724274802b",
+   "item": {
+    "type": "markdown",
+    "id": "ceebfb724274802b",
+    "text": "## =="
+   },
+   "after": "17d82573909ff0a8",
+   "date": 1151876440052
+  },
+  {
+   "type": "add",
+   "id": "da928d832c4b0522",
+   "item": {
+    "type": "markdown",
+    "id": "da928d832c4b0522",
+    "text": "Stored hydrogen is not as safe as methane or propane. It is much more dangerous. There are more issues of material degradation, as well as safe venting, to deal with. When a tank is first built, it's as safe. But as the tick-tocks go by, it becomes more dangerous. To safely handle hydrogen, you have to replace your equipment much more often... making hydrogen very pricy on maintainence, just for installition issues. Then there are the other issues around hydrogen that are unique to it. Methane and propane are significantly safer and easier to store and safely use."
+   },
+   "after": "ceebfb724274802b",
+   "date": 1151876440053
+  },
+  {
+   "type": "add",
+   "id": "c56525f8934baba7",
+   "item": {
+    "type": "markdown",
+    "id": "c56525f8934baba7",
+    "text": "Metal hydrides and nano-storage may prove to be effective. But considering how much sunshine people try to blow about hydrogen, I'll have to choose to not be very hopeful. Of course, you know what Benjamen Franklin said... expect the worst, and then you'll always be pleasantly surprised. ;-)"
+   },
+   "after": "da928d832c4b0522",
+   "date": 1151876440054
+  },
+  {
+   "type": "add",
+   "id": "eae7012381d708fa",
+   "item": {
+    "type": "markdown",
+    "id": "eae7012381d708fa",
+    "text": "4) What would you prefer to use oil for? And taxing oil? Why? Besides, you are against taxing on everything else. Why do you approve of taxing oil in this one instance? That isn't a consistant position."
+   },
+   "after": "c56525f8934baba7",
+   "date": 1151876440055
+  },
+  {
+   "type": "add",
+   "id": "4fa885a89ce46b0b",
+   "item": {
+    "type": "markdown",
+    "id": "4fa885a89ce46b0b",
+    "text": "We can make all the oil we want. We can reclaim all the oil in all things. Check out: [http://www.changingworldtech.com/ http://www.changingworldtech.com/] They have perfected the means to reduce anything into its interesting components. This means that we can reclaim all the hydrocarbons (oil====) out of anything. For instance:"
+   },
+   "after": "eae7012381d708fa",
+   "date": 1151876440056
+  },
+  {
+   "type": "add",
+   "id": "c533a54c161f83b3",
+   "item": {
+    "type": "markdown",
+    "id": "c533a54c161f83b3",
+    "text": "## =="
+   },
+   "after": "4fa885a89ce46b0b",
+   "date": 1151876440057
+  },
+  {
+   "type": "add",
+   "id": "0aa6df0425c6c1dd",
+   "item": {
+    "type": "markdown",
+    "id": "0aa6df0425c6c1dd",
+    "text": "100 POUNDS OF: * PLASTIC BOTTLES: Clear (polyethylene terephthalate) and translucent (high-density polyethylene). Yields: 70 pounds oil, 16 pounds gas, 6 pounds carbon solids, 8 pounds water"
+   },
+   "after": "c533a54c161f83b3",
+   "date": 1151876440058
+  },
+  {
+   "type": "add",
+   "id": "d078d86594eb5d57",
+   "item": {
+    "type": "markdown",
+    "id": "d078d86594eb5d57",
+    "text": "- MUNICIPAL LIQUID WASTE: 75% sewage sludge, 25% grease-trap refuse. Yields: 26 pounds oil, 9 pounds gas, 8 pounds carbon and mineral solids, 57 pounds water."
+   },
+   "after": "0aa6df0425c6c1dd",
+   "date": 1151876440059
+  },
+  {
+   "type": "add",
+   "id": "e2c03e29ce7eeac2",
+   "item": {
+    "type": "markdown",
+    "id": "e2c03e29ce7eeac2",
+    "text": "- HEAVY OIL: Refinery residues, heavy crudes, and tar sands. Yields: 74 pounds oil, 17 pounds gas, 9 pounds carbon solids."
+   },
+   "after": "d078d86594eb5d57",
+   "date": 1151876440060
+  },
+  {
+   "type": "add",
+   "id": "ed222067db57192f",
+   "item": {
+    "type": "markdown",
+    "id": "ed222067db57192f",
+    "text": "- TIRES: all kinds, including standard rubber and steel-belted radials. Yields: 44 pounds oil, 10 pounds gas, 12 pounds carbon and metal solids, 4 pounds water"
+   },
+   "after": "e2c03e29ce7eeac2",
+   "date": 1151876440061
+  },
+  {
+   "type": "add",
+   "id": "7dd61c1ea2e8c6d8",
+   "item": {
+    "type": "markdown",
+    "id": "7dd61c1ea2e8c6d8",
+    "text": "- MEDICAL WASTE: Transfusion bags, needles and razor blades, and wet human waste. Yields: 65 pounds oil, 10 pounds gas, 5 pounds carbon and metal solids, 20 pounds water."
+   },
+   "after": "ed222067db57192f",
+   "date": 1151876440062
+  },
+  {
+   "type": "add",
+   "id": "623ba70197cfcf6e",
+   "item": {
+    "type": "markdown",
+    "id": "623ba70197cfcf6e",
+    "text": "Everything is a carbon sink. And now we can economically unlock the power in it. ;-)"
+   },
+   "after": "7dd61c1ea2e8c6d8",
+   "date": 1151876440063
+  },
+  {
+   "type": "add",
+   "id": "730a98831d6e98c6",
+   "item": {
+    "type": "markdown",
+    "id": "730a98831d6e98c6",
+    "text": "Also, you are making a logical mistake. Nothing is valuable, unless we know what we can do with it. I like to preserve and minimize our impact so that in the future, something that is valueless to us might be of value to our future selves or our future descendants. I feel that we should take the approach of archeologists, and preserve (leave alone) half of everything for the future. But a rock is only a rock until you discover it is actually coal and figure out that it burns well. We cannot allow fantastic images and visions of the future possibilities prevent us from doing anything. We have a responsibility to current selves, as well as our future selves and our future descendants, to live well and healthy, now and into the future. It is a difficult balance to strike, preserving our future potentional and health while living our present. But it is something we must do, as we are the parents of our future selves. Every parent has that duty: to look after themselves and their current charges while protecting and husbanding the future for our future children (selves and descendants)."
+   },
+   "after": "623ba70197cfcf6e",
+   "date": 1151876440064
+  },
+  {
+   "type": "add",
+   "id": "7dd87a198ed61326",
+   "item": {
+    "type": "markdown",
+    "id": "7dd87a198ed61326",
+    "text": "5) (re: Industrial) There is no reason to pipe hydrogen to individual sites of usage, such as a house. The current power grid is more than capable of distributing the power, as is. For those generation sites that are not situated near a convinent water source, it is much safer to ship water then it is to ship hydrogen. Ship in the water via tankers or aqeducts, and split it at the major power generator station. Use standard electrical grids to distribute. Minimizes cost, and has the upside of not having to replace the majority of the infrastructure."
+   },
+   "after": "730a98831d6e98c6",
+   "date": 1151876440065
+  },
+  {
+   "type": "add",
+   "id": "241f4bafa903983c",
+   "item": {
+    "type": "markdown",
+    "id": "241f4bafa903983c",
+    "text": "As I've said, I've thought about this for years. Ever since I learned that water is H20, and that if you split water, you get 2 things that burn nicely, making power, and results in (mostly) pure water."
+   },
+   "after": "7dd87a198ed61326",
+   "date": 1151876440066
+  },
+  {
+   "type": "add",
+   "id": "a7134bae414fb2f4",
+   "item": {
+    "type": "markdown",
+    "id": "a7134bae414fb2f4",
+    "text": "6) (re: Solar Powered Cars) The problem with solar powered cars is that they would need batteries just to drive around. Most urban settings don't allow for significant sunlight. Much of city parking is sheltered from the sunlight. So many city dwellers that use electrical cars with solar celled skins would need to plug their cars in anyways, because where they park their cars at home or at work, would be too shaded to be effective for charging up their car. I do look forward to solar powered cars in the future, but not only do they need more effective solar skinning, we really need better batteries to hold the power they generate."
+   },
+   "after": "241f4bafa903983c",
+   "date": 1151876440067
+  },
+  {
+   "type": "add",
+   "id": "e31ff43eafb66e36",
+   "item": {
+    "type": "markdown",
+    "id": "e31ff43eafb66e36",
+    "text": "7) (re: Water) We do not get back all the water we use in a water - hydrogen - power - water cycle. Not all the hydrogen burned turns back into water. It is not a 100% efficent sustainable cycle. That's something that is always hidden away in the footnotes. Consider all the forms that hydrogen and oxygen can take, just by themselves. When you burn hydrogen (ie, let it rebond with oxygen), the majority of what you get, is water. But not all of it. The understanding I've been given is that you always lose a bit to other things, and some of that cannot be recovered. Ever. When you burn hydrogen in open air (ie, a shuttle launch), it gets worse on the amount of hydrogen that returns to water, as other chemicals get into the mix, resulting in by products/pollutions other then just water. I am not familiar with the full chemical chains that result, but we permanently lose water every time hydrogen is burnt in the open air. On the small scale we are currently doing, it isn't a noticable loss. But if we went over to a pure hydrogen economy, it would become measurable at some point in the future. This means that hydrogen can never be a permanent answer to man's power generation problems. And if it doesn't have the potential to be a permanent answer, then we should move on to something that does. Not everything has to generate the power of hydrogen to be a viable path. It helps, but we could accept a less powerful answer."
+   },
+   "after": "a7134bae414fb2f4",
+   "date": 1151876440068
+  },
+  {
+   "type": "add",
+   "id": "65c996e7282cd76b",
+   "item": {
+    "type": "markdown",
+    "id": "65c996e7282cd76b",
+    "text": "8) I don't think solar power needs to use any hydrogen at all, other then the hydrogen that our handy star is fusing. I think hydrogen takes away from developing solar power into a more useful option, as it provides a distraction and offers the false promise of emptying our oceans of their water to power our modern convinences."
+   },
+   "after": "e31ff43eafb66e36",
+   "date": 1151876440069
+  },
+  {
+   "type": "add",
+   "id": "d481b31a5aac4a2c",
+   "item": {
+    "type": "markdown",
+    "id": "d481b31a5aac4a2c",
+    "text": "9) There is loads of silicon around==== Asteriods, comets, planetary bodies, floating free in space. Silicon, like oxygen, is everywhere in our universe."
+   },
+   "after": "65c996e7282cd76b",
+   "date": 1151876440070
+  },
+  {
+   "type": "add",
+   "id": "9d35b819c9f04e0a",
+   "item": {
+    "type": "markdown",
+    "id": "9d35b819c9f04e0a",
+    "text": "## =="
+   },
+   "after": "d481b31a5aac4a2c",
+   "date": 1151876440071
+  },
+  {
+   "type": "add",
+   "id": "f0fe77a18f512150",
+   "item": {
+    "type": "markdown",
+    "id": "f0fe77a18f512150",
+    "text": "10) Free energy: Guess what, Ken==== Solar power is free energy! Look at the states that haven't outlawed, through their regulations, private ownership of solar power generation. You will see that while it typically adds between 10K to 20K to a house's construction cost, the typical modern solar home recoups that cost between 3 to 5 years. It can pay for the entire house in 8 years (for close to optimal siting) to 14 years (for average siting). Consider that... by installing solar power on your house (to generate heat/hot water and power), it will pay for your new house in 14 years. Indeed, many solar powered friendly states will cut your mortage in half, for including solar heat and solar power on your new home. That isn't due to their desire to incentive you... it's because in a well working home, you will be able to pay off the mortage sooner as you aren't wasting money on heating or power (and in a few states, you are getting paid for your excess energy by the local power company). Come to think of it, Ken, that isn't free energy. That's a revenue generator for you, or at least, a debt reduction energy. :-)"
+   },
+   "after": "9d35b819c9f04e0a",
+   "date": 1151876440072
+  },
+  {
+   "type": "add",
+   "id": "7e0501b706b579ad",
+   "item": {
+    "type": "markdown",
+    "id": "7e0501b706b579ad",
+    "text": "## =="
+   },
+   "after": "f0fe77a18f512150",
+   "date": 1151876440073
+  },
+  {
+   "type": "add",
+   "id": "b933b3853727d57c",
+   "item": {
+    "type": "markdown",
+    "id": "b933b3853727d57c",
+    "text": "See, I'm not completely down. I just don't think we should detour through hydrogen. I think there are better answers, lurking about. Using hydrogen is at least as bad as using oil. And we aren't going to stop using oil, if we go for a world wide usage of hydrogen, because most of the world's hydrogen is generated by the world's oil companies==== With them offering to source the hydrogen, we won't be able to get governments to buy into solar power farms. The world governments are already in the oil business (for the oil suppliers), or have such close ties to the world oil companies, that they aren't going to be willing to throw out their oil buddies. Therefore, it seems to me that hydrogen is not an answer, regardless if you plan on it being temporary or permanent."
+   },
+   "after": "7e0501b706b579ad",
+   "date": 1151876440074
+  },
+  {
+   "type": "add",
+   "id": "90f1fc5dcb3be9ed",
+   "item": {
+    "type": "markdown",
+    "id": "90f1fc5dcb3be9ed",
+    "text": "## =="
+   },
+   "after": "b933b3853727d57c",
+   "date": 1151876440075
+  },
+  {
+   "type": "add",
+   "id": "6257957b0c250403",
+   "item": {
+    "type": "markdown",
+    "id": "6257957b0c250403",
+    "text": "--StarPilot"
+   },
+   "after": "90f1fc5dcb3be9ed",
+   "date": 1151876440076
+  },
+  {
+   "type": "add",
+   "id": "a1e29312a9471cdc",
+   "item": {
+    "type": "markdown",
+    "id": "a1e29312a9471cdc",
+    "text": "---"
+   },
+   "after": "6257957b0c250403",
+   "date": 1151876440077
+  },
+  {
+   "type": "add",
+   "id": "7e5c6a930715335a",
+   "item": {
+    "type": "markdown",
+    "id": "7e5c6a930715335a",
+    "text": "**Articles**: [http://www.njit.edu/publicinfo/press*releases/release*720.php http://www.njit.edu/publicinfo/press*releases/release*720.php] NJIT Campus Center Solar Technology"
+   },
+   "after": "a1e29312a9471cdc",
+   "date": 1151876440078
+  },
+  {
+   "type": "add",
+   "id": "11dd94fcba04d59d",
+   "item": {
+    "type": "markdown",
+    "id": "11dd94fcba04d59d",
+    "text": "## Let's make Solar Cell Farms"
+   },
+   "date": 1153257293000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "caea675e2a44b3d9",
+   "item": {
+    "type": "markdown",
+    "id": "caea675e2a44b3d9",
+    "text": "## Not allowed"
+   },
+   "date": 1153257293001
+  },
+  {
+   "type": "edit",
+   "id": "403488a27241b111",
+   "item": {
+    "type": "markdown",
+    "id": "403488a27241b111",
+    "text": "## It's just a lack of will"
+   },
+   "date": 1153257293002
+  },
+  {
+   "type": "edit",
+   "id": "4d8dcb96385239aa",
+   "item": {
+    "type": "markdown",
+    "id": "4d8dcb96385239aa",
+    "text": "--[[JimScarver]]"
+   },
+   "date": 1153257293003
+  },
+  {
+   "type": "edit",
+   "id": "f8b20985651dc340",
+   "item": {
+    "type": "markdown",
+    "id": "f8b20985651dc340",
+    "text": "## No room for it"
+   },
+   "date": 1153257293004
+  },
+  {
+   "type": "edit",
+   "id": "c2fdd175f6765891",
+   "item": {
+    "type": "markdown",
+    "id": "c2fdd175f6765891",
+    "text": "## Lots of room"
+   },
+   "date": 1153257293005
+  },
+  {
+   "type": "edit",
+   "id": "0919350fc55dc586",
+   "item": {
+    "type": "markdown",
+    "id": "0919350fc55dc586",
+    "text": "A 100 watt panel is about 10 square feet, that is about 500 kilowatts per acre or 278,784 kilowatts per square mile (almost 3 million 100 watt bulbs). 2 square miles would support over a billion kilowatt hours per year, meeting all the energy needs of about 100,000 people. The Sahara desert alone is 3.5 million square miles, enough for 175 billion people! I figure well under 5% of our desert areas and rooftops will be more than enough for the current world population in the foreseeable future. A rooftop alone is enough for responsible usage of electricity for the household in a temperate area."
+   },
+   "date": 1153257293006
+  },
+  {
+   "type": "remove",
+   "id": "929d59252c823575",
+   "date": 1153257293007
+  },
+  {
+   "type": "edit",
+   "id": "0ddf11caef4f387d",
+   "item": {
+    "type": "markdown",
+    "id": "0ddf11caef4f387d",
+    "text": "We have a lot of technology to make efficient systems, and have tried many incentives, but unless we invest in core facilities to manufacture solar cells using solar energy, the economics will be marginal, not compelling."
+   },
+   "date": 1153257293008
+  },
+  {
+   "type": "edit",
+   "id": "b327f09c215b17c0",
+   "item": {
+    "type": "markdown",
+    "id": "b327f09c215b17c0",
+    "text": "It may sound silly, but I see no logical reason it could not work, except we lack the will to do it."
+   },
+   "date": 1153257293009
+  },
+  {
+   "type": "edit",
+   "id": "9250fb5619d01e2e",
+   "item": {
+    "type": "markdown",
+    "id": "9250fb5619d01e2e",
+    "text": "## Power demands are going to jump largely"
+   },
+   "date": 1153257293010
+  },
+  {
+   "type": "edit",
+   "id": "73b8c4f5fb80ed01",
+   "item": {
+    "type": "markdown",
+    "id": "73b8c4f5fb80ed01",
+    "text": "That sounds interesting, but the world's current power needs are going to seriously skyrocket as India and China continue to modernize their lifestyle, and catch up with the Modern American or European lifestyle. That's our current power needs, increased by about 3 billion times. And as the world population grows, so will our energy usage."
+   },
+   "date": 1153257293011
+  },
+  {
+   "type": "edit",
+   "id": "7d4d27807ffbdfcd",
+   "item": {
+    "type": "markdown",
+    "id": "7d4d27807ffbdfcd",
+    "text": "> *the calculations are based on american usage levels*"
+   },
+   "date": 1153257293012
+  },
+  {
+   "type": "edit",
+   "id": "7b99eb4e85427c08",
+   "item": {
+    "type": "markdown",
+    "id": "7b99eb4e85427c08",
+    "text": "Moore's Law can be seen at work on our future power requirements as well. As we continue to advance our usage of electronics, and as our electronics continue to grow more sophisticated, we need to supply those electronics with more and more power. Until we top out at the ubiquitous network, our power demands will continue to grow beyond the rate of human population increase. That is certainly not the \"reasonable\" usage refer to in your prior posting."
+   },
+   "date": 1153257293013
+  },
+  {
+   "type": "edit",
+   "id": "df5920ec1e6dd4ec",
+   "item": {
+    "type": "markdown",
+    "id": "df5920ec1e6dd4ec",
+    "text": "> *the power requirement go down inversely with moore's law.  the increased use of electronics is balanced by lower energy requirements.*"
+   },
+   "date": 1153257293014
+  },
+  {
+   "type": "edit",
+   "id": "458df6c5c3258563",
+   "item": {
+    "type": "markdown",
+    "id": "458df6c5c3258563",
+    "text": "As for hydrogen, it's a dangerous item. You have to store it very cold, under high pressure. This means you have to allow for it to warm and expand. That means you have to let it vent, or you get an explosion. If you let it vent, you have to do special things to make sure you don't vent too much hydrogen at once, or you can easily get an extremely dangerous burn, which in turn could set off your storage bottle/facility. I've worked with cryogenics. You couldn't just have a tank of hydrogen lieing around your house. You cannot just have a bottle of hydrogen sitting in the trunk of your car (as your fuel source). You realize that the number of hydrogen cars that have blown, because they sat for a couple of days and their stored hydrogen vented, is a very significant percentage (last I read, it was almost 5%!). Consider that. If you don't **drive** your hydrogen powered car for a period of 2 or 3 days (ie, long weekend that you spend at home), your car blows up! Hydrogen is quite an explosive. Even a small tank of hydrogen can do significant damage. Hydrogen has to be handled very carefully."
+   },
+   "date": 1153257293015
+  },
+  {
+   "type": "edit",
+   "id": "27049d51ac7b577e",
+   "item": {
+    "type": "markdown",
+    "id": "27049d51ac7b577e",
+    "text": "> *this applys only to liquified hydrogen, which can be handeled safely but indeed has issues, your car won't blow up, but the hydroden must be vented somewhere if you don't use it, and releasing it into the atmosphere could be detrimental to the ozone layer.  Presurized hydrogen tanks are less dangerous than gasoline and comparable to methane and propane storage in safety.  Metal hydride and nano storage are much safer than gasoline.*"
+   },
+   "date": 1153257293016
+  },
+  {
+   "type": "edit",
+   "id": "bf5b1521beafa83d",
+   "item": {
+    "type": "markdown",
+    "id": "bf5b1521beafa83d",
+    "text": "There is one very common substance that provides the same power as hydrogen. Do you know what that is? It's oil. Oil is a lot safer to handle. This is what makes swapping over to hydrogen from oil so difficult. Oil is easier to store, easier to handle, provides the same power, and cheaper to create or process into a usable form. If hydrogen generated 10 times the power of oil, we'd have swapped over to it long ago. But just generating the same amount of energy, being more dangerous, not storing as well... it is not going to happen by natural human behavior. Someone, such as large government, would have to force a change."
+   },
+   "date": 1153257293017
+  },
+  {
+   "type": "edit",
+   "id": "d47c446e23b1f02c",
+   "item": {
+    "type": "markdown",
+    "id": "d47c446e23b1f02c",
+    "text": "> *oil is much to valuable to burn.  hydrogen storage solutions are larger and heavier so tax on fuel oil is needed to encourage hydrogen usage.  not only does burning oil ruin our planet, we and denying future generations the valuable petrochemical potential we have only begun to discover.  the chemical richness of cude oil is wasted when we refine it to make fuel oil.*"
+   },
+   "date": 1153257293018
+  },
+  {
+   "type": "add",
+   "id": "f2cfea813f20452c",
+   "item": {
+    "type": "markdown",
+    "id": "f2cfea813f20452c",
+    "text": "On an industrial scale, we can safely handle hydrogen. But if you try to miniturize it to power individual houses, you are going to have serious problems, and the costs to handle and safeguard the hydrogen is going to reduce the value.  It's only in large scale, such as in power plants, that we will see efficency to make the system work."
+   },
+   "after": "d47c446e23b1f02c",
+   "date": 1153257293019
+  },
+  {
+   "type": "add",
+   "id": "865d3b29d53f31a8",
+   "item": {
+    "type": "markdown",
+    "id": "865d3b29d53f31a8",
+    "text": "> *yes, liquid hydrogen han only be handeled on an industrial scale except for limited applications involving continuous usage. but lower volume presurized storage is safe.  hydrogen from storage facilities can be piped at modest pressure much as natural gas is now.   hydrogen molecules are so small they would leak from most existing pipes, but much of the existing natural gas infastructure could be sealed and refitted to hold and transport hydrogen or at least hydrogen gas mixtures.  hydrogen also is hard to pipe because it it so light, but on the up side hydrogen piplines also store a lot of hydrogen for the same reason.  what many consider a big problem can actually help solve two problems at the same time.*"
+   },
+   "after": "f2cfea813f20452c",
+   "date": 1153257293020
+  },
+  {
+   "type": "add",
+   "id": "a87880fc7cdbd8cd",
+   "item": {
+    "type": "markdown",
+    "id": "a87880fc7cdbd8cd",
+    "text": "Replace the coal, oil, and gas burning power stations with hydrogen burning power stations, that seem logical to me. But until we advance significantly in the handling of hydrogen itself, I'm not going to have a solar celled roof powering a hydrogen/oxygen generation system to power my house. If we concentrate on improving our hydrogen handling tech, maybe in 20 years. That seems doable to me. And it is worth doing, as the tech would be very useful for other places (such as Moon or Mars colonies). ;)"
+   },
+   "after": "865d3b29d53f31a8",
+   "date": 1153257293021
+  },
+  {
+   "type": "add",
+   "id": "c059c9e75db2262d",
+   "item": {
+    "type": "markdown",
+    "id": "c059c9e75db2262d",
+    "text": "> today it may be easier to use an array of car batteries to store solar energy for night time use.  hydrogen is one of many alternatives for power storage which may not be viable for many application for a number of years. however, we have a lot of time before solar cell farms produce any excess energy at all since all the power will go into making more cells at low cost for quite some time."
+   },
+   "after": "a87880fc7cdbd8cd",
+   "date": 1153257293022
+  },
+  {
+   "type": "edit",
+   "id": "ed64800b18a39b0f",
+   "item": {
+    "type": "markdown",
+    "id": "ed64800b18a39b0f",
+    "text": "Of course, in the early years, we wouldn't need to worry about the drying out of our world. Indeed, what to do with the freed oxygen, and how to safeguard the hydrogen better."
+   },
+   "date": 1153257293023
+  },
+  {
+   "type": "add",
+   "id": "890f2fcde186641b",
+   "item": {
+    "type": "markdown",
+    "id": "890f2fcde186641b",
+    "text": "> *hydrogen only borrows the water while we store the hydrogen, we get all the water back when we use the hydrogen to make energy.  transporting the hydrogen in will be a greater issue initially*"
+   },
+   "after": "ed64800b18a39b0f",
+   "date": 1153257293024
+  },
+  {
+   "type": "edit",
+   "id": "7c78f588e03dbbe2",
+   "item": {
+    "type": "markdown",
+    "id": "7c78f588e03dbbe2",
+    "text": "Fuel cells using hydrogen are also not the answer. But there are plenty of other fuel cell technologies that are quite promising."
+   },
+   "date": 1153257293025
+  },
+  {
+   "type": "edit",
+   "id": "0c14bd83cbf0468b",
+   "item": {
+    "type": "markdown",
+    "id": "0c14bd83cbf0468b",
+    "text": "> *there is no one answer, hydrogen fuel cell work very well with metal hysride storage technologies and are being used succefully in vehicles and other applications. we can only expect their utility will improve.*"
+   },
+   "date": 1153257293026
+  },
+  {
+   "type": "edit",
+   "id": "9ff0a8283105a042",
+   "item": {
+    "type": "markdown",
+    "id": "9ff0a8283105a042",
+    "text": "I'm for improving and advancing our power generation. But hydrogen won't be the answer for small on-site efforts (ie, cars, houses, garages, irrigation pumps, etc)."
+   },
+   "date": 1153257293027
+  },
+  {
+   "type": "edit",
+   "id": "814d27b38253c98e",
+   "item": {
+    "type": "markdown",
+    "id": "814d27b38253c98e",
+    "text": "> *i think you underestimate the value of hydrogen, but it is only part of the answer for using solar energy effectively.*"
+   },
+   "date": 1153257293028
+  },
+  {
+   "type": "edit",
+   "id": "e93d34b689ba49cf",
+   "item": {
+    "type": "markdown",
+    "id": "e93d34b689ba49cf",
+    "text": "Solar cells are getting better. Indeed, our solar cells already convert more light to energy then any plant. But solar cells are dependant on location and the local meteorology for how well they power. Unless, that is, we place the solar cells above the meteorology. And if we do that, we can even pick locations for those solar farms that are always lighted. Free power, much more consistant results, and working 100% of the time at converting sunlight to power (except for maintainence). That sounds the way for meeting our power needs."
+   },
+   "date": 1153257293029
+  },
+  {
+   "type": "add",
+   "id": "d5c64f6c583e9aa1",
+   "item": {
+    "type": "markdown",
+    "id": "d5c64f6c583e9aa1",
+    "text": "> *unfortunately there is no sand (silicon) in nearby space (except on the moon) to make solar cells from.*"
+   },
+   "after": "e93d34b689ba49cf",
+   "date": 1153257293030
+  },
+  {
+   "type": "add",
+   "id": "c5f2924632e3109f",
+   "item": {
+    "type": "markdown",
+    "id": "c5f2924632e3109f",
+    "text": "I don't think turning the Sahara into a solar cell farm is the long term answer. I don't think it's a short term answer, because you'd have to find some way of keeping your solar panels protected and functional despite the hazards (sand, sandstorms marring the protective surface of your cells, etc). The maintainence nightmare would be extreme. This is not to say that all deserts would be bad. There are other deserts that are much better suited for solar cell farms."
+   },
+   "after": "d5c64f6c583e9aa1",
+   "date": 1153257293031
+  },
+  {
+   "type": "add",
+   "id": "6496189202623565",
+   "item": {
+    "type": "markdown",
+    "id": "6496189202623565",
+    "text": "> *wind storms are an issue, susspending the cells high above ground can help and allow habitation and transportation below in addition to chosing suitable areas.*"
+   },
+   "after": "c5f2924632e3109f",
+   "date": 1153257293032
+  },
+  {
+   "type": "add",
+   "id": "a46c78b5118069ee",
+   "item": {
+    "type": "markdown",
+    "id": "a46c78b5118069ee",
+    "text": "--StarPilot"
+   },
+   "after": "6496189202623565",
+   "date": 1153257293033
+  },
+  {
+   "type": "add",
+   "id": "da37354964131a34",
+   "item": {
+    "type": "markdown",
+    "id": "da37354964131a34",
+    "text": "> *[[JimScarver]]*"
+   },
+   "after": "a46c78b5118069ee",
+   "date": 1153257293034
+  },
+  {
+   "type": "add",
+   "id": "b8b7094092b9e4da",
+   "item": {
+    "type": "markdown",
+    "id": "b8b7094092b9e4da",
+    "text": "## What's the correlation?"
+   },
+   "after": "da37354964131a34",
+   "date": 1153257293035
+  },
+  {
+   "type": "edit",
+   "id": "f038be969c090c30",
+   "item": {
+    "type": "markdown",
+    "id": "f038be969c090c30",
+    "text": "## Moore's Law"
+   },
+   "date": 1153257293036
+  },
+  {
+   "type": "edit",
+   "id": "95dd34bf877758d8",
+   "item": {
+    "type": "markdown",
+    "id": "95dd34bf877758d8",
+    "text": "2) Moore's Law is increasing, not decreasing, electricity usage. It's doing so through 2 aspects: a) More waste heat per circuit: The smaller you make your electronics, the more waste heat is being produced. As the circuitry gets smaller, it converts more of the power that passes through it into heat, versus larger circuitry. This means you need to supply **more**, not less, power to get the circuit to do useful work. This heat issue has become a critical issue for electrical engineers who are always looking at adding more transistors to increase computing capability. b) As computing power increases, computers are being added to more and more things. Like shoes, shirts, pants, cars, air filters, water heaters, toilets, etc etc etc. For a device like your car, which generates its own power via an IC engine, this doesn't draw from the main power grid. However, for a car that is battery powered, it does draw from the main power grid. Chips are going into everything, and most of those devices are drawing their power off the main grid. That means the main grid needs to create more power for them. This is why our power needs, per person, for those living in the Computer World, are growing faster then ever before. This trend will continue until we top out at some form of ubiquetious network."
+   },
+   "date": 1153257293037
+  },
+  {
+   "type": "edit",
+   "id": "5a322cf029b2cdaa",
+   "item": {
+    "type": "markdown",
+    "id": "5a322cf029b2cdaa",
+    "text": "3) Any hydrogen stored must be made ventable. For cars, this is death and destruction to whatever is around them. Why? Because 50% of all cars are parked in a contained structure, or poorly ventilated areas! Think of all the commercial garages in a metro area. Then there's the car owner, who actually parks their car in their personal garage. It's well documented how several hydrogen powered test cars, when taken home and parked in the researchers own garages over the weekend, vented hydrogen (for various reasons), and that vented hydrogen, then exploded (destroying much property, including the car). It has been studied what effect hydrogen powered cars being parked in car parks, such as Logan Airport's Long Term Parking, would have. And that too was explosive due to too many vehicles venting hydrogen at once. Any system in which hydrogen is free at any point, is highly dangerous and has serious potentional for spontenaious burning that includes explosive risk or results. In addition, we can only store hydrogen efficently (at this time) in cold bottles. The initial studies of the US Transportation Department has determined that the amount of life and property damage would go up by at least tenfold if all cars were changed to use hydrogen, with their hydrogen cold stored. Why? Because the amount of energy that is unleashed in many accidents are enough to damage a cold storage tank, if not rupture it (with sparks). Those damaged bottles would eventually result in an explosive event. I've followed hydrogen for a long time. I've wondered most of my life why we couldn't set up a simple windmill farm or solar cell farm to process sea water into hydrogen and oxygen and use that to meet our energy needs. Our hydrogen handling knowledge and technology just isn't ready for stepping up to that level. Not yet. We need better materials, new construction techniques, and more reseach overall. This doesn't mean we could not look into these avenues for future possibilities. But hydrogen is not now, and I believe it will not be for at least 50 years, the answer to our earth bound needs. Not on a personal or small, on-site level."
+   },
+   "date": 1153257293038
+  },
+  {
+   "type": "remove",
+   "id": "7ef1550c13a6fd7e",
+   "date": 1153257293039
+  },
+  {
+   "type": "remove",
+   "id": "17d82573909ff0a8",
+   "date": 1153257293040
+  },
+  {
+   "type": "remove",
+   "id": "ceebfb724274802b",
+   "date": 1153257293041
+  },
+  {
+   "type": "edit",
+   "id": "4fa885a89ce46b0b",
+   "item": {
+    "type": "markdown",
+    "id": "4fa885a89ce46b0b",
+    "text": "We can make all the oil we want. We can reclaim all the oil in all things. Check out: [http://www.changingworldtech.com/ http://www.changingworldtech.com/]"
+   },
+   "date": 1153257293042
+  },
+  {
+   "type": "edit",
+   "id": "c533a54c161f83b3",
+   "item": {
+    "type": "markdown",
+    "id": "c533a54c161f83b3",
+    "text": "They have perfected the means to reduce anything into its interesting components. This means that we can reclaim all the hydrocarbons (oil!) out of anything. For instance:"
+   },
+   "date": 1153257293043
+  },
+  {
+   "type": "edit",
+   "id": "7dd87a198ed61326",
+   "item": {
+    "type": "markdown",
+    "id": "7dd87a198ed61326",
+    "text": "5) (re: Industrial) There is no reason to pipe hydrogen to individual sites of usage, such as a house. The current power grid is more than capable of distributing the power, as is. For those generation sites that are not situated near a convinent water source, it is much safer to ship water then it is to ship hydrogen. Ship in the water via tankers or aqueducts, and split it at the major power generator station. Use standard electrical grids to distribute. Minimizes cost, and has the upside of not having to replace the majority of the infrastructure."
+   },
+   "date": 1153257293044
+  },
+  {
+   "type": "edit",
+   "id": "d481b31a5aac4a2c",
+   "item": {
+    "type": "markdown",
+    "id": "d481b31a5aac4a2c",
+    "text": "9) There is loads of silicon around! Asteriods, comets, planetary bodies, floating free in space. Silicon, like oxygen, is everywhere in our universe."
+   },
+   "date": 1153257293045
+  },
+  {
+   "type": "edit",
+   "id": "9d35b819c9f04e0a",
+   "item": {
+    "type": "markdown",
+    "id": "9d35b819c9f04e0a",
+    "text": "10) Free energy: Guess what, Ken! Solar power is free energy! Look at the states that haven't outlawed, through their regulations, private ownership of solar power generation. You will see that while it typically adds between 10K to 20K to a house's construction cost, the typical modern solar home recoups that cost between 3 to 5 years. It can pay for the entire house in 8 years (for close to optimal siting) to 14 years (for average siting). Consider that... by installing solar power on your house (to generate heat/hot water and power), it will pay for your new house in 14 years. Indeed, many solar powered friendly states will cut your mortage in half, for including solar heat and solar power on your new home. That isn't due to their desire to incentive you--- it's because in a well working home, you will be able to pay off the mortage sooner as you aren't wasting money on heating or power (and in a few states, you are getting paid for your excess energy by the local power company). Come to think of it, Ken, that isn't free energy. That's a revenue generator for you, or at least, a debt reduction energy. :-)"
+   },
+   "date": 1153257293046
+  },
+  {
+   "type": "edit",
+   "id": "f0fe77a18f512150",
+   "item": {
+    "type": "markdown",
+    "id": "f0fe77a18f512150",
+    "text": "See, I'm not completely down. I just don't think we should detour through hydrogen. I think there are better answers, lurking about. Using hydrogen is at least as bad as using oil. And we aren't going to stop using oil, if we go for a world wide usage of hydrogen, because most of the world's hydrogen is generated by the world's oil companies! With them offering to source the hydrogen, we won't be able to get governments to buy into solar power farms. The world governments are already in the oil business (for the oil suppliers), or have such close ties to the world oil companies, that they aren't going to be willing to throw out their oil buddies. Therefore, it seems to me that hydrogen is not an answer, regardless if you plan on it being temporary or permanent."
+   },
+   "date": 1153257293047
+  },
+  {
+   "type": "remove",
+   "id": "7e0501b706b579ad",
+   "date": 1153257293048
+  },
+  {
+   "type": "remove",
+   "id": "b933b3853727d57c",
+   "date": 1153257293049
+  },
+  {
+   "type": "remove",
+   "id": "90f1fc5dcb3be9ed",
+   "date": 1153257293050
+  },
+  {
+   "type": "edit",
+   "id": "a1e29312a9471cdc",
+   "item": {
+    "type": "markdown",
+    "id": "a1e29312a9471cdc",
+    "text": "## Articles"
+   },
+   "date": 1153257293051
+  },
+  {
+   "type": "edit",
+   "id": "7e5c6a930715335a",
+   "item": {
+    "type": "markdown",
+    "id": "7e5c6a930715335a",
+    "text": "[http://www.njit.edu/publicinfo/pressreleases/release_720.php NJIT Campus Center Solar Technology]"
+   },
+   "date": 1153257293052
+  }
+ ]
+}

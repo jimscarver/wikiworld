@@ -1,0 +1,187 @@
+{
+ "title": "Energy Policy",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "69c1dfd23ef9f522",
+   "text": "Collectively WE have the responsibility to insure our shared resources are not depleted and are utilized equitably in service to humanity, without restricting individuals from utilizing a reasonable share of resources with complete freedom and minimal regulation."
+  },
+  {
+   "type": "markdown",
+   "id": "93db03899be0433a",
+   "text": "It is a myth that our planet is not rich in resources.  We have ample resources to sustain many times the current population if to invest them wisely."
+  },
+  {
+   "type": "markdown",
+   "id": "a105e9f73c36a469",
+   "text": "Only aggressive taxation of our scarce resources taxing the sources of social and environmental impacts can insure the preservation while providing the incentive to develop our abundant clean resources and responsibly pay the social cost of our freedom while maintaining sustainable growth."
+  },
+  {
+   "type": "markdown",
+   "id": "3b79f0ea6bd4f201",
+   "text": "In the [[NewEconomy]] energy vouchers will serve as a [http://sites.google.com/a/monetaryreformact.org/monetary-reform-act/grassroots-economy supplimental currency].  For example, ownership of solar cells entitles the barer to the energy potential of the lifetime of the cells in vouchers that are convertible to [[TheAnewGo]]."
+  },
+  {
+   "type": "markdown",
+   "id": "017bdcee7253adfe",
+   "text": "A key impediment to the development of solar energy is the energy cost of growing solar cells.  The simple answer is to use solar power to grow solar cells in a scalable manner.  Solar cell farms in arid areas generating solar cells from solar power and sand can make energy clean and almost free to cover all our buildings, vehicles etc."
+  },
+  {
+   "type": "markdown",
+   "id": "23dd118874510338",
+   "text": "An aggressive program to bootstrap solar cell farms to generate the power to grow solar cells in a scalable manner, with very little incremental cost, such that every building rooftop etc, can supply the self and the grid, can in a minimal time, provide the lion's share of our energy needs with the lowest possible environmental impact."
+  },
+  {
+   "type": "markdown",
+   "id": "dcb4e0f35058f14d",
+   "text": "To this end WE establish an [[AnewGo Energy Capital Partnership]] in our belief that it is profitable to do good and that such an investment will pay [[WinWinWin]] rewards."
+  },
+  {
+   "type": "markdown",
+   "id": "9cded742a865c2fc",
+   "text": "[[SolarCellFarms]], [[AnewGo]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Energy Policy",
+    "story": []
+   },
+   "date": 1227184664000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "69c1dfd23ef9f522",
+   "item": {
+    "type": "markdown",
+    "id": "69c1dfd23ef9f522",
+    "text": "Government has the responsibility to insure our shared resources are not depleted.  Only aggressive taxation of our scarce resources taxing the sources of social and environmental impacts can insure the preservation while providing the incentive to develop our abundant clean resources and responsibly pay the social cost of our freedom while maintaining sustainable growth."
+   },
+   "date": 1227184664001
+  },
+  {
+   "type": "add",
+   "id": "93db03899be0433a",
+   "item": {
+    "type": "markdown",
+    "id": "93db03899be0433a",
+    "text": "It is a myth that our planet is not rich in resources.  We have ample resources to sustain many times the current population if to use then wisely."
+   },
+   "after": "69c1dfd23ef9f522",
+   "date": 1227184664002
+  },
+  {
+   "type": "add",
+   "id": "017bdcee7253adfe",
+   "item": {
+    "type": "markdown",
+    "id": "017bdcee7253adfe",
+    "text": "A key impediment to the development of solar energy is the energy cost of growing solar cells.  The simple answer is to use solar power to grow solar cells in a scalable manner.  Solar cell farms in arid areas generating solar cells from solar power and sand can make energy clean and almost free to cover all our buildings, vehicles etc."
+   },
+   "after": "93db03899be0433a",
+   "date": 1227184664003
+  },
+  {
+   "type": "add",
+   "id": "23dd118874510338",
+   "item": {
+    "type": "markdown",
+    "id": "23dd118874510338",
+    "text": "An aggressive program to bootstrap solar cell farms to generate the power to grow solar cells in a scalable manner, with very little incremental cost, such that every building rooftop etc, can supply the self and the grid, can in a minimal time, and provide the lion's share of our energy needs with the lowest possible environmental impact."
+   },
+   "after": "017bdcee7253adfe",
+   "date": 1227184664004
+  },
+  {
+   "type": "add",
+   "id": "9cded742a865c2fc",
+   "item": {
+    "type": "markdown",
+    "id": "9cded742a865c2fc",
+    "text": "[[SolarCellFarms]]"
+   },
+   "after": "23dd118874510338",
+   "date": 1227184664005
+  },
+  {
+   "type": "edit",
+   "id": "23dd118874510338",
+   "item": {
+    "type": "markdown",
+    "id": "23dd118874510338",
+    "text": "An aggressive program to bootstrap solar cell farms to generate the power to grow solar cells in a scalable manner, with very little incremental cost, such that every building rooftop etc, can supply the self and the grid, can in a minimal time, provide the lion's share of our energy needs with the lowest possible environmental impact."
+   },
+   "date": 1229100872000,
+   "author": "JimScarver",
+   "summary": "anewgo link"
+  },
+  {
+   "type": "edit",
+   "id": "9cded742a865c2fc",
+   "item": {
+    "type": "markdown",
+    "id": "9cded742a865c2fc",
+    "text": "[[SolarCellFarms]], [[AnewGo]]"
+   },
+   "date": 1229100872001
+  },
+  {
+   "type": "edit",
+   "id": "69c1dfd23ef9f522",
+   "item": {
+    "type": "markdown",
+    "id": "69c1dfd23ef9f522",
+    "text": "Collectively WE have the responsibility to insure our shared resources are not depleted and are utilized equitably in service to humanity, without restricting individuals from utilizing a reasonable share of resources with complete freedom and minimal regulation."
+   },
+   "date": 1231000875000,
+   "author": "JimScarver",
+   "summary": "capital partnership"
+  },
+  {
+   "type": "edit",
+   "id": "93db03899be0433a",
+   "item": {
+    "type": "markdown",
+    "id": "93db03899be0433a",
+    "text": "It is a myth that our planet is not rich in resources.  We have ample resources to sustain many times the current population if to invest them wisely."
+   },
+   "date": 1231000875001
+  },
+  {
+   "type": "add",
+   "id": "a105e9f73c36a469",
+   "item": {
+    "type": "markdown",
+    "id": "a105e9f73c36a469",
+    "text": "Only aggressive taxation of our scarce resources taxing the sources of social and environmental impacts can insure the preservation while providing the incentive to develop our abundant clean resources and responsibly pay the social cost of our freedom while maintaining sustainable growth."
+   },
+   "after": "93db03899be0433a",
+   "date": 1231000875002
+  },
+  {
+   "type": "add",
+   "id": "3b79f0ea6bd4f201",
+   "item": {
+    "type": "markdown",
+    "id": "3b79f0ea6bd4f201",
+    "text": "In the [[NewEconomy]] energy vouchers will serve as a [http://sites.google.com/a/monetaryreformact.org/monetary-reform-act/grassroots-economy supplimental currency].  For example, ownership of solar cells entitles the barer to the energy potential of the lifetime of the cells in vouchers that are convertible to [[TheAnewGo]]."
+   },
+   "after": "a105e9f73c36a469",
+   "date": 1231000875003
+  },
+  {
+   "type": "add",
+   "id": "dcb4e0f35058f14d",
+   "item": {
+    "type": "markdown",
+    "id": "dcb4e0f35058f14d",
+    "text": "To this end WE establish an [[AnewGo Energy Capital Partnership]] in our belief that it is profitable to do good and that such an investment will pay [[WinWinWin]] rewards."
+   },
+   "after": "23dd118874510338",
+   "date": 1231000875004
+  }
+ ]
+}

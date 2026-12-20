@@ -1,0 +1,48 @@
+{
+ "title": "TheAnewGo",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "e2813d17d8059a81",
+   "text": "To be designated by the symbol @ngo"
+  },
+  {
+   "type": "markdown",
+   "id": "c6432ff9c46cc421",
+   "text": "see [[AnewGoLaw]], [[BankOfAnewGo]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "TheAnewGo",
+    "story": []
+   },
+   "date": 1151876442000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "e2813d17d8059a81",
+   "item": {
+    "type": "markdown",
+    "id": "e2813d17d8059a81",
+    "text": "To be designated by the symbol @ngo"
+   },
+   "date": 1151876442001
+  },
+  {
+   "type": "add",
+   "id": "c6432ff9c46cc421",
+   "item": {
+    "type": "markdown",
+    "id": "c6432ff9c46cc421",
+    "text": "see [[AnewGoLaw]], [[BankOfAnewGo]]"
+   },
+   "after": "e2813d17d8059a81",
+   "date": 1151876442002
+  }
+ ]
+}

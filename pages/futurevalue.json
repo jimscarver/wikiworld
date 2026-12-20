@@ -1,0 +1,96 @@
+{
+ "title": "FutureValue",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "68345ae5e8672c53",
+   "text": "Future value systems such as [[QuantumLogic]] and [[EvolutionaryGameTheory]] which replace [[ClassicalLogic]] and may be readily applied to science, government ([[SocialContract]]) and economics."
+  },
+  {
+   "type": "markdown",
+   "id": "a959c335b070075c",
+   "text": "1. Win Win, and [[WinWinWin]] wins===="
+  },
+  {
+   "type": "markdown",
+   "id": "603e1028ac5421fa",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "2bb602ed16f1fa0f",
+   "text": "1. We can create unlimited value."
+  },
+  {
+   "type": "markdown",
+   "id": "4cf8d3abddf20fc6",
+   "text": "See also [[Capitalism]], [[SolarCellFarms]], [[UbiquitousPublicTransportation]], [[DeclarationOfInterdependence]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "FutureValue",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "68345ae5e8672c53",
+   "item": {
+    "type": "markdown",
+    "id": "68345ae5e8672c53",
+    "text": "Future value systems such as [[QuantumLogic]] and [[EvolutionaryGameTheory]] which replace [[ClassicalLogic]] and may be readily applied to science, government ([[SocialContract]]) and economics."
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "a959c335b070075c",
+   "item": {
+    "type": "markdown",
+    "id": "a959c335b070075c",
+    "text": "1. Win Win, and [[WinWinWin]] wins===="
+   },
+   "after": "68345ae5e8672c53",
+   "date": 1151876428002
+  },
+  {
+   "type": "add",
+   "id": "603e1028ac5421fa",
+   "item": {
+    "type": "markdown",
+    "id": "603e1028ac5421fa",
+    "text": "## =="
+   },
+   "after": "a959c335b070075c",
+   "date": 1151876428003
+  },
+  {
+   "type": "add",
+   "id": "2bb602ed16f1fa0f",
+   "item": {
+    "type": "markdown",
+    "id": "2bb602ed16f1fa0f",
+    "text": "1. We can create unlimited value."
+   },
+   "after": "603e1028ac5421fa",
+   "date": 1151876428004
+  },
+  {
+   "type": "add",
+   "id": "4cf8d3abddf20fc6",
+   "item": {
+    "type": "markdown",
+    "id": "4cf8d3abddf20fc6",
+    "text": "See also [[Capitalism]], [[SolarCellFarms]], [[UbiquitousPublicTransportation]], [[DeclarationOfInterdependence]]"
+   },
+   "after": "2bb602ed16f1fa0f",
+   "date": 1151876428005
+  }
+ ]
+}

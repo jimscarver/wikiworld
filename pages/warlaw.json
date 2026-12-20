@@ -1,0 +1,44 @@
+{
+ "title": "WarLaw",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "97d321fa655202e8",
+   "text": "War Law is articulated by the [http://www.google.com/search?hl=en&ie=UTF-8&oe=UTF-8&q=Geneva+convention Geneva Convention]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WarLaw",
+    "story": []
+   },
+   "date": 1151876445000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "97d321fa655202e8",
+   "item": {
+    "type": "markdown",
+    "id": "97d321fa655202e8",
+    "text": "War Law is articulated by the Geneva Convention [http://www.google.com/search?hl<code>en&ie</code>UTF-8&oe<code>UTF-8&q</code>Geneva+convention http://www.google.com/search?hl<code>en&ie</code>UTF-8&oe<code>UTF-8&q</code>Geneva+convention]"
+   },
+   "date": 1151876445001
+  },
+  {
+   "type": "edit",
+   "id": "97d321fa655202e8",
+   "item": {
+    "type": "markdown",
+    "id": "97d321fa655202e8",
+    "text": "War Law is articulated by the [http://www.google.com/search?hl=en&ie=UTF-8&oe=UTF-8&q=Geneva+convention Geneva Convention]."
+   },
+   "date": 1157416640000,
+   "author": "KenSchry",
+   "summary": "formatting fixes"
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "title": "CurrentMainMotions",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0951efcf2c8bdf2a",
+   "text": "Only a chair may modify this page. This page holds *n* [[MainMotion]] s at a time. Any motion on this page is considered to be *put before the assembly*. Debate and resolution of all motions on this page are conducted in parallel."
+  },
+  {
+   "type": "markdown",
+   "id": "2e2ab6c4416cd239",
+   "text": "As a motion is decided, it is moved to PassedMainMotions, FailedMainMotions, or TabledMainMotions, depending on the resolution. New motions are usually taken from the top of the [[MainMotionsQueue]] and placed onto this page until this page has *n* motions on it."
+  },
+  {
+   "type": "markdown",
+   "id": "841449e829fbe859",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0ee0803182e49daf",
+   "text": "(for example, with *n* = 2)"
+  },
+  {
+   "type": "markdown",
+   "id": "771e8f827214f916",
+   "text": "[[ExampleMotionThree]]"
+  },
+  {
+   "type": "markdown",
+   "id": "4d39be61e3901fd9",
+   "text": "[[ExampleMotionTwo]]"
+  },
+  {
+   "type": "markdown",
+   "id": "4c5cb83830a1f261",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "67a3788393bbc6a6",
+   "text": "=== References and notes"
+  },
+  {
+   "type": "markdown",
+   "id": "88c0ecd15a8cec86",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "a8a4db91e298d073",
+   "text": "The chair sets *n* until such time as the Congress passes a resolution setting *n*."
+  },
+  {
+   "type": "markdown",
+   "id": "d7d1d2afb2f3c20d",
+   "text": "The exception implied by the \"usually\" above is [[FastTrack]]."
+  },
+  {
+   "type": "markdown",
+   "id": "fcdb4917d3d39b7e",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "13c9ed5451db3dad",
+   "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "CurrentMainMotions",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0951efcf2c8bdf2a",
+   "item": {
+    "type": "markdown",
+    "id": "0951efcf2c8bdf2a",
+    "text": "Only a chair may modify this page. This page holds *n* [[MainMotion]] s at a time. Any motion on this page is considered to be *put before the assembly*. Debate and resolution of all motions on this page are conducted in parallel."
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "2e2ab6c4416cd239",
+   "item": {
+    "type": "markdown",
+    "id": "2e2ab6c4416cd239",
+    "text": "As a motion is decided, it is moved to PassedMainMotions, FailedMainMotions, or TabledMainMotions, depending on the resolution. New motions are usually taken from the top of the [[MainMotionsQueue]] and placed onto this page until this page has *n* motions on it."
+   },
+   "after": "0951efcf2c8bdf2a",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "841449e829fbe859",
+   "item": {
+    "type": "markdown",
+    "id": "841449e829fbe859",
+    "text": "---"
+   },
+   "after": "2e2ab6c4416cd239",
+   "date": 1151876422003
+  },
+  {
+   "type": "add",
+   "id": "0ee0803182e49daf",
+   "item": {
+    "type": "markdown",
+    "id": "0ee0803182e49daf",
+    "text": "(for example, with *n* = 2)"
+   },
+   "after": "841449e829fbe859",
+   "date": 1151876422004
+  },
+  {
+   "type": "add",
+   "id": "771e8f827214f916",
+   "item": {
+    "type": "markdown",
+    "id": "771e8f827214f916",
+    "text": "[[ExampleMotionThree]]"
+   },
+   "after": "0ee0803182e49daf",
+   "date": 1151876422005
+  },
+  {
+   "type": "add",
+   "id": "4d39be61e3901fd9",
+   "item": {
+    "type": "markdown",
+    "id": "4d39be61e3901fd9",
+    "text": "[[ExampleMotionTwo]]"
+   },
+   "after": "771e8f827214f916",
+   "date": 1151876422006
+  },
+  {
+   "type": "add",
+   "id": "4c5cb83830a1f261",
+   "item": {
+    "type": "markdown",
+    "id": "4c5cb83830a1f261",
+    "text": "---"
+   },
+   "after": "4d39be61e3901fd9",
+   "date": 1151876422007
+  },
+  {
+   "type": "add",
+   "id": "67a3788393bbc6a6",
+   "item": {
+    "type": "markdown",
+    "id": "67a3788393bbc6a6",
+    "text": "=== References and notes"
+   },
+   "after": "4c5cb83830a1f261",
+   "date": 1151876422008
+  },
+  {
+   "type": "add",
+   "id": "88c0ecd15a8cec86",
+   "item": {
+    "type": "markdown",
+    "id": "88c0ecd15a8cec86",
+    "text": "## ="
+   },
+   "after": "67a3788393bbc6a6",
+   "date": 1151876422009
+  },
+  {
+   "type": "add",
+   "id": "a8a4db91e298d073",
+   "item": {
+    "type": "markdown",
+    "id": "a8a4db91e298d073",
+    "text": "The chair sets *n* until such time as the Congress passes a resolution setting *n*."
+   },
+   "after": "88c0ecd15a8cec86",
+   "date": 1151876422010
+  },
+  {
+   "type": "add",
+   "id": "d7d1d2afb2f3c20d",
+   "item": {
+    "type": "markdown",
+    "id": "d7d1d2afb2f3c20d",
+    "text": "The exception implied by the \"usually\" above is [[FastTrack]]."
+   },
+   "after": "a8a4db91e298d073",
+   "date": 1151876422011
+  },
+  {
+   "type": "add",
+   "id": "fcdb4917d3d39b7e",
+   "item": {
+    "type": "markdown",
+    "id": "fcdb4917d3d39b7e",
+    "text": "---"
+   },
+   "after": "d7d1d2afb2f3c20d",
+   "date": 1151876422012
+  },
+  {
+   "type": "add",
+   "id": "13c9ed5451db3dad",
+   "item": {
+    "type": "markdown",
+    "id": "13c9ed5451db3dad",
+    "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+   },
+   "after": "fcdb4917d3d39b7e",
+   "date": 1151876422013
+  }
+ ]
+}

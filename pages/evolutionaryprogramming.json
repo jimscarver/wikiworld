@@ -1,0 +1,128 @@
+{
+ "title": "EvolutionaryProgramming",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "60c59d4c5779780d",
+   "text": "Possibly the same thing as [[GeneticAlgorithms]] - depends who you ask.  One of the big challenges with [[EvolutionaryProgramming]] is to come up with a computer implementation of [[RobustInstructionSet]]."
+  },
+  {
+   "type": "markdown",
+   "id": "ad461e44ba3c32b5",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e9443d3a14d8e4b4",
+   "text": "A conventional computer program is too fragile to itself act as a trial genome.  A small bitwise change breaks the code.  People have experimented with using finite state machine tables as the genome.  Once again small changes lead to radical changes in behaviour and this puts a limit on what the system can learn in linear time."
+  },
+  {
+   "type": "markdown",
+   "id": "55ebddcdfbbcbe66",
+   "text": "What is needed is for most small changes lead to small changes in behaviour, but for some small changes to lead to small changes to internal systems that indirectly affect behaviour.  This allows a small change to the internal system to create a large change to the behaviour, but one that is of a useful kind."
+  },
+  {
+   "type": "markdown",
+   "id": "388ecf3d72f03453",
+   "text": "To make this more concrete, if the genome has learned how to regulate some behaviour (think thermostat), it should be possible through small mutations for this internal system to come to be applied to multiple subsystems without having to be learned from scratch in each context."
+  },
+  {
+   "type": "markdown",
+   "id": "6b56f2de9809e6e1",
+   "text": "The genome should be thought of as a place where data and program meet.  All subroutines are part of the genome data and subject to change - including the subroutines that copy, modify and correct the data when genomes are replicated."
+  },
+  {
+   "type": "markdown",
+   "id": "a6d42e2fc618c2f8",
+   "text": "For [[EvolutionaryProgramming]] it is not enough to hand code the copying and modifying routines, only leaving 'data' in the genome.  If you do this Genomes cannot learn important meta strategies like diploidy and gene dominance - except where you purposefully set them up for that discovery.  The copying and modifying routines have to be an integral part of what the genome encodes.  Thus one needs a [[RobustInstructionSet]], one which can encode suitably general copying rules and which is not broken by small change but instead makes small changes in its behaviour."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "EvolutionaryProgramming",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "60c59d4c5779780d",
+   "item": {
+    "type": "markdown",
+    "id": "60c59d4c5779780d",
+    "text": "Possibly the same thing as [[GeneticAlgorithms]] - depends who you ask.  One of the big challenges with [[EvolutionaryProgramming]] is to come up with a computer implementation of [[RobustInstructionSet]]."
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "ad461e44ba3c32b5",
+   "item": {
+    "type": "markdown",
+    "id": "ad461e44ba3c32b5",
+    "text": "---"
+   },
+   "after": "60c59d4c5779780d",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "e9443d3a14d8e4b4",
+   "item": {
+    "type": "markdown",
+    "id": "e9443d3a14d8e4b4",
+    "text": "A conventional computer program is too fragile to itself act as a trial genome.  A small bitwise change breaks the code.  People have experimented with using finite state machine tables as the genome.  Once again small changes lead to radical changes in behaviour and this puts a limit on what the system can learn in linear time."
+   },
+   "after": "ad461e44ba3c32b5",
+   "date": 1151876427003
+  },
+  {
+   "type": "add",
+   "id": "55ebddcdfbbcbe66",
+   "item": {
+    "type": "markdown",
+    "id": "55ebddcdfbbcbe66",
+    "text": "What is needed is for most small changes lead to small changes in behaviour, but for some small changes to lead to small changes to internal systems that indirectly affect behaviour.  This allows a small change to the internal system to create a large change to the behaviour, but one that is of a useful kind."
+   },
+   "after": "e9443d3a14d8e4b4",
+   "date": 1151876427004
+  },
+  {
+   "type": "add",
+   "id": "388ecf3d72f03453",
+   "item": {
+    "type": "markdown",
+    "id": "388ecf3d72f03453",
+    "text": "To make this more concrete, if the genome has learned how to regulate some behaviour (think thermostat), it should be possible through small mutations for this internal system to come to be applied to multiple subsystems without having to be learned from scratch in each context."
+   },
+   "after": "55ebddcdfbbcbe66",
+   "date": 1151876427005
+  },
+  {
+   "type": "add",
+   "id": "6b56f2de9809e6e1",
+   "item": {
+    "type": "markdown",
+    "id": "6b56f2de9809e6e1",
+    "text": "The genome should be thought of as a place where data and program meet.  All subroutines are part of the genome data and subject to change - including the subroutines that copy, modify and correct the data when genomes are replicated."
+   },
+   "after": "388ecf3d72f03453",
+   "date": 1151876427006
+  },
+  {
+   "type": "add",
+   "id": "a6d42e2fc618c2f8",
+   "item": {
+    "type": "markdown",
+    "id": "a6d42e2fc618c2f8",
+    "text": "For [[EvolutionaryProgramming]] it is not enough to hand code the copying and modifying routines, only leaving 'data' in the genome.  If you do this Genomes cannot learn important meta strategies like diploidy and gene dominance - except where you purposefully set them up for that discovery.  The copying and modifying routines have to be an integral part of what the genome encodes.  Thus one needs a [[RobustInstructionSet]], one which can encode suitably general copying rules and which is not broken by small change but instead makes small changes in its behaviour."
+   },
+   "after": "6b56f2de9809e6e1",
+   "date": 1151876427007
+  }
+ ]
+}

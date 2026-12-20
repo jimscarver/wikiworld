@@ -1,0 +1,208 @@
+{
+ "title": "VotesNotTaxes",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9067dc3e3baeed04",
+   "text": "No one gets a vote unless they pay for it. A vote costs, say, 10% of the average person's liquid assets. And you can buy as many votes as you want."
+  },
+  {
+   "type": "markdown",
+   "id": "d2f8b51566045802",
+   "text": "Then wealthy people will pay money to the government to the extent that they intend to influence it. They'll be forced to figure out a tradeoff between hoarding their loot and contributing it to the common wealth."
+  },
+  {
+   "type": "markdown",
+   "id": "040688661d81aa41",
+   "text": "Indeed, bidding wars for votes by wealthy individuals contending against each other will provide a far greater revenue base than taxes ever could."
+  },
+  {
+   "type": "markdown",
+   "id": "7162575d728cecef",
+   "text": "What's more, the ability to influence the decisions of [[AnewGo]] will form a stable economic basis. No inflation; no deflation; just nice stable growth and a lot of foreign investment to buoy up new ventures."
+  },
+  {
+   "type": "markdown",
+   "id": "167f200d85bf5e7b",
+   "text": "And no special interests will be able to seize and hold the ear of the government. No bribery and no lobbying. All above board, fair and square."
+  },
+  {
+   "type": "markdown",
+   "id": "124f08d830237ad7",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a0975b58122dcebe",
+   "text": "Who said votes are being bought? You are looking at the corrupt side of politics, the generalization that people thing is a shadow world. Votes arre not always bought, some decent people vote for the best person. On the subject of voting, no lobbying, or anything like today's political campaigns. It is entirely [[ConsensusByDefault]]."
+  },
+  {
+   "type": "markdown",
+   "id": "50fc79a242758ad9",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "f4f78385f788277f",
+   "text": "So, you want to bring the greed out front? And have HeWithTheMost be HeInCharge? That's the current system. Didn't the [[AnewGo]] state that the current system is broken and needs fixing?"
+  },
+  {
+   "type": "markdown",
+   "id": "fd388e9892024518",
+   "text": "I'm very confused. If it costs 10% of what the average Joe has (making that between 15 to 20% of what the average Jane has), why would they spend that to get a vote? A single Joe might, but a married one won't. He needs it for his family. And the average married Jane won't. You are taking out the women and the family vote. And giving all the votes to HeWithTheMost. Why would the average Joe bother wasting so much of his resources, when one FatCat buys 1000 votes? No point. That means the average Joe isn't participating. That means you've just signed the whole system over to the special interests and narrow interest of HeWithTheMost."
+  },
+  {
+   "type": "markdown",
+   "id": "f81173e3cad2b6e8",
+   "text": "To get [[ConsensusByDefault]], all must have equal weight. This leads directly to Tyranny of the Largest Minority |. But that's the common consensus of the society. And that sounds to me what [[AnewGo]] is all about."
+  },
+  {
+   "type": "markdown",
+   "id": "8284d4dd1e58f804",
+   "text": "---StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "VotesNotTaxes",
+    "story": []
+   },
+   "date": 1151876444000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "9067dc3e3baeed04",
+   "item": {
+    "type": "markdown",
+    "id": "9067dc3e3baeed04",
+    "text": "No one gets a vote unless they pay for it. A vote costs, say, 10% of the average person's liquid assets. And you can buy as many votes as you want."
+   },
+   "date": 1151876444001
+  },
+  {
+   "type": "add",
+   "id": "d2f8b51566045802",
+   "item": {
+    "type": "markdown",
+    "id": "d2f8b51566045802",
+    "text": "Then wealthy people will pay money to the government to the extent that they intend to influence it. They'll be forced to figure out a tradeoff between hoarding their loot and contributing it to the common wealth."
+   },
+   "after": "9067dc3e3baeed04",
+   "date": 1151876444002
+  },
+  {
+   "type": "add",
+   "id": "040688661d81aa41",
+   "item": {
+    "type": "markdown",
+    "id": "040688661d81aa41",
+    "text": "Indeed, bidding wars for votes by wealthy individuals contending against each other will provide a far greater revenue base than taxes ever could."
+   },
+   "after": "d2f8b51566045802",
+   "date": 1151876444003
+  },
+  {
+   "type": "add",
+   "id": "7162575d728cecef",
+   "item": {
+    "type": "markdown",
+    "id": "7162575d728cecef",
+    "text": "What's more, the ability to influence the decisions of [[AnewGo]] will form a stable economic basis. No inflation; no deflation; just nice stable growth and a lot of foreign investment to buoy up new ventures."
+   },
+   "after": "040688661d81aa41",
+   "date": 1151876444004
+  },
+  {
+   "type": "add",
+   "id": "167f200d85bf5e7b",
+   "item": {
+    "type": "markdown",
+    "id": "167f200d85bf5e7b",
+    "text": "And no special interests will be able to seize and hold the ear of the government. No bribery and no lobbying. All above board, fair and square."
+   },
+   "after": "7162575d728cecef",
+   "date": 1151876444005
+  },
+  {
+   "type": "add",
+   "id": "124f08d830237ad7",
+   "item": {
+    "type": "markdown",
+    "id": "124f08d830237ad7",
+    "text": "---"
+   },
+   "after": "167f200d85bf5e7b",
+   "date": 1151876444006
+  },
+  {
+   "type": "add",
+   "id": "a0975b58122dcebe",
+   "item": {
+    "type": "markdown",
+    "id": "a0975b58122dcebe",
+    "text": "Who said votes are being bought? You are looking at the corrupt side of politics, the generalization that people thing is a shadow world. Votes arre not always bought, some decent people vote for the best person. On the subject of voting, no lobbying, or anything like today's political campaigns. It is entirely [[ConsensusByDefault]]."
+   },
+   "after": "124f08d830237ad7",
+   "date": 1151876444007
+  },
+  {
+   "type": "add",
+   "id": "50fc79a242758ad9",
+   "item": {
+    "type": "markdown",
+    "id": "50fc79a242758ad9",
+    "text": "---"
+   },
+   "after": "a0975b58122dcebe",
+   "date": 1151876444008
+  },
+  {
+   "type": "add",
+   "id": "f4f78385f788277f",
+   "item": {
+    "type": "markdown",
+    "id": "f4f78385f788277f",
+    "text": "So, you want to bring the greed out front? And have HeWithTheMost be HeInCharge? That's the current system. Didn't the [[AnewGo]] state that the current system is broken and needs fixing?"
+   },
+   "after": "50fc79a242758ad9",
+   "date": 1151876444009
+  },
+  {
+   "type": "add",
+   "id": "fd388e9892024518",
+   "item": {
+    "type": "markdown",
+    "id": "fd388e9892024518",
+    "text": "I'm very confused. If it costs 10% of what the average Joe has (making that between 15 to 20% of what the average Jane has), why would they spend that to get a vote? A single Joe might, but a married one won't. He needs it for his family. And the average married Jane won't. You are taking out the women and the family vote. And giving all the votes to HeWithTheMost. Why would the average Joe bother wasting so much of his resources, when one FatCat buys 1000 votes? No point. That means the average Joe isn't participating. That means you've just signed the whole system over to the special interests and narrow interest of HeWithTheMost."
+   },
+   "after": "f4f78385f788277f",
+   "date": 1151876444010
+  },
+  {
+   "type": "add",
+   "id": "f81173e3cad2b6e8",
+   "item": {
+    "type": "markdown",
+    "id": "f81173e3cad2b6e8",
+    "text": "To get [[ConsensusByDefault]], all must have equal weight. This leads directly to Tyranny of the Largest Minority |. But that's the common consensus of the society. And that sounds to me what [[AnewGo]] is all about."
+   },
+   "after": "fd388e9892024518",
+   "date": 1151876444011
+  },
+  {
+   "type": "add",
+   "id": "8284d4dd1e58f804",
+   "item": {
+    "type": "markdown",
+    "id": "8284d4dd1e58f804",
+    "text": "---StarPilot"
+   },
+   "after": "f81173e3cad2b6e8",
+   "date": 1151876444012
+  }
+ ]
+}

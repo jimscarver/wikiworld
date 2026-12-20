@@ -1,0 +1,343 @@
+{
+ "title": "ClimateCollapse",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ddfef90fdaf35be6",
+   "text": "Here is an innteresting [http://news.google.com/news?hl<code>en&ned</code>us&q=climate+change http://news.google.com/news?hl<code>en&ned</code>us&q=climate+change] Google News link on climate change.   Compare the number of links that are purely political compared to number that have useful empirical data.  I find it annoying that the press seems more interested in uninformed opinions than it does about uncovering the truth of a thing."
+  },
+  {
+   "type": "markdown",
+   "id": "d516a3e04fe750ad",
+   "text": "===Climate collapse indicators"
+  },
+  {
+   "type": "markdown",
+   "id": "167dbc0b19277dd1",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "61fb5232d1ed9378",
+   "text": "-melting Arctic ice cap -flowering seasons -bird populations"
+  },
+  {
+   "type": "markdown",
+   "id": "f8de57fc18140c0c",
+   "text": "-butterfly migration [http://www.dawn.com/2004/10/18/int10.htm http://www.dawn.com/2004/10/18/int10.htm]"
+  },
+  {
+   "type": "markdown",
+   "id": "7c13bd72f66f32d0",
+   "text": "-annual precipitation in Europe -Argentine snowfall -global average temperature -annual food production -wildlife habitat ranges -ice core records -solar energy -Lake Tahoe -rainy season -coastline erosion -fish stocks -water supply"
+  },
+  {
+   "type": "markdown",
+   "id": "5dc85d84cd80dfd1",
+   "text": "===Climate Watchers Resources"
+  },
+  {
+   "type": "markdown",
+   "id": "cee762a746891304",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "b6f827ec4b3af2f5",
+   "text": "-Http://www.commonwealthclub.org/archive/04/04-02brown-intro.html Lester R. Brown -Arnold Van Vliet -World Wide Fund for Nature -Impacts of a Warming Arctic: Arctic Climate Impact Assessment -[http://www.chinadaily.com.cn/english/doc/2004-12/22/content_402420.htm http://www.chinadaily.com.cn/english/doc/2004-12/22/content_402420.htm]"
+  },
+  {
+   "type": "markdown",
+   "id": "fdc2fe61d556b3a2",
+   "text": "**just the begining of my research.**"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ClimateCollapse",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ddfef90fdaf35be6",
+   "item": {
+    "type": "markdown",
+    "id": "ddfef90fdaf35be6",
+    "text": "Here is an innteresting [http://news.google.com/news?hl<code>en&ned</code>us&q=climate+change http://news.google.com/news?hl<code>en&ned</code>us&q=climate+change] Google News link on climate change.   Compare the number of links that are purely political compared to number that have useful empirical data.  I find it annoying that the press seems more interested in uninformed opinions than it does about uncovering the truth of a thing."
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "635b40823cc3ce82",
+   "item": {
+    "type": "markdown",
+    "id": "635b40823cc3ce82",
+    "text": "===Climate collapse indicators"
+   },
+   "after": "ddfef90fdaf35be6",
+   "date": 1151876421002
+  },
+  {
+   "type": "add",
+   "id": "6ac08352b111180a",
+   "item": {
+    "type": "markdown",
+    "id": "6ac08352b111180a",
+    "text": "## ="
+   },
+   "after": "635b40823cc3ce82",
+   "date": 1151876421003
+  },
+  {
+   "type": "add",
+   "id": "0e15ad5c9793d6bb",
+   "item": {
+    "type": "markdown",
+    "id": "0e15ad5c9793d6bb",
+    "text": "-melting Arctic ice cap -flowering seasons -bird populations"
+   },
+   "after": "6ac08352b111180a",
+   "date": 1151876421004
+  },
+  {
+   "type": "add",
+   "id": "20483ae7c6b04922",
+   "item": {
+    "type": "markdown",
+    "id": "20483ae7c6b04922",
+    "text": "-butterfly migration [http://www.dawn.com/2004/10/18/int10.htm http://www.dawn.com/2004/10/18/int10.htm]"
+   },
+   "after": "0e15ad5c9793d6bb",
+   "date": 1151876421005
+  },
+  {
+   "type": "add",
+   "id": "3914291da85419f4",
+   "item": {
+    "type": "markdown",
+    "id": "3914291da85419f4",
+    "text": "-annual precipitation in Europe -Argentine snowfall -global average temperature -annual food production -wildlife habitat ranges -ice core records -solar energy -Lake Tahoe -rainy season -coastline erosion -fish stocks -water supply"
+   },
+   "after": "20483ae7c6b04922",
+   "date": 1151876421006
+  },
+  {
+   "type": "add",
+   "id": "402c8a8f65988645",
+   "item": {
+    "type": "markdown",
+    "id": "402c8a8f65988645",
+    "text": "===Climate Watchers Resources"
+   },
+   "after": "3914291da85419f4",
+   "date": 1151876421007
+  },
+  {
+   "type": "add",
+   "id": "880fe2fab64c5e0d",
+   "item": {
+    "type": "markdown",
+    "id": "880fe2fab64c5e0d",
+    "text": "## ="
+   },
+   "after": "402c8a8f65988645",
+   "date": 1151876421008
+  },
+  {
+   "type": "add",
+   "id": "59d33eca76464d55",
+   "item": {
+    "type": "markdown",
+    "id": "59d33eca76464d55",
+    "text": "-[http://www.commonwealthclub.org/archive/04/04-02brown-intro.html http://www.commonwealthclub.org/archive/04/04-02brown-intro.html] Lester R. Brown -Arnold Van Vliet -World Wide Fund for Nature -Impacts of a Warming Arctic: Arctic Climate Impact Assessment -[http://www.chinadaily.com.cn/english/doc/2004-12/22/content_402420.htm http://www.chinadaily.com.cn/english/doc/2004-12/22/content_402420.htm]"
+   },
+   "after": "880fe2fab64c5e0d",
+   "date": 1151876421009
+  },
+  {
+   "type": "add",
+   "id": "fc1ba510b0c0f951",
+   "item": {
+    "type": "markdown",
+    "id": "fc1ba510b0c0f951",
+    "text": "**just the begining of my research.**"
+   },
+   "after": "59d33eca76464d55",
+   "date": 1151876421010
+  },
+  {
+   "type": "edit",
+   "id": "ddfef90fdaf35be6",
+   "item": {
+    "type": "markdown",
+    "id": "ddfef90fdaf35be6",
+    "text": "This site is gay.  Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160671519000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "635b40823cc3ce82",
+   "date": 1160671519001
+  },
+  {
+   "type": "remove",
+   "id": "6ac08352b111180a",
+   "date": 1160671519002
+  },
+  {
+   "type": "remove",
+   "id": "0e15ad5c9793d6bb",
+   "date": 1160671519003
+  },
+  {
+   "type": "remove",
+   "id": "20483ae7c6b04922",
+   "date": 1160671519004
+  },
+  {
+   "type": "remove",
+   "id": "3914291da85419f4",
+   "date": 1160671519005
+  },
+  {
+   "type": "remove",
+   "id": "402c8a8f65988645",
+   "date": 1160671519006
+  },
+  {
+   "type": "remove",
+   "id": "880fe2fab64c5e0d",
+   "date": 1160671519007
+  },
+  {
+   "type": "remove",
+   "id": "59d33eca76464d55",
+   "date": 1160671519008
+  },
+  {
+   "type": "remove",
+   "id": "fc1ba510b0c0f951",
+   "date": 1160671519009
+  },
+  {
+   "type": "edit",
+   "id": "ddfef90fdaf35be6",
+   "item": {
+    "type": "markdown",
+    "id": "ddfef90fdaf35be6",
+    "text": "Here is an innteresting [http://news.google.com/news?hl<code>en&ned</code>us&q=climate+change http://news.google.com/news?hl<code>en&ned</code>us&q=climate+change] Google News link on climate change.   Compare the number of links that are purely political compared to number that have useful empirical data.  I find it annoying that the press seems more interested in uninformed opinions than it does about uncovering the truth of a thing."
+   },
+   "date": 1160679581000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:Admin|Admin]]"
+  },
+  {
+   "type": "add",
+   "id": "d516a3e04fe750ad",
+   "item": {
+    "type": "markdown",
+    "id": "d516a3e04fe750ad",
+    "text": "===Climate collapse indicators"
+   },
+   "after": "ddfef90fdaf35be6",
+   "date": 1160679581001
+  },
+  {
+   "type": "add",
+   "id": "167dbc0b19277dd1",
+   "item": {
+    "type": "markdown",
+    "id": "167dbc0b19277dd1",
+    "text": "## ="
+   },
+   "after": "d516a3e04fe750ad",
+   "date": 1160679581002
+  },
+  {
+   "type": "add",
+   "id": "61fb5232d1ed9378",
+   "item": {
+    "type": "markdown",
+    "id": "61fb5232d1ed9378",
+    "text": "-melting Arctic ice cap -flowering seasons -bird populations"
+   },
+   "after": "167dbc0b19277dd1",
+   "date": 1160679581003
+  },
+  {
+   "type": "add",
+   "id": "f8de57fc18140c0c",
+   "item": {
+    "type": "markdown",
+    "id": "f8de57fc18140c0c",
+    "text": "-butterfly migration [http://www.dawn.com/2004/10/18/int10.htm http://www.dawn.com/2004/10/18/int10.htm]"
+   },
+   "after": "61fb5232d1ed9378",
+   "date": 1160679581004
+  },
+  {
+   "type": "add",
+   "id": "7c13bd72f66f32d0",
+   "item": {
+    "type": "markdown",
+    "id": "7c13bd72f66f32d0",
+    "text": "-annual precipitation in Europe -Argentine snowfall -global average temperature -annual food production -wildlife habitat ranges -ice core records -solar energy -Lake Tahoe -rainy season -coastline erosion -fish stocks -water supply"
+   },
+   "after": "f8de57fc18140c0c",
+   "date": 1160679581005
+  },
+  {
+   "type": "add",
+   "id": "5dc85d84cd80dfd1",
+   "item": {
+    "type": "markdown",
+    "id": "5dc85d84cd80dfd1",
+    "text": "===Climate Watchers Resources"
+   },
+   "after": "7c13bd72f66f32d0",
+   "date": 1160679581006
+  },
+  {
+   "type": "add",
+   "id": "cee762a746891304",
+   "item": {
+    "type": "markdown",
+    "id": "cee762a746891304",
+    "text": "## ="
+   },
+   "after": "5dc85d84cd80dfd1",
+   "date": 1160679581007
+  },
+  {
+   "type": "add",
+   "id": "b6f827ec4b3af2f5",
+   "item": {
+    "type": "markdown",
+    "id": "b6f827ec4b3af2f5",
+    "text": "-Http://www.commonwealthclub.org/archive/04/04-02brown-intro.html Lester R. Brown -Arnold Van Vliet -World Wide Fund for Nature -Impacts of a Warming Arctic: Arctic Climate Impact Assessment -[http://www.chinadaily.com.cn/english/doc/2004-12/22/content_402420.htm http://www.chinadaily.com.cn/english/doc/2004-12/22/content_402420.htm]"
+   },
+   "after": "cee762a746891304",
+   "date": 1160679581008
+  },
+  {
+   "type": "add",
+   "id": "fdc2fe61d556b3a2",
+   "item": {
+    "type": "markdown",
+    "id": "fdc2fe61d556b3a2",
+    "text": "**just the begining of my research.**"
+   },
+   "after": "b6f827ec4b3af2f5",
+   "date": 1160679581009
+  }
+ ]
+}

@@ -1,0 +1,1056 @@
+{
+ "title": "SurrealNumbers",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a8c462500e4db87f",
+   "text": "Surreal numbers have relative values.  The set of surreals is an impossible infinity but the universe itself may be conceived of as a dynamical subset if integer surreals missing a zero point reference."
+  },
+  {
+   "type": "markdown",
+   "id": "0063ee4ad526d007",
+   "text": "[http://en.wikipedia.org/wiki/Surreal_number http://en.wikipedia.org/wiki/Surreal_number]  [[IntegerEnergy]]  [[RelativeIntegerDifferenceCalculus]]"
+  },
+  {
+   "type": "markdown",
+   "id": "0c76e47a2c7a2214",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b6a47aaa34e52738",
+   "text": "Imam Tashdid ul Alam wrote: > *NEW) 8) INFORMATION PHYSICIST: will specify what can be known and > what cannot with the presence of a black hole or otherwise and > reformulate quantum mechanics by placing surreal numbers in the > ground floor and having fractals as elements of the governing > equation > > For Jim, I wonder if your imagination got tickled when you read > about surreal numbers, and if you haven't already, I am sure you > should pay a visit..."
+  },
+  {
+   "type": "markdown",
+   "id": "3650640101b5be5b",
+   "text": "Imam Tashdid ul Alam further wrote: Listen guys, knowing from nill that the group has readers that do not speak, I am almost forces to clarify something: INTERNET IS NOT A SERIOUS PLACE. Have fun. Write whatever you want to. NO-ONE, I emphasize, NO-ONE cares what you do on internet. So be free, and be in a light mood, like I always am talking to 'somoy'. Jim, has anyone told you yet that somoy means time in Bangla?"
+  },
+  {
+   "type": "markdown",
+   "id": "cb4f0382bd87fa88",
+   "text": "About surreal numbers...anyone serious in physics must understand that my descriptions of the possible directions are meant to be fun only, and they are highly sarcastic. Surreal numbers are totally non- constructive stuff. No one sane should heed what I say now."
+  },
+  {
+   "type": "markdown",
+   "id": "bd43b537d9f840aa",
+   "text": "You see Jim, John Conway invented surreal numbers, having the simplest laws possible, and that \"mathematicizes\" our intuition that everything is made up of some sort of binary stuff (everything cannot be built up from UNARY stuff, because there's no way to tell which is which====). On-Off, Left-Right, { 1, -1 } things like that."
+  },
+  {
+   "type": "markdown",
+   "id": "9765bf817c3f1b97",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "90f74e9266ad6bdc",
+   "text": "They are so intuitive yet so hard to describe...what do we exactly mean by \"everything can be analyzed\"..."
+  },
+  {
+   "type": "markdown",
+   "id": "2a94f0235e54094b",
+   "text": "A gentle introduction. Conway said something like --- these are so general that I will simply call them numbers --- see \"On Numbers And Games\" by Conway...and that was horrible. So Don Knuth (the most famous computer scientist in the world, author of \"The Art Of Computer Programming\", Standford professor, and yeah, creator of TeX and Metafont) changed the name to surreal numbers and Conway liked that. Great minds in general appreciate each other."
+  },
+  {
+   "type": "markdown",
+   "id": "bd42d973a39aad0e",
+   "text": "By the way, TeX is pronounced \"tech\", because that is exactly the greek word \tau epsilon chi that the English word tech (as in technology) is derived from. Surprizingly, it means art, more appropriately, craft."
+  },
+  {
+   "type": "markdown",
+   "id": "33fb4b64a4734201",
+   "text": "Back to surreal numbers. The most horrible things about surreal numbers is that they are ordered. Everybody knows complex numbers are not ordered (cannot be ordered as an \"ordered field\"), so they are out of the scope."
+  },
+  {
+   "type": "markdown",
+   "id": "586a9d7354c0f22a",
+   "text": "Conway defined them as pair of \"sets\". { L || R } is a surreal numbers, where each of L and R are sets of, ahem, ...err.. surreal numbers. The condition of such a pair of sets to be a surreal number is ... simple ... each member of L must be less that or equal to each member of R."
+  },
+  {
+   "type": "markdown",
+   "id": "82f61e4aa427a5d8",
+   "text": "Harry Gonshor took another approach, designating a surreal numebr by a sequence of + or - signs. So one surreal number could look like ++- ------+-+--+++-----. The relationship of the two \"representations\" of surreal number comes much later than you think."
+  },
+  {
+   "type": "markdown",
+   "id": "d3bd5f5e0c093f6c",
+   "text": "So, Conway says { -2, -3 || 4, 2 } is a surreal number. Note: we haven't really got any instruction yet as to why the natural numbers can be considered surreal numbers."
+  },
+  {
+   "type": "markdown",
+   "id": "ff977893f5b0a59e",
+   "text": "Now the most amazing revelation that mathematicians take for granted...these \"sets\" or \"sequences\" can be infinite..."
+  },
+  {
+   "type": "markdown",
+   "id": "7a627802a7a0c7c3",
+   "text": "So you see, { -1 || 0, 1, 2, 3, .... } is a surreal number alright. What does it MEAN for a number to be surreal...it simply means it could be a real number, or it could be \"high above\" it."
+  },
+  {
+   "type": "markdown",
+   "id": "d17193c26c474cab",
+   "text": "There are rules for deciding the sum and product of two surreal numbers. Believe me, they are complicated. In the end you get a number epsilon, { 0 || 1, 1/2, 1/4, 1/3, }. See, this number is certainly bigger than zero. But it is smaller than any real number===="
+  },
+  {
+   "type": "markdown",
+   "id": "019c78d483323e04",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "afd08989ea51f710",
+   "text": "Can you see why?"
+  },
+  {
+   "type": "markdown",
+   "id": "7b4229c04b6daca8",
+   "text": "And guess what, ... epsilon omega <code> 1, where omega </code> { 1, 2, 3, 4, ... || }, or in other words, infinity==== The space, denotes the"
+  },
+  {
+   "type": "markdown",
+   "id": "4c363ea5a0ecf7f0",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "798d93dec1ec7a43",
+   "text": "empty set, of course. And there are marvelous numbers like omega to the power of omega and yet another square root of omega, SQUARE ROOT OF INFINITY======"
+  },
+  {
+   "type": "markdown",
+   "id": "c0c27fc561c455ba",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ba4973f64e9bdad2",
+   "text": "If that doesn't interest you, what can I say, I should say more then."
+  },
+  {
+   "type": "markdown",
+   "id": "b76dc5706ab22155",
+   "text": "In the \"neighborhood\" of each real number there are swarms of surreal numbers lurking around. You can project the real number out of it. This of course means you can reinterpret the infinitesimals of calculus in terms of surreal numbers==== Unfortunately, the path is"
+  },
+  {
+   "type": "markdown",
+   "id": "054d6a4849edcfb3",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "c16752f725ed9bca",
+   "text": "not fully explored, and a more promising candidate in that direction is the hyperreal number system. Not related to surreal system."
+  },
+  {
+   "type": "markdown",
+   "id": "af8779a6b3021d6f",
+   "text": "Anyway, surreal numbers are the biggest ordered field possible===="
+  },
+  {
+   "type": "markdown",
+   "id": "5fb2d2705dca32d7",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "b43c981dd6331701",
+   "text": "Biggest in the sense that every other ordered field must be a subfield of surreals===="
+  },
+  {
+   "type": "markdown",
+   "id": "f810095f205468ee",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "14bbd773619d1630",
+   "text": "Now back to our binary intuition. The first surreal number is { || }. Because empty set is a set you can ascribe any property...there is nothing inside to contradict the given property==== So you see, every"
+  },
+  {
+   "type": "markdown",
+   "id": "2d7c892e297a1575",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "85c81760ef38daf6",
+   "text": "member of the left hand empty set is smaller than or equal to every member of the right hand empty set==== MIRACULOUS!"
+  },
+  {
+   "type": "markdown",
+   "id": "18fc0c0010ccd739",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "1f1d7dae6ce03971",
+   "text": "It is denoted 0. 1 = { 0 || }. If you write it down, it will look like { { || } || }. If you choose to write down the empty set and O, it's like { { O || O } || O }. But enough of this. -1 = { || 0 }. The \"choice\" of the names come from the definition of addition, which I will not go into. But know this, when definining new number systems, you must DEFINE your operations, instead of having meaningful operations ready made."
+  },
+  {
+   "type": "markdown",
+   "id": "2246095b6d733406",
+   "text": "2 <code> { 0, 1 || }. And 1/2 </code> { 0 || 1 }. 1/2 sits in the middle of 0 and 1, we all know that, but how is it THE number between 0 and 1? Here we use the fact that this 1/2 added to itself gives the aforementioned 1. And the definition of multiplication is consistent with that two."
+  },
+  {
+   "type": "markdown",
+   "id": "4390e550044279e8",
+   "text": "Now imagine a tree. At the root, sits 0 { || }. Second level has two things, 1, { 0 || }, and -1 { || 0 }. Third level is like { 1, 0 || } = { 1 || } <code> 2, { 0 || 1 } </code> 1/2, { || -1 } <code> { || -1, 0 } </code> -2, and { -1 |- | 0 } = -1/2. Amazing, if you think about it. The tree grows day by day, filling up every number of the for p/(2^q). It is the infinite'th day you get numbers like 1/3, sqrt(2) and e. Funny."
+  },
+  {
+   "type": "markdown",
+   "id": "a482f7551e6a4466",
+   "text": "Gonshor choose a left turn to be a -, a right turn to be a +. so zero is a sequence of +'s and -'s alright, it is the EMPTY sequence. 1 is +, -1 is -, 1/2 is +-, -1/2 is -+, -2 is --."
+  },
+  {
+   "type": "markdown",
+   "id": "9879bee18f736641",
+   "text": "Happy?"
+  },
+  {
+   "type": "markdown",
+   "id": "375fd9e8aa0e3ff2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "1ecb1e671571a45a",
+   "text": "Jim Wrote: > --- In somoy@yahoogroups.com, &quot;Imam Tashdid ul Alam&quot; > uchchwhash@y... wrote: >... > No one sane should heed what I say now."
+  },
+  {
+   "type": "markdown",
+   "id": "00eea07ad2138f6b",
+   "text": "Sanity is not all that much fun from what I have heard."
+  },
+  {
+   "type": "markdown",
+   "id": "aad8c8509c77b890",
+   "text": "> You see Jim, John Conway invented surreal numbers, having the > simplest laws possible, ..."
+  },
+  {
+   "type": "markdown",
+   "id": "e55d52336e601a82",
+   "text": "In the 70's Knuth and Conway were gods to us.  But surreals were even too insane for me as they have been employed.>"
+  },
+  {
+   "type": "markdown",
+   "id": "124d48978c02bfc7",
+   "text": "> .... > Back to surreal numbers. The most horrible things about surreal > numbers is that they are ordered. Everybody knows complex numbers  are > not ordered (cannot be ordered as an \"ordered field\"), so > they  are out of the scope. >"
+  },
+  {
+   "type": "markdown",
+   "id": "4e56f8059cf8ae99",
+   "text": "Complex numbers are 2 dimensional, two orderings.  It's nice how the complex numbers emerge naturally in mathematics, but not essential.> The one thing I like about surreals is they are ordered, and orderings are all that I can determine to have existence.> ..."
+  },
+  {
+   "type": "markdown",
+   "id": "34224025cbd3df8a",
+   "text": "> Harry Gonshor took another approach, designating a surreal numebr by  a > sequence of + or - signs. So one surreal number could look like ++- > ------+-+--+++-----. ..."
+  },
+  {
+   "type": "markdown",
+   "id": "48aedc229c4d455e",
+   "text": "This is very cool"
+  },
+  {
+   "type": "markdown",
+   "id": "44bfe2d9c3b9e499",
+   "text": "> > ... In the end you get a > number epsilon, { 0 || 1, 1/2, 1/4, 1/3, }. See, this number is > certainly bigger than zero. But it is smaller than any real number===="
+  },
+  {
+   "type": "markdown",
+   "id": "71f9ae0568b30d40",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "893f63b3312d7b2b",
+   "text": "> Can you see why?"
+  },
+  {
+   "type": "markdown",
+   "id": "96cca2b93048bff6",
+   "text": "errr. you mean smaller than all rational numbers as you can, in theory, similarly construct a an irrational real smaller than all rational numbers.  But this is where math transcends reality and where my love of both real and surreal numbers ends.>"
+  },
+  {
+   "type": "markdown",
+   "id": "ed3da7a788c6f004",
+   "text": "> ... > > If that doesn't interest you, what can I say, I should say more then. >"
+  },
+  {
+   "type": "markdown",
+   "id": "51aa0bda9d782ef0",
+   "text": "I am interested only in the subset of numbers that are manifest with respect to physics, the others are just mind games.  All the reals do not exist just because we say so.  Numbers that are not generated by some algorithm are not manifest.  Cantor's proof of the existence transfinite numbers is self-referential and insolvable by Godel.>"
+  },
+  {
+   "type": "markdown",
+   "id": "c737ede25599c563",
+   "text": "Real numbers are all not real-- manifest numbers are.  Manifest numbers include the rational numbers and the irrationals which can be generated by some algorithm.  Since the countable set of all Turing machines or theorems of the predicate calculus are countable, and represent all algorithms, then the manifest numbers are also countable.>"
+  },
+  {
+   "type": "markdown",
+   "id": "1a90ac42a4a92927",
+   "text": "> ... > It is the > infinite'th day you get numbers like 1/3, sqrt(2) and e. Funny. >"
+  },
+  {
+   "type": "markdown",
+   "id": "d9467f619205ef60",
+   "text": "This may really have a physical interpretation in the quantum.  1/3 and sqrt(2) may not be manifest at the bottom layer, only nature will tell.>"
+  },
+  {
+   "type": "markdown",
+   "id": "b281ff5cccea3ce5",
+   "text": "> Gonshor choose a left turn to be a -, a right turn to be a +. so > zero is a sequence of +'s and -'s alright, it is the EMPTY sequence.  1 > is +, -1 is -, 1/2 is +-, -1/2 is -+, -2 is --. > > Happy? >"
+  },
+  {
+   "type": "markdown",
+   "id": "453a765581bafc35",
+   "text": "Indeed====  I am so very glad you did not make me explain surreals.  You did"
+  },
+  {
+   "type": "markdown",
+   "id": "69ece9180993bc2c",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "a184a60db48d2e47",
+   "text": "an excellent job and enlightened me to the potential importance of Gonshor's work.  Great stuff====  ...definately not junk with respect to"
+  },
+  {
+   "type": "markdown",
+   "id": "cebcb25e42566423",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "869646ecbfdf71c8",
+   "text": "information physics."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SurrealNumbers",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "a8c462500e4db87f",
+   "item": {
+    "type": "markdown",
+    "id": "a8c462500e4db87f",
+    "text": "Surreal numbers have relative values.  The set of surreals is an impossible infinity but the universe itself may be conceived of as a dynamical subset if integer surreals missing a zero point reference."
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "0063ee4ad526d007",
+   "item": {
+    "type": "markdown",
+    "id": "0063ee4ad526d007",
+    "text": "[http://en.wikipedia.org/wiki/Surreal_number http://en.wikipedia.org/wiki/Surreal_number]  [[IntegerEnergy]]  [[RelativeIntegerDifferenceCalculus]]"
+   },
+   "after": "a8c462500e4db87f",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "0c76e47a2c7a2214",
+   "item": {
+    "type": "markdown",
+    "id": "0c76e47a2c7a2214",
+    "text": "---"
+   },
+   "after": "0063ee4ad526d007",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "b6a47aaa34e52738",
+   "item": {
+    "type": "markdown",
+    "id": "b6a47aaa34e52738",
+    "text": "Imam Tashdid ul Alam wrote: > *NEW) 8) INFORMATION PHYSICIST: will specify what can be known and > what cannot with the presence of a black hole or otherwise and > reformulate quantum mechanics by placing surreal numbers in the > ground floor and having fractals as elements of the governing > equation > > For Jim, I wonder if your imagination got tickled when you read > about surreal numbers, and if you haven't already, I am sure you > should pay a visit..."
+   },
+   "after": "0c76e47a2c7a2214",
+   "date": 1151876441004
+  },
+  {
+   "type": "add",
+   "id": "3650640101b5be5b",
+   "item": {
+    "type": "markdown",
+    "id": "3650640101b5be5b",
+    "text": "Imam Tashdid ul Alam further wrote: Listen guys, knowing from nill that the group has readers that do not speak, I am almost forces to clarify something: INTERNET IS NOT A SERIOUS PLACE. Have fun. Write whatever you want to. NO-ONE, I emphasize, NO-ONE cares what you do on internet. So be free, and be in a light mood, like I always am talking to 'somoy'. Jim, has anyone told you yet that somoy means time in Bangla?"
+   },
+   "after": "b6a47aaa34e52738",
+   "date": 1151876441005
+  },
+  {
+   "type": "add",
+   "id": "cb4f0382bd87fa88",
+   "item": {
+    "type": "markdown",
+    "id": "cb4f0382bd87fa88",
+    "text": "About surreal numbers...anyone serious in physics must understand that my descriptions of the possible directions are meant to be fun only, and they are highly sarcastic. Surreal numbers are totally non- constructive stuff. No one sane should heed what I say now."
+   },
+   "after": "3650640101b5be5b",
+   "date": 1151876441006
+  },
+  {
+   "type": "add",
+   "id": "bd43b537d9f840aa",
+   "item": {
+    "type": "markdown",
+    "id": "bd43b537d9f840aa",
+    "text": "You see Jim, John Conway invented surreal numbers, having the simplest laws possible, and that \"mathematicizes\" our intuition that everything is made up of some sort of binary stuff (everything cannot be built up from UNARY stuff, because there's no way to tell which is which====). On-Off, Left-Right, { 1, -1 } things like that."
+   },
+   "after": "cb4f0382bd87fa88",
+   "date": 1151876441007
+  },
+  {
+   "type": "add",
+   "id": "9765bf817c3f1b97",
+   "item": {
+    "type": "markdown",
+    "id": "9765bf817c3f1b97",
+    "text": "## =="
+   },
+   "after": "bd43b537d9f840aa",
+   "date": 1151876441008
+  },
+  {
+   "type": "add",
+   "id": "90f74e9266ad6bdc",
+   "item": {
+    "type": "markdown",
+    "id": "90f74e9266ad6bdc",
+    "text": "They are so intuitive yet so hard to describe...what do we exactly mean by \"everything can be analyzed\"..."
+   },
+   "after": "9765bf817c3f1b97",
+   "date": 1151876441009
+  },
+  {
+   "type": "add",
+   "id": "2a94f0235e54094b",
+   "item": {
+    "type": "markdown",
+    "id": "2a94f0235e54094b",
+    "text": "A gentle introduction. Conway said something like --- these are so general that I will simply call them numbers --- see \"On Numbers And Games\" by Conway...and that was horrible. So Don Knuth (the most famous computer scientist in the world, author of \"The Art Of Computer Programming\", Standford professor, and yeah, creator of TeX and Metafont) changed the name to surreal numbers and Conway liked that. Great minds in general appreciate each other."
+   },
+   "after": "90f74e9266ad6bdc",
+   "date": 1151876441010
+  },
+  {
+   "type": "add",
+   "id": "bd42d973a39aad0e",
+   "item": {
+    "type": "markdown",
+    "id": "bd42d973a39aad0e",
+    "text": "By the way, TeX is pronounced \"tech\", because that is exactly the greek word \tau epsilon chi that the English word tech (as in technology) is derived from. Surprizingly, it means art, more appropriately, craft."
+   },
+   "after": "2a94f0235e54094b",
+   "date": 1151876441011
+  },
+  {
+   "type": "add",
+   "id": "33fb4b64a4734201",
+   "item": {
+    "type": "markdown",
+    "id": "33fb4b64a4734201",
+    "text": "Back to surreal numbers. The most horrible things about surreal numbers is that they are ordered. Everybody knows complex numbers are not ordered (cannot be ordered as an \"ordered field\"), so they are out of the scope."
+   },
+   "after": "bd42d973a39aad0e",
+   "date": 1151876441012
+  },
+  {
+   "type": "add",
+   "id": "586a9d7354c0f22a",
+   "item": {
+    "type": "markdown",
+    "id": "586a9d7354c0f22a",
+    "text": "Conway defined them as pair of \"sets\". { L || R } is a surreal numbers, where each of L and R are sets of, ahem, ...err.. surreal numbers. The condition of such a pair of sets to be a surreal number is ... simple ... each member of L must be less that or equal to each member of R."
+   },
+   "after": "33fb4b64a4734201",
+   "date": 1151876441013
+  },
+  {
+   "type": "add",
+   "id": "82f61e4aa427a5d8",
+   "item": {
+    "type": "markdown",
+    "id": "82f61e4aa427a5d8",
+    "text": "Harry Gonshor took another approach, designating a surreal numebr by a sequence of + or - signs. So one surreal number could look like ++- ------+-+--+++-----. The relationship of the two \"representations\" of surreal number comes much later than you think."
+   },
+   "after": "586a9d7354c0f22a",
+   "date": 1151876441014
+  },
+  {
+   "type": "add",
+   "id": "d3bd5f5e0c093f6c",
+   "item": {
+    "type": "markdown",
+    "id": "d3bd5f5e0c093f6c",
+    "text": "So, Conway says { -2, -3 || 4, 2 } is a surreal number. Note: we haven't really got any instruction yet as to why the natural numbers can be considered surreal numbers."
+   },
+   "after": "82f61e4aa427a5d8",
+   "date": 1151876441015
+  },
+  {
+   "type": "add",
+   "id": "ff977893f5b0a59e",
+   "item": {
+    "type": "markdown",
+    "id": "ff977893f5b0a59e",
+    "text": "Now the most amazing revelation that mathematicians take for granted...these \"sets\" or \"sequences\" can be infinite..."
+   },
+   "after": "d3bd5f5e0c093f6c",
+   "date": 1151876441016
+  },
+  {
+   "type": "add",
+   "id": "7a627802a7a0c7c3",
+   "item": {
+    "type": "markdown",
+    "id": "7a627802a7a0c7c3",
+    "text": "So you see, { -1 || 0, 1, 2, 3, .... } is a surreal number alright. What does it MEAN for a number to be surreal...it simply means it could be a real number, or it could be \"high above\" it."
+   },
+   "after": "ff977893f5b0a59e",
+   "date": 1151876441017
+  },
+  {
+   "type": "add",
+   "id": "d17193c26c474cab",
+   "item": {
+    "type": "markdown",
+    "id": "d17193c26c474cab",
+    "text": "There are rules for deciding the sum and product of two surreal numbers. Believe me, they are complicated. In the end you get a number epsilon, { 0 || 1, 1/2, 1/4, 1/3, }. See, this number is certainly bigger than zero. But it is smaller than any real number===="
+   },
+   "after": "7a627802a7a0c7c3",
+   "date": 1151876441018
+  },
+  {
+   "type": "add",
+   "id": "019c78d483323e04",
+   "item": {
+    "type": "markdown",
+    "id": "019c78d483323e04",
+    "text": "## =="
+   },
+   "after": "d17193c26c474cab",
+   "date": 1151876441019
+  },
+  {
+   "type": "add",
+   "id": "afd08989ea51f710",
+   "item": {
+    "type": "markdown",
+    "id": "afd08989ea51f710",
+    "text": "Can you see why?"
+   },
+   "after": "019c78d483323e04",
+   "date": 1151876441020
+  },
+  {
+   "type": "add",
+   "id": "7b4229c04b6daca8",
+   "item": {
+    "type": "markdown",
+    "id": "7b4229c04b6daca8",
+    "text": "And guess what, ... epsilon omega <code> 1, where omega </code> { 1, 2, 3, 4, ... || }, or in other words, infinity==== The space, denotes the"
+   },
+   "after": "afd08989ea51f710",
+   "date": 1151876441021
+  },
+  {
+   "type": "add",
+   "id": "4c363ea5a0ecf7f0",
+   "item": {
+    "type": "markdown",
+    "id": "4c363ea5a0ecf7f0",
+    "text": "## =="
+   },
+   "after": "7b4229c04b6daca8",
+   "date": 1151876441022
+  },
+  {
+   "type": "add",
+   "id": "798d93dec1ec7a43",
+   "item": {
+    "type": "markdown",
+    "id": "798d93dec1ec7a43",
+    "text": "empty set, of course. And there are marvelous numbers like omega to the power of omega and yet another square root of omega, SQUARE ROOT OF INFINITY======"
+   },
+   "after": "4c363ea5a0ecf7f0",
+   "date": 1151876441023
+  },
+  {
+   "type": "add",
+   "id": "c0c27fc561c455ba",
+   "item": {
+    "type": "markdown",
+    "id": "c0c27fc561c455ba",
+    "text": "## =="
+   },
+   "after": "798d93dec1ec7a43",
+   "date": 1151876441024
+  },
+  {
+   "type": "add",
+   "id": "ba4973f64e9bdad2",
+   "item": {
+    "type": "markdown",
+    "id": "ba4973f64e9bdad2",
+    "text": "If that doesn't interest you, what can I say, I should say more then."
+   },
+   "after": "c0c27fc561c455ba",
+   "date": 1151876441025
+  },
+  {
+   "type": "add",
+   "id": "b76dc5706ab22155",
+   "item": {
+    "type": "markdown",
+    "id": "b76dc5706ab22155",
+    "text": "In the \"neighborhood\" of each real number there are swarms of surreal numbers lurking around. You can project the real number out of it. This of course means you can reinterpret the infinitesimals of calculus in terms of surreal numbers==== Unfortunately, the path is"
+   },
+   "after": "ba4973f64e9bdad2",
+   "date": 1151876441026
+  },
+  {
+   "type": "add",
+   "id": "054d6a4849edcfb3",
+   "item": {
+    "type": "markdown",
+    "id": "054d6a4849edcfb3",
+    "text": "## =="
+   },
+   "after": "b76dc5706ab22155",
+   "date": 1151876441027
+  },
+  {
+   "type": "add",
+   "id": "c16752f725ed9bca",
+   "item": {
+    "type": "markdown",
+    "id": "c16752f725ed9bca",
+    "text": "not fully explored, and a more promising candidate in that direction is the hyperreal number system. Not related to surreal system."
+   },
+   "after": "054d6a4849edcfb3",
+   "date": 1151876441028
+  },
+  {
+   "type": "add",
+   "id": "af8779a6b3021d6f",
+   "item": {
+    "type": "markdown",
+    "id": "af8779a6b3021d6f",
+    "text": "Anyway, surreal numbers are the biggest ordered field possible===="
+   },
+   "after": "c16752f725ed9bca",
+   "date": 1151876441029
+  },
+  {
+   "type": "add",
+   "id": "5fb2d2705dca32d7",
+   "item": {
+    "type": "markdown",
+    "id": "5fb2d2705dca32d7",
+    "text": "## =="
+   },
+   "after": "af8779a6b3021d6f",
+   "date": 1151876441030
+  },
+  {
+   "type": "add",
+   "id": "b43c981dd6331701",
+   "item": {
+    "type": "markdown",
+    "id": "b43c981dd6331701",
+    "text": "Biggest in the sense that every other ordered field must be a subfield of surreals===="
+   },
+   "after": "5fb2d2705dca32d7",
+   "date": 1151876441031
+  },
+  {
+   "type": "add",
+   "id": "f810095f205468ee",
+   "item": {
+    "type": "markdown",
+    "id": "f810095f205468ee",
+    "text": "## =="
+   },
+   "after": "b43c981dd6331701",
+   "date": 1151876441032
+  },
+  {
+   "type": "add",
+   "id": "14bbd773619d1630",
+   "item": {
+    "type": "markdown",
+    "id": "14bbd773619d1630",
+    "text": "Now back to our binary intuition. The first surreal number is { || }. Because empty set is a set you can ascribe any property...there is nothing inside to contradict the given property==== So you see, every"
+   },
+   "after": "f810095f205468ee",
+   "date": 1151876441033
+  },
+  {
+   "type": "add",
+   "id": "2d7c892e297a1575",
+   "item": {
+    "type": "markdown",
+    "id": "2d7c892e297a1575",
+    "text": "## =="
+   },
+   "after": "14bbd773619d1630",
+   "date": 1151876441034
+  },
+  {
+   "type": "add",
+   "id": "85c81760ef38daf6",
+   "item": {
+    "type": "markdown",
+    "id": "85c81760ef38daf6",
+    "text": "member of the left hand empty set is smaller than or equal to every member of the right hand empty set==== MIRACULOUS!"
+   },
+   "after": "2d7c892e297a1575",
+   "date": 1151876441035
+  },
+  {
+   "type": "add",
+   "id": "18fc0c0010ccd739",
+   "item": {
+    "type": "markdown",
+    "id": "18fc0c0010ccd739",
+    "text": "## =="
+   },
+   "after": "85c81760ef38daf6",
+   "date": 1151876441036
+  },
+  {
+   "type": "add",
+   "id": "1f1d7dae6ce03971",
+   "item": {
+    "type": "markdown",
+    "id": "1f1d7dae6ce03971",
+    "text": "It is denoted 0. 1 = { 0 || }. If you write it down, it will look like { { || } || }. If you choose to write down the empty set and O, it's like { { O || O } || O }. But enough of this. -1 = { || 0 }. The \"choice\" of the names come from the definition of addition, which I will not go into. But know this, when definining new number systems, you must DEFINE your operations, instead of having meaningful operations ready made."
+   },
+   "after": "18fc0c0010ccd739",
+   "date": 1151876441037
+  },
+  {
+   "type": "add",
+   "id": "2246095b6d733406",
+   "item": {
+    "type": "markdown",
+    "id": "2246095b6d733406",
+    "text": "2 <code> { 0, 1 || }. And 1/2 </code> { 0 || 1 }. 1/2 sits in the middle of 0 and 1, we all know that, but how is it THE number between 0 and 1? Here we use the fact that this 1/2 added to itself gives the aforementioned 1. And the definition of multiplication is consistent with that two."
+   },
+   "after": "1f1d7dae6ce03971",
+   "date": 1151876441038
+  },
+  {
+   "type": "add",
+   "id": "4390e550044279e8",
+   "item": {
+    "type": "markdown",
+    "id": "4390e550044279e8",
+    "text": "Now imagine a tree. At the root, sits 0 { || }. Second level has two things, 1, { 0 || }, and -1 { || 0 }. Third level is like { 1, 0 || } = { 1 || } <code> 2, { 0 || 1 } </code> 1/2, { || -1 } <code> { || -1, 0 } </code> -2, and { -1 |- | 0 } = -1/2. Amazing, if you think about it. The tree grows day by day, filling up every number of the for p/(2^q). It is the infinite'th day you get numbers like 1/3, sqrt(2) and e. Funny."
+   },
+   "after": "2246095b6d733406",
+   "date": 1151876441039
+  },
+  {
+   "type": "add",
+   "id": "a482f7551e6a4466",
+   "item": {
+    "type": "markdown",
+    "id": "a482f7551e6a4466",
+    "text": "Gonshor choose a left turn to be a -, a right turn to be a +. so zero is a sequence of +'s and -'s alright, it is the EMPTY sequence. 1 is +, -1 is -, 1/2 is +-, -1/2 is -+, -2 is --."
+   },
+   "after": "4390e550044279e8",
+   "date": 1151876441040
+  },
+  {
+   "type": "add",
+   "id": "9879bee18f736641",
+   "item": {
+    "type": "markdown",
+    "id": "9879bee18f736641",
+    "text": "Happy?"
+   },
+   "after": "a482f7551e6a4466",
+   "date": 1151876441041
+  },
+  {
+   "type": "add",
+   "id": "375fd9e8aa0e3ff2",
+   "item": {
+    "type": "markdown",
+    "id": "375fd9e8aa0e3ff2",
+    "text": "---"
+   },
+   "after": "9879bee18f736641",
+   "date": 1151876441042
+  },
+  {
+   "type": "add",
+   "id": "1ecb1e671571a45a",
+   "item": {
+    "type": "markdown",
+    "id": "1ecb1e671571a45a",
+    "text": "Jim Wrote: > --- In somoy@yahoogroups.com, &quot;Imam Tashdid ul Alam&quot; > uchchwhash@y... wrote: >... > No one sane should heed what I say now."
+   },
+   "after": "375fd9e8aa0e3ff2",
+   "date": 1151876441043
+  },
+  {
+   "type": "add",
+   "id": "00eea07ad2138f6b",
+   "item": {
+    "type": "markdown",
+    "id": "00eea07ad2138f6b",
+    "text": "Sanity is not all that much fun from what I have heard."
+   },
+   "after": "1ecb1e671571a45a",
+   "date": 1151876441044
+  },
+  {
+   "type": "add",
+   "id": "aad8c8509c77b890",
+   "item": {
+    "type": "markdown",
+    "id": "aad8c8509c77b890",
+    "text": "> You see Jim, John Conway invented surreal numbers, having the > simplest laws possible, ..."
+   },
+   "after": "00eea07ad2138f6b",
+   "date": 1151876441045
+  },
+  {
+   "type": "add",
+   "id": "e55d52336e601a82",
+   "item": {
+    "type": "markdown",
+    "id": "e55d52336e601a82",
+    "text": "In the 70's Knuth and Conway were gods to us.  But surreals were even too insane for me as they have been employed.>"
+   },
+   "after": "aad8c8509c77b890",
+   "date": 1151876441046
+  },
+  {
+   "type": "add",
+   "id": "124d48978c02bfc7",
+   "item": {
+    "type": "markdown",
+    "id": "124d48978c02bfc7",
+    "text": "> .... > Back to surreal numbers. The most horrible things about surreal > numbers is that they are ordered. Everybody knows complex numbers  are > not ordered (cannot be ordered as an \"ordered field\"), so > they  are out of the scope. >"
+   },
+   "after": "e55d52336e601a82",
+   "date": 1151876441047
+  },
+  {
+   "type": "add",
+   "id": "4e56f8059cf8ae99",
+   "item": {
+    "type": "markdown",
+    "id": "4e56f8059cf8ae99",
+    "text": "Complex numbers are 2 dimensional, two orderings.  It's nice how the complex numbers emerge naturally in mathematics, but not essential.> The one thing I like about surreals is they are ordered, and orderings are all that I can determine to have existence.> ..."
+   },
+   "after": "124d48978c02bfc7",
+   "date": 1151876441048
+  },
+  {
+   "type": "add",
+   "id": "34224025cbd3df8a",
+   "item": {
+    "type": "markdown",
+    "id": "34224025cbd3df8a",
+    "text": "> Harry Gonshor took another approach, designating a surreal numebr by  a > sequence of + or - signs. So one surreal number could look like ++- > ------+-+--+++-----. ..."
+   },
+   "after": "4e56f8059cf8ae99",
+   "date": 1151876441049
+  },
+  {
+   "type": "add",
+   "id": "48aedc229c4d455e",
+   "item": {
+    "type": "markdown",
+    "id": "48aedc229c4d455e",
+    "text": "This is very cool"
+   },
+   "after": "34224025cbd3df8a",
+   "date": 1151876441050
+  },
+  {
+   "type": "add",
+   "id": "44bfe2d9c3b9e499",
+   "item": {
+    "type": "markdown",
+    "id": "44bfe2d9c3b9e499",
+    "text": "> > ... In the end you get a > number epsilon, { 0 || 1, 1/2, 1/4, 1/3, }. See, this number is > certainly bigger than zero. But it is smaller than any real number===="
+   },
+   "after": "48aedc229c4d455e",
+   "date": 1151876441051
+  },
+  {
+   "type": "add",
+   "id": "71f9ae0568b30d40",
+   "item": {
+    "type": "markdown",
+    "id": "71f9ae0568b30d40",
+    "text": "## =="
+   },
+   "after": "44bfe2d9c3b9e499",
+   "date": 1151876441052
+  },
+  {
+   "type": "add",
+   "id": "893f63b3312d7b2b",
+   "item": {
+    "type": "markdown",
+    "id": "893f63b3312d7b2b",
+    "text": "> Can you see why?"
+   },
+   "after": "71f9ae0568b30d40",
+   "date": 1151876441053
+  },
+  {
+   "type": "add",
+   "id": "96cca2b93048bff6",
+   "item": {
+    "type": "markdown",
+    "id": "96cca2b93048bff6",
+    "text": "errr. you mean smaller than all rational numbers as you can, in theory, similarly construct a an irrational real smaller than all rational numbers.  But this is where math transcends reality and where my love of both real and surreal numbers ends.>"
+   },
+   "after": "893f63b3312d7b2b",
+   "date": 1151876441054
+  },
+  {
+   "type": "add",
+   "id": "ed3da7a788c6f004",
+   "item": {
+    "type": "markdown",
+    "id": "ed3da7a788c6f004",
+    "text": "> ... > > If that doesn't interest you, what can I say, I should say more then. >"
+   },
+   "after": "96cca2b93048bff6",
+   "date": 1151876441055
+  },
+  {
+   "type": "add",
+   "id": "51aa0bda9d782ef0",
+   "item": {
+    "type": "markdown",
+    "id": "51aa0bda9d782ef0",
+    "text": "I am interested only in the subset of numbers that are manifest with respect to physics, the others are just mind games.  All the reals do not exist just because we say so.  Numbers that are not generated by some algorithm are not manifest.  Cantor's proof of the existence transfinite numbers is self-referential and insolvable by Godel.>"
+   },
+   "after": "ed3da7a788c6f004",
+   "date": 1151876441056
+  },
+  {
+   "type": "add",
+   "id": "c737ede25599c563",
+   "item": {
+    "type": "markdown",
+    "id": "c737ede25599c563",
+    "text": "Real numbers are all not real-- manifest numbers are.  Manifest numbers include the rational numbers and the irrationals which can be generated by some algorithm.  Since the countable set of all Turing machines or theorems of the predicate calculus are countable, and represent all algorithms, then the manifest numbers are also countable.>"
+   },
+   "after": "51aa0bda9d782ef0",
+   "date": 1151876441057
+  },
+  {
+   "type": "add",
+   "id": "1a90ac42a4a92927",
+   "item": {
+    "type": "markdown",
+    "id": "1a90ac42a4a92927",
+    "text": "> ... > It is the > infinite'th day you get numbers like 1/3, sqrt(2) and e. Funny. >"
+   },
+   "after": "c737ede25599c563",
+   "date": 1151876441058
+  },
+  {
+   "type": "add",
+   "id": "d9467f619205ef60",
+   "item": {
+    "type": "markdown",
+    "id": "d9467f619205ef60",
+    "text": "This may really have a physical interpretation in the quantum.  1/3 and sqrt(2) may not be manifest at the bottom layer, only nature will tell.>"
+   },
+   "after": "1a90ac42a4a92927",
+   "date": 1151876441059
+  },
+  {
+   "type": "add",
+   "id": "b281ff5cccea3ce5",
+   "item": {
+    "type": "markdown",
+    "id": "b281ff5cccea3ce5",
+    "text": "> Gonshor choose a left turn to be a -, a right turn to be a +. so > zero is a sequence of +'s and -'s alright, it is the EMPTY sequence.  1 > is +, -1 is -, 1/2 is +-, -1/2 is -+, -2 is --. > > Happy? >"
+   },
+   "after": "d9467f619205ef60",
+   "date": 1151876441060
+  },
+  {
+   "type": "add",
+   "id": "453a765581bafc35",
+   "item": {
+    "type": "markdown",
+    "id": "453a765581bafc35",
+    "text": "Indeed====  I am so very glad you did not make me explain surreals.  You did"
+   },
+   "after": "b281ff5cccea3ce5",
+   "date": 1151876441061
+  },
+  {
+   "type": "add",
+   "id": "69ece9180993bc2c",
+   "item": {
+    "type": "markdown",
+    "id": "69ece9180993bc2c",
+    "text": "## =="
+   },
+   "after": "453a765581bafc35",
+   "date": 1151876441062
+  },
+  {
+   "type": "add",
+   "id": "a184a60db48d2e47",
+   "item": {
+    "type": "markdown",
+    "id": "a184a60db48d2e47",
+    "text": "an excellent job and enlightened me to the potential importance of Gonshor's work.  Great stuff====  ...definately not junk with respect to"
+   },
+   "after": "69ece9180993bc2c",
+   "date": 1151876441063
+  },
+  {
+   "type": "add",
+   "id": "cebcb25e42566423",
+   "item": {
+    "type": "markdown",
+    "id": "cebcb25e42566423",
+    "text": "## =="
+   },
+   "after": "a184a60db48d2e47",
+   "date": 1151876441064
+  },
+  {
+   "type": "add",
+   "id": "869646ecbfdf71c8",
+   "item": {
+    "type": "markdown",
+    "id": "869646ecbfdf71c8",
+    "text": "information physics."
+   },
+   "after": "cebcb25e42566423",
+   "date": 1151876441065
+  }
+ ]
+}

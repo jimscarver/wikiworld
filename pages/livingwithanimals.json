@@ -1,0 +1,124 @@
+{
+ "title": "LivingWithAnimals",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1638f9fecfdc00fd",
+   "text": "I live with: * 1 dog * 3 birds (2 caged) * 3 cats * 1 mouse (caged) * 1 hamster (caged) * 3 rabbits (not caged) * a varying number of fish * 1 woman * 0 turtles (given to grand kids, being replaced)"
+  },
+  {
+   "type": "markdown",
+   "id": "5dfd0819c8801a2c",
+   "text": "It's almost heaven (the lion and lamb lay together)."
+  },
+  {
+   "type": "markdown",
+   "id": "61b91bf000f6b111",
+   "text": "[http://www.xanthus.net/jim/WalkWith.ram Some of our animals and me walking the cat and dog]. Skip to the middle at least. It is a very boring movie."
+  },
+  {
+   "type": "markdown",
+   "id": "875c80d9d52dbb36",
+   "text": "There are still pics at [[DootsMom]] and [http://DootsMom.com http://DootsMom.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "20c983339d8e9057",
+   "text": "I love animals and am facinated by animal communication.  We are just [[DumbAnimals]] after all.  I've had numerous life defing moments with animals. * [[FlapJack]]"
+  },
+  {
+   "type": "markdown",
+   "id": "d16bffbce24a9dc9",
+   "text": "-- [[JimScarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "LivingWithAnimals",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1638f9fecfdc00fd",
+   "item": {
+    "type": "markdown",
+    "id": "1638f9fecfdc00fd",
+    "text": "I live with: * 1 dog * 3 birds (2 caged) * 3 cats * 1 mouse (caged) * 1 hamster (caged) * 3 rabbits (not caged) * a varying number of fish * 1 woman * 0 turtles (given to grand kids, being replaced)"
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "5dfd0819c8801a2c",
+   "item": {
+    "type": "markdown",
+    "id": "5dfd0819c8801a2c",
+    "text": "It's almost heaven (the lion and lamb lay together)."
+   },
+   "after": "1638f9fecfdc00fd",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "61b91bf000f6b111",
+   "item": {
+    "type": "markdown",
+    "id": "61b91bf000f6b111",
+    "text": "[http://www.xanthus.net/jim/WalkWith.ram http://www.xanthus.net/jim/WalkWith.ram] Some of our animals and me walking the cat and dog. Skip to the middle at least. It is a very boring movie."
+   },
+   "after": "5dfd0819c8801a2c",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "875c80d9d52dbb36",
+   "item": {
+    "type": "markdown",
+    "id": "875c80d9d52dbb36",
+    "text": "There are still pics at [[DootsMom]] and [http://DootsMom.com http://DootsMom.com]"
+   },
+   "after": "61b91bf000f6b111",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "20c983339d8e9057",
+   "item": {
+    "type": "markdown",
+    "id": "20c983339d8e9057",
+    "text": "I love animals and am facinated by animal communication.  We are just [[DumbAnimals]] after all.  I've had numerous life defing moments with animals. * [[FlapJack]]"
+   },
+   "after": "875c80d9d52dbb36",
+   "date": 1151876433005
+  },
+  {
+   "type": "add",
+   "id": "d16bffbce24a9dc9",
+   "item": {
+    "type": "markdown",
+    "id": "d16bffbce24a9dc9",
+    "text": "-- [[JimScarver]]"
+   },
+   "after": "20c983339d8e9057",
+   "date": 1151876433006
+  },
+  {
+   "type": "edit",
+   "id": "61b91bf000f6b111",
+   "item": {
+    "type": "markdown",
+    "id": "61b91bf000f6b111",
+    "text": "[http://www.xanthus.net/jim/WalkWith.ram Some of our animals and me walking the cat and dog]. Skip to the middle at least. It is a very boring movie."
+   },
+   "date": 1153868249000,
+   "author": "StarPilot",
+   "summary": "Fixed bad link"
+  }
+ ]
+}

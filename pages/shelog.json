@@ -1,0 +1,32 @@
+{
+ "title": "SheLog",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ed6b507c94c70e60",
+   "text": "Hi. Nice to meet you. This is a very interesting community. I´m from Dresden ([http://www.dresden.de http://www.dresden.de]), Saxony ([http://www.sachsen.de http://www.sachsen.de]). Please have a look at the fine landscape around my hometown: [http://vigil.antville.org http://vigil.antville.org] . I´m interested in women´s history: [http://shelog.antville.org http://shelog.antville.org]. These are online-archives of our Community for the Research on Dresden´s Women´s History: [http://www.frauenstadtarchiv.de http://www.frauenstadtarchiv.de]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SheLog",
+    "story": []
+   },
+   "date": 1151876440000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ed6b507c94c70e60",
+   "item": {
+    "type": "markdown",
+    "id": "ed6b507c94c70e60",
+    "text": "Hi. Nice to meet you. This is a very interesting community. I´m from Dresden ([http://www.dresden.de http://www.dresden.de]), Saxony ([http://www.sachsen.de http://www.sachsen.de]). Please have a look at the fine landscape around my hometown: [http://vigil.antville.org http://vigil.antville.org] . I´m interested in women´s history: [http://shelog.antville.org http://shelog.antville.org]. These are online-archives of our Community for the Research on Dresden´s Women´s History: [http://www.frauenstadtarchiv.de http://www.frauenstadtarchiv.de]."
+   },
+   "date": 1151876440001
+  }
+ ]
+}

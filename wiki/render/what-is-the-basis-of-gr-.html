@@ -1,0 +1,38 @@
+<p>For people, who are unfamiliar with GR, i will cover the overall issue with this quick tutorial</p>
+<p>The origins of GR curved space</p>
+<hr />
+<p>In special theory of relativity, space-time interval</p>
+<p>ds^2 = (cdt)^2 - (dx^2 + dz^2 +dy^2)</p>
+<p>is constant independent of any frame. In his pursuits of theory of gravity, Einstein realized that</p>
+<p>ds^2 = (cdt)^2 - (dx^2 + dz^2 +dy^2) Equ(1)</p>
+<p>was inadequate to cover gravity. Instead he turned the boarder generalization of this formula</p>
+<p>ds^2 = g_ab x^a x^b = sum_i sum_j g_ij x_i x_j Equ(2)</p>
+<p>This formula is the heart of curved space geometry. Unlike Equ(1), which has only contributions only from dx^2,dy^2,dz^2, Equ(2) has contribution from dx<em>dy, dz</em>dy, dy*dx, etc.</p>
+<p>g_ab is called a metric. Roughly speaking, its components are used to compute length of the curve.</p>
+<p>In SR, observers disagree on dt,dx,dz,dy components in different frames. However, they all agree on space time interval ds^2. In GR, observers disagree on any of the components of g_ab. However, they all agree with the value of ds^2.</p>
+<p>Origins of Einstein's Geodesic Equation</p>
+<hr />
+<p>The geodesic equation can be derived from the principle of least action and from the euler lagrange equations. Here's the summary of what these things are, for the curious ones.</p>
+<p>The Lagragrain is defined as K.E - P.E. In classical mechanics,</p>
+<p>L = 1/2 m (dx/dt) ^2 - V(x)</p>
+<p>Action S is defined as</p>
+<p>S = int_[t=a, t=b] L dt</p>
+<p>According to principle of least action, the particle will travel a path the minimizes L. From the principle, you ger euler-lagrange equations.</p>
+<p>@L/@q - d/dt(@L/@p) = 0</p>
+<p>Here q is the generalized position coordinate and p is the generalized momentum coordinate</p>
+<p>In our classical case, q = x, p = dx/dt</p>
+<p>@L/@x = -@/@x V(x) From @L/@p = m (dx/dt), d/dt( @L/@p) = m d^2 x/dt^2</p>
+<p>m d^2 x/dt^2 = - @/@x V(x)</p>
+<p>This is Netwon's famous 2nd law. This is naturally derived from principle of least action.</p>
+<p>Einstien's geodesic equation can be derived by assuming</p>
+<p>L = sqrt( g_ab d_x^a /dlamda d_x^b/ dlamda )</p>
+<p>where lamda is some form of proper time</p>
+<p>In a way, g_ab are actually a measure of gravitional potential and a body travels along a line of least resistances. Moroever, a body travels along a path that minimizes the metric g_ab.</p>
+<p>Origins of the Field Equation</p>
+<hr />
+<p>Guv = Ruv - (1/2)Rguv</p>
+<p>where R is the ricci tensor, R is the radius of curvature and guv our metric.</p>
+<p>Although i wouldnt say i fully understand where this comes from, Hilbert derived it also from the principle of least action.</p>
+<p>Hilbert's action = sqrt(-g)R</p>
+<p>where g is determinant of the metric matrix g_uv. Btw, compare this to volume element of the Jacobian transformations</p>
+<p class="history">2 revisions, 2006, by Admin, KenSchry.</p>

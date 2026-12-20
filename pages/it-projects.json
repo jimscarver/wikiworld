@@ -1,0 +1,64 @@
+{
+ "title": "IT Projects",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "645a3aad6dfe263e",
+   "text": "## Grand Union Supermarket Company"
+  },
+  {
+   "type": "markdown",
+   "id": "2531e098b2c570c0",
+   "text": "As a contractor for Grand Union, I determined that there were major inefficiencies regarding warehouse selection sequencing as it related to transport labor scheduling and delivery appointment requirements.  Application of Business Process Modeling tools enabled us to design solutions and integration of automated data processing enabled implementation of the solutions in daily operations.  Productivity Improvements that resulted were a key component in the stabilization of service rates over an extended time frame, during a period of unprecedented economic inflation.  This, naturally, facilitated our sixteen year relationship with the customer."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "IT Projects",
+    "story": []
+   },
+   "date": 1285128719000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "645a3aad6dfe263e",
+   "item": {
+    "type": "markdown",
+    "id": "645a3aad6dfe263e",
+    "text": "## Grand Union Supermarket Company"
+   },
+   "date": 1285128719001
+  },
+  {
+   "type": "add",
+   "id": "2531e098b2c570c0",
+   "item": {
+    "type": "markdown",
+    "id": "2531e098b2c570c0",
+    "text": "As a contractor for Grand Union, I determined that there were major inefficiencies regarding warehouse selection sequencing as it related to transport labor scheduling and delivery appointment requirements.  Application of Business Process Modeling tools enabled us to design solutions and integration of automated data processing enabled implementation of the solutions in daily operations.  Productivity Improvements that resulted were a key component in the stabilization of service rates over an extended time frame, during a period of unprecedented economic inflation.  This, naturally, facilitated our sixteen year relationship with the customer."
+   },
+   "after": "645a3aad6dfe263e",
+   "date": 1285128719002
+  },
+  {
+   "type": "add",
+   "id": "d418b76260f10129",
+   "item": {
+    "type": "markdown",
+    "id": "d418b76260f10129",
+    "text": "BACK ([[Bill's Resume]])"
+   },
+   "after": "2531e098b2c570c0",
+   "date": 1285128719003
+  },
+  {
+   "type": "remove",
+   "id": "d418b76260f10129",
+   "date": 1285287310000,
+   "author": "BillScarver"
+  }
+ ]
+}

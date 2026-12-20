@@ -1,0 +1,976 @@
+{
+ "title": "Time",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "744010f0ccf6d41b",
+   "text": "====BORN ON SIMULTANEITY (independence of clocks)"
+  },
+  {
+   "type": "markdown",
+   "id": "ba3cdc8ffd928c89",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "dff4a1c0479ab85e",
+   "text": "Born5 states on page 226, \" Simultaneity is a fallacy.....\", and \"But there is certainly no such time for the quantitative physicist. He sees no meaning in the statement that an event at A and an event at B are simultaneous, since he has no means of deciding the truth or falsity of this assertion. To be able to decide whether two events at different points are simultaneous we must have clocks at every point which we can be certain will go at the same rate or beat, \"synchronously.\" Thus the question resolves into this: Can we define a means of testing the equal rate of two clocks situated at different points?\" and further from page 227, \"But even if the assumption is made that there are ideal clocks free from errors (such as the physicist is `convinced he has in the atomic vibrations that lead to the emission of light), it is logically inadmissable to base on them the definition of time in systems moving relative to each other; for the equal beating of two clocks, however good they may be, cannot be tested directly, that is, without the intervention of signals, unless they are close, and at rest relative to each other. It cannot be established without signals that they maintain the same rate when in relative motion. The contrary is the kind of pure hypothesis which we should avoid if we wish to adhere to the principles of physical research.\""
+  },
+  {
+   "type": "markdown",
+   "id": "e5e7e424bb00cd65",
+   "text": "====BORN ON THE CLOCK NATURE OF EXISTENCE"
+  },
+  {
+   "type": "markdown",
+   "id": "3443c01726c5270a",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "d826519e05a8a8d8",
+   "text": "On page 257 Born states, speaking of the twins paradox, \"All atomic vibrations--indeed, even the course of life itself -- must behave just like the clocks. · · · · · · \"This is a truly a strange deduction, which can, however, be avoided by no twist of reasoning. We must put up with it just as, some centuries ago, it had to be accepted that our fellow creatures in the antipodes stood on their heads.\""
+  },
+  {
+   "type": "markdown",
+   "id": "f78920abd0f54459",
+   "text": "> M. Born, G. Leibfried and W. Biem, \"Einstein’s Theory of Relativity\", Dover, NY,1962, p225ff.  "
+  },
+  {
+   "type": "markdown",
+   "id": "eae520608cc7be36",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c9223bcc249c5543",
+   "text": "Event Time is the undeniable ordering of events for participants.  Participants are in effect clocks manifesting and ordering of interaction that is absolute for all observers.  The events are exchanges in state change rates between participants in a relative direction manifesting spacetime intervals."
+  },
+  {
+   "type": "markdown",
+   "id": "4c17c328b44f51b7",
+   "text": "Time in Spacetime is the relative difference orderings of events between independent clocks, or participants.  This is classical time of the stationary observer.  What the traveler (participant) perceives is an event time lattice where the participant if forced forward in time such that it could not see itself coming (no passing light speed) which would be impossible because the information about its coming is gone at the event of its coming.  Each primitive event is an exchange of state change rates between independent clocks with a relative direction as participants always perceive the exchange as going from the high energy state to the lower energy state.  As energy is a function of velocity and velocity is relative, classical time, or spacetime is relative.  Events manifest positions fleetingly.  Each primitive event has exactly two participants, the event history is lost as soon as soon as the event occurs, relentlessly advancing time only forward."
+  },
+  {
+   "type": "markdown",
+   "id": "de46c6c7d8bd1ba0",
+   "text": "People are just stuck on the idea that there is some absolute notion of time.  All the evidence suggests that is a pipe dream.  The relative nature of time and space are here to stay.  When you look at the fabric of time and space as fleeting event orderings it is clear why time moves only forward at a relative rate."
+  },
+  {
+   "type": "markdown",
+   "id": "8a4447e32d057f66",
+   "text": "Besides being necessary to avoid violations in time ordering it is necessary to account for the apparent constant speed of light. If your clock was not slower you could measure light approaching you as moving much faster that c.    If it were not for time dilation expending lots of energy accelerating to approach c would result in an practically infinite spectral shift at the same time.  You would catch on fire from the extreme energy of approaching stars. Time dilation prevents that from happening.  The one absolute effect of special relativity is time dilation. Mass increases, length contraction, and rapidity reductions are simple the distorted view of the observer, not an absolute effect."
+  },
+  {
+   "type": "markdown",
+   "id": "ee0eeae453dd8f86",
+   "text": "This has been confirmed not only by high energy mesons and every other short lived particles in accelerators, but also in SAC jet travel and NASA space travel."
+  },
+  {
+   "type": "markdown",
+   "id": "d6067dbd25157e47",
+   "text": "An interesting interpretation is that the energy of a mass must be constant in all reference frames.  Thus a moving body must have less inertial mass than a stationary one to account for its kinetic energy. The slowing of its clock frequency exactly accounts for the excess energy that would have otherwise perceived adding the rest mass energy to the kinetic energy."
+  },
+  {
+   "type": "markdown",
+   "id": "c86acef8c04134b5",
+   "text": "A geometrical interpretation is that spacetime is both time and space, a body at rest is traveling at the speed of light through time,  a body traveling at high speed is still traveling at the speed of light in its own time, but part of its time is the space it traversed with respect to others. Therefore its clock goes slower."
+  },
+  {
+   "type": "markdown",
+   "id": "493ddc3a2dd31385",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "aa30b414984d20f6",
+   "text": "In the standard model of the quantum there is no time, everything happens at once if you take a global perspective. Time is an illusion dependent on the observer."
+  },
+  {
+   "type": "markdown",
+   "id": "89bbe17e6e7ab85d",
+   "text": "And in theory, based on Schodingders equation the universe can run backwards as readily as frontwards."
+  },
+  {
+   "type": "markdown",
+   "id": "0acde2823717f03e",
+   "text": "This is all well and good and comprehending it is a cathartic experience, but there are some practical problems."
+  },
+  {
+   "type": "markdown",
+   "id": "63afb6358315df1a",
+   "text": "It implies a steady state universe contrary to experience. It does not distinguish the universe we experience from all possible universes."
+  },
+  {
+   "type": "markdown",
+   "id": "03b8797716d0f0c1",
+   "text": "If you want to believe that all possible universes really do exist then nothing at all matters, all will be well in some universe."
+  },
+  {
+   "type": "markdown",
+   "id": "5f36b5a457058934",
+   "text": "If however, you wish to focus on the one universe that is actually manifest to us, then no longer is time arbitrary. Interactions collapse quantum possibilities in a one way irreversible manner consuming the past and generating possible futures."
+  },
+  {
+   "type": "markdown",
+   "id": "68bd7c9662dddf92",
+   "text": "- Entropy increases\n- Evolution moves forward\n- Light from the sun reached your eye 9 minutes later\n- We experience only one expanding, cooling universe."
+  },
+  {
+   "type": "markdown",
+   "id": "9c94eb513cbd2543",
+   "text": "We cannot dispose of it by logical trick."
+  },
+  {
+   "type": "markdown",
+   "id": "d804f146c9fb0d50",
+   "text": "In the [[ExperienceModel]] discrete events travel along [[LightCones]] manifesting time and space dependent on [[ReferenceFrame]]."
+  },
+  {
+   "type": "markdown",
+   "id": "7cca0197eeb0ccdd",
+   "text": "the ordering of events in the general sense is only an ordering of events, not necessarily time. But you can just as easily twist this logic around (may give you a headache) and say that all ordering manifest time and there is no space. The two views are equivalent. The relative nature of time and space make them interchangeable depending on perspective."
+  },
+  {
+   "type": "markdown",
+   "id": "e6bb21edccdde8d0",
+   "text": "(originally from [http://www.zen-forum.com/ForumE/showthread.php3?postid=29267 http://www.zen-forum.com/ForumE/showthread.php3?postid=29267] )"
+  },
+  {
+   "type": "markdown",
+   "id": "2682e911ce9af96c",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0f691e8c48be2b37",
+   "text": "All perceivable event ordering manifests time.  Space itself is a manifestation of event time.  Orderings are immutable for each observer, relative orderings manifest space.  See [[QuantumEventTimeSpace]] [[ExperienceModel]]."
+  },
+  {
+   "type": "markdown",
+   "id": "914093f771069011",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0392ec8fff905f07",
+   "text": "Our window on existence is the current epoch of the evolution of the cosmos. We cannot receive any information from outside this window. Thus scientifically we cannot say anything definite about what cannot be observed. And though our philosophy can speculate about the nature of the unobservable All, we have no bases for judging one view over another."
+  },
+  {
+   "type": "markdown",
+   "id": "aa1eb3f1b8d8e26b",
+   "text": "If we restrict our inquiry to the universe that we actually observe, we find:"
+  },
+  {
+   "type": "markdown",
+   "id": "d70a65dd92992706",
+   "text": "1. it is not steady state. it is a dynamical system where information is created and lost (entropy).\n1. nothing is necessarily eternal, most everything will go the way of the dinosaurs.\n1. quantum events manifest an ecology of information."
+  },
+  {
+   "type": "markdown",
+   "id": "4477ac31df286d06",
+   "text": "The evolutionary cosmos manifest evolutionary beings, it also seems apparent that self knowledge can benefit equally from both views, and one should not be held above the other."
+  },
+  {
+   "type": "markdown",
+   "id": "50cf62f359f6feb6",
+   "text": "Events occur only when they can't be undone, which is what happens when information is lost. No one has to perceive the loss of information, the information just has to be unavailable period."
+  },
+  {
+   "type": "markdown",
+   "id": "818953adf070d212",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "da3d4d84fcc267d0",
+   "text": "Einstein only provided a mathematical explanation for why measurement showed that light does not move like other objects and no matter how fast you are moving toward or away from the light source the speed, relative to you, was constant."
+  },
+  {
+   "type": "markdown",
+   "id": "b4cae8bc5f8c5d7b",
+   "text": "In addition to being consistent with the observed nature of light, his explanation also predicted e=mc^2. This has led many to presume that his formulation is correct."
+  },
+  {
+   "type": "markdown",
+   "id": "c8c644153a93bdb7",
+   "text": "It is not hard to show, however, that it is wrong at the quantum level. Though is seems quite accurate on the galactic scale it must be fundamentally wrong."
+  },
+  {
+   "type": "markdown",
+   "id": "0bc42e1b1f13a384",
+   "text": "I have resolved the problem in my [[QuantumEventTimeSpace]] model but even if I did not I would still believe in the speed limit for one simple reason, exceeding light speed means effects could precede causes."
+  },
+  {
+   "type": "markdown",
+   "id": "23c9b67d24e4faa1",
+   "text": "Can I get there and then you watch me come?  Not in this universe."
+  },
+  {
+   "type": "markdown",
+   "id": "2c123471639eafca",
+   "text": "> What makes light special in this way?  Concorde traveling at Mach 2 can arrive first, and after it arrives you hear it coming.  I accept that light is special in this way, but why?  I think you must take the speed of light being the maximum possible as an axiom, not as something deduced from simpler principles.  "
+  },
+  {
+   "type": "markdown",
+   "id": "cc11ad57b4209f2b",
+   "text": "> **Sound travels through air, light travels though nothing, nothing carries it and it takes no particular path from poit a to point b because it represents an exchange of state change information (energy) between the sender and receiver. (if may be modeled as virtual electron positron interactions in the underlying [[SyntheticModel]] which have no effect in the [[ExperienceModel]] besides perfect transmission/exchange of the differences) The source of the light and the thing itself are one and the same.  If I got here before the light, there would be two of me here when the light arrived.  There is no limit on how fast you can go, the limit is how fast others can see you come.  If you burn enough rocket fuel you can go a light year in a second, but others say it took you a year and a second.  Space is a manifestation of time, it is the delay in the information signals of the universe.  You cannot travel though space without traveling through time.  What we call the speed of light is really the delay of space.**  ([[UnitarianSpaceTravelExperience]])  "
+  },
+  {
+   "type": "markdown",
+   "id": "c8ef7fb59130cc94",
+   "text": "The universe clearly preserves the absolute ordering of events for all observers since no exception has ever been observed and nothing would make sense if causes and effects were not ordered."
+  },
+  {
+   "type": "markdown",
+   "id": "419bd9796dd319dd",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b097362a1377a429",
+   "text": "by the way, there is no limit to how fast you can travel, you can go as fast as you want and get there as fast as you want."
+  },
+  {
+   "type": "markdown",
+   "id": "f1eb0ff318ab38ad",
+   "text": "The real problem is that space IS time, a delay in a signal, and moving through space necessarily advances you through time, so even if you get there in a minute you will still be late for dinner."
+  },
+  {
+   "type": "markdown",
+   "id": "d91d6ca64b32a531",
+   "text": "In the fabric of event histories that comprises space and time you can see why crossing from one perspective to another also advances you in time. the \"now\" there is gone when you get there, you cannot be in two places at the same time. The fabric of event orderings is the only road there is to take"
+  },
+  {
+   "type": "markdown",
+   "id": "177fbeef3023c0a9",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a5d6618e869df0b4",
+   "text": "Because the universe is largely deterministic we can logically go forward or backwards, but physical phenomenon manifest an information system where receivers are tuned to action messages from the past which are then reacted (propagated) into the future in a yet undetermined way depending on the perspective of the tuned in receiver. The objective present does not exist in this view. All observations are past and the result of action is yet to be determined."
+  },
+  {
+   "type": "markdown",
+   "id": "931cf0f5c425008e",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7e719567f67adad7",
+   "text": "Does the past exist? Can it be observed? Yes. Yesterday is just one light day away barley out of our solar system there may be beings seeing our yesterday in their now. Does last year exist? Yes, just one light year away. There is at least 10 billion years of time in the universe."
+  },
+  {
+   "type": "markdown",
+   "id": "5c23db9e1c000f99",
+   "text": "In the standard model the present only exists in a super-position of states where all possible futures exist at the same time with some probability. This is because the perspective of the receiver of the state change information determines how it will be manifest and we cannot know for sure who will be tuned to the signal in the future. I just say the present is not yet determined and therefore is not manifest."
+  },
+  {
+   "type": "markdown",
+   "id": "c623ba937276872e",
+   "text": "Only when the experiment is constructed so the we know for sure how the state information will be received, i.e. only one possibility exists, is the now and the future defined."
+  },
+  {
+   "type": "markdown",
+   "id": "45868cad597749ed",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "76672cb7fbe3b89c",
+   "text": "\"Time\" isn't a physical object, it cannot be felt, tasted, smelled or diagnosed. It is just a record keeping device created by man. In effect, mans Science-Fictionlike ideas of \"setting the time machine to the past year, and going there\" do not exist. If you think about it, consider the time before the Common era (BCE). They did not in effect consider themselves before the common era, or before christ, or whatever you feel like believing. They also did not have a backwards system of numbers leading up to the new era. So time is not absolute, *it's what we make it*."
+  },
+  {
+   "type": "markdown",
+   "id": "b58873741f0477fb",
+   "text": "Other theories in Quantum Mechanics say the same thing, but that time travel may be possible. Some believe in the Multi-verse theory, which would in that allow shifts between universes, if calculated in effect, returning to the past. This is only a theory though, that for most reasons I disagree with."
+  },
+  {
+   "type": "markdown",
+   "id": "6f205f6f29994625",
+   "text": "Wait, that's right, back to my actual point. Time isn't relative. Man made the clock on the corner of your computer screen, man made the computer, man made time. --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "bbfafc16bb21e53e",
+   "text": "We are not talking about the human concept of time Kenny.  Events define spacetime intervals that may time like, manifesting mass, at low relative speeds, or space like, at high relative speed. Events at near light speed are manifesting space like interval instead of time like intervals.  This accounts for the time dilation.  Since speed is relative, time also must be relative.  The discrepancies in time for high speed travelers verses those who stay home has been experimentally verified over and over again.  It is not a matter of opinion, it is how the universe actually works.  You are correct that the direction of time is consistent for all observers.  It is not possible for any observer to directly observe any clock going backwards.  How fast or slow it moves, however, is relative.  -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "651bc82ea903c826",
+   "text": "[[WhitescarverClock]], [[ClockParadox]], [[UnitarianSpaceTravelExperience]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Time",
+    "story": []
+   },
+   "date": 1151876443000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "744010f0ccf6d41b",
+   "item": {
+    "type": "markdown",
+    "id": "744010f0ccf6d41b",
+    "text": "====BORN ON SIMULTANEITY (independence of clocks)"
+   },
+   "date": 1151876443001
+  },
+  {
+   "type": "add",
+   "id": "ba3cdc8ffd928c89",
+   "item": {
+    "type": "markdown",
+    "id": "ba3cdc8ffd928c89",
+    "text": "## =="
+   },
+   "after": "744010f0ccf6d41b",
+   "date": 1151876443002
+  },
+  {
+   "type": "add",
+   "id": "dff4a1c0479ab85e",
+   "item": {
+    "type": "markdown",
+    "id": "dff4a1c0479ab85e",
+    "text": "Born5 states on page 226, \" Simultaneity is a fallacy.....\", and \"But there is certainly no such time for the quantitative physicist. He sees no meaning in the statement that an event at A and an event at B are simultaneous, since he has no means of deciding the truth or falsity of this assertion. To be able to decide whether two events at different points are simultaneous we must have clocks at every point which we can be certain will go at the same rate or beat, \"synchronously.\" Thus the question resolves into this: Can we define a means of testing the equal rate of two clocks situated at different points?\" and further from page 227, \"But even if the assumption is made that there are ideal clocks free from errors (such as the physicist is `convinced he has in the atomic vibrations that lead to the emission of light), it is logically inadmissable to base on them the definition of time in systems moving relative to each other; for the equal beating of two clocks, however good they may be, cannot be tested directly, that is, without the intervention of signals, unless they are close, and at rest relative to each other. It cannot be established without signals that they maintain the same rate when in relative motion. The contrary is the kind of pure hypothesis which we should avoid if we wish to adhere to the principles of physical research.\""
+   },
+   "after": "ba3cdc8ffd928c89",
+   "date": 1151876443003
+  },
+  {
+   "type": "add",
+   "id": "e5e7e424bb00cd65",
+   "item": {
+    "type": "markdown",
+    "id": "e5e7e424bb00cd65",
+    "text": "====BORN ON THE CLOCK NATURE OF EXISTENCE"
+   },
+   "after": "dff4a1c0479ab85e",
+   "date": 1151876443004
+  },
+  {
+   "type": "add",
+   "id": "3443c01726c5270a",
+   "item": {
+    "type": "markdown",
+    "id": "3443c01726c5270a",
+    "text": "## =="
+   },
+   "after": "e5e7e424bb00cd65",
+   "date": 1151876443005
+  },
+  {
+   "type": "add",
+   "id": "d826519e05a8a8d8",
+   "item": {
+    "type": "markdown",
+    "id": "d826519e05a8a8d8",
+    "text": "On page 257 Born states, speaking of the twins paradox, \"All atomic vibrations--indeed, even the course of life itself -- must behave just like the clocks. · · · · · · \"This is a truly a strange deduction, which can, however, be avoided by no twist of reasoning. We must put up with it just as, some centuries ago, it had to be accepted that our fellow creatures in the antipodes stood on their heads.\""
+   },
+   "after": "3443c01726c5270a",
+   "date": 1151876443006
+  },
+  {
+   "type": "add",
+   "id": "f78920abd0f54459",
+   "item": {
+    "type": "markdown",
+    "id": "f78920abd0f54459",
+    "text": "> M. Born, G. Leibfried and W. Biem, \"Einstein’s Theory of Relativity\", Dover, NY,1962, p225ff.  "
+   },
+   "after": "d826519e05a8a8d8",
+   "date": 1151876443007
+  },
+  {
+   "type": "add",
+   "id": "eae520608cc7be36",
+   "item": {
+    "type": "markdown",
+    "id": "eae520608cc7be36",
+    "text": "---"
+   },
+   "after": "f78920abd0f54459",
+   "date": 1151876443008
+  },
+  {
+   "type": "add",
+   "id": "c9223bcc249c5543",
+   "item": {
+    "type": "markdown",
+    "id": "c9223bcc249c5543",
+    "text": "Event Time is the undeniable ordering of events for participants.  Participants are in effect clocks manifesting and ordering of interaction that is absolute for all observers.  The events are exchanges in state change rates between participants in a relative direction manifesting spacetime intervals."
+   },
+   "after": "eae520608cc7be36",
+   "date": 1151876443009
+  },
+  {
+   "type": "add",
+   "id": "4c17c328b44f51b7",
+   "item": {
+    "type": "markdown",
+    "id": "4c17c328b44f51b7",
+    "text": "Time in Spacetime is the relative difference orderings of events between independent clocks, or participants.  This is classical time of the stationary observer.  What the traveler (participant) perceives is an event time lattice where the participant if forced forward in time such that it could not see itself coming (no passing light speed) which would be impossible because the information about its coming is gone at the event of its coming.  Each primitive event is an exchange of state change rates between independent clocks with a relative direction as participants always perceive the exchange as going from the high energy state to the lower energy state.  As energy is a function of velocity and velocity is relative, classical time, or spacetime is relative.  Events manifest positions fleetingly.  Each primitive event has exactly two participants, the event history is lost as soon as soon as the event occurs, relentlessly advancing time only forward."
+   },
+   "after": "c9223bcc249c5543",
+   "date": 1151876443010
+  },
+  {
+   "type": "add",
+   "id": "de46c6c7d8bd1ba0",
+   "item": {
+    "type": "markdown",
+    "id": "de46c6c7d8bd1ba0",
+    "text": "People are just stuck on the idea that there is some absolute notion of time.  All the evidence suggests that is a pipe dream.  The relative nature of time and space are here to stay.  When you look at the fabric of time and space as fleeting event orderings it is clear why time moves only forward at a relative rate."
+   },
+   "after": "4c17c328b44f51b7",
+   "date": 1151876443011
+  },
+  {
+   "type": "add",
+   "id": "8a4447e32d057f66",
+   "item": {
+    "type": "markdown",
+    "id": "8a4447e32d057f66",
+    "text": "Besides being necessary to avoid violations in time ordering it is necessary to account for the apparent constant speed of light. If your clock was not slower you could measure light approaching you as moving much faster that c.    If it were not for time dilation expending lots of energy accelerating to approach c would result in an practically infinite spectral shift at the same time.  You would catch on fire from the extreme energy of approaching stars. Time dilation prevents that from happening.  The one absolute effect of special relativity is time dilation. Mass increases, length contraction, and rapidity reductions are simple the distorted view of the observer, not an absolute effect."
+   },
+   "after": "de46c6c7d8bd1ba0",
+   "date": 1151876443012
+  },
+  {
+   "type": "add",
+   "id": "ee0eeae453dd8f86",
+   "item": {
+    "type": "markdown",
+    "id": "ee0eeae453dd8f86",
+    "text": "This has been confirmed not only by high energy mesons and every other short lived particles in accelerators, but also in SAC jet travel and NASA space travel."
+   },
+   "after": "8a4447e32d057f66",
+   "date": 1151876443013
+  },
+  {
+   "type": "add",
+   "id": "d6067dbd25157e47",
+   "item": {
+    "type": "markdown",
+    "id": "d6067dbd25157e47",
+    "text": "An interesting interpretation is that the energy of a mass must be constant in all reference frames.  Thus a moving body must have less inertial mass than a stationary one to account for its kinetic energy. The slowing of its clock frequency exactly accounts for the excess energy that would have otherwise perceived adding the rest mass energy to the kinetic energy."
+   },
+   "after": "ee0eeae453dd8f86",
+   "date": 1151876443014
+  },
+  {
+   "type": "add",
+   "id": "c86acef8c04134b5",
+   "item": {
+    "type": "markdown",
+    "id": "c86acef8c04134b5",
+    "text": "A geometrical interpretation is that spacetime is both time and space, a body at rest is traveling at the speed of light through time,  a body traveling at high speed is still traveling at the speed of light in its own time, but part of its time is the space it traversed with respect to others. Therefore its clock goes slower."
+   },
+   "after": "d6067dbd25157e47",
+   "date": 1151876443015
+  },
+  {
+   "type": "add",
+   "id": "493ddc3a2dd31385",
+   "item": {
+    "type": "markdown",
+    "id": "493ddc3a2dd31385",
+    "text": "---"
+   },
+   "after": "c86acef8c04134b5",
+   "date": 1151876443016
+  },
+  {
+   "type": "add",
+   "id": "aa30b414984d20f6",
+   "item": {
+    "type": "markdown",
+    "id": "aa30b414984d20f6",
+    "text": "In the standard model of the quantum there is no time, everything happens at once if you take a global perspective. Time is an illusion dependent on the observer."
+   },
+   "after": "493ddc3a2dd31385",
+   "date": 1151876443017
+  },
+  {
+   "type": "add",
+   "id": "89bbe17e6e7ab85d",
+   "item": {
+    "type": "markdown",
+    "id": "89bbe17e6e7ab85d",
+    "text": "And in theory, based on Schodingders equation the universe can run backwards as readily as frontwards."
+   },
+   "after": "aa30b414984d20f6",
+   "date": 1151876443018
+  },
+  {
+   "type": "add",
+   "id": "0acde2823717f03e",
+   "item": {
+    "type": "markdown",
+    "id": "0acde2823717f03e",
+    "text": "This is all well and good and comprehending it is a cathartic experience, but there are some practical problems."
+   },
+   "after": "89bbe17e6e7ab85d",
+   "date": 1151876443019
+  },
+  {
+   "type": "add",
+   "id": "63afb6358315df1a",
+   "item": {
+    "type": "markdown",
+    "id": "63afb6358315df1a",
+    "text": "It implies a steady state universe contrary to experience. It does not distinguish the universe we experience from all possible universes."
+   },
+   "after": "0acde2823717f03e",
+   "date": 1151876443020
+  },
+  {
+   "type": "add",
+   "id": "03b8797716d0f0c1",
+   "item": {
+    "type": "markdown",
+    "id": "03b8797716d0f0c1",
+    "text": "If you want to believe that all possible universes really do exist then nothing at all matters, all will be well in some universe."
+   },
+   "after": "63afb6358315df1a",
+   "date": 1151876443021
+  },
+  {
+   "type": "add",
+   "id": "5f36b5a457058934",
+   "item": {
+    "type": "markdown",
+    "id": "5f36b5a457058934",
+    "text": "If however, you wish to focus on the one universe that is actually manifest to us, then no longer is time arbitrary. Interactions collapse quantum possibilities in a one way irreversible manner consuming the past and generating possible futures."
+   },
+   "after": "03b8797716d0f0c1",
+   "date": 1151876443022
+  },
+  {
+   "type": "add",
+   "id": "68bd7c9662dddf92",
+   "item": {
+    "type": "markdown",
+    "id": "68bd7c9662dddf92",
+    "text": "- Entropy increases\n- Evolution moves forward\n- Light from the sun reached your eye 9 minutes later\n- We experience only one expanding, cooling universe."
+   },
+   "after": "5f36b5a457058934",
+   "date": 1151876443023
+  },
+  {
+   "type": "add",
+   "id": "9c94eb513cbd2543",
+   "item": {
+    "type": "markdown",
+    "id": "9c94eb513cbd2543",
+    "text": "We cannot dispose of it by logical trick."
+   },
+   "after": "68bd7c9662dddf92",
+   "date": 1151876443024
+  },
+  {
+   "type": "add",
+   "id": "d804f146c9fb0d50",
+   "item": {
+    "type": "markdown",
+    "id": "d804f146c9fb0d50",
+    "text": "In the [[ExperienceModel]] discrete events travel along [[LightCones]] manifesting time and space dependent on [[ReferenceFrame]]."
+   },
+   "after": "9c94eb513cbd2543",
+   "date": 1151876443025
+  },
+  {
+   "type": "add",
+   "id": "7cca0197eeb0ccdd",
+   "item": {
+    "type": "markdown",
+    "id": "7cca0197eeb0ccdd",
+    "text": "the ordering of events in the general sense is only an ordering of events, not necessarily time. But you can just as easily twist this logic around (may give you a headache) and say that all ordering manifest time and there is no space. The two views are equivalent. The relative nature of time and space make them interchangeable depending on perspective."
+   },
+   "after": "d804f146c9fb0d50",
+   "date": 1151876443026
+  },
+  {
+   "type": "add",
+   "id": "e6bb21edccdde8d0",
+   "item": {
+    "type": "markdown",
+    "id": "e6bb21edccdde8d0",
+    "text": "(originally from [http://www.zen-forum.com/ForumE/showthread.php3?postid=29267 http://www.zen-forum.com/ForumE/showthread.php3?postid=29267] )"
+   },
+   "after": "7cca0197eeb0ccdd",
+   "date": 1151876443027
+  },
+  {
+   "type": "add",
+   "id": "2682e911ce9af96c",
+   "item": {
+    "type": "markdown",
+    "id": "2682e911ce9af96c",
+    "text": "---"
+   },
+   "after": "e6bb21edccdde8d0",
+   "date": 1151876443028
+  },
+  {
+   "type": "add",
+   "id": "0f691e8c48be2b37",
+   "item": {
+    "type": "markdown",
+    "id": "0f691e8c48be2b37",
+    "text": "All perceivable event ordering manifests time.  Space itself is a manifestation of event time.  Orderings are immutable for each observer, relative orderings manifest space.  See [[QuantumEventTimeSpace]] [[ExperienceModel]]."
+   },
+   "after": "2682e911ce9af96c",
+   "date": 1151876443029
+  },
+  {
+   "type": "add",
+   "id": "914093f771069011",
+   "item": {
+    "type": "markdown",
+    "id": "914093f771069011",
+    "text": "---"
+   },
+   "after": "0f691e8c48be2b37",
+   "date": 1151876443030
+  },
+  {
+   "type": "add",
+   "id": "0392ec8fff905f07",
+   "item": {
+    "type": "markdown",
+    "id": "0392ec8fff905f07",
+    "text": "Our window on existence is the current epoch of the evolution of the cosmos. We cannot receive any information from outside this window. Thus scientifically we cannot say anything definite about what cannot be observed. And though our philosophy can speculate about the nature of the unobservable All, we have no bases for judging one view over another."
+   },
+   "after": "914093f771069011",
+   "date": 1151876443031
+  },
+  {
+   "type": "add",
+   "id": "aa1eb3f1b8d8e26b",
+   "item": {
+    "type": "markdown",
+    "id": "aa1eb3f1b8d8e26b",
+    "text": "If we restrict our inquiry to the universe that we actually observe, we find:"
+   },
+   "after": "0392ec8fff905f07",
+   "date": 1151876443032
+  },
+  {
+   "type": "add",
+   "id": "d70a65dd92992706",
+   "item": {
+    "type": "markdown",
+    "id": "d70a65dd92992706",
+    "text": "1. it is not steady state. it is a dynamical system where information is created and lost (entropy).\n1. nothing is necessarily eternal, most everything will go the way of the dinosaurs.\n1. quantum events manifest an ecology of information."
+   },
+   "after": "aa1eb3f1b8d8e26b",
+   "date": 1151876443033
+  },
+  {
+   "type": "add",
+   "id": "4477ac31df286d06",
+   "item": {
+    "type": "markdown",
+    "id": "4477ac31df286d06",
+    "text": "The evolutionary cosmos manifest evolutionary beings, it also seems apparent that self knowledge can benefit equally from both views, and one should not be held above the other."
+   },
+   "after": "d70a65dd92992706",
+   "date": 1151876443034
+  },
+  {
+   "type": "add",
+   "id": "50cf62f359f6feb6",
+   "item": {
+    "type": "markdown",
+    "id": "50cf62f359f6feb6",
+    "text": "Events occur only when they can't be undone, which is what happens when information is lost. No one has to perceive the loss of information, the information just has to be unavailable period."
+   },
+   "after": "4477ac31df286d06",
+   "date": 1151876443035
+  },
+  {
+   "type": "add",
+   "id": "818953adf070d212",
+   "item": {
+    "type": "markdown",
+    "id": "818953adf070d212",
+    "text": "---"
+   },
+   "after": "50cf62f359f6feb6",
+   "date": 1151876443036
+  },
+  {
+   "type": "add",
+   "id": "da3d4d84fcc267d0",
+   "item": {
+    "type": "markdown",
+    "id": "da3d4d84fcc267d0",
+    "text": "Einstein only provided a mathematical explanation for why measurement showed that light does not move like other objects and no matter how fast you are moving toward or away from the light source the speed, relative to you, was constant."
+   },
+   "after": "818953adf070d212",
+   "date": 1151876443037
+  },
+  {
+   "type": "add",
+   "id": "b4cae8bc5f8c5d7b",
+   "item": {
+    "type": "markdown",
+    "id": "b4cae8bc5f8c5d7b",
+    "text": "In addition to being consistent with the observed nature of light, his explanation also predicted e=mc^2. This has led many to presume that his formulation is correct."
+   },
+   "after": "da3d4d84fcc267d0",
+   "date": 1151876443038
+  },
+  {
+   "type": "add",
+   "id": "c8c644153a93bdb7",
+   "item": {
+    "type": "markdown",
+    "id": "c8c644153a93bdb7",
+    "text": "It is not hard to show, however, that it is wrong at the quantum level. Though is seems quite accurate on the galactic scale it must be fundamentally wrong."
+   },
+   "after": "b4cae8bc5f8c5d7b",
+   "date": 1151876443039
+  },
+  {
+   "type": "add",
+   "id": "0bc42e1b1f13a384",
+   "item": {
+    "type": "markdown",
+    "id": "0bc42e1b1f13a384",
+    "text": "I have resolved the problem in my [[QuantumEventTimeSpace]] model but even if I did not I would still believe in the speed limit for one simple reason, exceeding light speed means effects could precede causes."
+   },
+   "after": "c8c644153a93bdb7",
+   "date": 1151876443040
+  },
+  {
+   "type": "add",
+   "id": "23c9b67d24e4faa1",
+   "item": {
+    "type": "markdown",
+    "id": "23c9b67d24e4faa1",
+    "text": "Can I get there and then you watch me come?  Not in this universe."
+   },
+   "after": "0bc42e1b1f13a384",
+   "date": 1151876443041
+  },
+  {
+   "type": "add",
+   "id": "2c123471639eafca",
+   "item": {
+    "type": "markdown",
+    "id": "2c123471639eafca",
+    "text": "> What makes light special in this way?  Concorde traveling at Mach 2 can arrive first, and after it arrives you hear it coming.  I accept that light is special in this way, but why?  I think you must take the speed of light being the maximum possible as an axiom, not as something deduced from simpler principles.  "
+   },
+   "after": "23c9b67d24e4faa1",
+   "date": 1151876443042
+  },
+  {
+   "type": "add",
+   "id": "cc11ad57b4209f2b",
+   "item": {
+    "type": "markdown",
+    "id": "cc11ad57b4209f2b",
+    "text": "> **Sound travels through air, light travels though nothing, nothing carries it and it takes no particular path from poit a to point b because it represents an exchange of state change information (energy) between the sender and receiver. (if may be modeled as virtual electron positron interactions in the underlying [[SyntheticModel]] which have no effect in the [[ExperienceModel]] besides perfect transmission/exchange of the differences) The source of the light and the thing itself are one and the same.  If I got here before the light, there would be two of me here when the light arrived.  There is no limit on how fast you can go, the limit is how fast others can see you come.  If you burn enough rocket fuel you can go a light year in a second, but others say it took you a year and a second.  Space is a manifestation of time, it is the delay in the information signals of the universe.  You cannot travel though space without traveling through time.  What we call the speed of light is really the delay of space.**  ([[UnitarianSpaceTravelExperience]])  "
+   },
+   "after": "2c123471639eafca",
+   "date": 1151876443043
+  },
+  {
+   "type": "add",
+   "id": "c8ef7fb59130cc94",
+   "item": {
+    "type": "markdown",
+    "id": "c8ef7fb59130cc94",
+    "text": "The universe clearly preserves the absolute ordering of events for all observers since no exception has ever been observed and nothing would make sense if causes and effects were not ordered."
+   },
+   "after": "cc11ad57b4209f2b",
+   "date": 1151876443044
+  },
+  {
+   "type": "add",
+   "id": "419bd9796dd319dd",
+   "item": {
+    "type": "markdown",
+    "id": "419bd9796dd319dd",
+    "text": "---"
+   },
+   "after": "c8ef7fb59130cc94",
+   "date": 1151876443045
+  },
+  {
+   "type": "add",
+   "id": "b097362a1377a429",
+   "item": {
+    "type": "markdown",
+    "id": "b097362a1377a429",
+    "text": "by the way, there is no limit to how fast you can travel, you can go as fast as you want and get there as fast as you want."
+   },
+   "after": "419bd9796dd319dd",
+   "date": 1151876443046
+  },
+  {
+   "type": "add",
+   "id": "f1eb0ff318ab38ad",
+   "item": {
+    "type": "markdown",
+    "id": "f1eb0ff318ab38ad",
+    "text": "The real problem is that space IS time, a delay in a signal, and moving through space necessarily advances you through time, so even if you get there in a minute you will still be late for dinner."
+   },
+   "after": "b097362a1377a429",
+   "date": 1151876443047
+  },
+  {
+   "type": "add",
+   "id": "d91d6ca64b32a531",
+   "item": {
+    "type": "markdown",
+    "id": "d91d6ca64b32a531",
+    "text": "In the fabric of event histories that comprises space and time you can see why crossing from one perspective to another also advances you in time. the \"now\" there is gone when you get there, you cannot be in two places at the same time. The fabric of event orderings is the only road there is to take"
+   },
+   "after": "f1eb0ff318ab38ad",
+   "date": 1151876443048
+  },
+  {
+   "type": "add",
+   "id": "177fbeef3023c0a9",
+   "item": {
+    "type": "markdown",
+    "id": "177fbeef3023c0a9",
+    "text": "---"
+   },
+   "after": "d91d6ca64b32a531",
+   "date": 1151876443049
+  },
+  {
+   "type": "add",
+   "id": "a5d6618e869df0b4",
+   "item": {
+    "type": "markdown",
+    "id": "a5d6618e869df0b4",
+    "text": "Because the universe is largely deterministic we can logically go forward or backwards, but physical phenomenon manifest an information system where receivers are tuned to action messages from the past which are then reacted (propagated) into the future in a yet undetermined way depending on the perspective of the tuned in receiver. The objective present does not exist in this view. All observations are past and the result of action is yet to be determined."
+   },
+   "after": "177fbeef3023c0a9",
+   "date": 1151876443050
+  },
+  {
+   "type": "add",
+   "id": "931cf0f5c425008e",
+   "item": {
+    "type": "markdown",
+    "id": "931cf0f5c425008e",
+    "text": "---"
+   },
+   "after": "a5d6618e869df0b4",
+   "date": 1151876443051
+  },
+  {
+   "type": "add",
+   "id": "7e719567f67adad7",
+   "item": {
+    "type": "markdown",
+    "id": "7e719567f67adad7",
+    "text": "Does the past exist? Can it be observed? Yes. Yesterday is just one light day away barley out of our solar system there may be beings seeing our yesterday in their now. Does last year exist? Yes, just one light year away. There is at least 10 billion years of time in the universe."
+   },
+   "after": "931cf0f5c425008e",
+   "date": 1151876443052
+  },
+  {
+   "type": "add",
+   "id": "5c23db9e1c000f99",
+   "item": {
+    "type": "markdown",
+    "id": "5c23db9e1c000f99",
+    "text": "In the standard model the present only exists in a super-position of states where all possible futures exist at the same time with some probability. This is because the perspective of the receiver of the state change information determines how it will be manifest and we cannot know for sure who will be tuned to the signal in the future. I just say the present is not yet determined and therefore is not manifest."
+   },
+   "after": "7e719567f67adad7",
+   "date": 1151876443053
+  },
+  {
+   "type": "add",
+   "id": "c623ba937276872e",
+   "item": {
+    "type": "markdown",
+    "id": "c623ba937276872e",
+    "text": "Only when the experiment is constructed so the we know for sure how the state information will be received, i.e. only one possibility exists, is the now and the future defined."
+   },
+   "after": "5c23db9e1c000f99",
+   "date": 1151876443054
+  },
+  {
+   "type": "add",
+   "id": "45868cad597749ed",
+   "item": {
+    "type": "markdown",
+    "id": "45868cad597749ed",
+    "text": "---"
+   },
+   "after": "c623ba937276872e",
+   "date": 1151876443055
+  },
+  {
+   "type": "add",
+   "id": "76672cb7fbe3b89c",
+   "item": {
+    "type": "markdown",
+    "id": "76672cb7fbe3b89c",
+    "text": "\"Time\" isn't a physical object, it cannot be felt, tasted, smelled or diagnosed. It is just a record keeping device created by man. In effect, mans Science-Fictionlike ideas of \"setting the time machine to the past year, and going there\" do not exist. If you think about it, consider the time before the Common era (BCE). They did not in effect consider themselves before the common era, or before christ, or whatever you feel like believing. They also did not have a backwards system of numbers leading up to the new era. So time is not absolute, *it's what we make it*."
+   },
+   "after": "45868cad597749ed",
+   "date": 1151876443056
+  },
+  {
+   "type": "add",
+   "id": "b58873741f0477fb",
+   "item": {
+    "type": "markdown",
+    "id": "b58873741f0477fb",
+    "text": "Other theories in Quantum Mechanics say the same thing, but that time travel may be possible. Some believe in the Multi-verse theory, which would in that allow shifts between universes, if calculated in effect, returning to the past. This is only a theory though, that for most reasons I disagree with."
+   },
+   "after": "76672cb7fbe3b89c",
+   "date": 1151876443057
+  },
+  {
+   "type": "add",
+   "id": "6f205f6f29994625",
+   "item": {
+    "type": "markdown",
+    "id": "6f205f6f29994625",
+    "text": "Wait, that's right, back to my actual point. Time isn't relative. Man made the clock on the corner of your computer screen, man made the computer, man made time. --KenSchry"
+   },
+   "after": "b58873741f0477fb",
+   "date": 1151876443058
+  },
+  {
+   "type": "add",
+   "id": "bbfafc16bb21e53e",
+   "item": {
+    "type": "markdown",
+    "id": "bbfafc16bb21e53e",
+    "text": "We are not talking about the human concept of time Kenny.  Events define spacetime intervals that may time like, manifesting mass, at low relative speeds, or space like, at high relative speed. Events at near light speed are manifesting space like interval instead of time like intervals.  This accounts for the time dilation.  Since speed is relative, time also must be relative.  The discrepancies in time for high speed travelers verses those who stay home has been experimentally verified over and over again.  It is not a matter of opinion, it is how the universe actually works.  You are correct that the direction of time is consistent for all observers.  It is not possible for any observer to directly observe any clock going backwards.  How fast or slow it moves, however, is relative.  -- [[JimScarver]]"
+   },
+   "after": "6f205f6f29994625",
+   "date": 1151876443059
+  },
+  {
+   "type": "add",
+   "id": "651bc82ea903c826",
+   "item": {
+    "type": "markdown",
+    "id": "651bc82ea903c826",
+    "text": "[[WhitescarverClock]], [[ClockParadox]], [[UnitarianSpaceTravelExperience]]"
+   },
+   "after": "bbfafc16bb21e53e",
+   "date": 1151876443060
+  }
+ ]
+}

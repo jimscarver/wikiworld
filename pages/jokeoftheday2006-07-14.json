@@ -1,0 +1,235 @@
+{
+ "title": "JokeOfTheDay.2006-07-14",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f4501fec7a0e9aa0",
+   "text": "One day, in line at the company cafeteria, Joe says to Mike behind him,  \"My elbow hurts like hell. I guess I'd better see a doctor.\""
+  },
+  {
+   "type": "markdown",
+   "id": "c8434723bb0d6f60",
+   "text": "\"Listen, you don't have to spend that kind of money,\" Mike replies."
+  },
+  {
+   "type": "markdown",
+   "id": "94bc7273ee2b0118",
+   "text": "\"There's a diagnostic computer down at Wal-Mart. Just give it a urine sample and the computer will tell you what's wrong and what to do about it."
+  },
+  {
+   "type": "markdown",
+   "id": "0a5b517eee3f5d1e",
+   "text": "It takes ten seconds and costs ten dollars . . . A lot cheaper than a doctor.\""
+  },
+  {
+   "type": "markdown",
+   "id": "3bbdaab3e6a073d2",
+   "text": "So, Joe deposits a urine sample in a small jar and takes it to Wal-Mart. He deposits ten dollars, and the computer lights up and asks for the urine sample. He pours the sample into the slot and waits."
+  },
+  {
+   "type": "markdown",
+   "id": "c19b297cb96eafd3",
+   "text": "Ten seconds later, the computer ejects a printout:"
+  },
+  {
+   "type": "markdown",
+   "id": "097282590d64c100",
+   "text": "\"You have tennis elbow. Soak your arm in warm water and avoid heavy activity. It will improve in two weeks. Thank you for shopping @ Wal-Mart.\""
+  },
+  {
+   "type": "markdown",
+   "id": "f52c9dce06698189",
+   "text": "That evening, while thinking how amazing this new technology was, Joe began wondering if the computer could be fooled."
+  },
+  {
+   "type": "markdown",
+   "id": "5a754572268284a4",
+   "text": "He mixed some tap water, a stool sample from his dog, urine samples from his wife and daughter, and a sperm sample for good measure."
+  },
+  {
+   "type": "markdown",
+   "id": "b8ef60b6026d5ca3",
+   "text": "Joe hurries back to Wal-Mart, eager to check the results. He deposits ten dollars, pours in his concoction, and awaits the results."
+  },
+  {
+   "type": "markdown",
+   "id": "00d9071f0f21b26f",
+   "text": "The computer prints the following:"
+  },
+  {
+   "type": "markdown",
+   "id": "851094448637879b",
+   "text": "1. Your tap water is too hard. Get a water softener. (Aisle 9)\n1. Your dog has ringworm. Bathe him with anti-fungal shampoo. (Aisle 7)\n1. Your daughter has a cocaine habit. Get her into rehab.\n1. Your wife is pregnant. Twins. They aren't yours. Get a lawyer.\n1. If you don't stop playing with yourself, your elbow will never get better!"
+  },
+  {
+   "type": "markdown",
+   "id": "4885bc7187f65462",
+   "text": "Thank you for shopping @ Wal-Mart"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2006-07-14",
+    "story": []
+   },
+   "date": 1152927276000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "f4501fec7a0e9aa0",
+   "item": {
+    "type": "markdown",
+    "id": "f4501fec7a0e9aa0",
+    "text": "{}"
+   },
+   "date": 1152927276001
+  },
+  {
+   "type": "edit",
+   "id": "f4501fec7a0e9aa0",
+   "item": {
+    "type": "markdown",
+    "id": "f4501fec7a0e9aa0",
+    "text": "One day, in line at the company cafeteria, Joe says to Mike behind him,  \"My elbow hurts like hell. I guess I'd better see a doctor.\""
+   },
+   "date": 1153170215000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "add",
+   "id": "c8434723bb0d6f60",
+   "item": {
+    "type": "markdown",
+    "id": "c8434723bb0d6f60",
+    "text": "\"Listen, you don't have to spend that kind of money,\" Mike replies."
+   },
+   "after": "f4501fec7a0e9aa0",
+   "date": 1153170215001
+  },
+  {
+   "type": "add",
+   "id": "94bc7273ee2b0118",
+   "item": {
+    "type": "markdown",
+    "id": "94bc7273ee2b0118",
+    "text": "\"There's a diagnostic computer down at Wal-Mart. Just give it a urine sample and the computer will tell you what's wrong and what to do about it."
+   },
+   "after": "c8434723bb0d6f60",
+   "date": 1153170215002
+  },
+  {
+   "type": "add",
+   "id": "0a5b517eee3f5d1e",
+   "item": {
+    "type": "markdown",
+    "id": "0a5b517eee3f5d1e",
+    "text": "It takes ten seconds and costs ten dollars . . . A lot cheaper than a doctor.\""
+   },
+   "after": "94bc7273ee2b0118",
+   "date": 1153170215003
+  },
+  {
+   "type": "add",
+   "id": "3bbdaab3e6a073d2",
+   "item": {
+    "type": "markdown",
+    "id": "3bbdaab3e6a073d2",
+    "text": "So, Joe deposits a urine sample in a small jar and takes it to Wal-Mart. He deposits ten dollars, and the computer lights up and asks for the urine sample. He pours the sample into the slot and waits."
+   },
+   "after": "0a5b517eee3f5d1e",
+   "date": 1153170215004
+  },
+  {
+   "type": "add",
+   "id": "c19b297cb96eafd3",
+   "item": {
+    "type": "markdown",
+    "id": "c19b297cb96eafd3",
+    "text": "Ten seconds later, the computer ejects a printout:"
+   },
+   "after": "3bbdaab3e6a073d2",
+   "date": 1153170215005
+  },
+  {
+   "type": "add",
+   "id": "097282590d64c100",
+   "item": {
+    "type": "markdown",
+    "id": "097282590d64c100",
+    "text": "\"You have tennis elbow. Soak your arm in warm water and avoid heavy activity. It will improve in two weeks. Thank you for shopping @ Wal-Mart.\""
+   },
+   "after": "c19b297cb96eafd3",
+   "date": 1153170215006
+  },
+  {
+   "type": "add",
+   "id": "f52c9dce06698189",
+   "item": {
+    "type": "markdown",
+    "id": "f52c9dce06698189",
+    "text": "That evening, while thinking how amazing this new technology was, Joe began wondering if the computer could be fooled."
+   },
+   "after": "097282590d64c100",
+   "date": 1153170215007
+  },
+  {
+   "type": "add",
+   "id": "5a754572268284a4",
+   "item": {
+    "type": "markdown",
+    "id": "5a754572268284a4",
+    "text": "He mixed some tap water, a stool sample from his dog, urine samples from his wife and daughter, and a sperm sample for good measure."
+   },
+   "after": "f52c9dce06698189",
+   "date": 1153170215008
+  },
+  {
+   "type": "add",
+   "id": "b8ef60b6026d5ca3",
+   "item": {
+    "type": "markdown",
+    "id": "b8ef60b6026d5ca3",
+    "text": "Joe hurries back to Wal-Mart, eager to check the results. He deposits ten dollars, pours in his concoction, and awaits the results."
+   },
+   "after": "5a754572268284a4",
+   "date": 1153170215009
+  },
+  {
+   "type": "add",
+   "id": "00d9071f0f21b26f",
+   "item": {
+    "type": "markdown",
+    "id": "00d9071f0f21b26f",
+    "text": "The computer prints the following:"
+   },
+   "after": "b8ef60b6026d5ca3",
+   "date": 1153170215010
+  },
+  {
+   "type": "add",
+   "id": "851094448637879b",
+   "item": {
+    "type": "markdown",
+    "id": "851094448637879b",
+    "text": "1. Your tap water is too hard. Get a water softener. (Aisle 9)\n1. Your dog has ringworm. Bathe him with anti-fungal shampoo. (Aisle 7)\n1. Your daughter has a cocaine habit. Get her into rehab.\n1. Your wife is pregnant. Twins. They aren't yours. Get a lawyer.\n1. If you don't stop playing with yourself, your elbow will never get better!"
+   },
+   "after": "00d9071f0f21b26f",
+   "date": 1153170215011
+  },
+  {
+   "type": "add",
+   "id": "4885bc7187f65462",
+   "item": {
+    "type": "markdown",
+    "id": "4885bc7187f65462",
+    "text": "Thank you for shopping @ Wal-Mart"
+   },
+   "after": "851094448637879b",
+   "date": 1153170215012
+  }
+ ]
+}

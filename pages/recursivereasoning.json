@@ -1,0 +1,64 @@
+{
+ "title": "RecursiveReasoning",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f102cc89a3407c3c",
+   "text": "What I call [[RecursiveReasoning]] is a process of balancing out the sides of organized and un organized systems to a point of co dependency or symbiotic relationships. One side can not exist without the other. The relationships can be many-to-many, but    each element defines the relationship as a whole. The elements them selves are swallowed into the other elements thus becoming recursive, but not always infinitely recursive.  There are many break points. Even in the most infinitely complex system there are break points. But on the whole, the equation of the elements are balanced or equal on all sides. We can generalize conclusions based more on simplicity rather than to much or unnecessary information. to be continued."
+  },
+  {
+   "type": "markdown",
+   "id": "e05b5b66764d87ef",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "bfd2b14597bc367e",
+   "text": "This sort of corresponds to negative or positive feedback loops in [[NetworkTheory]] or PerturbationTheory?  People only understand what they can linearize.  Real systems are generally non-linear.  The simple solution is generally wrong.  [[Truth]] emerges recursively from the synthesis of the thesis and the antithesis (HelgianDialectic)."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RecursiveReasoning",
+    "story": []
+   },
+   "date": 1151876438000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f102cc89a3407c3c",
+   "item": {
+    "type": "markdown",
+    "id": "f102cc89a3407c3c",
+    "text": "What I call [[RecursiveReasoning]] is a process of balancing out the sides of organized and un organized systems to a point of co dependency or symbiotic relationships. One side can not exist without the other. The relationships can be many-to-many, but    each element defines the relationship as a whole. The elements them selves are swallowed into the other elements thus becoming recursive, but not always infinitely recursive.  There are many break points. Even in the most infinitely complex system there are break points. But on the whole, the equation of the elements are balanced or equal on all sides. We can generalize conclusions based more on simplicity rather than to much or unnecessary information. to be continued."
+   },
+   "date": 1151876438001
+  },
+  {
+   "type": "add",
+   "id": "e05b5b66764d87ef",
+   "item": {
+    "type": "markdown",
+    "id": "e05b5b66764d87ef",
+    "text": "---"
+   },
+   "after": "f102cc89a3407c3c",
+   "date": 1151876438002
+  },
+  {
+   "type": "add",
+   "id": "bfd2b14597bc367e",
+   "item": {
+    "type": "markdown",
+    "id": "bfd2b14597bc367e",
+    "text": "This sort of corresponds to negative or positive feedback loops in [[NetworkTheory]] or PerturbationTheory?  People only understand what they can linearize.  Real systems are generally non-linear.  The simple solution is generally wrong.  [[Truth]] emerges recursively from the synthesis of the thesis and the antithesis (HelgianDialectic)."
+   },
+   "after": "e05b5b66764d87ef",
+   "date": 1151876438003
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "title": "Semitono",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5b3e504bf6803f57",
+   "text": "Questo è un progetto collaborativo. Il suo scopo: costruire un archivio online di lezioni sulla teoria musicale.  -- MarioMattioli"
+  },
+  {
+   "type": "markdown",
+   "id": "83799baa8f10fcf5",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7332bee7ee8d9075",
+   "text": "La teoria di musica è altamente relavant alla fisica delle informazioni. Honored per averlo qui. Capisco il valore generato da voi che lo avete in italiano e sono felice di sostenerli nel vostro sforzo."
+  },
+  {
+   "type": "markdown",
+   "id": "232e438793e545fd",
+   "text": "[[CollectiveIntelligence]] richiede un linguaggio comune. Se lo gradiamo o non, l'inglese è la lingua internazionale e lingua della scienza. Li spero posso tradurre le informazioni chiave o fornire i collegamenti come [http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FSemitono&lp</code>it_en&tt=url http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FSemitono&lp</code>it_en&tt=url] english."
+  },
+  {
+   "type": "markdown",
+   "id": "10894291adb09ac0",
+   "text": "[http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwww.azstarnet.com%2F%7Esolo%2Ftheory.htm&lp</code>en_it&tt=url http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwww.azstarnet.com%2F%7Esolo%2Ftheory.htm&lp</code>en_it&tt=url]  Analisi Di Teoria &  Di Musica ([http://www.azstarnet.com/~solo/theory.htm http://www.azstarnet.com/~solo/theory.htm] english)"
+  },
+  {
+   "type": "code",
+   "id": "aa5986f6e4cc78bf",
+   "text": "--JimScarver"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Semitono",
+    "story": []
+   },
+   "date": 1151876440000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "5b3e504bf6803f57",
+   "item": {
+    "type": "markdown",
+    "id": "5b3e504bf6803f57",
+    "text": "Questo è un progetto collaborativo. Il suo scopo: costruire un archivio online di lezioni sulla teoria musicale.  -- MarioMattioli"
+   },
+   "date": 1151876440001
+  },
+  {
+   "type": "add",
+   "id": "83799baa8f10fcf5",
+   "item": {
+    "type": "markdown",
+    "id": "83799baa8f10fcf5",
+    "text": "---"
+   },
+   "after": "5b3e504bf6803f57",
+   "date": 1151876440002
+  },
+  {
+   "type": "add",
+   "id": "7332bee7ee8d9075",
+   "item": {
+    "type": "markdown",
+    "id": "7332bee7ee8d9075",
+    "text": "La teoria di musica è altamente relavant alla fisica delle informazioni. Honored per averlo qui. Capisco il valore generato da voi che lo avete in italiano e sono felice di sostenerli nel vostro sforzo."
+   },
+   "after": "83799baa8f10fcf5",
+   "date": 1151876440003
+  },
+  {
+   "type": "add",
+   "id": "232e438793e545fd",
+   "item": {
+    "type": "markdown",
+    "id": "232e438793e545fd",
+    "text": "[[CollectiveIntelligence]] richiede un linguaggio comune. Se lo gradiamo o non, l'inglese è la lingua internazionale e lingua della scienza. Li spero posso tradurre le informazioni chiave o fornire i collegamenti come [http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FSemitono&lp</code>it_en&tt=url http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FSemitono&lp</code>it_en&tt=url] english."
+   },
+   "after": "7332bee7ee8d9075",
+   "date": 1151876440004
+  },
+  {
+   "type": "add",
+   "id": "10894291adb09ac0",
+   "item": {
+    "type": "markdown",
+    "id": "10894291adb09ac0",
+    "text": "[http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwww.azstarnet.com%2F%7Esolo%2Ftheory.htm&lp</code>en_it&tt=url http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwww.azstarnet.com%2F%7Esolo%2Ftheory.htm&lp</code>en_it&tt=url]  Analisi Di Teoria &  Di Musica ([http://www.azstarnet.com/~solo/theory.htm http://www.azstarnet.com/~solo/theory.htm] english)"
+   },
+   "after": "232e438793e545fd",
+   "date": 1151876440005
+  },
+  {
+   "type": "add",
+   "id": "aa5986f6e4cc78bf",
+   "item": {
+    "type": "code",
+    "id": "aa5986f6e4cc78bf",
+    "text": "--JimScarver"
+   },
+   "after": "10894291adb09ac0",
+   "date": 1151876440006
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "title": "Kannazuki no Miko",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "4ccb0f76faee7595",
+   "text": "Kannazuki no Miko is an anime series which is popular among many yuri fans."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Kannazuki no Miko",
+    "story": []
+   },
+   "date": 1204769463000,
+   "author": "The Scarlet Letter",
+   "summary": "Quick one-sentence thing for now, will expand later"
+  },
+  {
+   "type": "add",
+   "id": "4ccb0f76faee7595",
+   "item": {
+    "type": "markdown",
+    "id": "4ccb0f76faee7595",
+    "text": "Kannazuki no Miko is an anime series which is popular among many yuri fans."
+   },
+   "date": 1204769463001
+  }
+ ]
+}

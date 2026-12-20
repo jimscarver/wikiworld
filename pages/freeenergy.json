@@ -1,0 +1,319 @@
+{
+ "title": "FreeEnergy",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "309d44014579cb5f",
+   "text": "Websites of the moment."
+  },
+  {
+   "type": "markdown",
+   "id": "eaf1794e2d1e715f",
+   "text": "[http://www.magneticenergy.com/ http://www.magneticenergy.com/]"
+  },
+  {
+   "type": "markdown",
+   "id": "63caac205e69fb80",
+   "text": "[http://www.cheniere.org/ http://www.cheniere.org/]"
+  },
+  {
+   "type": "markdown",
+   "id": "620371147862d2da",
+   "text": "[http://jnaudin.free.fr/index.htm http://jnaudin.free.fr/index.htm]"
+  },
+  {
+   "type": "markdown",
+   "id": "6f697473baa82671",
+   "text": "[http://www.open.org/~davidc/GITheory.htm http://www.open.org/~davidc/GITheory.htm]"
+  },
+  {
+   "type": "markdown",
+   "id": "1f5eb19f43b6c59d",
+   "text": "[http://www.depalma.pair.com/index.html http://www.depalma.pair.com/index.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "7a12ae6117a8e848",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "ce4a62f4c608a48a",
+   "text": "Comments:"
+  },
+  {
+   "type": "markdown",
+   "id": "e7dfe20c7a498ec5",
+   "text": "I am curious to know if you all think these dudes are quacks or substantial (or both?).  ---DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "b2d639bd2922e4ec",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "6c9b5adf90bf487f",
+   "text": "Yes.  -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "e953708112c3c51e",
+   "text": "Zero point is zero point for the most part.  In general only energy higher than the [[ZPE]] is really usefull for anything."
+  },
+  {
+   "type": "markdown",
+   "id": "3a23bd143b929b40",
+   "text": "The sound of a sea shell or the sound of a crystal radio tuned to where there is no transmission is energy from the edge of the [[ZPE]]."
+  },
+  {
+   "type": "markdown",
+   "id": "a1029c50c9a072a0",
+   "text": "- Note: The sound of a sea shell is the sound of your own body (blood). That isn't exactly [[ZPE]]."
+  },
+  {
+   "type": "markdown",
+   "id": "17f9808999069fc9",
+   "text": "The problem of extracting energy from the [[ZPE]] is information theoretical and can only be done with a mechanism like the [[WhitescarverClock]].  I have tried, theorectically, some techneques not unlike the other quacks above, but found none that work on a large scale yet.  At the scale of a speck of dust (the Plank mass, mesoscale), it can, in theory, be done."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "FreeEnergy",
+    "story": []
+   },
+   "date": 1151876424000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "309d44014579cb5f",
+   "item": {
+    "type": "markdown",
+    "id": "309d44014579cb5f",
+    "text": "Websites of the moment."
+   },
+   "date": 1151876424001
+  },
+  {
+   "type": "add",
+   "id": "eaf1794e2d1e715f",
+   "item": {
+    "type": "markdown",
+    "id": "eaf1794e2d1e715f",
+    "text": "[http://www.magneticenergy.com/ http://www.magneticenergy.com/]"
+   },
+   "after": "309d44014579cb5f",
+   "date": 1151876424002
+  },
+  {
+   "type": "add",
+   "id": "63caac205e69fb80",
+   "item": {
+    "type": "markdown",
+    "id": "63caac205e69fb80",
+    "text": "[http://www.cheniere.org/ http://www.cheniere.org/]"
+   },
+   "after": "eaf1794e2d1e715f",
+   "date": 1151876424003
+  },
+  {
+   "type": "add",
+   "id": "620371147862d2da",
+   "item": {
+    "type": "markdown",
+    "id": "620371147862d2da",
+    "text": "[http://jnaudin.free.fr/index.htm http://jnaudin.free.fr/index.htm]"
+   },
+   "after": "63caac205e69fb80",
+   "date": 1151876424004
+  },
+  {
+   "type": "add",
+   "id": "6f697473baa82671",
+   "item": {
+    "type": "markdown",
+    "id": "6f697473baa82671",
+    "text": "[http://www.open.org/~davidc/GITheory.htm http://www.open.org/~davidc/GITheory.htm]"
+   },
+   "after": "620371147862d2da",
+   "date": 1151876424005
+  },
+  {
+   "type": "add",
+   "id": "1f5eb19f43b6c59d",
+   "item": {
+    "type": "markdown",
+    "id": "1f5eb19f43b6c59d",
+    "text": "[http://www.depalma.pair.com/index.html http://www.depalma.pair.com/index.html]"
+   },
+   "after": "6f697473baa82671",
+   "date": 1151876424006
+  },
+  {
+   "type": "add",
+   "id": "7a12ae6117a8e848",
+   "item": {
+    "type": "markdown",
+    "id": "7a12ae6117a8e848",
+    "text": "---"
+   },
+   "after": "1f5eb19f43b6c59d",
+   "date": 1151876424007
+  },
+  {
+   "type": "add",
+   "id": "ce4a62f4c608a48a",
+   "item": {
+    "type": "markdown",
+    "id": "ce4a62f4c608a48a",
+    "text": "Comments:"
+   },
+   "after": "7a12ae6117a8e848",
+   "date": 1151876424008
+  },
+  {
+   "type": "add",
+   "id": "e7dfe20c7a498ec5",
+   "item": {
+    "type": "markdown",
+    "id": "e7dfe20c7a498ec5",
+    "text": "I am curious to know if you all think these dudes are quacks or substantial (or both?).  ---DavidSiegel"
+   },
+   "after": "ce4a62f4c608a48a",
+   "date": 1151876424009
+  },
+  {
+   "type": "add",
+   "id": "b2d639bd2922e4ec",
+   "item": {
+    "type": "markdown",
+    "id": "b2d639bd2922e4ec",
+    "text": "---"
+   },
+   "after": "e7dfe20c7a498ec5",
+   "date": 1151876424010
+  },
+  {
+   "type": "add",
+   "id": "6c9b5adf90bf487f",
+   "item": {
+    "type": "markdown",
+    "id": "6c9b5adf90bf487f",
+    "text": "Yes.  -- [[JimScarver]]"
+   },
+   "after": "b2d639bd2922e4ec",
+   "date": 1151876424011
+  },
+  {
+   "type": "add",
+   "id": "e953708112c3c51e",
+   "item": {
+    "type": "markdown",
+    "id": "e953708112c3c51e",
+    "text": "Zero point is zero point for the most part.  In general only energy higher than the [[ZPE]] is really usefull for anything."
+   },
+   "after": "6c9b5adf90bf487f",
+   "date": 1151876424012
+  },
+  {
+   "type": "add",
+   "id": "3a23bd143b929b40",
+   "item": {
+    "type": "markdown",
+    "id": "3a23bd143b929b40",
+    "text": "The sound of a sea shell or the sound of a crystal radio tuned to where there is no transmission is energy from the edge of the [[ZPE]]."
+   },
+   "after": "e953708112c3c51e",
+   "date": 1151876424013
+  },
+  {
+   "type": "add",
+   "id": "a1029c50c9a072a0",
+   "item": {
+    "type": "markdown",
+    "id": "a1029c50c9a072a0",
+    "text": "- Note: The sound of a sea shell is the sound of your own body (blood). That isn't exactly [[ZPE]]."
+   },
+   "after": "3a23bd143b929b40",
+   "date": 1151876424014
+  },
+  {
+   "type": "add",
+   "id": "17f9808999069fc9",
+   "item": {
+    "type": "markdown",
+    "id": "17f9808999069fc9",
+    "text": "The problem of extracting energy from the [[ZPE]] is information theoretical and can only be done with a mechanism like the [[WhitescarverClock]].  I have tried, theorectically, some techneques not unlike the other quacks above, but found none that work on a large scale yet.  At the scale of a speck of dust (the Plank mass, mesoscale), it can, in theory, be done."
+   },
+   "after": "a1029c50c9a072a0",
+   "date": 1151876424015
+  },
+  {
+   "type": "add",
+   "id": "a70ccdb50c004d08",
+   "item": {
+    "type": "markdown",
+    "id": "a70ccdb50c004d08",
+    "text": "[[ToDo]]: move this page to [[FreeEnergy]] linked from [[ZPE]]"
+   },
+   "after": "17f9808999069fc9",
+   "date": 1151876424016
+  },
+  {
+   "type": "add",
+   "id": "133b72a1dba6e8d8",
+   "item": {
+    "type": "markdown",
+    "id": "133b72a1dba6e8d8",
+    "text": "Categories: DearDiary"
+   },
+   "after": "a70ccdb50c004d08",
+   "date": 1151973196000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "a70ccdb50c004d08",
+   "item": {
+    "type": "markdown",
+    "id": "a70ccdb50c004d08",
+    "text": "## [[ToDo]]"
+   },
+   "date": 1154203957000,
+   "author": "KenSchry",
+   "summary": "updating ToDo"
+  },
+  {
+   "type": "add",
+   "id": "c7ae788aba3be5c0",
+   "item": {
+    "type": "markdown",
+    "id": "c7ae788aba3be5c0",
+    "text": "<tasks> [ ] Move this page to [[FreeEnergy]] linked from [[ZPE]] </tasks>"
+   },
+   "after": "a70ccdb50c004d08",
+   "date": 1154203957001
+  },
+  {
+   "type": "remove",
+   "id": "a70ccdb50c004d08",
+   "date": 1154271502000,
+   "author": "KenSchry",
+   "summary": "completed ToDo, removed"
+  },
+  {
+   "type": "remove",
+   "id": "c7ae788aba3be5c0",
+   "date": 1154271502001
+  },
+  {
+   "type": "remove",
+   "id": "133b72a1dba6e8d8",
+   "date": 1154271502002
+  }
+ ]
+}

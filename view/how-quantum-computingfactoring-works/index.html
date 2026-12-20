@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How Quantum Computing/Factoring Works? — WikiWorld</title>
+    <meta name="description" content="" />
+    <link rel="canonical" href="https://wikiworld.com/view/how-quantum-computingfactoring-works/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/how-quantum-computingfactoring-works.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>How Quantum Computing/Factoring Works?</h1>
+      <article class="article"><pre><code>Hi Nicolaas
+
+First, let me say that i m just an ordinary student of physics. The
+people here have a lot more experience than i do.
+
+Anyways, i will give u some pointers.
+
+Quantum Computers do not function like classical computers and so you
+cannot program them like classical computers. Things like loops, if
+statements, etc do not directly make sense.
+
+Basically, here a description of a Quantum Computer and how it is
+supposed to work. The description is a little bit amateurish.
+
+In Quantum mechanics, we talk about ensembles and how things can
+exists in superposition of states.
+
+For example. Here&#x27;s the classical analogy
+
+Imagine the boolean  gate  OR Function
+
+OR(X,Y) = X&#x27; * Y + X * Y +  X * Y&#x27;
+
+Basically, according to classical boolean theory,
+
+OR(X,Y) will be a 1  if X&#x27;*Y is or 1  , that is to say  X=0, Y = 1, or
+X*Y is a 1, X=1,Y=1, and of if X*Y&#x27; is 1, that is X=1, Y=0.
+
+Basically, u also need to notice that  X&#x27;*Y is orthogonal to X*Y&#x27;
+
+that means X&#x27;*Y*X*Y&#x27; = 0 which is true because X&#x27;*X =0 and Y&#x27;*Y=0
+
+
+Now, the above expression can be rewritten as follow
+
+OR = |1&gt;&lt;0,1| + |1&gt;&lt;1,0| + |1&gt;&lt;1,1| + |0&gt;&lt;0,0|
+
+On a classical computer, at one time  X can be either 0 or 1, and so
+does Y, so that output is also only allowed to be 1 or 0.
+
+Now, on the otherhand, in Quantum mechanics, particles, can exists in
+superposition of states, that means that,
+
+X can be expressed as a combination of 0 or 1.
+|X =  c_x0 |0 + c_x1|1
+
+Basically,  |c_x0|^2 is taken to be the probability of X being a 1.
+That means that if you measure the state of a particle |X&gt;, you are
+gaurrented to get 0 or 1, not both at the same time. However, you
+cannot predict with certainty which state you are going to get.
+However, the only certainty is probability of getting 0 at X is
+|c_x0|^2 and probability of getting 1 is |c_x1|^2
+
+Moreover, interestingly, c_x0 can also be complex numbers.
+
+So, you may wonder if X what it means to say that X is in
+superposition of both 1 and 0. There are many interpretations. One
+interesting one is the many world interpretation.
+
+It says that when a particle is prepared in a superposition of states,
+like our |X&gt;. the world diverges with X=0 with |c_x0|^2 and X=1 with
+|c_x1|^2.
+
+where |c_x0|^2 + |c_x1|^2 = 1
+
+And so, can we expression Y as follows
+|Y&gt; =  c_y0 |0&gt; + c_y1|1&gt;
+
+Now, if you increase the number of input variables, for example say n
+= 128, you have in fact, prepared a system with 2^128 states. However,
+if you try to measure the state of |X_1,X_2,...X_n&gt;, you will only get
+one of all possible 2^128 states. Because of this dynamics, a Quantum
+Computer can try 2^128 states in parallel at the same time.
+
+Now, our expression  is still given by
+
+OR(X,Y) = X&#x27; * Y + X * Y +  X * Y&#x27;
+
+However, you need to understand since X and Y are no longer binary,
+OR(X,Y) is not gaureented to be 1 or 0. Rather OR(X,Y) has a
+probability of being 1 or 0.
+
+Upto now, you will be inclined to say, that well, how is it useful.
+After all, you are preparing a system in 2^128 states. And you get
+only one answer. So, you may ask, how can i get the answer i am
+looking for example.
+
+Now, Quantum Mechanics is not so simple, as the worlds diverging. In
+fact, the worlds can interfere and cancel themselves out.
+
+|c_x0|^2 is the probability of getting x=0,however, c_x0 can also be
+a complex number. So, it has has phase. c_x0 = p_x0 exp(i theta_x0).
+This makes matters a lot of complicated.
+
+The innocent looking presence of phase allows the different worlds
+to interfere.
+
+Our expression
+
+OR = |1&gt;&lt;0,1| + |1&gt;&lt;1,0| + |1&gt;&lt;1,1| + |0&gt;&lt;0,0|
+
+Our OR gate, can be seen as an evolution device. In Quantum Mechanics,the word used to denote an OR like device is operator. Basically, the application of the OR gate to the  quantum sytem input system X,Y , evolves it from that state to the state at the output.
+
+After all, this is even classical gates do. Given an input state, they take it to the output state.
+
+Moreover, just as our classical device, |k&gt;&lt;i,j| is othogonal to |k&#x27;&gt;&lt;i&#x27;,j&#x27;|
+
+where k&#x27; != k and i&#x27; != i and j&#x27; != j. Where a != b means a is not equal to b.
+
+
+
+In Quantum mechanics, there is a requirment for probability conservation
+
+Basically, it goes something like this
+
+sum_i |c_xi|^2  = 1
+
+This is true of any probability theory. The sum of probabilities is always
+1. After all, this is an axiom of probability theory.
+
+There is another equivalent statement called the Unitary requirement that has the same effect as probability conservation.
+
+Our expression
+OR = |1&gt;&lt;0,1| + |1&gt;&lt;1,0| + |1&gt;&lt;1,1| + |0&gt;&lt;0,0|
+
+[Thanks to Kevin Scaledeferri, for pointing out the correct form of the expression]
+
+Suppose we rewrite or OR expression as
+
+OR = a[01-&gt;1] |1&gt;&lt;0,1| + a[10-&gt;1] |1&gt;&lt;1,0| + a[11-&gt;1] |1&gt;&lt;1,1| + a[00-&gt;0] |0&gt;&lt;0,0|
+
+Comparing the 2 expression above, we can decipher that
+
+a[ij-&gt;k] = 1.
+
+However sum_[ij-&gt;k]  |a_[ij-&gt;k]|^2 /= 1. And so it does not converse probability.
+
+
+However, for example,
+
+OR = (1/sqrt(4)) ( |1&gt;&lt;0,1| + |1&gt;&lt;1,0| + |1&gt;&lt;1,1| + |0&gt;&lt;0,0|)
+
+does
+
+a_[ij-&gt;k] = 1/2
+
+sum_i  |a_[ij-&gt;k]|^2 = 1
+
+
+Now, suppose multiply |X&gt; and |Y&gt;, we get
+|X&gt;|Y&gt; = c_x0 c_y0 |X=0&gt;|Y=0&gt; +  c_x1 c_y0 |X=1&gt;|Y=0&gt; + c_x0c_y1
+|X=0&gt;|Y=1&gt; + c_y1 c_x1|X=1&gt;|Y=1&gt;
+
+othewise written as,
+
+|X,Y&gt; = c_x0 c_y0 |0,0&gt; + c_x1 c_y0 |1,0&gt; + c_x0c_y1|0,1&gt; + c_y1 c_x1 |1,1&gt;
+
+
+Where |c_x0 c_y0|^2 is the probability of getting a X=0,Y=0. It isalso consitent wth |c_x0 c_y0|^2 =  |c_x0|^2|c_y0|^2. This expression means that p(X = 0 and Y=0) = p(X=0) p(Y=0). This is a natural expression for the probability of independent events.
+
+Now, back to our OR operator
+
+Now, if i apply the OR operator to our input state |X,Y&gt;
+
+OR|X,Y&gt; =  (1/sqrt(4)) ( |1&gt;&lt;0,1| + |1&gt;&lt;1,0| + |1&gt;&lt;1,1| + |0&gt;&lt;0,0|)
+
+c_x0 c_y0 |0,0&gt; + c_x1 c_y0 |1,0&gt; + c_x0c_y1|0,1&gt; + c_y1 c_x1 |1,1&gt;
+
+
+the resulting expression is
+
+        = (1/2) |1&gt; ( c_x1 c_y0  +  c_x0c_y1 + c_y1 c_x1 ) +
+          (1/2) |0&gt; ( c_x0 c_y0)
+
+
+
+So, the probability of getting a 1, is
+
+
+|&lt;1|OR|X,Y&gt;|^2 = (1/4)  | c_x1 c_y0 + c_x0c_y1 + c_y1 c_x1|^2
+
+= 1/4 |p_x1p_y1 exp(i (theta_x1 + theta_y1) ) + p_x1p_y0 exp(
+i(theta_x1 + theta_y0)) + p_x0 p_y1 exp( i(theta_x0 + theta_y1))|^2
+
+In the above expression, it is important to notice that the phases
+interfere with each other and cancel each other out.  This is what
+creates all the difference in the world. The phases are not innocuous
+as we had thought them to be.
+
+So, not only do the worlds seperate at each instant, they also interfere
+with each other. So, voila, parallel computing.
+
+----
+Revisible Computing and answers to NP-completeness
+
+A example of factorization
+----
+
+Basically, suppose we take a (2n)-bit multiplier with 2 n-bit
+multiplicand with (2n)-bit output.  Now, suppose we interested to know
+a few things. We take the output of the (2n-bit) multiplier and put a
+big AND gate at end. The output of this gate is true, if in fact, an
+input combination of mutiplicand produces the the number to be
+factored at the output. Suppose We are interested in factoring
+[O_0,O_1,O_2...,O_n] = [0,1,1,0...,1] . Let&#x27;s call this number N . Our
+AND gate basically, is O_0&#x27;*O_1*O_2*O_0&#x27;...*O_n
+
+In normal binary computers, certain operations are not reversible.
+
+For example, back to our OR gate.
+
+Suppose X=0,Y=1. The output of the OR gate is 1. However, based on the
+output, we cannot tell if the input was X=0,Y=1, or X=1,Y=1 or
+X=1,Y=0. So, you can even say that information is lost from inputs to
+the outputs. Suppose, i have  a random binary generator at the input.
+Based on the output of a classical gate, mostly impossible to tell
+what the inputs of the circuit were.
+
+Now, the idea of Quantum Computing, leads to reversible computing. [I
+m not an expert on this topic either. I am not sure if Quantum
+Computing requires reservsible computing]. However, a Quantum
+equivalent of 2-bit AND Gate, has 4 not 3 connections coming in and going
+out.
+
+a Quantum 2-qubit AND gate needs to have 2 inputs, one output, and one
+revisibility channel.
+
+So, now, suppose, we have  the quantum equivalent of this
+classical multiplier, because of reversibility of we can propogate the
+1 from the output of our AND gate, in our multiplier, and trace them back
+to the input combinations that generate the 1 at the output. Notably,
+these combinations are also factors or our number N.
+
+
+Shor&#x27;s algorithm is different. But, hopefully, this helps.</code></pre></article><footer class="page-foot"><p>2 revisions, 2006, by Admin, KenSchry.</p><p class="meta"><a href="/how-quantum-computingfactoring-works.json">Page JSON</a> · <a href="/#/how-quantum-computingfactoring-works">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20How%20Quantum%20Computing%2FFactoring%20Works%3F">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

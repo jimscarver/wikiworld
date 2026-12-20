@@ -1,0 +1,464 @@
+{
+ "title": "ExtremeProgramming",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3c0f04839a196b38",
+   "text": "\"Extreme Programming (XP) was created in response to problem domains whose requirements change. Your customers may not have a firm idea of what the system should do. You may have a system whose functionality is expected to change every few months. In many software environments dynamically changing requirements is the only constant. This is when XP will succeed while other methodologies do not.\""
+  },
+  {
+   "type": "markdown",
+   "id": "3aac0a27f8670a6b",
+   "text": "The extreme programming methodology includes \"rapid incremental prototyping\" with deliverables approximately every two weeks and feed back from the users so that you can easily gauge the value being created and be sure we are developing the system you want."
+  },
+  {
+   "type": "markdown",
+   "id": "ac55e86ef000087b",
+   "text": "[http://www.extremeprogramming.org http://www.extremeprogramming.org]"
+  },
+  {
+   "type": "markdown",
+   "id": "fc512c2bbaaf4071",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "90f1d21f38fc0d97",
+   "text": "Discussion: I've found Extreme Programming laughable. Some how, the tragedy of the programming profession/field returning to the state I was first introduced to it (back in 1977), just strikes my dark, twisted humor. About the only thing differences between then and this are: -customers included a bit more often, -having the co-pilot constantly, rather then as a matter of anytime you needed to think outside your head or collaborating on code seams."
+  },
+  {
+   "type": "markdown",
+   "id": "90afd2c105fdc069",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "a52712258c320bba",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "32048707b9965a5f",
+   "text": "I've used many different methodologies since 1967.  Extreme programing is the best I've seen and I think it will work.  I advocate it, but admit my use of it is token. What would you suggest? * the buddy system means more than one person share responsibility for and can maintain the code, not that you have two people sitting together at every computer.  We all get stupid at times, a code reveiw ealy can save a lot of wasted effort and help insure we are solving the right problem in a reasonable way. * Extreme programming in essence is incremental rapid prototyping using a light weight methodology that does not impeed the process."
+  },
+  {
+   "type": "markdown",
+   "id": "69ea4ec88427a425",
+   "text": "-- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "7984c72a07fb13dc",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "9c20920b0a04ddfd",
+   "text": "And what you are talking about sounds to me exactly what I was introduced to, back in 77. I just have to wonder what happened between 1977 and, oh 3-5 years ago to make 'Extreme Programming' need to be evangelized and spread to the mushroom masses. What happened to the standard software practices in between? I must have missed that, as very few places I worked in between didn't do exactly that."
+  },
+  {
+   "type": "markdown",
+   "id": "4add7bb23826a0ff",
+   "text": "Rapid prototyping? That's a business buzz word that should have been still born (same as pro-active and paradigm shifting/changing). People need to be able to see what is being worked on, at all stages. It's just how software is. A small item/problem is easy to design and not need to be seen, algorithmically speaking, but the interface needs to be used to find out if it is HumanEngineered well. A large item or related/interacting group of problems addressed by an Application/System, however, has to be 'Baby Stepped' along (Which is what RapidPrototype is... the original C design methodology I was introduced to). Part of the reason for that is Moving Requirements (Project requirements always change when not done in 'almost instantaneous' time). Part of that will be Refined Problem Domain (Gaining a better understanding of what is happening, what your True/Implied Requirements are, and gaining improved communications between Customer/User and Designers/Implementors)."
+  },
+  {
+   "type": "markdown",
+   "id": "30c7c5bcc494803e",
+   "text": "Maybe the problem was, that way of working and its methodology was known so well, it went unspoken. I was certainly never taught anything other then 'More then a screenful is too much' (a C Coding style/ethos of the time). I absorded it by sheer immersion (monkey see, monkey do). Humm... when things go unspoken, they can get lost and forgotten I suppose."
+  },
+  {
+   "type": "markdown",
+   "id": "5618075435474dce",
+   "text": "Or maybe just much Empire building and Egotism happened throughout the industry. Humm... Well, regardless, my dark, twisted sense of humor finds it great comedy that the industry is trying to be so 'Cool' in it's methodolgy (and use those Marketing words and tricks as well, sheesh====) and rediscovering what is old, tried, true, proven, and the first 'Team Work'/Coordination model I was introduced to."
+  },
+  {
+   "type": "markdown",
+   "id": "4494f90aca4e9b4e",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "f85be3019827bb9f",
+   "text": "So... we are fighting the Prima Model and Empire Building by using 'Extreme Programming'? Trying to cover 'a bus ran over our coder that knows that'? Just what is the standard then, that industry has to be taught what was standard practice and knowledge?"
+  },
+  {
+   "type": "markdown",
+   "id": "34a1a962908e8150",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "1ca78f7e9afab3e6",
+   "text": "In 77 most companies were still doing 3 months of planning, 3 months of coding, and three months of testing, delivering software only to find out that the system doesn't meet current requirements because a lot can change in nine months."
+  },
+  {
+   "type": "markdown",
+   "id": "2c140febfc7a07f2",
+   "text": "I just consider *extreme programming* to be an umbrella for good practice today for facilitating successfull collaborative software design and development efforts.  Everybody doing their own thing does not work in a collaborative development.  Each group can choose what methodology they want to use but if it isnt well defined it wont be used.  We pick and choose the extreeme programming practices we want to use but we would be better off using more of them, I am sure.  Individuals may diverge from the methodology but the chosen methodology still provides the overall project structure."
+  },
+  {
+   "type": "markdown",
+   "id": "bf910ca493ac8afd",
+   "text": "I don't care what it is called, but it must be well defined."
+  },
+  {
+   "type": "markdown",
+   "id": "b4596c165080bb50",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "2bbf48f3ec722966",
+   "text": "Y'all missed some of the practices of XP, and so end up with sort-of a parody of hacking.  XP is actually high-discipline.  Among the practices that make it high-discipline are test-first development and constant refactoring (the Once and Only Once rule).  Some people who advocate so-called Agile Development are skeptical about XP because of the high discipline, that is, people tend not to be highly disciplined."
+  },
+  {
+   "type": "markdown",
+   "id": "329a43657d4b8402",
+   "text": "I suspect the amount of hype in the name and movement may bother StarPilot, too.  I agree, but I guess that's how movements happen. --- BobHaugen"
+  },
+  {
+   "type": "markdown",
+   "id": "ce7d6d00d48a3b36",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "2125b33905c64734",
+   "text": "Extreme Programming seemed fairly revolutionary to me.  Perhaps it is not anymore.  But is does employ sound principles to continuous improvement of the software development process.  Most consider it to be an Agile methodology providing an alternative to documentation driven, heavyweight software development processes. * *Individuals and interactions* over processes and tools * *Working software* over comprehensive documentation * *Customer collaboration* over contract negotiation * *Responding to change* over following a plan See [http://agilemanifesto.org/principles.html http://agilemanifesto.org/principles.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "a1a493efba04cfab",
+   "text": "In addition to [http://www.pragmaticprogrammer.com http://www.pragmaticprogrammer.com] extreme programming||[http://www.extremeprogramming.org http://www.extremeprogramming.org], Agile development *flavors* include |[http://www.controlchaos.com http://www.controlchaos.com], |[http://www.dsdm.org http://www.dsdm.org], |[http://www.adaptivesd.com/pubs.html http://www.adaptivesd.com/pubs.html], |[http://crystalmethodologies.org http://crystalmethodologies.org], |[http://thecoadletter.com/download/fddguide http://thecoadletter.com/download/fddguide] and Pragmatic Programming."
+  },
+  {
+   "type": "markdown",
+   "id": "7554d97f7dcb4fd9",
+   "text": "I like the *extreme* connotation,  but that's my nature, program with gusto or why bother :) - [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "10bf4e10e16192f1",
+   "text": "See [[ExtremeCollaboration]], [[CriticalChainProjectManagement]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ExtremeProgramming",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3c0f04839a196b38",
+   "item": {
+    "type": "markdown",
+    "id": "3c0f04839a196b38",
+    "text": "\"Extreme Programming (XP) was created in response to problem domains whose requirements change. Your customers may not have a firm idea of what the system should do. You may have a system whose functionality is expected to change every few months. In many software environments dynamically changing requirements is the only constant. This is when XP will succeed while other methodologies do not.\""
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "3aac0a27f8670a6b",
+   "item": {
+    "type": "markdown",
+    "id": "3aac0a27f8670a6b",
+    "text": "The extreme programming methodology includes \"rapid incremental prototyping\" with deliverables approximately every two weeks and feed back from the users so that you can easily gauge the value being created and be sure we are developing the system you want."
+   },
+   "after": "3c0f04839a196b38",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "ac55e86ef000087b",
+   "item": {
+    "type": "markdown",
+    "id": "ac55e86ef000087b",
+    "text": "[http://www.extremeprogramming.org http://www.extremeprogramming.org]"
+   },
+   "after": "3aac0a27f8670a6b",
+   "date": 1151876427003
+  },
+  {
+   "type": "add",
+   "id": "fc512c2bbaaf4071",
+   "item": {
+    "type": "markdown",
+    "id": "fc512c2bbaaf4071",
+    "text": "---"
+   },
+   "after": "ac55e86ef000087b",
+   "date": 1151876427004
+  },
+  {
+   "type": "add",
+   "id": "90f1d21f38fc0d97",
+   "item": {
+    "type": "markdown",
+    "id": "90f1d21f38fc0d97",
+    "text": "Discussion: I've found Extreme Programming laughable. Some how, the tragedy of the programming profession/field returning to the state I was first introduced to it (back in 1977), just strikes my dark, twisted humor. About the only thing differences between then and this are: -customers included a bit more often, -having the co-pilot constantly, rather then as a matter of anytime you needed to think outside your head or collaborating on code seams."
+   },
+   "after": "fc512c2bbaaf4071",
+   "date": 1151876427005
+  },
+  {
+   "type": "add",
+   "id": "90afd2c105fdc069",
+   "item": {
+    "type": "markdown",
+    "id": "90afd2c105fdc069",
+    "text": "---StarPilot"
+   },
+   "after": "90f1d21f38fc0d97",
+   "date": 1151876427006
+  },
+  {
+   "type": "add",
+   "id": "a52712258c320bba",
+   "item": {
+    "type": "markdown",
+    "id": "a52712258c320bba",
+    "text": "---"
+   },
+   "after": "90afd2c105fdc069",
+   "date": 1151876427007
+  },
+  {
+   "type": "add",
+   "id": "32048707b9965a5f",
+   "item": {
+    "type": "markdown",
+    "id": "32048707b9965a5f",
+    "text": "I've used many different methodologies since 1967.  Extreme programing is the best I've seen and I think it will work.  I advocate it, but admit my use of it is token. What would you suggest? * the buddy system means more than one person share responsibility for and can maintain the code, not that you have two people sitting together at every computer.  We all get stupid at times, a code reveiw ealy can save a lot of wasted effort and help insure we are solving the right problem in a reasonable way. * Extreme programming in essence is incremental rapid prototyping using a light weight methodology that does not impeed the process."
+   },
+   "after": "a52712258c320bba",
+   "date": 1151876427008
+  },
+  {
+   "type": "add",
+   "id": "69ea4ec88427a425",
+   "item": {
+    "type": "markdown",
+    "id": "69ea4ec88427a425",
+    "text": "-- [[JimScarver]]"
+   },
+   "after": "32048707b9965a5f",
+   "date": 1151876427009
+  },
+  {
+   "type": "add",
+   "id": "7984c72a07fb13dc",
+   "item": {
+    "type": "markdown",
+    "id": "7984c72a07fb13dc",
+    "text": "---"
+   },
+   "after": "69ea4ec88427a425",
+   "date": 1151876427010
+  },
+  {
+   "type": "add",
+   "id": "9c20920b0a04ddfd",
+   "item": {
+    "type": "markdown",
+    "id": "9c20920b0a04ddfd",
+    "text": "And what you are talking about sounds to me exactly what I was introduced to, back in 77. I just have to wonder what happened between 1977 and, oh 3-5 years ago to make 'Extreme Programming' need to be evangelized and spread to the mushroom masses. What happened to the standard software practices in between? I must have missed that, as very few places I worked in between didn't do exactly that."
+   },
+   "after": "7984c72a07fb13dc",
+   "date": 1151876427011
+  },
+  {
+   "type": "add",
+   "id": "4add7bb23826a0ff",
+   "item": {
+    "type": "markdown",
+    "id": "4add7bb23826a0ff",
+    "text": "Rapid prototyping? That's a business buzz word that should have been still born (same as pro-active and paradigm shifting/changing). People need to be able to see what is being worked on, at all stages. It's just how software is. A small item/problem is easy to design and not need to be seen, algorithmically speaking, but the interface needs to be used to find out if it is HumanEngineered well. A large item or related/interacting group of problems addressed by an Application/System, however, has to be 'Baby Stepped' along (Which is what RapidPrototype is... the original C design methodology I was introduced to). Part of the reason for that is Moving Requirements (Project requirements always change when not done in 'almost instantaneous' time). Part of that will be Refined Problem Domain (Gaining a better understanding of what is happening, what your True/Implied Requirements are, and gaining improved communications between Customer/User and Designers/Implementors)."
+   },
+   "after": "9c20920b0a04ddfd",
+   "date": 1151876427012
+  },
+  {
+   "type": "add",
+   "id": "30c7c5bcc494803e",
+   "item": {
+    "type": "markdown",
+    "id": "30c7c5bcc494803e",
+    "text": "Maybe the problem was, that way of working and its methodology was known so well, it went unspoken. I was certainly never taught anything other then 'More then a screenful is too much' (a C Coding style/ethos of the time). I absorded it by sheer immersion (monkey see, monkey do). Humm... when things go unspoken, they can get lost and forgotten I suppose."
+   },
+   "after": "4add7bb23826a0ff",
+   "date": 1151876427013
+  },
+  {
+   "type": "add",
+   "id": "5618075435474dce",
+   "item": {
+    "type": "markdown",
+    "id": "5618075435474dce",
+    "text": "Or maybe just much Empire building and Egotism happened throughout the industry. Humm... Well, regardless, my dark, twisted sense of humor finds it great comedy that the industry is trying to be so 'Cool' in it's methodolgy (and use those Marketing words and tricks as well, sheesh====) and rediscovering what is old, tried, true, proven, and the first 'Team Work'/Coordination model I was introduced to."
+   },
+   "after": "30c7c5bcc494803e",
+   "date": 1151876427014
+  },
+  {
+   "type": "add",
+   "id": "4494f90aca4e9b4e",
+   "item": {
+    "type": "markdown",
+    "id": "4494f90aca4e9b4e",
+    "text": "## =="
+   },
+   "after": "5618075435474dce",
+   "date": 1151876427015
+  },
+  {
+   "type": "add",
+   "id": "f85be3019827bb9f",
+   "item": {
+    "type": "markdown",
+    "id": "f85be3019827bb9f",
+    "text": "So... we are fighting the Prima Model and Empire Building by using 'Extreme Programming'? Trying to cover 'a bus ran over our coder that knows that'? Just what is the standard then, that industry has to be taught what was standard practice and knowledge?"
+   },
+   "after": "4494f90aca4e9b4e",
+   "date": 1151876427016
+  },
+  {
+   "type": "add",
+   "id": "34a1a962908e8150",
+   "item": {
+    "type": "markdown",
+    "id": "34a1a962908e8150",
+    "text": "---StarPilot"
+   },
+   "after": "f85be3019827bb9f",
+   "date": 1151876427017
+  },
+  {
+   "type": "add",
+   "id": "1ca78f7e9afab3e6",
+   "item": {
+    "type": "markdown",
+    "id": "1ca78f7e9afab3e6",
+    "text": "In 77 most companies were still doing 3 months of planning, 3 months of coding, and three months of testing, delivering software only to find out that the system doesn't meet current requirements because a lot can change in nine months."
+   },
+   "after": "34a1a962908e8150",
+   "date": 1151876427018
+  },
+  {
+   "type": "add",
+   "id": "2c140febfc7a07f2",
+   "item": {
+    "type": "markdown",
+    "id": "2c140febfc7a07f2",
+    "text": "I just consider *extreme programming* to be an umbrella for good practice today for facilitating successfull collaborative software design and development efforts.  Everybody doing their own thing does not work in a collaborative development.  Each group can choose what methodology they want to use but if it isnt well defined it wont be used.  We pick and choose the extreeme programming practices we want to use but we would be better off using more of them, I am sure.  Individuals may diverge from the methodology but the chosen methodology still provides the overall project structure."
+   },
+   "after": "1ca78f7e9afab3e6",
+   "date": 1151876427019
+  },
+  {
+   "type": "add",
+   "id": "bf910ca493ac8afd",
+   "item": {
+    "type": "markdown",
+    "id": "bf910ca493ac8afd",
+    "text": "I don't care what it is called, but it must be well defined."
+   },
+   "after": "2c140febfc7a07f2",
+   "date": 1151876427020
+  },
+  {
+   "type": "add",
+   "id": "b4596c165080bb50",
+   "item": {
+    "type": "markdown",
+    "id": "b4596c165080bb50",
+    "text": "---"
+   },
+   "after": "bf910ca493ac8afd",
+   "date": 1151876427021
+  },
+  {
+   "type": "add",
+   "id": "2bbf48f3ec722966",
+   "item": {
+    "type": "markdown",
+    "id": "2bbf48f3ec722966",
+    "text": "Y'all missed some of the practices of XP, and so end up with sort-of a parody of hacking.  XP is actually high-discipline.  Among the practices that make it high-discipline are test-first development and constant refactoring (the Once and Only Once rule).  Some people who advocate so-called Agile Development are skeptical about XP because of the high discipline, that is, people tend not to be highly disciplined."
+   },
+   "after": "b4596c165080bb50",
+   "date": 1151876427022
+  },
+  {
+   "type": "add",
+   "id": "329a43657d4b8402",
+   "item": {
+    "type": "markdown",
+    "id": "329a43657d4b8402",
+    "text": "I suspect the amount of hype in the name and movement may bother StarPilot, too.  I agree, but I guess that's how movements happen. --- BobHaugen"
+   },
+   "after": "2bbf48f3ec722966",
+   "date": 1151876427023
+  },
+  {
+   "type": "add",
+   "id": "ce7d6d00d48a3b36",
+   "item": {
+    "type": "markdown",
+    "id": "ce7d6d00d48a3b36",
+    "text": "---"
+   },
+   "after": "329a43657d4b8402",
+   "date": 1151876427024
+  },
+  {
+   "type": "add",
+   "id": "2125b33905c64734",
+   "item": {
+    "type": "markdown",
+    "id": "2125b33905c64734",
+    "text": "Extreme Programming seemed fairly revolutionary to me.  Perhaps it is not anymore.  But is does employ sound principles to continuous improvement of the software development process.  Most consider it to be an Agile methodology providing an alternative to documentation driven, heavyweight software development processes. * *Individuals and interactions* over processes and tools * *Working software* over comprehensive documentation * *Customer collaboration* over contract negotiation * *Responding to change* over following a plan See [http://agilemanifesto.org/principles.html http://agilemanifesto.org/principles.html]"
+   },
+   "after": "ce7d6d00d48a3b36",
+   "date": 1151876427025
+  },
+  {
+   "type": "add",
+   "id": "a1a493efba04cfab",
+   "item": {
+    "type": "markdown",
+    "id": "a1a493efba04cfab",
+    "text": "In addition to [http://www.pragmaticprogrammer.com http://www.pragmaticprogrammer.com] extreme programming||[http://www.extremeprogramming.org http://www.extremeprogramming.org], Agile development *flavors* include |[http://www.controlchaos.com http://www.controlchaos.com], |[http://www.dsdm.org http://www.dsdm.org], |[http://www.adaptivesd.com/pubs.html http://www.adaptivesd.com/pubs.html], |[http://crystalmethodologies.org http://crystalmethodologies.org], |[http://thecoadletter.com/download/fddguide http://thecoadletter.com/download/fddguide] and Pragmatic Programming."
+   },
+   "after": "2125b33905c64734",
+   "date": 1151876427026
+  },
+  {
+   "type": "add",
+   "id": "7554d97f7dcb4fd9",
+   "item": {
+    "type": "markdown",
+    "id": "7554d97f7dcb4fd9",
+    "text": "I like the *extreme* connotation,  but that's my nature, program with gusto or why bother :) - [[JimScarver]]"
+   },
+   "after": "a1a493efba04cfab",
+   "date": 1151876427027
+  },
+  {
+   "type": "add",
+   "id": "10bf4e10e16192f1",
+   "item": {
+    "type": "markdown",
+    "id": "10bf4e10e16192f1",
+    "text": "See [[ExtremeCollaboration]], [[CriticalChainProjectManagement]]"
+   },
+   "after": "7554d97f7dcb4fd9",
+   "date": 1151876427028
+  }
+ ]
+}

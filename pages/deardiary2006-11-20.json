@@ -1,0 +1,191 @@
+{
+ "title": "DearDiary.2006-11-20",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5a0e33939b75f91a",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "386b2ac3554dd7fb",
+   "text": "Subject: [[WikiWorld]] name infringment"
+  },
+  {
+   "type": "markdown",
+   "id": "55d128923b2838c0",
+   "text": "Jamie wrote:"
+  },
+  {
+   "type": "markdown",
+   "id": "4e506840471c0776",
+   "text": "You would be wise to look at what this artist is doing.  Completely stole your name, and the idiots who run Wikipedia seem to think it's wonderful that he's stealing their \"puzzle globe\" logo, too."
+  },
+  {
+   "type": "markdown",
+   "id": "92fccaf79a47e730",
+   "text": "[http://en.wikipedia.org/wiki/User:Greg_Williams http://en.wikipedia.org/wiki/User:Greg_Williams]"
+  },
+  {
+   "type": "markdown",
+   "id": "ed7288bf479e4dcd",
+   "text": "Tell the WikiTruth"
+  },
+  {
+   "type": "markdown",
+   "id": "9f2b12c274ed98bd",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "929d8490567d6b8d",
+   "text": "[http://upload.wikimedia.org/wikipedia/commons/4/40/Dr_seuss_cartoon.JPG http://upload.wikimedia.org/wikipedia/commons/4/40/Dr_seuss_cartoon.JPG]"
+  },
+  {
+   "type": "markdown",
+   "id": "997702b8475dea31",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4b55d9d41934377b",
+   "text": "We don't have it trademarked.... this may bring some visitors so it is not a bad thing"
+  },
+  {
+   "type": "markdown",
+   "id": "abb52617d85c04ea",
+   "text": "[[JimScarver]] 08:01, 23 November 2006 (EST)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2006-11-20",
+    "story": []
+   },
+   "date": 1164286870000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "5a0e33939b75f91a",
+   "item": {
+    "type": "markdown",
+    "id": "5a0e33939b75f91a",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1164286870001
+  },
+  {
+   "type": "add",
+   "id": "386b2ac3554dd7fb",
+   "item": {
+    "type": "markdown",
+    "id": "386b2ac3554dd7fb",
+    "text": "Subject: [[WikiWorld]] name infringment"
+   },
+   "after": "5a0e33939b75f91a",
+   "date": 1164286870002
+  },
+  {
+   "type": "add",
+   "id": "55d128923b2838c0",
+   "item": {
+    "type": "markdown",
+    "id": "55d128923b2838c0",
+    "text": "Jamie wrote:"
+   },
+   "after": "386b2ac3554dd7fb",
+   "date": 1164286870003
+  },
+  {
+   "type": "add",
+   "id": "4e506840471c0776",
+   "item": {
+    "type": "markdown",
+    "id": "4e506840471c0776",
+    "text": "You would be wise to look at what this artist is doing.  Completely stole your name, and the idiots who run Wikipedia seem to think it's wonderful that he's stealing their \"puzzle globe\" logo, too."
+   },
+   "after": "55d128923b2838c0",
+   "date": 1164286870004
+  },
+  {
+   "type": "add",
+   "id": "92fccaf79a47e730",
+   "item": {
+    "type": "markdown",
+    "id": "92fccaf79a47e730",
+    "text": "[http://en.wikipedia.org/wiki/User:Greg_Williams http://en.wikipedia.org/wiki/User:Greg_Williams]"
+   },
+   "after": "4e506840471c0776",
+   "date": 1164286870005
+  },
+  {
+   "type": "add",
+   "id": "ed7288bf479e4dcd",
+   "item": {
+    "type": "markdown",
+    "id": "ed7288bf479e4dcd",
+    "text": "Tell the WikiTruth"
+   },
+   "after": "92fccaf79a47e730",
+   "date": 1164286870006
+  },
+  {
+   "type": "add",
+   "id": "9f2b12c274ed98bd",
+   "item": {
+    "type": "markdown",
+    "id": "9f2b12c274ed98bd",
+    "text": "---"
+   },
+   "after": "ed7288bf479e4dcd",
+   "date": 1164286870007
+  },
+  {
+   "type": "add",
+   "id": "929d8490567d6b8d",
+   "item": {
+    "type": "markdown",
+    "id": "929d8490567d6b8d",
+    "text": "[http://upload.wikimedia.org/wikipedia/commons/4/40/Dr_seuss_cartoon.JPG http://upload.wikimedia.org/wikipedia/commons/4/40/Dr_seuss_cartoon.JPG]"
+   },
+   "after": "9f2b12c274ed98bd",
+   "date": 1164286870008
+  },
+  {
+   "type": "add",
+   "id": "997702b8475dea31",
+   "item": {
+    "type": "markdown",
+    "id": "997702b8475dea31",
+    "text": "---"
+   },
+   "after": "929d8490567d6b8d",
+   "date": 1164286870009
+  },
+  {
+   "type": "add",
+   "id": "4b55d9d41934377b",
+   "item": {
+    "type": "markdown",
+    "id": "4b55d9d41934377b",
+    "text": "We don't have it trademarked.... this may bring some visitors so it is not a bad thing"
+   },
+   "after": "997702b8475dea31",
+   "date": 1164286870010
+  },
+  {
+   "type": "add",
+   "id": "abb52617d85c04ea",
+   "item": {
+    "type": "markdown",
+    "id": "abb52617d85c04ea",
+    "text": "[[JimScarver]] 08:01, 23 November 2006 (EST)"
+   },
+   "after": "4b55d9d41934377b",
+   "date": 1164286870011
+  }
+ ]
+}

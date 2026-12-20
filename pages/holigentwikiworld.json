@@ -1,0 +1,48 @@
+{
+ "title": "HoligentWikiworld",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c7edae21a84d9ec8",
+   "text": "See [http://www.thetransitioner.org/wen/tiki-index.php?page=Holigent%20Wikiworld http://www.thetransitioner.org/wen/tiki-index.php?page=Holigent%20Wikiworld]."
+  },
+  {
+   "type": "markdown",
+   "id": "bde72156c5112dd2",
+   "text": "Somehow it seemed apropos to the constellation of interests found at (the original?) [[WikiWorld]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "HoligentWikiworld",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c7edae21a84d9ec8",
+   "item": {
+    "type": "markdown",
+    "id": "c7edae21a84d9ec8",
+    "text": "See [http://www.thetransitioner.org/wen/tiki-index.php?page=Holigent%20Wikiworld http://www.thetransitioner.org/wen/tiki-index.php?page=Holigent%20Wikiworld]."
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "bde72156c5112dd2",
+   "item": {
+    "type": "markdown",
+    "id": "bde72156c5112dd2",
+    "text": "Somehow it seemed apropos to the constellation of interests found at (the original?) [[WikiWorld]]."
+   },
+   "after": "c7edae21a84d9ec8",
+   "date": 1151876428002
+  }
+ ]
+}

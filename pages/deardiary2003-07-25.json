@@ -1,0 +1,342 @@
+{
+ "title": "DearDiary.2003-07-25",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1643956c636a81c5",
+   "text": "ego = satan"
+  },
+  {
+   "type": "markdown",
+   "id": "752f867124f45bb0",
+   "text": "[[WikiWorld]] can be a dangerous place to loose thoughts.  Often they get shot down, ridiculed or worse misunderstood, or worse than all, they could be ignored entirely.  Thoughts often die an untimely death this way.  Then I realized I need not fear.  My fear was based on me trying to keep some kind of ownership of my thoughts.  Once I realized the moment I loose these thoughts into [[WikiWorld]], these thoughts are no longer my thoughts but [[WE]] thoughts.  Responsibility for them becomes a [[WE]] responsibility not my responsibility.  </intentional grammar mangling>"
+  },
+  {
+   "type": "markdown",
+   "id": "d0803dff00b22454",
+   "text": "Now scale this up to the GrandWikiWeCallLife."
+  },
+  {
+   "type": "markdown",
+   "id": "01877d26899d2250",
+   "text": "--DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "616176922e523367",
+   "text": "David, have you seen the Wiki TourBusStop project over at the MeatballWiki?  It was started about one year after the idea was mentioned and ignored.  It took that long for someone to get the idea and now it is a legitimate way to introduce people to wiki.  Fear not ;-)  Best, [[MarkDilley]]  - [http://www.usemod.com/cgi-bin/mb.pl?TourBusStop http://www.usemod.com/cgi-bin/mb.pl?TourBusStop]"
+  },
+  {
+   "type": "markdown",
+   "id": "9d1762b69e22cae0",
+   "text": "> Thank you Mark.  This is a perfect example of letting go of an idea and watching it grow in the Wiki.  \n> I perceive inner peace is possible when fear is replaced with contentment.  {I have yet to experience this.}  \n> I am very interested in how this scales up to the GrandWikiWeCallLife.  All is as Allah wills. ---DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "780a1cb6409899b5",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a84dc13ce3bfa0e5",
+   "text": "The Secret to Happiness, Abundant Life, Prosperity, Ultimate Freedom, Health, True Well Being, The Fountain of Youth, and All Other Things We Hope For and Yearn For in a Nutshell."
+  },
+  {
+   "type": "markdown",
+   "id": "d4bb95498cc2bc3c",
+   "text": "Give yourself over to one single minded task.  Lavish love on every one and all things all the time, and at all times no matter what."
+  },
+  {
+   "type": "markdown",
+   "id": "5886851e4fb52b28",
+   "text": "The entire world system will conspire at all times against this endeavor.  All rules, customs, taboos, and social norms, were engineered to keep you from this endeavor.  Give it all the one finger salute."
+  },
+  {
+   "type": "markdown",
+   "id": "190f8fdb8169e0a0",
+   "text": "Did I mention you will be hated?  Most of mankind has spent the last several millennia trying to convince themselves what you are doing is impossible.  Don't try to prove them wrong even though you will."
+  },
+  {
+   "type": "markdown",
+   "id": "c33546582bf193aa",
+   "text": "Start small.  Recruit a handful of like minded souls and give them everything you are.  Then watch the world and your life become heaven on earth."
+  },
+  {
+   "type": "markdown",
+   "id": "611d592377c843cc",
+   "text": "--- DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "97203bf2e3313d7a",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2003-07-25",
+    "story": []
+   },
+   "date": 1151876424000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1643956c636a81c5",
+   "item": {
+    "type": "markdown",
+    "id": "1643956c636a81c5",
+    "text": "ego = satan"
+   },
+   "date": 1151876424001
+  },
+  {
+   "type": "add",
+   "id": "752f867124f45bb0",
+   "item": {
+    "type": "markdown",
+    "id": "752f867124f45bb0",
+    "text": "[[WikiWorld]] can be a dangerous place to loose thoughts.  Often they get shot down, ridiculed or worse misunderstood, or worse than all, they could be ignored entirely.  Thoughts often die an untimely death this way.  Then I realized I need not fear.  My fear was based on me trying to keep some kind of ownership of my thoughts.  Once I realized the moment I loose these thoughts into [[WikiWorld]], these thoughts are no longer my thoughts but WE thoughts.  Responsibility for them becomes a WE responsibility not my responsibility.  </intentional grammar mangling>"
+   },
+   "after": "1643956c636a81c5",
+   "date": 1151876424002
+  },
+  {
+   "type": "add",
+   "id": "d0803dff00b22454",
+   "item": {
+    "type": "markdown",
+    "id": "d0803dff00b22454",
+    "text": "Now scale this up to the GrandWikiWeCallLife."
+   },
+   "after": "752f867124f45bb0",
+   "date": 1151876424003
+  },
+  {
+   "type": "add",
+   "id": "01877d26899d2250",
+   "item": {
+    "type": "markdown",
+    "id": "01877d26899d2250",
+    "text": "--DavidSiegel"
+   },
+   "after": "d0803dff00b22454",
+   "date": 1151876424004
+  },
+  {
+   "type": "add",
+   "id": "616176922e523367",
+   "item": {
+    "type": "markdown",
+    "id": "616176922e523367",
+    "text": "David, have you seen the Wiki TourBusStop project over at the MeatballWiki?  It was started about one year after the idea was mentioned and ignored.  It took that long for someone to get the idea and now it is a legitimate way to introduce people to wiki.  Fear not==== ;-)  Best, [[MarkDilley]]  - [http://www.usemod.com/cgi-bin/mb.pl?TourBusStop http://www.usemod.com/cgi-bin/mb.pl?TourBusStop]"
+   },
+   "after": "01877d26899d2250",
+   "date": 1151876424005
+  },
+  {
+   "type": "add",
+   "id": "b6630e9870b36860",
+   "item": {
+    "type": "markdown",
+    "id": "b6630e9870b36860",
+    "text": "## =="
+   },
+   "after": "616176922e523367",
+   "date": 1151876424006
+  },
+  {
+   "type": "add",
+   "id": "9d1762b69e22cae0",
+   "item": {
+    "type": "markdown",
+    "id": "9d1762b69e22cae0",
+    "text": "> Thank you Mark.  This is a perfect example of letting go of an idea and watching it grow in the Wiki.  I perceive inner peace is possible when fear is replaced with contentment.  {I have yet to experience this.}  I am very interested in how this scales up to the GrandWikiWeCallLife.  All is as Allah wills. --- DS  "
+   },
+   "after": "b6630e9870b36860",
+   "date": 1151876424007
+  },
+  {
+   "type": "add",
+   "id": "780a1cb6409899b5",
+   "item": {
+    "type": "markdown",
+    "id": "780a1cb6409899b5",
+    "text": "---"
+   },
+   "after": "9d1762b69e22cae0",
+   "date": 1151876424008
+  },
+  {
+   "type": "add",
+   "id": "a84dc13ce3bfa0e5",
+   "item": {
+    "type": "markdown",
+    "id": "a84dc13ce3bfa0e5",
+    "text": "====The Secret to Happiness, Abundant Life, Prosperity, Ultimate Freedom, Health, True Well Being, The Fountain of Youth, and All Other Things We Hope For and Yearn For in a Nutshell."
+   },
+   "after": "780a1cb6409899b5",
+   "date": 1151876424009
+  },
+  {
+   "type": "add",
+   "id": "1a7b0534a804fb4e",
+   "item": {
+    "type": "markdown",
+    "id": "1a7b0534a804fb4e",
+    "text": "## =="
+   },
+   "after": "a84dc13ce3bfa0e5",
+   "date": 1151876424010
+  },
+  {
+   "type": "add",
+   "id": "d4bb95498cc2bc3c",
+   "item": {
+    "type": "markdown",
+    "id": "d4bb95498cc2bc3c",
+    "text": "Give yourself over to one single minded task.  Lavish love on every one and all things all the time, and at all times no matter what."
+   },
+   "after": "1a7b0534a804fb4e",
+   "date": 1151876424011
+  },
+  {
+   "type": "add",
+   "id": "5886851e4fb52b28",
+   "item": {
+    "type": "markdown",
+    "id": "5886851e4fb52b28",
+    "text": "The entire world system will conspire at all times against this endeavor.  All rules, customs, taboos, and social norms, were engineered to keep you from this endeavor.  Give it all the one finger salute."
+   },
+   "after": "d4bb95498cc2bc3c",
+   "date": 1151876424012
+  },
+  {
+   "type": "add",
+   "id": "190f8fdb8169e0a0",
+   "item": {
+    "type": "markdown",
+    "id": "190f8fdb8169e0a0",
+    "text": "Did I mention you will be hated?  Most of mankind has spent the last several millennia trying to convince themselves what you are doing is impossible.  Don't try to prove them wrong even though you will."
+   },
+   "after": "5886851e4fb52b28",
+   "date": 1151876424013
+  },
+  {
+   "type": "add",
+   "id": "c33546582bf193aa",
+   "item": {
+    "type": "markdown",
+    "id": "c33546582bf193aa",
+    "text": "Start small.  Recruit a handful of like minded souls and give them everything you are.  Then watch the world and your life become heaven on earth."
+   },
+   "after": "190f8fdb8169e0a0",
+   "date": 1151876424014
+  },
+  {
+   "type": "add",
+   "id": "611d592377c843cc",
+   "item": {
+    "type": "markdown",
+    "id": "611d592377c843cc",
+    "text": "--- DavidSiegel"
+   },
+   "after": "c33546582bf193aa",
+   "date": 1151876424015
+  },
+  {
+   "type": "edit",
+   "id": "616176922e523367",
+   "item": {
+    "type": "markdown",
+    "id": "616176922e523367",
+    "text": "David, have you seen the Wiki TourBusStop project over at the MeatballWiki?  It was started about one year after the idea was mentioned and ignored.  It took that long for someone to get the idea and now it is a legitimate way to introduce people to wiki.  Fear not ;-)  Best, [[MarkDilley]]  - [http://www.usemod.com/cgi-bin/mb.pl?TourBusStop http://www.usemod.com/cgi-bin/mb.pl?TourBusStop]"
+   },
+   "date": 1151973571000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "remove",
+   "id": "b6630e9870b36860",
+   "date": 1151973571001
+  },
+  {
+   "type": "edit",
+   "id": "a84dc13ce3bfa0e5",
+   "item": {
+    "type": "markdown",
+    "id": "a84dc13ce3bfa0e5",
+    "text": "The Secret to Happiness, Abundant Life, Prosperity, Ultimate Freedom, Health, True Well Being, The Fountain of Youth, and All Other Things We Hope For and Yearn For in a Nutshell."
+   },
+   "date": 1151973571002
+  },
+  {
+   "type": "remove",
+   "id": "1a7b0534a804fb4e",
+   "date": 1151973571003
+  },
+  {
+   "type": "add",
+   "id": "97203bf2e3313d7a",
+   "item": {
+    "type": "markdown",
+    "id": "97203bf2e3313d7a",
+    "text": "Categories: DearDiary"
+   },
+   "after": "611d592377c843cc",
+   "date": 1151973571004
+  },
+  {
+   "type": "edit",
+   "id": "9d1762b69e22cae0",
+   "item": {
+    "type": "markdown",
+    "id": "9d1762b69e22cae0",
+    "text": "> Thank you Mark.  This is a perfect example of letting go of an idea and watching it grow in the Wiki.  "
+   },
+   "date": 1151973614000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "3ab48826e98502bb",
+   "item": {
+    "type": "markdown",
+    "id": "3ab48826e98502bb",
+    "text": "I perceive inner peace is possible when fear is replaced with contentment.  {I have yet to experience this.} I am very interested in how this scales up to the GrandWikiWeCallLife.  All is as Allah wills. --- DS"
+   },
+   "after": "9d1762b69e22cae0",
+   "date": 1151973614001
+  },
+  {
+   "type": "edit",
+   "id": "752f867124f45bb0",
+   "item": {
+    "type": "markdown",
+    "id": "752f867124f45bb0",
+    "text": "[[WikiWorld]] can be a dangerous place to loose thoughts.  Often they get shot down, ridiculed or worse misunderstood, or worse than all, they could be ignored entirely.  Thoughts often die an untimely death this way.  Then I realized I need not fear.  My fear was based on me trying to keep some kind of ownership of my thoughts.  Once I realized the moment I loose these thoughts into [[WikiWorld]], these thoughts are no longer my thoughts but [[WE]] thoughts.  Responsibility for them becomes a [[WE]] responsibility not my responsibility.  </intentional grammar mangling>"
+   },
+   "date": 1153508502000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "9d1762b69e22cae0",
+   "item": {
+    "type": "markdown",
+    "id": "9d1762b69e22cae0",
+    "text": "> Thank you Mark.  This is a perfect example of letting go of an idea and watching it grow in the Wiki.  \n> I perceive inner peace is possible when fear is replaced with contentment.  {I have yet to experience this.}  \n> I am very interested in how this scales up to the GrandWikiWeCallLife.  All is as Allah wills. ---DavidSiegel"
+   },
+   "date": 1153508502001
+  },
+  {
+   "type": "remove",
+   "id": "3ab48826e98502bb",
+   "date": 1153508502002
+  }
+ ]
+}

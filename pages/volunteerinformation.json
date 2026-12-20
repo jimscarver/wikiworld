@@ -1,0 +1,112 @@
+{
+ "title": "VolunteerInformation",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f855304014ef44cb",
+   "text": "My parents strongly warned me never to volunteer information.  The dangers inherent in volunteering information tend to be obvious to adults and less so to children.  This pattern is typical of what we call \"WaysOfTheWorld\"."
+  },
+  {
+   "type": "markdown",
+   "id": "2e22edb3365a68b2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4dfc13668d9ed964",
+   "text": "You don't [[VolunteerInformation]], because someone is prompting you for information. They do that because they want that information. The problem is that you have no knowledge of what they want it for? Is it to sign you up for a 5 year contract for magazine subscriptions? To gather metrics about the local neighborhood for better marketting?"
+  },
+  {
+   "type": "markdown",
+   "id": "a6404e92f720e66c",
+   "text": "We rarely just blurt out information without some form of prodding/query. But in social situations we will generally surrender personal information easily. You probably wouldn't do so if you were just approached on the street by a stranger, but in a situation you feel comfortable/secure in, you will."
+  },
+  {
+   "type": "markdown",
+   "id": "8abeeab761f40679",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e4aca4c85d24918b",
+   "text": "One way to [[VolunteerInformation]] would be to automate the process.  Private accumulation of information volunteered incidentally to consumer transactions is highly automated.  The resulting aggregate product is of course  highly prized and closely guarded.  The trick to implementing [[PubWan]] is persuading people that it costs them less to [[VolunteerInformation]] directly to the public domain, even though the process is (at this point, anyway) less automated.  The cost of informational passivity is loss of [[TransParency]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "VolunteerInformation",
+    "story": []
+   },
+   "date": 1151876444000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f855304014ef44cb",
+   "item": {
+    "type": "markdown",
+    "id": "f855304014ef44cb",
+    "text": "My parents strongly warned me never to volunteer information.  The dangers inherent in volunteering information tend to be obvious to adults and less so to children.  This pattern is typical of what we call \"WaysOfTheWorld\"."
+   },
+   "date": 1151876444001
+  },
+  {
+   "type": "add",
+   "id": "2e22edb3365a68b2",
+   "item": {
+    "type": "markdown",
+    "id": "2e22edb3365a68b2",
+    "text": "---"
+   },
+   "after": "f855304014ef44cb",
+   "date": 1151876444002
+  },
+  {
+   "type": "add",
+   "id": "4dfc13668d9ed964",
+   "item": {
+    "type": "markdown",
+    "id": "4dfc13668d9ed964",
+    "text": "You don't [[VolunteerInformation]], because someone is prompting you for information. They do that because they want that information. The problem is that you have no knowledge of what they want it for? Is it to sign you up for a 5 year contract for magazine subscriptions? To gather metrics about the local neighborhood for better marketting?"
+   },
+   "after": "2e22edb3365a68b2",
+   "date": 1151876444003
+  },
+  {
+   "type": "add",
+   "id": "a6404e92f720e66c",
+   "item": {
+    "type": "markdown",
+    "id": "a6404e92f720e66c",
+    "text": "We rarely just blurt out information without some form of prodding/query. But in social situations we will generally surrender personal information easily. You probably wouldn't do so if you were just approached on the street by a stranger, but in a situation you feel comfortable/secure in, you will."
+   },
+   "after": "4dfc13668d9ed964",
+   "date": 1151876444004
+  },
+  {
+   "type": "add",
+   "id": "8abeeab761f40679",
+   "item": {
+    "type": "markdown",
+    "id": "8abeeab761f40679",
+    "text": "---"
+   },
+   "after": "a6404e92f720e66c",
+   "date": 1151876444005
+  },
+  {
+   "type": "add",
+   "id": "e4aca4c85d24918b",
+   "item": {
+    "type": "markdown",
+    "id": "e4aca4c85d24918b",
+    "text": "One way to [[VolunteerInformation]] would be to automate the process.  Private accumulation of information volunteered incidentally to consumer transactions is highly automated.  The resulting aggregate product is of course  highly prized and closely guarded.  The trick to implementing [[PubWan]] is persuading people that it costs them less to [[VolunteerInformation]] directly to the public domain, even though the process is (at this point, anyway) less automated.  The cost of informational passivity is loss of [[TransParency]]."
+   },
+   "after": "8abeeab761f40679",
+   "date": 1151876444006
+  }
+ ]
+}

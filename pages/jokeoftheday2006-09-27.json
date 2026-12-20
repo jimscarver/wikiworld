@@ -1,0 +1,209 @@
+{
+ "title": "JokeOfTheDay.2006-09-27",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "7708be14140e69a0",
+   "text": "## Important Notice: Safe Intercouse Warning"
+  },
+  {
+   "type": "markdown",
+   "id": "4f1cbe34cbfb174a",
+   "text": "The Center for Disease Control has issued a warning about a new virulent strain of Gonorrhea. The disease is contracted through dangerous and high-risk intercourse. The disease is called Gonorrhea Lectim and pronounced \"gonna re-elect him.\""
+  },
+  {
+   "type": "markdown",
+   "id": "981c6a67c8ea42f7",
+   "text": "Traditional approches to aviodance, such as condoms, have proven to be totally innefective against the desease. Genetisists are unable to identify the genetic link to susseptability to the desease. While it effects only americans, it appease to be unrelated to national origin and native americans seem to be immune to the desease."
+  },
+  {
+   "type": "markdown",
+   "id": "00cc68b8d40172b5",
+   "text": "The only effective means identified it aviod the desease is to move out of the country where america has long been recognized as the bully nation and no Gonorrhea Lectim symtoms have been reported. This includes 99.999% of the rest of the world."
+  },
+  {
+   "type": "markdown",
+   "id": "3120c2a4aea40413",
+   "text": "Intercourse between american parents, sibling, friends and children has been a leading cause of the spread of the desease. Such unnatural behavior should be avoided or infection is most likely. The effect is most notable when the intercouse includes political and religious superiority aspects."
+  },
+  {
+   "type": "markdown",
+   "id": "3f875bf60c39cda2",
+   "text": "Many victims contracted it in 2004, after having been screwed for the past four years. Although this effect may seem counter-intuitive, it is anticipated that being screwed for 8 years will exaborrate the infestation."
+  },
+  {
+   "type": "markdown",
+   "id": "add651500c4f7cea",
+   "text": "Naturalists and epidemiologists are amazed at how this destructive disease originated just a few years ago from a bush found in Texas."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2006-09-27",
+    "story": []
+   },
+   "date": 1159357376000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "7708be14140e69a0",
+   "item": {
+    "type": "markdown",
+    "id": "7708be14140e69a0",
+    "text": "## Important Notice: Safe Intercouse Warning"
+   },
+   "date": 1159357376001
+  },
+  {
+   "type": "add",
+   "id": "4f1cbe34cbfb174a",
+   "item": {
+    "type": "markdown",
+    "id": "4f1cbe34cbfb174a",
+    "text": "The Center for Disease Control has issued a warning about a new virulent strain of Gonorrhea. The disease is contracted through dangerous and high-risk intercourse. The disease is called Gonorrhea Lectim and pronounced \"gonna re-elect him.\""
+   },
+   "after": "7708be14140e69a0",
+   "date": 1159357376002
+  },
+  {
+   "type": "add",
+   "id": "981c6a67c8ea42f7",
+   "item": {
+    "type": "markdown",
+    "id": "981c6a67c8ea42f7",
+    "text": "Traditional approches to aviodance, such as condoms, have proven to be totally innective against the desease.  Genetisists are unable to identify any genetic link to susseptability to the desease.  It effects only americans, but it is unrelated to the country of national origin and native americans seem to be immune to the desease."
+   },
+   "after": "4f1cbe34cbfb174a",
+   "date": 1159357376003
+  },
+  {
+   "type": "add",
+   "id": "00cc68b8d40172b5",
+   "item": {
+    "type": "markdown",
+    "id": "00cc68b8d40172b5",
+    "text": "The only effective means identified it aviod the desease is to move out of the country where america has long been recognized as the bully nation and no Gonorrhea Lectim symtoms have not been reported.  This includes 99% of the rest of the world."
+   },
+   "after": "981c6a67c8ea42f7",
+   "date": 1159357376004
+  },
+  {
+   "type": "add",
+   "id": "3120c2a4aea40413",
+   "item": {
+    "type": "markdown",
+    "id": "3120c2a4aea40413",
+    "text": "Intercourse between american fathers, sibling, friends and children has been a leading cause of the spread of the desease.  Such unnatural behavior should be avoided or infection is most likely.  The effect is most notable when the intercouse includes a political aspect."
+   },
+   "after": "00cc68b8d40172b5",
+   "date": 1159357376005
+  },
+  {
+   "type": "add",
+   "id": "3f875bf60c39cda2",
+   "item": {
+    "type": "markdown",
+    "id": "3f875bf60c39cda2",
+    "text": "Many victims contracted it in 2004, after having been screwed for the past four years.  Althogh this effect is counter-intuitive, it is anticipated that being screwed for 8 years will only exaborrated the infestation. Naturalists and epidemiologists are amazed at how this destructive disease originated only a few years ago from a bush found in Texas."
+   },
+   "after": "3120c2a4aea40413",
+   "date": 1159357376006
+  },
+  {
+   "type": "edit",
+   "id": "981c6a67c8ea42f7",
+   "item": {
+    "type": "markdown",
+    "id": "981c6a67c8ea42f7",
+    "text": "Traditional approches to aviodance, such as condoms, have proven to be totally innefective against the desease.  Genetisists are unable to identify any genetic link to susseptability to the desease.  It effects only americans, but it is unrelated to the country of national origin and native americans seem to be immune to the desease."
+   },
+   "date": 1159395879000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "edit",
+   "id": "00cc68b8d40172b5",
+   "item": {
+    "type": "markdown",
+    "id": "00cc68b8d40172b5",
+    "text": "The only effective means identified it aviod the desease is to move out of the country where america has long been recognized as the bully nation and no Gonorrhea Lectim symtoms have been reported.  This includes 99.999% of the rest of the world."
+   },
+   "date": 1159395879001
+  },
+  {
+   "type": "edit",
+   "id": "3120c2a4aea40413",
+   "item": {
+    "type": "markdown",
+    "id": "3120c2a4aea40413",
+    "text": "Intercourse between american fathers, sibling, friends and children has been a leading cause of the spread of the desease.  Such unnatural behavior should be avoided or infection is most likely.  The effect is most notable when the intercouse includes a political and religious superiority aspects."
+   },
+   "date": 1159395879002
+  },
+  {
+   "type": "edit",
+   "id": "3f875bf60c39cda2",
+   "item": {
+    "type": "markdown",
+    "id": "3f875bf60c39cda2",
+    "text": "Many victims contracted it in 2004, after having been screwed for the past four years.  Althogh this effect may seem counter-intuitive, it is anticipated that being screwed for 8 years will exaborrated the infestation."
+   },
+   "date": 1159395879003
+  },
+  {
+   "type": "add",
+   "id": "add651500c4f7cea",
+   "item": {
+    "type": "markdown",
+    "id": "add651500c4f7cea",
+    "text": "Naturalists and epidemiologists are amazed at how this destructive disease originated just a few years ago from a bush found in Texas."
+   },
+   "after": "3f875bf60c39cda2",
+   "date": 1159395879004
+  },
+  {
+   "type": "edit",
+   "id": "981c6a67c8ea42f7",
+   "item": {
+    "type": "markdown",
+    "id": "981c6a67c8ea42f7",
+    "text": "Traditional approches to aviodance, such as condoms, have proven to be totally innefective against the desease. Genetisists are unable to identify the genetic link to susseptability to the desease. While it effects only americans, it appease to be unrelated to national origin and native americans seem to be immune to the desease."
+   },
+   "date": 1159396355000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "edit",
+   "id": "00cc68b8d40172b5",
+   "item": {
+    "type": "markdown",
+    "id": "00cc68b8d40172b5",
+    "text": "The only effective means identified it aviod the desease is to move out of the country where america has long been recognized as the bully nation and no Gonorrhea Lectim symtoms have been reported. This includes 99.999% of the rest of the world."
+   },
+   "date": 1159396355001
+  },
+  {
+   "type": "edit",
+   "id": "3120c2a4aea40413",
+   "item": {
+    "type": "markdown",
+    "id": "3120c2a4aea40413",
+    "text": "Intercourse between american parents, sibling, friends and children has been a leading cause of the spread of the desease. Such unnatural behavior should be avoided or infection is most likely. The effect is most notable when the intercouse includes political and religious superiority aspects."
+   },
+   "date": 1159396355002
+  },
+  {
+   "type": "edit",
+   "id": "3f875bf60c39cda2",
+   "item": {
+    "type": "markdown",
+    "id": "3f875bf60c39cda2",
+    "text": "Many victims contracted it in 2004, after having been screwed for the past four years. Although this effect may seem counter-intuitive, it is anticipated that being screwed for 8 years will exaborrate the infestation."
+   },
+   "date": 1159396355003
+  }
+ ]
+}

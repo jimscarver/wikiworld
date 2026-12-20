@@ -1,0 +1,64 @@
+{
+ "title": "JokeOfTheDay.2004-12-06",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "af57108635a6bd12",
+   "text": "[[JokeOfTheDay]],"
+  },
+  {
+   "type": "markdown",
+   "id": "5e288d0cf8db1336",
+   "text": "> Arsenic For Sale > > This woman walks into the drugstore and tells the pharmacist she wants"
+  },
+  {
+   "type": "markdown",
+   "id": "eb2a60365f604acf",
+   "text": "> to buy some arsenic. > > He says, \"What do you want with arsenic?\" > > She says \"I want to kill my husband because he cheats on me by having > sex with another woman.\" > > The pharmacist says, \"I can't sell you arsenic so you can kill your > husband lady, even if he is having sex with another woman.\" > > So she reaches into her pocket and pulls out a picture of her husband > having sex with the pharmacist's wife. > > The pharmacist says \"Oh, You did not say you had a prescription.\" > >"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2004-12-06",
+    "story": []
+   },
+   "date": 1151876432000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "af57108635a6bd12",
+   "item": {
+    "type": "markdown",
+    "id": "af57108635a6bd12",
+    "text": "[[JokeOfTheDay]],"
+   },
+   "date": 1151876432001
+  },
+  {
+   "type": "add",
+   "id": "5e288d0cf8db1336",
+   "item": {
+    "type": "markdown",
+    "id": "5e288d0cf8db1336",
+    "text": "> Arsenic For Sale > > This woman walks into the drugstore and tells the pharmacist she wants"
+   },
+   "after": "af57108635a6bd12",
+   "date": 1151876432002
+  },
+  {
+   "type": "add",
+   "id": "eb2a60365f604acf",
+   "item": {
+    "type": "markdown",
+    "id": "eb2a60365f604acf",
+    "text": "> to buy some arsenic. > > He says, \"What do you want with arsenic?\" > > She says \"I want to kill my husband because he cheats on me by having > sex with another woman.\" > > The pharmacist says, \"I can't sell you arsenic so you can kill your > husband lady, even if he is having sex with another woman.\" > > So she reaches into her pocket and pulls out a picture of her husband > having sex with the pharmacist's wife. > > The pharmacist says \"Oh, You did not say you had a prescription.\" > >"
+   },
+   "after": "5e288d0cf8db1336",
+   "date": 1151876432003
+  }
+ ]
+}

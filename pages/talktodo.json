@@ -1,0 +1,1139 @@
+{
+ "title": "Talk:ToDo",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "6f95906a15fd6b7d",
+   "text": "### Discussions about [[ToDo]] items"
+  },
+  {
+   "type": "markdown",
+   "id": "d46ea14d5ace7fcf",
+   "text": "#### Alle van Meeteren 01:51, 30 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "08d7f87658cb6721",
+   "text": "How to act when one wants to discuss a planned [[ToDo]]? How to act when one wants to help the owner of a planned [[ToDo]]?"
+  },
+  {
+   "type": "markdown",
+   "id": "5dea544070072d38",
+   "text": "On the page talk:Communication norms I found a kind of form:"
+  },
+  {
+   "type": "markdown",
+   "id": "29e248cdb31acc11",
+   "text": "What refinements does .... need?"
+  },
+  {
+   "type": "markdown",
+   "id": "40b5874a2b86c2c2",
+   "text": "What sections are under intense debate?"
+  },
+  {
+   "type": "markdown",
+   "id": "414b3a196488ef54",
+   "text": "Other intense issues here"
+  },
+  {
+   "type": "markdown",
+   "id": "2f5c085874f75352",
+   "text": "What is the use of this form? Is it also consented by default? Can I change it, comment on it? This form is placed on a talk=page. Do we want this form on every talk page as part of our [[ToDo]]-system. How is this form related to our discussions?"
+  },
+  {
+   "type": "markdown",
+   "id": "52ee4aeb6943b191",
+   "text": "I made this talk-page to have a general talk about Communication norms, but not with the purpose to create an article on Communication norms. Once a discussion is ended such stand-alone talkpages can be deleted, but I think it is handy to concentrate a discussion on a certain topic, by giving the discussion a special page."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:ToDo",
+    "story": []
+   },
+   "date": 1152452015000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "e3858d009b3c0367",
+   "item": {
+    "type": "markdown",
+    "id": "e3858d009b3c0367",
+    "text": "[[ToDo]]: Submit feedback discussion here."
+   },
+   "date": 1152452015001
+  },
+  {
+   "type": "add",
+   "id": "f2ef0da364d16850",
+   "item": {
+    "type": "markdown",
+    "id": "f2ef0da364d16850",
+    "text": "[[ToDo]] may be more self evident than WeDo. AllDo? *I agree.  StarPilot has begun using it and in true herd fashion I will move in this direction as well. :-) (Couldn't find the reference to herd intelligence.) I'm glad you like it. I had been using a \"Make Me:\" comment on some of the [[PubWan]] stuff, from my personalized priority form of [[ToDo]]. And HerdIntelligence is merely a CollaborativeIntelligence, er, I mean, [[CollectiveIntelligence]]. I think we call that MobRule here. Whether that MobRule is a SmartMob has yet to be proven.---StarPilot"
+   },
+   "after": "e3858d009b3c0367",
+   "date": 1152452015002
+  },
+  {
+   "type": "add",
+   "id": "db736f758c2492a3",
+   "item": {
+    "type": "markdown",
+    "id": "db736f758c2492a3",
+    "text": "The syntax should be either XML or preferably, once defined well enough, [[ObjectWiki]] compatible.  Guess it doesn't matter too much at this point...."
+   },
+   "after": "f2ef0da364d16850",
+   "date": 1152452015003
+  },
+  {
+   "type": "add",
+   "id": "a06424ab450faeb1",
+   "item": {
+    "type": "markdown",
+    "id": "a06424ab450faeb1",
+    "text": "task: Define WikiObject Syntax *who: everybody *why: so we can start writing objects...."
+   },
+   "after": "db736f758c2492a3",
+   "date": 1152452015004
+  },
+  {
+   "type": "add",
+   "id": "8062b268aa87801c",
+   "item": {
+    "type": "markdown",
+    "id": "8062b268aa87801c",
+    "text": "---"
+   },
+   "after": "a06424ab450faeb1",
+   "date": 1152452015005
+  },
+  {
+   "type": "add",
+   "id": "85c85de7ce5daa53",
+   "item": {
+    "type": "markdown",
+    "id": "85c85de7ce5daa53",
+    "text": "### Is the [[ToDo]] concept worth perusing in [[WikiWorld]]?"
+   },
+   "after": "8062b268aa87801c",
+   "date": 1152452015006
+  },
+  {
+   "type": "add",
+   "id": "c615023bf156a2b1",
+   "item": {
+    "type": "markdown",
+    "id": "c615023bf156a2b1",
+    "text": "#### Task management is needed, The [[ToDo]] concept alone is not enough."
+   },
+   "after": "85c85de7ce5daa53",
+   "date": 1152452015007
+  },
+  {
+   "type": "add",
+   "id": "4c5ebb02ecf5da83",
+   "item": {
+    "type": "markdown",
+    "id": "4c5ebb02ecf5da83",
+    "text": "- I Agree with this as well.  Maybe the [[ToDo]] concept can be a first step to task management.  --DavidSiegel"
+   },
+   "after": "c615023bf156a2b1",
+   "date": 1152452015008
+  },
+  {
+   "type": "add",
+   "id": "39564c18575a2418",
+   "item": {
+    "type": "markdown",
+    "id": "39564c18575a2418",
+    "text": "What kind of Task management? That means a Visionary. You know, ProjectManagement. As a collaboration with all participants being equal, this means we all do what we want or think needs be done, doesn't it? ---StarPilot"
+   },
+   "after": "4c5ebb02ecf5da83",
+   "date": 1152452015009
+  },
+  {
+   "type": "add",
+   "id": "a66a115f2db190fd",
+   "item": {
+    "type": "markdown",
+    "id": "a66a115f2db190fd",
+    "text": "- Task management could mean all individuals are equal therefore all individuals have the ability add a task.  I may add a task because it needs to be done but I don�t have time at the moment, or I may not be the right individual to do it.  At some point it would be cool to have machine agents review the task list to determine what they can do.  I could envision machine agents adding to the list as well. --DavidSiegel\n- Our research ([[EIES Legacy]]) has shown that successfull groups have clear assignment of responsibilities with deliverables and timelines.  [[JimScarverToDo]] and [[JimScarverCalendar]] may be helpfull."
+   },
+   "after": "39564c18575a2418",
+   "date": 1152452015010
+  },
+  {
+   "type": "add",
+   "id": "092c7fb34733256a",
+   "item": {
+    "type": "markdown",
+    "id": "092c7fb34733256a",
+    "text": "### Does a command in the context of [[WikiWorld]] require motivational statements or explanation statements?"
+   },
+   "after": "a66a115f2db190fd",
+   "date": 1152452015011
+  },
+  {
+   "type": "add",
+   "id": "7ec5860e62cc6d3f",
+   "item": {
+    "type": "markdown",
+    "id": "7ec5860e62cc6d3f",
+    "text": "See Http://www.wikipedia.org/wiki/Command definition of command on wikipediea"
+   },
+   "after": "092c7fb34733256a",
+   "date": 1152452015012
+  },
+  {
+   "type": "add",
+   "id": "caf8ce4be033c9d6",
+   "item": {
+    "type": "markdown",
+    "id": "caf8ce4be033c9d6",
+    "text": "#### [[ToDo]] does not need either."
+   },
+   "after": "7ec5860e62cc6d3f",
+   "date": 1152452015013
+  },
+  {
+   "type": "add",
+   "id": "b5d36e6b4089c057",
+   "item": {
+    "type": "markdown",
+    "id": "b5d36e6b4089c057",
+    "text": "A command, by definition, needs no explanation, and not motivational statements."
+   },
+   "after": "caf8ce4be033c9d6",
+   "date": 1152452015014
+  },
+  {
+   "type": "add",
+   "id": "1dcc5d906270ad68",
+   "item": {
+    "type": "markdown",
+    "id": "1dcc5d906270ad68",
+    "text": "#### [[ToDo]] needs both."
+   },
+   "after": "b5d36e6b4089c057",
+   "date": 1152452015015
+  },
+  {
+   "type": "add",
+   "id": "7d53a2a5b3e8ef41",
+   "item": {
+    "type": "markdown",
+    "id": "7d53a2a5b3e8ef41",
+    "text": "A command contains both motivation and explanation either implicitly or explicitly."
+   },
+   "after": "1dcc5d906270ad68",
+   "date": 1152452015016
+  },
+  {
+   "type": "add",
+   "id": "50e6806a0fb71ba3",
+   "item": {
+    "type": "markdown",
+    "id": "50e6806a0fb71ba3",
+    "text": "Is it possible to program a [[CollectiveIntelligence]] in a similar manner that one programs a computer?  This is exactly what the [[ToDo]] command proposes to do.  Consider it a proof of concept experiment.  The command structure proposed here will be carried out by [[HumanAgents]] initially."
+   },
+   "after": "7d53a2a5b3e8ef41",
+   "date": 1152452015017
+  },
+  {
+   "type": "add",
+   "id": "eec3276071672c94",
+   "item": {
+    "type": "markdown",
+    "id": "eec3276071672c94",
+    "text": "All agents who follow commands do so because they are motivated to do so.  In the case of MachineAgents the motivation is implied.  They operate according to the very predictable principles of Quantum Dynamics.  In other words, each transistor is motivated to follow predictable behavior based on the interactions of all the electrons within it.  [[HumanAgents]] are constantly deciding how they will spend their time and resources based on their own internal motivations.  A motivational statement in this context will help [[HumanAgents]] decide if the command in question converges with his/her own priorities.  This convention will work only if the users/members of [[WikiWorld]] believe that serving the collective will in turn benefit themselves."
+   },
+   "after": "50e6806a0fb71ba3",
+   "date": 1152452015018
+  },
+  {
+   "type": "add",
+   "id": "3cd6b21c32974686",
+   "item": {
+    "type": "markdown",
+    "id": "3cd6b21c32974686",
+    "text": "Commands require either an explicit step by step list of instructions or an understanding of the desired result. Intelligent agents can process a description of the desired result and decide how best to achieve that result.  Most MachineAgents need a detailed list of steps in order to achieve a result."
+   },
+   "after": "eec3276071672c94",
+   "date": 1152452015019
+  },
+  {
+   "type": "add",
+   "id": "d10a6d30a32c24b4",
+   "item": {
+    "type": "markdown",
+    "id": "d10a6d30a32c24b4",
+    "text": "---"
+   },
+   "after": "3cd6b21c32974686",
+   "date": 1152452015020
+  },
+  {
+   "type": "add",
+   "id": "31e1b815f5e94599",
+   "item": {
+    "type": "markdown",
+    "id": "31e1b815f5e94599",
+    "text": "Er... Say what?"
+   },
+   "after": "d10a6d30a32c24b4",
+   "date": 1152452015021
+  },
+  {
+   "type": "add",
+   "id": "c7ac4872ed4d5804",
+   "item": {
+    "type": "markdown",
+    "id": "c7ac4872ed4d5804",
+    "text": "First off, a resistor is not an Agent. See the discussion that is currently in [[HumanAgents]] for that."
+   },
+   "after": "31e1b815f5e94599",
+   "date": 1152452015022
+  },
+  {
+   "type": "add",
+   "id": "1a4709146b603405",
+   "item": {
+    "type": "markdown",
+    "id": "1a4709146b603405",
+    "text": "Second, if you make the syntax too complex, only you are going to use it."
+   },
+   "after": "c7ac4872ed4d5804",
+   "date": 1152452015023
+  },
+  {
+   "type": "add",
+   "id": "a7e7dbafa6af0e1f",
+   "item": {
+    "type": "markdown",
+    "id": "a7e7dbafa6af0e1f",
+    "text": "Third, I've got a big [[ToDo]] for Wiki... Be able to alias Wikiable terms. For instance, [[MachineAgent]] and MachineAgents. David only has one defined, and as he swaps plurality, he goes back and forth between a currently defined term and one that is undefined (in this Wiki)."
+   },
+   "after": "1a4709146b603405",
+   "date": 1152452015024
+  },
+  {
+   "type": "add",
+   "id": "28a7adc3837b135d",
+   "item": {
+    "type": "markdown",
+    "id": "28a7adc3837b135d",
+    "text": "Fourth, of course you can program a collective. But collectives involving [[HumanAnimal]]s, you have to find the control points of the collective and program or condition them to act as you desire them to. This can be complex, near impossible, or easily achieved, depending on the particulars. *Depending on the what the programmer is trying to accomplish this can become tricky indeed.  See HumanAgentMotivation.  --DavidSiegel"
+   },
+   "after": "a7e7dbafa6af0e1f",
+   "date": 1152452015025
+  },
+  {
+   "type": "add",
+   "id": "c5e5424ace9e1651",
+   "item": {
+    "type": "markdown",
+    "id": "c5e5424ace9e1651",
+    "text": "---StarPilot"
+   },
+   "after": "28a7adc3837b135d",
+   "date": 1152452015026
+  },
+  {
+   "type": "edit",
+   "id": "092c7fb34733256a",
+   "item": {
+    "type": "markdown",
+    "id": "092c7fb34733256a",
+    "text": "### Does a ToDO in the context of [[WikiWorld]] require motivational statements or explanation statements?"
+   },
+   "date": 1152455947000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Does a command in the context of [[WikiWorld]] require motivational statements or explanation statements? */"
+  },
+  {
+   "type": "add",
+   "id": "756aeffab53f1d60",
+   "item": {
+    "type": "markdown",
+    "id": "756aeffab53f1d60",
+    "text": "#### Is [[ToDo]] a command?"
+   },
+   "after": "7ec5860e62cc6d3f",
+   "date": 1152455947001
+  },
+  {
+   "type": "add",
+   "id": "c98f09e3eb1e8523",
+   "item": {
+    "type": "markdown",
+    "id": "c98f09e3eb1e8523",
+    "text": "Alle van Meeteren 10:39, 9 July 2006 (EDT)"
+   },
+   "after": "756aeffab53f1d60",
+   "date": 1152455947002
+  },
+  {
+   "type": "add",
+   "id": "78877d89d077a7dc",
+   "item": {
+    "type": "markdown",
+    "id": "78877d89d077a7dc",
+    "text": "I think a [[ToDo]] starts as a wish. It can stay a wish, if no-one wants or is able to realize the wish. We can see it as a proposal to do something or a mental note for  an inidividual (part of us). A motivational statement or an explanation can make clear what the purpose of a certain [[ToDo]] is, so it can help."
+   },
+   "after": "c98f09e3eb1e8523",
+   "date": 1152455947003
+  },
+  {
+   "type": "edit",
+   "id": "b5d36e6b4089c057",
+   "item": {
+    "type": "markdown",
+    "id": "b5d36e6b4089c057",
+    "text": "[[ToDo]] seen as a commenad does not need either. A command, by definition, needs no explanation, and not motivational statements."
+   },
+   "date": 1152455947004
+  },
+  {
+   "type": "add",
+   "id": "62f5552030baa89f",
+   "item": {
+    "type": "markdown",
+    "id": "62f5552030baa89f",
+    "text": "It's now What links here. BackLinks is the old function that did this, under the prior Wiki software. --StarPilot 18:42, 10 July 2006 (EDT)"
+   },
+   "date": 1152613376000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "remove",
+   "id": "62f5552030baa89f",
+   "date": 1152613433000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "a66a115f2db190fd",
+   "item": {
+    "type": "markdown",
+    "id": "a66a115f2db190fd",
+    "text": "- Task management could mean all individuals are equal therefore all individuals have the ability add a task.  I may add a task because it needs to be done but I don't have time at the moment, or I may not be the right individual to do it.  At some point it would be cool to have machine agents review the task list to determine what they can do.  I could envision machine agents adding to the list as well. --DavidSiegel"
+   },
+   "date": 1152644473000,
+   "author": "StarPilot",
+   "summary": "Spelling and link fix"
+  },
+  {
+   "type": "add",
+   "id": "e437f299444ce2cc",
+   "item": {
+    "type": "markdown",
+    "id": "e437f299444ce2cc",
+    "text": "- Our research ([[EIES Legacy]]) has shown that successfull groups have clear assignment of responsibilities with deliverables and timelines.  [[JimScarverToDo]] and [[JimScarverCalendar]] may be helpfull."
+   },
+   "after": "a66a115f2db190fd",
+   "date": 1152644473001
+  },
+  {
+   "type": "edit",
+   "id": "a7e7dbafa6af0e1f",
+   "item": {
+    "type": "markdown",
+    "id": "a7e7dbafa6af0e1f",
+    "text": "Third, I've got a big [[ToDo]] for Wiki: Be able to alias Wikiable terms. For instance, [[MachineAgent]] and MachineAgents. David only has one defined, and as he swaps plurality, he goes back and forth between a currently defined term and one that is undefined (in this Wiki)."
+   },
+   "date": 1152644473002
+  },
+  {
+   "type": "edit",
+   "id": "28a7adc3837b135d",
+   "item": {
+    "type": "markdown",
+    "id": "28a7adc3837b135d",
+    "text": "Fourth, of course you can program a collective. But collectives involving [[HumanAnimal]]s, you have to find the control points of the collective and program or condition them to act as you desire them to. This can be complex, near impossible, or easily achieved, depending on the particulars."
+   },
+   "date": 1152644473003
+  },
+  {
+   "type": "add",
+   "id": "72e54168ff2f86ee",
+   "item": {
+    "type": "markdown",
+    "id": "72e54168ff2f86ee",
+    "text": "- Depending on the what the programmer is trying to accomplish this can become tricky indeed.  See HumanAgentMotivation.  --DavidSiegel"
+   },
+   "after": "28a7adc3837b135d",
+   "date": 1152644473004
+  },
+  {
+   "type": "add",
+   "id": "aa9249e407931251",
+   "item": {
+    "type": "markdown",
+    "id": "aa9249e407931251",
+    "text": "- Note: This is effectively done. It was done when [[WikiWorld]] updated its software to [[MediaWiki]]. That enabled redirector pages, among other things. --StarPilot 12:00, 12 July 2006 (EDT)"
+   },
+   "after": "a7e7dbafa6af0e1f",
+   "date": 1152720016000,
+   "author": "StarPilot",
+   "summary": "/* ToDo needs both. */ A To Do is now done. Noted"
+  },
+  {
+   "type": "add",
+   "id": "880ce89188fb2301",
+   "item": {
+    "type": "markdown",
+    "id": "880ce89188fb2301",
+    "text": "---"
+   },
+   "after": "c5e5424ace9e1651",
+   "date": 1152908341000,
+   "author": "KenSchry",
+   "summary": "ToDo efficiency?"
+  },
+  {
+   "type": "add",
+   "id": "6f95906a15fd6b7d",
+   "item": {
+    "type": "markdown",
+    "id": "6f95906a15fd6b7d",
+    "text": "## Is [[ToDo]] efficient in the current form?"
+   },
+   "after": "880ce89188fb2301",
+   "date": 1152908341001
+  },
+  {
+   "type": "add",
+   "id": "d46ea14d5ace7fcf",
+   "item": {
+    "type": "markdown",
+    "id": "d46ea14d5ace7fcf",
+    "text": "I'm having doubts as to whether the backlinks method of [[ToDo]] will be as efficient in it's current form. All this method does is tell you that a [[ToDo]] exists on the page, not the associated text or whether multiple ToDos exist on that page. A desirable task management system on wikiworld should be able to: *Create a automatic entry on a \"ToDoList\" *Have a simple item creation process"
+   },
+   "after": "6f95906a15fd6b7d",
+   "date": 1152908341002
+  },
+  {
+   "type": "add",
+   "id": "08d7f87658cb6721",
+   "item": {
+    "type": "markdown",
+    "id": "08d7f87658cb6721",
+    "text": "Possible features that would enhance the [[ToDo]] capability as a tool: *Priority scale (1-10) *A tracking system (when a task has been completed, by whom)"
+   },
+   "after": "d46ea14d5ace7fcf",
+   "date": 1152908341003
+  },
+  {
+   "type": "add",
+   "id": "6ae909413bb6d857",
+   "item": {
+    "type": "markdown",
+    "id": "6ae909413bb6d857",
+    "text": "The basic idea is to automate the process. [[ToDo]] under [[PhpWiki]] was useful in it's simplicity (You could drop one in the middle of text at any given time), and the efficienc of the FullTextSearch plugin in returning list items with the corresponding details. We just need to explore the possibilities first. --KenSchry 16:19, 14 July 2006 (EDT)"
+   },
+   "after": "08d7f87658cb6721",
+   "date": 1152908341004
+  },
+  {
+   "type": "remove",
+   "id": "e3858d009b3c0367",
+   "date": 1152908994000,
+   "author": "StarPilot",
+   "summary": "Let me check"
+  },
+  {
+   "type": "remove",
+   "id": "f2ef0da364d16850",
+   "date": 1152908994001
+  },
+  {
+   "type": "remove",
+   "id": "db736f758c2492a3",
+   "date": 1152908994002
+  },
+  {
+   "type": "remove",
+   "id": "a06424ab450faeb1",
+   "date": 1152908994003
+  },
+  {
+   "type": "remove",
+   "id": "8062b268aa87801c",
+   "date": 1152908994004
+  },
+  {
+   "type": "remove",
+   "id": "85c85de7ce5daa53",
+   "date": 1152908994005
+  },
+  {
+   "type": "remove",
+   "id": "c615023bf156a2b1",
+   "date": 1152908994006
+  },
+  {
+   "type": "remove",
+   "id": "4c5ebb02ecf5da83",
+   "date": 1152908994007
+  },
+  {
+   "type": "remove",
+   "id": "39564c18575a2418",
+   "date": 1152908994008
+  },
+  {
+   "type": "remove",
+   "id": "a66a115f2db190fd",
+   "date": 1152908994009
+  },
+  {
+   "type": "remove",
+   "id": "e437f299444ce2cc",
+   "date": 1152908994010
+  },
+  {
+   "type": "remove",
+   "id": "092c7fb34733256a",
+   "date": 1152908994011
+  },
+  {
+   "type": "remove",
+   "id": "7ec5860e62cc6d3f",
+   "date": 1152908994012
+  },
+  {
+   "type": "remove",
+   "id": "756aeffab53f1d60",
+   "date": 1152908994013
+  },
+  {
+   "type": "remove",
+   "id": "c98f09e3eb1e8523",
+   "date": 1152908994014
+  },
+  {
+   "type": "remove",
+   "id": "78877d89d077a7dc",
+   "date": 1152908994015
+  },
+  {
+   "type": "remove",
+   "id": "caf8ce4be033c9d6",
+   "date": 1152908994016
+  },
+  {
+   "type": "remove",
+   "id": "b5d36e6b4089c057",
+   "date": 1152908994017
+  },
+  {
+   "type": "remove",
+   "id": "1dcc5d906270ad68",
+   "date": 1152908994018
+  },
+  {
+   "type": "remove",
+   "id": "7d53a2a5b3e8ef41",
+   "date": 1152908994019
+  },
+  {
+   "type": "remove",
+   "id": "50e6806a0fb71ba3",
+   "date": 1152908994020
+  },
+  {
+   "type": "remove",
+   "id": "eec3276071672c94",
+   "date": 1152908994021
+  },
+  {
+   "type": "remove",
+   "id": "3cd6b21c32974686",
+   "date": 1152908994022
+  },
+  {
+   "type": "remove",
+   "id": "d10a6d30a32c24b4",
+   "date": 1152908994023
+  },
+  {
+   "type": "remove",
+   "id": "31e1b815f5e94599",
+   "date": 1152908994024
+  },
+  {
+   "type": "remove",
+   "id": "c7ac4872ed4d5804",
+   "date": 1152908994025
+  },
+  {
+   "type": "remove",
+   "id": "1a4709146b603405",
+   "date": 1152908994026
+  },
+  {
+   "type": "remove",
+   "id": "a7e7dbafa6af0e1f",
+   "date": 1152908994027
+  },
+  {
+   "type": "remove",
+   "id": "aa9249e407931251",
+   "date": 1152908994028
+  },
+  {
+   "type": "remove",
+   "id": "28a7adc3837b135d",
+   "date": 1152908994029
+  },
+  {
+   "type": "remove",
+   "id": "72e54168ff2f86ee",
+   "date": 1152908994030
+  },
+  {
+   "type": "remove",
+   "id": "c5e5424ace9e1651",
+   "date": 1152908994031
+  },
+  {
+   "type": "remove",
+   "id": "880ce89188fb2301",
+   "date": 1152908994032
+  },
+  {
+   "type": "edit",
+   "id": "d46ea14d5ace7fcf",
+   "item": {
+    "type": "markdown",
+    "id": "d46ea14d5ace7fcf",
+    "text": "I'm having doubts as to whether the backlinks method of [[ToDo]] will be as efficient in it's current form. All this method does is tell you that a [[ToDo]] exists on the page, not the associated text or whether multiple ToDos exist on that page. A desirable task management system on wikiworld should be able to: *Create an automatic entry on a \"ToDoList\" *Have a simple item creation process"
+   },
+   "date": 1152908994033
+  },
+  {
+   "type": "add",
+   "id": "0d102700a59fa69b",
+   "item": {
+    "type": "markdown",
+    "id": "0d102700a59fa69b",
+    "text": "### We are still finding our way"
+   },
+   "after": "6ae909413bb6d857",
+   "date": 1152908994034
+  },
+  {
+   "type": "add",
+   "id": "185b253517981611",
+   "item": {
+    "type": "markdown",
+    "id": "185b253517981611",
+    "text": "I can understand you difficulty. We are still finding our way with [[MediaWiki]]. So, we need our old full text search plugin back, or something as efficent. Well, what was found once can probably be found again. I wonder how plugins and full text search work here? Let's check! To the [[SandBox]]!"
+   },
+   "after": "0d102700a59fa69b",
+   "date": 1152908994035
+  },
+  {
+   "type": "add",
+   "id": "2aae82c44b74ad87",
+   "item": {
+    "type": "markdown",
+    "id": "2aae82c44b74ad87",
+    "text": "---StarPilot 16:29, 14 July 2006 (EDT)"
+   },
+   "after": "185b253517981611",
+   "date": 1152908994036
+  },
+  {
+   "type": "edit",
+   "id": "2aae82c44b74ad87",
+   "item": {
+    "type": "markdown",
+    "id": "2aae82c44b74ad87",
+    "text": "---StarPilot 16:29, 14 July 2006 (EDT) *Unfortunately, plugins were part of the [[PhpWiki]] software and were not ported over. I was experimenting with several \"[[MediaWiki]] Extensions\" before I went on vacation, I'll take another crack at it tonight, perhaps?  --KenSchry 16:45, 14 July 2006 (EDT)"
+   },
+   "date": 1152909940000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "698e1a2e36be5833",
+   "item": {
+    "type": "markdown",
+    "id": "698e1a2e36be5833",
+    "text": "## The [[SandBox]] was fun"
+   },
+   "after": "2aae82c44b74ad87",
+   "date": 1152911296000,
+   "author": "StarPilot",
+   "summary": "The [[SandBox]] was fun"
+  },
+  {
+   "type": "add",
+   "id": "f436ffb6d89ee4b7",
+   "item": {
+    "type": "markdown",
+    "id": "f436ffb6d89ee4b7",
+    "text": "The [[SandBox]] was great fun."
+   },
+   "after": "698e1a2e36be5833",
+   "date": 1152911296001
+  },
+  {
+   "type": "add",
+   "id": "8e91f1155e8b3c8a",
+   "item": {
+    "type": "markdown",
+    "id": "8e91f1155e8b3c8a",
+    "text": "And I have figured out how to do a search. Check this out: *Special:Search/ToDo"
+   },
+   "after": "f436ffb6d89ee4b7",
+   "date": 1152911296002
+  },
+  {
+   "type": "add",
+   "id": "11a63109b68c98a3",
+   "item": {
+    "type": "markdown",
+    "id": "11a63109b68c98a3",
+    "text": "That's Special:Search/ToDo. The problem is that is the equivalent of the \"Go\" command button in the search box, so it will show where that text is found, but only if there isn't a page call \"[[ToDo]]\". I haven't gotten the syntax for \"FullText\" to work yet. And Wikipedia/MediPedia was of no use to me. My GoogleFoo must be low tonight."
+   },
+   "after": "8e91f1155e8b3c8a",
+   "date": 1152911296003
+  },
+  {
+   "type": "add",
+   "id": "3cac66a4cd2ecab3",
+   "item": {
+    "type": "markdown",
+    "id": "3cac66a4cd2ecab3",
+    "text": "I did figure out how to prioritize the [[ToDo]] though. Check this out!"
+   },
+   "after": "11a63109b68c98a3",
+   "date": 1152911296004
+  },
+  {
+   "type": "add",
+   "id": "4e5690542f9e3564",
+   "item": {
+    "type": "markdown",
+    "id": "4e5690542f9e3564",
+    "text": "ToDo1: This needs to be done NOW! ToDo1000: This is a vague wishlist item"
+   },
+   "after": "3cac66a4cd2ecab3",
+   "date": 1152911296005
+  },
+  {
+   "type": "add",
+   "id": "8f70d80df6470ca9",
+   "item": {
+    "type": "markdown",
+    "id": "8f70d80df6470ca9",
+    "text": "Quick, clean and simple. And then the backlinks will get you a list of that particular [[ToDo]] priority. Not as good as our old text plugin though, so you get surrounding context though."
+   },
+   "after": "4e5690542f9e3564",
+   "date": 1152911296006
+  },
+  {
+   "type": "add",
+   "id": "ea277839f3baeb05",
+   "item": {
+    "type": "markdown",
+    "id": "ea277839f3baeb05",
+    "text": "---StarPilot 17:08, 14 July 2006 (EDT)"
+   },
+   "after": "8f70d80df6470ca9",
+   "date": 1152911296007
+  },
+  {
+   "type": "edit",
+   "id": "4e5690542f9e3564",
+   "item": {
+    "type": "markdown",
+    "id": "4e5690542f9e3564",
+    "text": "- ToDo1: This needs to be done NOW!\n- ToDo1000: This is a vague wishlist item"
+   },
+   "date": 1152911314000,
+   "author": "StarPilot",
+   "summary": "/* The [[SandBox]] was fun */"
+  },
+  {
+   "type": "add",
+   "id": "91bf9626b61c8687",
+   "item": {
+    "type": "markdown",
+    "id": "91bf9626b61c8687",
+    "text": "P.S. Added advantage if they are links--- we can use the special page functions with them."
+   },
+   "after": "ea277839f3baeb05",
+   "date": 1152911358000,
+   "author": "StarPilot",
+   "summary": "/* The [[SandBox]] was fun */"
+  },
+  {
+   "type": "edit",
+   "id": "ea277839f3baeb05",
+   "item": {
+    "type": "markdown",
+    "id": "ea277839f3baeb05",
+    "text": "This has the added advantage if they are links--- we can use the special page functions with them."
+   },
+   "date": 1152911521000,
+   "author": "StarPilot",
+   "summary": "/* The [[SandBox]] was fun */"
+  },
+  {
+   "type": "edit",
+   "id": "91bf9626b61c8687",
+   "item": {
+    "type": "markdown",
+    "id": "91bf9626b61c8687",
+    "text": "The only issue is drawing up a guideline of what's a 1 and what's a 10 or whatever."
+   },
+   "date": 1152911521001
+  },
+  {
+   "type": "add",
+   "id": "5141a8a5c5cb6eb2",
+   "item": {
+    "type": "markdown",
+    "id": "5141a8a5c5cb6eb2",
+    "text": "I might just start making a \"ToDelete\" or something. I suspect there's a lot of orphan pages that don't go anywhere and aren't used by anyone. It would make for a faster system for users to submit kill requests, rather then going to your user talk page and placing it there. ;)"
+   },
+   "after": "91bf9626b61c8687",
+   "date": 1152911521002
+  },
+  {
+   "type": "add",
+   "id": "bc9e18b3eafd1b7f",
+   "item": {
+    "type": "markdown",
+    "id": "bc9e18b3eafd1b7f",
+    "text": "---StarPilot"
+   },
+   "after": "5141a8a5c5cb6eb2",
+   "date": 1152911521003
+  },
+  {
+   "type": "edit",
+   "id": "8f70d80df6470ca9",
+   "item": {
+    "type": "markdown",
+    "id": "8f70d80df6470ca9",
+    "text": "Quick, clean and simple. And then the backlinks will get you a list of that particular [[ToDo]] priority. Not as good as our old text plugin though, as we don't get the surrounding context though."
+   },
+   "date": 1152911609000,
+   "author": "StarPilot",
+   "summary": "/* The [[SandBox]] was fun */"
+  },
+  {
+   "type": "edit",
+   "id": "ea277839f3baeb05",
+   "item": {
+    "type": "markdown",
+    "id": "ea277839f3baeb05",
+    "text": "I like the advatange of [[ToDo]]'s being links as that allows us to use the special page functions with them."
+   },
+   "date": 1152911609001
+  },
+  {
+   "type": "edit",
+   "id": "91bf9626b61c8687",
+   "item": {
+    "type": "markdown",
+    "id": "91bf9626b61c8687",
+    "text": "The only issue is drawing up a guideline of what's a 1 and what's a 10 or whatever. But I think you were going to do that anyways, with your mentioning a need for priority."
+   },
+   "date": 1152911710000,
+   "author": "StarPilot",
+   "summary": "/* The [[SandBox]] was fun */"
+  },
+  {
+   "type": "edit",
+   "id": "bc9e18b3eafd1b7f",
+   "item": {
+    "type": "markdown",
+    "id": "bc9e18b3eafd1b7f",
+    "text": "---StarPilot 17:15, 14 July 2006 (EDT)"
+   },
+   "date": 1152911710001
+  },
+  {
+   "type": "edit",
+   "id": "6f95906a15fd6b7d",
+   "item": {
+    "type": "markdown",
+    "id": "6f95906a15fd6b7d",
+    "text": "### Discussions about [[ToDo]] items"
+   },
+   "date": 1154238663000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "d46ea14d5ace7fcf",
+   "item": {
+    "type": "markdown",
+    "id": "d46ea14d5ace7fcf",
+    "text": "#### Alle van Meeteren 01:51, 30 July 2006 (EDT)"
+   },
+   "date": 1154238663001
+  },
+  {
+   "type": "edit",
+   "id": "08d7f87658cb6721",
+   "item": {
+    "type": "markdown",
+    "id": "08d7f87658cb6721",
+    "text": "How to act when one wants to discuss a planned [[ToDo]]? How to act when one wants to help the owner of a planned [[ToDo]]?"
+   },
+   "date": 1154238663002
+  },
+  {
+   "type": "remove",
+   "id": "6ae909413bb6d857",
+   "date": 1154238663003
+  },
+  {
+   "type": "remove",
+   "id": "0d102700a59fa69b",
+   "date": 1154238663004
+  },
+  {
+   "type": "remove",
+   "id": "185b253517981611",
+   "date": 1154238663005
+  },
+  {
+   "type": "remove",
+   "id": "2aae82c44b74ad87",
+   "date": 1154238663006
+  },
+  {
+   "type": "remove",
+   "id": "698e1a2e36be5833",
+   "date": 1154238663007
+  },
+  {
+   "type": "remove",
+   "id": "f436ffb6d89ee4b7",
+   "date": 1154238663008
+  },
+  {
+   "type": "remove",
+   "id": "8e91f1155e8b3c8a",
+   "date": 1154238663009
+  },
+  {
+   "type": "remove",
+   "id": "11a63109b68c98a3",
+   "date": 1154238663010
+  },
+  {
+   "type": "remove",
+   "id": "3cac66a4cd2ecab3",
+   "date": 1154238663011
+  },
+  {
+   "type": "remove",
+   "id": "4e5690542f9e3564",
+   "date": 1154238663012
+  },
+  {
+   "type": "remove",
+   "id": "8f70d80df6470ca9",
+   "date": 1154238663013
+  },
+  {
+   "type": "remove",
+   "id": "ea277839f3baeb05",
+   "date": 1154238663014
+  },
+  {
+   "type": "remove",
+   "id": "91bf9626b61c8687",
+   "date": 1154238663015
+  },
+  {
+   "type": "remove",
+   "id": "5141a8a5c5cb6eb2",
+   "date": 1154238663016
+  },
+  {
+   "type": "remove",
+   "id": "bc9e18b3eafd1b7f",
+   "date": 1154238663017
+  },
+  {
+   "type": "add",
+   "id": "5dea544070072d38",
+   "item": {
+    "type": "markdown",
+    "id": "5dea544070072d38",
+    "text": "On the page talk:Communication norms I found a kind of form:"
+   },
+   "after": "08d7f87658cb6721",
+   "date": 1154239374000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "29e248cdb31acc11",
+   "item": {
+    "type": "markdown",
+    "id": "29e248cdb31acc11",
+    "text": "What refinements does .... need?"
+   },
+   "after": "5dea544070072d38",
+   "date": 1154239374001
+  },
+  {
+   "type": "add",
+   "id": "40b5874a2b86c2c2",
+   "item": {
+    "type": "markdown",
+    "id": "40b5874a2b86c2c2",
+    "text": "What sections are under intense debate?"
+   },
+   "after": "29e248cdb31acc11",
+   "date": 1154239374002
+  },
+  {
+   "type": "add",
+   "id": "414b3a196488ef54",
+   "item": {
+    "type": "markdown",
+    "id": "414b3a196488ef54",
+    "text": "Other intense issues here"
+   },
+   "after": "40b5874a2b86c2c2",
+   "date": 1154239374003
+  },
+  {
+   "type": "add",
+   "id": "2f5c085874f75352",
+   "item": {
+    "type": "markdown",
+    "id": "2f5c085874f75352",
+    "text": "What is the use of this form? Is it also consented by default? Can I change it, comment on it? This form is placed on a talk=page. Do we want this form on every talk page as part of our [[ToDo]]-system. How is this form related to our discussions?"
+   },
+   "after": "414b3a196488ef54",
+   "date": 1154239374004
+  },
+  {
+   "type": "add",
+   "id": "52ee4aeb6943b191",
+   "item": {
+    "type": "markdown",
+    "id": "52ee4aeb6943b191",
+    "text": "I made this talk-page to have a general talk about Communication norms, but not with the purpose to create an article on Communication norms. Once a discussion is ended such stand-alone talkpages can be deleted, but I think it is handy to concentrate a discussion on a certain topic, by giving the discussion a special page."
+   },
+   "after": "2f5c085874f75352",
+   "date": 1154239374005
+  }
+ ]
+}

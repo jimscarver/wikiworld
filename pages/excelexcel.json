@@ -1,0 +1,208 @@
+{
+ "title": "ExcelExcel",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "14d2c88f9f1bbeb6",
+   "text": "First name: Excel==== Last name: Excel! In short: Excel!"
+  },
+  {
+   "type": "markdown",
+   "id": "e8e10b2056605d9a",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "7e474f39109d2665",
+   "text": "HAIL ILPALAZZO===="
+  },
+  {
+   "type": "markdown",
+   "id": "f221039acda11d19",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ad9e40f0082af440",
+   "text": "Creator of [[AnimeWiki]]"
+  },
+  {
+   "type": "markdown",
+   "id": "7205620d4518a9a1",
+   "text": "[http://www.ex.org/5.1/images/excel1.gif http://www.ex.org/5.1/images/excel1.gif]"
+  },
+  {
+   "type": "markdown",
+   "id": "5d9459224501bd70",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "85a69c137946d15e",
+   "text": "Excelsior===="
+  },
+  {
+   "type": "markdown",
+   "id": "0113c90fc8dc8e2c",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "f6b39750e2f99dfc",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4f6031794b55a5a5",
+   "text": "Excellent==== -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "485217f698c6b189",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ExcelExcel",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "14d2c88f9f1bbeb6",
+   "item": {
+    "type": "markdown",
+    "id": "14d2c88f9f1bbeb6",
+    "text": "First name: Excel==== Last name: Excel! In short: Excel!"
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "e8e10b2056605d9a",
+   "item": {
+    "type": "markdown",
+    "id": "e8e10b2056605d9a",
+    "text": "## =="
+   },
+   "after": "14d2c88f9f1bbeb6",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "7e474f39109d2665",
+   "item": {
+    "type": "markdown",
+    "id": "7e474f39109d2665",
+    "text": "HAIL ILPALAZZO===="
+   },
+   "after": "e8e10b2056605d9a",
+   "date": 1151876427003
+  },
+  {
+   "type": "add",
+   "id": "f221039acda11d19",
+   "item": {
+    "type": "markdown",
+    "id": "f221039acda11d19",
+    "text": "## =="
+   },
+   "after": "7e474f39109d2665",
+   "date": 1151876427004
+  },
+  {
+   "type": "add",
+   "id": "ad9e40f0082af440",
+   "item": {
+    "type": "markdown",
+    "id": "ad9e40f0082af440",
+    "text": "Creator of [[AnimeWiki]]"
+   },
+   "after": "f221039acda11d19",
+   "date": 1151876427005
+  },
+  {
+   "type": "add",
+   "id": "7205620d4518a9a1",
+   "item": {
+    "type": "markdown",
+    "id": "7205620d4518a9a1",
+    "text": "[http://www.ex.org/5.1/images/excel1.gif http://www.ex.org/5.1/images/excel1.gif]"
+   },
+   "after": "ad9e40f0082af440",
+   "date": 1151876427006
+  },
+  {
+   "type": "add",
+   "id": "5d9459224501bd70",
+   "item": {
+    "type": "markdown",
+    "id": "5d9459224501bd70",
+    "text": "---"
+   },
+   "after": "7205620d4518a9a1",
+   "date": 1151876427007
+  },
+  {
+   "type": "add",
+   "id": "85a69c137946d15e",
+   "item": {
+    "type": "markdown",
+    "id": "85a69c137946d15e",
+    "text": "Excelsior===="
+   },
+   "after": "5d9459224501bd70",
+   "date": 1151876427008
+  },
+  {
+   "type": "add",
+   "id": "0113c90fc8dc8e2c",
+   "item": {
+    "type": "markdown",
+    "id": "0113c90fc8dc8e2c",
+    "text": "## =="
+   },
+   "after": "85a69c137946d15e",
+   "date": 1151876427009
+  },
+  {
+   "type": "add",
+   "id": "f6b39750e2f99dfc",
+   "item": {
+    "type": "markdown",
+    "id": "f6b39750e2f99dfc",
+    "text": "---"
+   },
+   "after": "0113c90fc8dc8e2c",
+   "date": 1151876427010
+  },
+  {
+   "type": "add",
+   "id": "4f6031794b55a5a5",
+   "item": {
+    "type": "markdown",
+    "id": "4f6031794b55a5a5",
+    "text": "Excellent==== -- [[JimScarver]]"
+   },
+   "after": "f6b39750e2f99dfc",
+   "date": 1151876427011
+  },
+  {
+   "type": "add",
+   "id": "485217f698c6b189",
+   "item": {
+    "type": "markdown",
+    "id": "485217f698c6b189",
+    "text": "## =="
+   },
+   "after": "4f6031794b55a5a5",
+   "date": 1151876427012
+  }
+ ]
+}

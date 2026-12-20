@@ -1,0 +1,149 @@
+{
+ "title": "DearDiary.2004-11-07",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ffc9dab69d2896c0",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "da1c05ec02b45254",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/041109/DSCN0289a.jpg http://synergy.xanthusinc.com/~jim/images/041109/DSCN0289a.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "30f939837838bdc0",
+   "text": "Http://synergy.xanthusinc.com/~jim/images/041109/thumbs.html November part one."
+  },
+  {
+   "type": "markdown",
+   "id": "59796fe2c55ebae7",
+   "text": "Reruns.. [http://synergy.xanthusinc.com/~jim/images/041012/thumbs.html http://synergy.xanthusinc.com/~jim/images/041012/thumbs.html] Oct part one||[http://synergy.xanthusinc.com/~jim/images/041006/thumbs.html http://synergy.xanthusinc.com/~jim/images/041006/thumbs.html], Two"
+  },
+  {
+   "type": "markdown",
+   "id": "6f52d9d6c403b709",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/041025/DSCN0265a.jpg http://synergy.xanthusinc.com/~jim/images/041025/DSCN0265a.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "2d44750df5d55b07",
+   "text": "Http://synergy.xanthusinc.com/~jim/images/041025/thumbs.html Oct part three"
+  },
+  {
+   "type": "markdown",
+   "id": "da462a112a3e3d3d",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2004-11-07",
+    "story": []
+   },
+   "date": 1151876425000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ffc9dab69d2896c0",
+   "item": {
+    "type": "markdown",
+    "id": "ffc9dab69d2896c0",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876425001
+  },
+  {
+   "type": "add",
+   "id": "da1c05ec02b45254",
+   "item": {
+    "type": "markdown",
+    "id": "da1c05ec02b45254",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/041109/DSCN0289a.jpg http://synergy.xanthusinc.com/~jim/images/041109/DSCN0289a.jpg]"
+   },
+   "after": "ffc9dab69d2896c0",
+   "date": 1151876425002
+  },
+  {
+   "type": "add",
+   "id": "30f939837838bdc0",
+   "item": {
+    "type": "markdown",
+    "id": "30f939837838bdc0",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/041109/thumbs.html http://synergy.xanthusinc.com/~jim/images/041109/thumbs.html] November part one."
+   },
+   "after": "da1c05ec02b45254",
+   "date": 1151876425003
+  },
+  {
+   "type": "add",
+   "id": "59796fe2c55ebae7",
+   "item": {
+    "type": "markdown",
+    "id": "59796fe2c55ebae7",
+    "text": "Reruns.. [http://synergy.xanthusinc.com/~jim/images/041012/thumbs.html http://synergy.xanthusinc.com/~jim/images/041012/thumbs.html] Oct part one||[http://synergy.xanthusinc.com/~jim/images/041006/thumbs.html http://synergy.xanthusinc.com/~jim/images/041006/thumbs.html], Two"
+   },
+   "after": "30f939837838bdc0",
+   "date": 1151876425004
+  },
+  {
+   "type": "add",
+   "id": "6f52d9d6c403b709",
+   "item": {
+    "type": "markdown",
+    "id": "6f52d9d6c403b709",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/041025/DSCN0265a.jpg http://synergy.xanthusinc.com/~jim/images/041025/DSCN0265a.jpg]"
+   },
+   "after": "59796fe2c55ebae7",
+   "date": 1151876425005
+  },
+  {
+   "type": "add",
+   "id": "2d44750df5d55b07",
+   "item": {
+    "type": "markdown",
+    "id": "2d44750df5d55b07",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/041025/thumbs.html http://synergy.xanthusinc.com/~jim/images/041025/thumbs.html] Oct part three"
+   },
+   "after": "6f52d9d6c403b709",
+   "date": 1151876425006
+  },
+  {
+   "type": "edit",
+   "id": "30f939837838bdc0",
+   "item": {
+    "type": "markdown",
+    "id": "30f939837838bdc0",
+    "text": "Http://synergy.xanthusinc.com/~jim/images/041109/thumbs.html November part one."
+   },
+   "date": 1151974921000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "2d44750df5d55b07",
+   "item": {
+    "type": "markdown",
+    "id": "2d44750df5d55b07",
+    "text": "Http://synergy.xanthusinc.com/~jim/images/041025/thumbs.html Oct part three"
+   },
+   "date": 1151974921001
+  },
+  {
+   "type": "add",
+   "id": "da462a112a3e3d3d",
+   "item": {
+    "type": "markdown",
+    "id": "da462a112a3e3d3d",
+    "text": "Categories: DearDiary"
+   },
+   "after": "2d44750df5d55b07",
+   "date": 1151974921002
+  }
+ ]
+}

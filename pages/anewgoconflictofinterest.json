@@ -1,0 +1,176 @@
+{
+ "title": "AnewGoConflictOfInterest",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f92b7591cabf2d9c",
+   "text": "This is an interesting case, one which we may decide needs to be brought in front of the [[AnewGoCourt]]. Is it considered ethical for you to vote yourself in for a position? Certainly, it's saying \"Yes, I want the job.\", but the competitiors for that position may say that you have given yourself an unfair edge. Hmm....."
+  },
+  {
+   "type": "markdown",
+   "id": "2876867540106e9f",
+   "text": "Debate it here with a link to [[AnewGoCongress]]."
+  },
+  {
+   "type": "markdown",
+   "id": "54934449d430f3be",
+   "text": "I believe voting for Ones Self will need to be outlawed, as it is a corrupting force. The candidates position can be clearly stated in the \"I accept\" statement."
+  },
+  {
+   "type": "markdown",
+   "id": "339f42ddaa8ea542",
+   "text": "See [[AnewGoUnRep]]"
+  },
+  {
+   "type": "markdown",
+   "id": "ed3c4975d21c5a18",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c56c583e70f7f022",
+   "text": "If you are applying for the position, that is saying in itself a vote of confidence. Wy not vote for yourself? Most of our decisions aren't really cutthroat, so voting for yourself isn't so bad. --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "f962a8551605ed18",
+   "text": "That maybe the case, but some citizens behave as if there is a \"great need\" to maintain the use of deadly force to protect this fledgling nation (how we can do this without being noticed by geographical states, and possibly breaking terrorist control laws, they haven't discussed), and that the governing principals need to be right or they may cause a BIG problem later. I think it is fine to use the format suggested, this way we can still get the idea accross. Acceptance means you think you are capable and willing to to the job and never can be accused of casting a deciding vote."
+  },
+  {
+   "type": "markdown",
+   "id": "37808056171b9d6b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "887b1c418a5031a9",
+   "text": "I agree with KenSchry. First off, since [[AnewGo]] is using the system of, if you want an empty position, just take it. That right there is 1) nominating yourself, 2) voting for yourself, and 3) accepting the postion until the [[ConsensusByDefault]] impeaches you (fires you? Puts forth a candidate with more public support/trust/confidence to do that position?)."
+  },
+  {
+   "type": "markdown",
+   "id": "d74a6729e8cc63db",
+   "text": "Most of these nominations so far have been other people nominating someone else to do that job, after all. ---StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoConflictOfInterest",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f92b7591cabf2d9c",
+   "item": {
+    "type": "markdown",
+    "id": "f92b7591cabf2d9c",
+    "text": "This is an interesting case, one which we may decide needs to be brought in front of the [[AnewGoCourt]]. Is it considered ethical for you to vote yourself in for a position? Certainly, it's saying \"Yes, I want the job.\", but the competitiors for that position may say that you have given yourself an unfair edge. Hmm....."
+   },
+   "date": 1151876418001
+  },
+  {
+   "type": "add",
+   "id": "2876867540106e9f",
+   "item": {
+    "type": "markdown",
+    "id": "2876867540106e9f",
+    "text": "Debate it here with a link to [[AnewGoCongress]]."
+   },
+   "after": "f92b7591cabf2d9c",
+   "date": 1151876418002
+  },
+  {
+   "type": "add",
+   "id": "54934449d430f3be",
+   "item": {
+    "type": "markdown",
+    "id": "54934449d430f3be",
+    "text": "I believe voting for Ones Self will need to be outlawed, as it is a corrupting force. The candidates position can be clearly stated in the \"I accept\" statement."
+   },
+   "after": "2876867540106e9f",
+   "date": 1151876418003
+  },
+  {
+   "type": "add",
+   "id": "339f42ddaa8ea542",
+   "item": {
+    "type": "markdown",
+    "id": "339f42ddaa8ea542",
+    "text": "See [[AnewGoUnRep]]"
+   },
+   "after": "54934449d430f3be",
+   "date": 1151876418004
+  },
+  {
+   "type": "add",
+   "id": "ed3c4975d21c5a18",
+   "item": {
+    "type": "markdown",
+    "id": "ed3c4975d21c5a18",
+    "text": "---"
+   },
+   "after": "339f42ddaa8ea542",
+   "date": 1151876418005
+  },
+  {
+   "type": "add",
+   "id": "c56c583e70f7f022",
+   "item": {
+    "type": "markdown",
+    "id": "c56c583e70f7f022",
+    "text": "If you are applying for the position, that is saying in itself a vote of confidence. Wy not vote for yourself? Most of our decisions aren't really cutthroat, so voting for yourself isn't so bad. --KenSchry"
+   },
+   "after": "ed3c4975d21c5a18",
+   "date": 1151876418006
+  },
+  {
+   "type": "add",
+   "id": "f962a8551605ed18",
+   "item": {
+    "type": "markdown",
+    "id": "f962a8551605ed18",
+    "text": "That maybe the case, but some citizens behave as if there is a \"great need\" to maintain the use of deadly force to protect this fledgling nation (how we can do this without being noticed by geographical states, and possibly breaking terrorist control laws, they haven't discussed), and that the governing principals need to be right or they may cause a BIG problem later. I think it is fine to use the format suggested, this way we can still get the idea accross. Acceptance means you think you are capable and willing to to the job and never can be accused of casting a deciding vote."
+   },
+   "after": "c56c583e70f7f022",
+   "date": 1151876418007
+  },
+  {
+   "type": "add",
+   "id": "37808056171b9d6b",
+   "item": {
+    "type": "markdown",
+    "id": "37808056171b9d6b",
+    "text": "---"
+   },
+   "after": "f962a8551605ed18",
+   "date": 1151876418008
+  },
+  {
+   "type": "add",
+   "id": "887b1c418a5031a9",
+   "item": {
+    "type": "markdown",
+    "id": "887b1c418a5031a9",
+    "text": "I agree with KenSchry. First off, since [[AnewGo]] is using the system of, if you want an empty position, just take it. That right there is 1) nominating yourself, 2) voting for yourself, and 3) accepting the postion until the [[ConsensusByDefault]] impeaches you (fires you? Puts forth a candidate with more public support/trust/confidence to do that position?)."
+   },
+   "after": "37808056171b9d6b",
+   "date": 1151876418009
+  },
+  {
+   "type": "add",
+   "id": "d74a6729e8cc63db",
+   "item": {
+    "type": "markdown",
+    "id": "d74a6729e8cc63db",
+    "text": "Most of these nominations so far have been other people nominating someone else to do that job, after all. ---StarPilot"
+   },
+   "after": "887b1c418a5031a9",
+   "date": 1151876418010
+  }
+ ]
+}

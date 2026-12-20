@@ -1,0 +1,32 @@
+{
+ "title": "AnewGoMoney",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "e69f5d6f2e6fb87b",
+   "text": "see [[TheAnewGo]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoMoney",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "e69f5d6f2e6fb87b",
+   "item": {
+    "type": "markdown",
+    "id": "e69f5d6f2e6fb87b",
+    "text": "see [[TheAnewGo]]."
+   },
+   "date": 1151876419001
+  }
+ ]
+}

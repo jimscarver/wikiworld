@@ -1,0 +1,48 @@
+{
+ "title": "InformationVolunteer",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a69e290a1b3b7383",
+   "text": "An information volunteer uploads BulkInformation.  Wiki engines are great for text information.  Bulk information is tabular information, or information which can be expressed as a CSV (comma separated values) file, suitable for inclusion in databases and spreadsheets.  Most commercial websites that reference a database dispense single database, reserving the CentralView for the people at the center of the project.  This is called a webstacle (see [http://dirs.org/wiki-article-tab.cfm/webstacle http://dirs.org/wiki-article-tab.cfm/webstacle]).  FTP (or better yet SQL via TELNET) would probably be better for an internet facility for information volunteers than typical CGI practice.  A user-friendly and web-accessible front-end for information volunteer activities is probably possible, but I have difficulty imagining what it would look like, let alone designing one.  Unfortunately my computer skills are stuck in the 20th century."
+  },
+  {
+   "type": "markdown",
+   "id": "1d359791b0a3efb3",
+   "text": "---LorraineLee"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "InformationVolunteer",
+    "story": []
+   },
+   "date": 1151876430000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "a69e290a1b3b7383",
+   "item": {
+    "type": "markdown",
+    "id": "a69e290a1b3b7383",
+    "text": "An information volunteer uploads BulkInformation.  Wiki engines are great for text information.  Bulk information is tabular information, or information which can be expressed as a CSV (comma separated values) file, suitable for inclusion in databases and spreadsheets.  Most commercial websites that reference a database dispense single database, reserving the CentralView for the people at the center of the project.  This is called a webstacle (see [http://dirs.org/wiki-article-tab.cfm/webstacle http://dirs.org/wiki-article-tab.cfm/webstacle]).  FTP (or better yet SQL via TELNET) would probably be better for an internet facility for information volunteers than typical CGI practice.  A user-friendly and web-accessible front-end for information volunteer activities is probably possible, but I have difficulty imagining what it would look like, let alone designing one.  Unfortunately my computer skills are stuck in the 20th century."
+   },
+   "date": 1151876430001
+  },
+  {
+   "type": "add",
+   "id": "1d359791b0a3efb3",
+   "item": {
+    "type": "markdown",
+    "id": "1d359791b0a3efb3",
+    "text": "---LorraineLee"
+   },
+   "after": "a69e290a1b3b7383",
+   "date": 1151876430002
+  }
+ ]
+}

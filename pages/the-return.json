@@ -1,0 +1,64 @@
+{
+ "title": "THE RETURN",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2a9b4db01ce0100f",
+   "text": "One of the BLP companies mentioned above has requested  $143 million in grant/loan funding to help build their networks.  This leverages start-up and matching venture funding, which is estimated at another 30%.    The infrastructure build out is estimated to offer broadband service to 537,000 potential customers.  Projects are mandated to be completed in three years.  If during the forth year only 200.000 residential customers subscribe at $20/month, annual gross revenue would be $48 million.  After electric utility providers, Internet Service Providers, IP Transit and other middle mile providers are compensated for their services, there is about $14 million left to run the organization and repay debt which totals about $100 million.  Apparently this company has decided that leveraged capital investment, assured network growth, limited competition, technological efficiencies and attractive market conditions warrant an investment in their future."
+  },
+  {
+   "type": "markdown",
+   "id": "5232f19ed2c8d189",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a03de755082d8d17",
+   "text": "BACK TO [[INTRODUCTION]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "THE RETURN",
+    "story": []
+   },
+   "date": 1261263703000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "2a9b4db01ce0100f",
+   "item": {
+    "type": "markdown",
+    "id": "2a9b4db01ce0100f",
+    "text": "One of the BLP companies mentioned above has requested  $143 million in grant/loan funding to help build their networks.  This leverages start-up and matching venture funding, which is estimated at another 30%.    The infrastructure build out is estimated to offer broadband service to 537,000 potential customers.  Projects are mandated to be completed in three years.  If during the forth year only 200.000 residential customers subscribe at $20/month, annual gross revenue would be $48 million.  After electric utility providers, Internet Service Providers, IP Transit and other middle mile providers are compensated for their services, there is about $14 million left to run the organization and repay debt which totals about $100 million.  Apparently this company has decided that leveraged capital investment, assured network growth, limited competition, technological efficiencies and attractive market conditions warrant an investment in their future."
+   },
+   "date": 1261263703001
+  },
+  {
+   "type": "add",
+   "id": "5232f19ed2c8d189",
+   "item": {
+    "type": "markdown",
+    "id": "5232f19ed2c8d189",
+    "text": "---"
+   },
+   "after": "2a9b4db01ce0100f",
+   "date": 1261267753000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "a03de755082d8d17",
+   "item": {
+    "type": "markdown",
+    "id": "a03de755082d8d17",
+    "text": "BACK TO [[INTRODUCTION]]"
+   },
+   "after": "5232f19ed2c8d189",
+   "date": 1261267753001
+  }
+ ]
+}

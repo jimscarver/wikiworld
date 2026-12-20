@@ -1,0 +1,96 @@
+{
+ "title": "AnimeWikiX4Y9",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5efe3d11d64dfb70",
+   "text": "You enter the gate. You are greeted by a strange looking creature who claims to be the AnimeWikiTreetopLiason."
+  },
+  {
+   "type": "markdown",
+   "id": "a1ef2ceb31fcb8c2",
+   "text": "[http://www.banph.com/stick.gif http://www.banph.com/stick.gif]"
+  },
+  {
+   "type": "markdown",
+   "id": "c504215a12e3e189",
+   "text": "He tells you you have 2 options. You could turn around to the gates and return to the bullitin board, or you could stay here and live with these people on the treetops."
+  },
+  {
+   "type": "markdown",
+   "id": "5f821e98d86fed0a",
+   "text": "\"What is your Choice?\" he asks."
+  },
+  {
+   "type": "markdown",
+   "id": "4b22fe91e271e4f3",
+   "text": "Don't live here, and return to lower ground||[[AnimeWikiTreetopOption1]] ([[AnimeWikiTreetopOption2]]) || Live here in the treetops"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiX4Y9",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "5efe3d11d64dfb70",
+   "item": {
+    "type": "markdown",
+    "id": "5efe3d11d64dfb70",
+    "text": "You enter the gate. You are greeted by a strange looking creature who claims to be the AnimeWikiTreetopLiason."
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "a1ef2ceb31fcb8c2",
+   "item": {
+    "type": "markdown",
+    "id": "a1ef2ceb31fcb8c2",
+    "text": "[http://www.banph.com/stick.gif http://www.banph.com/stick.gif]"
+   },
+   "after": "5efe3d11d64dfb70",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "c504215a12e3e189",
+   "item": {
+    "type": "markdown",
+    "id": "c504215a12e3e189",
+    "text": "He tells you you have 2 options. You could turn around to the gates and return to the bullitin board, or you could stay here and live with these people on the treetops."
+   },
+   "after": "a1ef2ceb31fcb8c2",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "5f821e98d86fed0a",
+   "item": {
+    "type": "markdown",
+    "id": "5f821e98d86fed0a",
+    "text": "\"What is your Choice?\" he asks."
+   },
+   "after": "c504215a12e3e189",
+   "date": 1151876420004
+  },
+  {
+   "type": "add",
+   "id": "4b22fe91e271e4f3",
+   "item": {
+    "type": "markdown",
+    "id": "4b22fe91e271e4f3",
+    "text": "Don't live here, and return to lower ground||[[AnimeWikiTreetopOption1]] ([[AnimeWikiTreetopOption2]]) || Live here in the treetops"
+   },
+   "after": "5f821e98d86fed0a",
+   "date": 1151876420005
+  }
+ ]
+}

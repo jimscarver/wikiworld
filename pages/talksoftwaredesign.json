@@ -1,0 +1,31 @@
+{
+ "title": "Talk:SoftwareDesign",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "bab5a1f686fe7c10",
+   "text": "1598684782462583817727"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:SoftwareDesign",
+    "story": []
+   },
+   "date": 1172308041000,
+   "author": "81.177.14.26"
+  },
+  {
+   "type": "add",
+   "id": "bab5a1f686fe7c10",
+   "item": {
+    "type": "markdown",
+    "id": "bab5a1f686fe7c10",
+    "text": "1598684782462583817727"
+   },
+   "date": 1172308041001
+  }
+ ]
+}

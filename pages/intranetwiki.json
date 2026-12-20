@@ -1,0 +1,96 @@
+{
+ "title": "IntranetWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "503b2ddc5b262c50",
+   "text": "Wiki is a good collaborative tool.  I've applied it to a number of intranets, internal company websites, to meed a variety of needs. ==== collaborative"
+  },
+  {
+   "type": "markdown",
+   "id": "92d56483d69ef875",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "b9877c0bda640109",
+   "text": "1. planning\n1. proceedures\n1. documentation\n1. Intenet link management\n1. reporting"
+  },
+  {
+   "type": "markdown",
+   "id": "7796524e6ffaa71c",
+   "text": "The main requirement for making a Wiki useful in an intranet is authentication.  I've used three kinds. # loose, .htaccess group password (easiest) # tighter, group password for read, unix password for write. # tight, .htaccess for read and write with php scripts to manage .htaccess permissions by user and group."
+  },
+  {
+   "type": "markdown",
+   "id": "eb6a26b6496b5b41",
+   "text": "There are also features i have added that help make intranet wikis work # send modification notifications to email list."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "IntranetWiki",
+    "story": []
+   },
+   "date": 1151876430000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "503b2ddc5b262c50",
+   "item": {
+    "type": "markdown",
+    "id": "503b2ddc5b262c50",
+    "text": "Wiki is a good collaborative tool.  I've applied it to a number of intranets, internal company websites, to meed a variety of needs. ==== collaborative"
+   },
+   "date": 1151876430001
+  },
+  {
+   "type": "add",
+   "id": "92d56483d69ef875",
+   "item": {
+    "type": "markdown",
+    "id": "92d56483d69ef875",
+    "text": "## =="
+   },
+   "after": "503b2ddc5b262c50",
+   "date": 1151876430002
+  },
+  {
+   "type": "add",
+   "id": "b9877c0bda640109",
+   "item": {
+    "type": "markdown",
+    "id": "b9877c0bda640109",
+    "text": "1. planning\n1. proceedures\n1. documentation\n1. Intenet link management\n1. reporting"
+   },
+   "after": "92d56483d69ef875",
+   "date": 1151876430003
+  },
+  {
+   "type": "add",
+   "id": "7796524e6ffaa71c",
+   "item": {
+    "type": "markdown",
+    "id": "7796524e6ffaa71c",
+    "text": "The main requirement for making a Wiki useful in an intranet is authentication.  I've used three kinds. # loose, .htaccess group password (easiest) # tighter, group password for read, unix password for write. # tight, .htaccess for read and write with php scripts to manage .htaccess permissions by user and group."
+   },
+   "after": "b9877c0bda640109",
+   "date": 1151876430004
+  },
+  {
+   "type": "add",
+   "id": "eb6a26b6496b5b41",
+   "item": {
+    "type": "markdown",
+    "id": "eb6a26b6496b5b41",
+    "text": "There are also features i have added that help make intranet wikis work # send modification notifications to email list."
+   },
+   "after": "7796524e6ffaa71c",
+   "date": 1151876430005
+  }
+ ]
+}

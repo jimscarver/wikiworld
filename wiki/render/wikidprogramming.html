@@ -1,0 +1,27 @@
+<p><a class="internal" href="#/wikidprogramming" data-slug="wikidprogramming">WikidProgramming</a> is a hypothesised style of collaborative open source software development using Wiki as the source repository rather than say CVS.</p>
+<hr />
+<p>Many of the difficulties of collaborative open source software development are multiplied in spades by such an approach.  There are conceptual problems to be solved before it can be possible.</p>
+<p>Ward's Wiki-In-Hyper-Perl offered an approach to collaborative development of software via a wiki.  For various reasons Wiki-In-Hyper-Perl didn't seem to take off as a collaborative project.</p>
+<hr />
+<p>The envisioned system would:</p>
+<ul>
+<li>Have a wiki page for each subroutine.</li>
+<li>Execute from within your browser (after you have visited a 'start' page) using your choice of technology, Javascript, Java, a downloaded-Plug-in, (your choice depending on your level of paranoia).</li>
+<li>Give you some choice of versions.  For example stable vs cutting-edge.</li>
+</ul>
+<hr />
+<p>The intended advantages over conventional development are</p>
+<ul>
+<li>Lower barrier to entry for participants.</li>
+<li>Low admin, e.g. no need to separately post tarballs, doxygen documentation and other documentation.  Its all there on the wiki.</li>
+<li>Encourages a document-it-as-you-go approach.</li>
+</ul>
+<hr />
+<p>Nice...</p>
+<p><a class="internal" href="#/objectwiki" data-slug="objectwiki">ObjectWiki</a> is a different sort of ====WikidProgramming with similar advantages not to meantion is could be used to impliment the sort of !<a class="internal" href="#/wikidprogramming" data-slug="wikidprogramming">WikidProgramming</a> discribed here.</p>
+<h2>==</h2>
+<hr />
+<p>And how does one stop the Code Vandals from coding in 'fdisk /all /yes' or 'rm /s' (yadda yadda blah)? <em>chroot. we give them a virtual machine where they can only destroy themselves.</em> Even so there is a deep problem with <a class="internal" href="#/wikidprogramming" data-slug="wikidprogramming">WikidProgramming</a>; a chroot jail or use of java (without unsafe extensions) will take us some distance towards protecting the machine - but how to prevent both accidental / ignorant/ malicious damage to the set of wikid programs, and keep them open to change?</p>
+<p>This is the same underlying problem wiki faces, 'how can it be protected from vandalism?', but its a more critical issue here because programs are more fragile than text.</p>
+<p>One suggestion is that each executable 'page' have two 'live' versions - cutting edge vs approved.  For a small system approved pages are ultimately approved by the local admin, though he may do this on the basis of voting or other wiki feedback.  You can opt to run cutting-edge if you so wish, but normally you would run approved.  A common set up would be to run your own server (PWS, Apache or perl httpd) on your own access machine and over-ride pages from the real server with pages from your local server where so desired.</p>
+<p class="history">1 revision, 2006, by Admin.</p>

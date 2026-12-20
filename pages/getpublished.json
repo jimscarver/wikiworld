@@ -1,0 +1,182 @@
+{
+ "title": "GetPublished",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ad9943ac98b17a24",
+   "text": "Malcolm Bliss at the Bitter End on June 29, 04 [http://www.whitescarver.com/james/BitterEnd29_files/BitterEnd29.htm http://www.whitescarver.com/james/BitterEnd29_files/BitterEnd29.htm]"
+  },
+  {
+   "type": "markdown",
+   "id": "eb3a9fa50ee460d5",
+   "text": "====LISTEN TO THE NEW GENERATION OF MUSICAL TALENT"
+  },
+  {
+   "type": "markdown",
+   "id": "bb619bd2fa3b4c5f",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "707fa4c3c10af05a",
+   "text": "Michelle's first demo, written and produced by James, Http://www.whitescarver.com/james/pubMp3s/WithoutYou.mp3 Without You"
+  },
+  {
+   "type": "markdown",
+   "id": "935a744c81e5f79d",
+   "text": "[http://www.whitescarver.com/james/MBmp3s http://www.whitescarver.com/james/MBmp3s] More songs by James featuring James and Erin singing||[http://www.whitescarver.com/james/pubMp3s http://www.whitescarver.com/james/pubMp3s] and James's rock band |[http://Malcolmbliss.com http://Malcolmbliss.com] and some of there Songs."
+  },
+  {
+   "type": "markdown",
+   "id": "5527d51c659c520d",
+   "text": "[http://www.whitescarver.com/wiki/index.php/Whitescarver http://www.whitescarver.com/wiki/index.php/Whitescarver]"
+  },
+  {
+   "type": "markdown",
+   "id": "77a2d24bfd3cf0e6",
+   "text": "Http://www.whitescarver.com/erinjeff/Wallpaper/Free Wallpaper.htm Free Computer Backgrounds by Jeff"
+  },
+  {
+   "type": "markdown",
+   "id": "63ec13e8bc646b28",
+   "text": "Http://www.whitescarver.com/gallery/Art-Work-by-Julie/ Art Work by Julie"
+  },
+  {
+   "type": "markdown",
+   "id": "c5a896486d244b1f",
+   "text": "Http://www.whitescarver.com/gallery/phoenix/ Furniture by Tom"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "GetPublished",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ad9943ac98b17a24",
+   "item": {
+    "type": "markdown",
+    "id": "ad9943ac98b17a24",
+    "text": "Malcolm Bliss at the Bitter End on June 29, 04 [http://www.whitescarver.com/james/BitterEnd29_files/BitterEnd29.htm http://www.whitescarver.com/james/BitterEnd29_files/BitterEnd29.htm]"
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "eb3a9fa50ee460d5",
+   "item": {
+    "type": "markdown",
+    "id": "eb3a9fa50ee460d5",
+    "text": "====LISTEN TO THE NEW GENERATION OF MUSICAL TALENT"
+   },
+   "after": "ad9943ac98b17a24",
+   "date": 1151876428002
+  },
+  {
+   "type": "add",
+   "id": "bb619bd2fa3b4c5f",
+   "item": {
+    "type": "markdown",
+    "id": "bb619bd2fa3b4c5f",
+    "text": "## =="
+   },
+   "after": "eb3a9fa50ee460d5",
+   "date": 1151876428003
+  },
+  {
+   "type": "add",
+   "id": "707fa4c3c10af05a",
+   "item": {
+    "type": "markdown",
+    "id": "707fa4c3c10af05a",
+    "text": "Michelle's first demo, written and produced by James, [http://www.whitescarver.com/james/pubMp3s/WithoutYou.mp3 http://www.whitescarver.com/james/pubMp3s/WithoutYou.mp3] Without You"
+   },
+   "after": "bb619bd2fa3b4c5f",
+   "date": 1151876428004
+  },
+  {
+   "type": "add",
+   "id": "935a744c81e5f79d",
+   "item": {
+    "type": "markdown",
+    "id": "935a744c81e5f79d",
+    "text": "[http://www.whitescarver.com/james/MBmp3s http://www.whitescarver.com/james/MBmp3s] More songs by James featuring James and Erin singing||[http://www.whitescarver.com/james/pubMp3s http://www.whitescarver.com/james/pubMp3s] and James's rock band |[http://Malcolmbliss.com http://Malcolmbliss.com] and some of there Songs."
+   },
+   "after": "707fa4c3c10af05a",
+   "date": 1151876428005
+  },
+  {
+   "type": "add",
+   "id": "5527d51c659c520d",
+   "item": {
+    "type": "markdown",
+    "id": "5527d51c659c520d",
+    "text": "[http://www.whitescarver.com/wiki/index.php/Whitescarver http://www.whitescarver.com/wiki/index.php/Whitescarver]"
+   },
+   "after": "935a744c81e5f79d",
+   "date": 1151876428006
+  },
+  {
+   "type": "add",
+   "id": "77a2d24bfd3cf0e6",
+   "item": {
+    "type": "markdown",
+    "id": "77a2d24bfd3cf0e6",
+    "text": "[http://www.whitescarver.com/erinjeff/Wallpaper/Free%20Wallpaper.htm http://www.whitescarver.com/erinjeff/Wallpaper/Free%20Wallpaper.htm] Free Computer Backgrounds by Jeff"
+   },
+   "after": "5527d51c659c520d",
+   "date": 1151876428007
+  },
+  {
+   "type": "edit",
+   "id": "707fa4c3c10af05a",
+   "item": {
+    "type": "markdown",
+    "id": "707fa4c3c10af05a",
+    "text": "Michelle's first demo, written and produced by James, Http://www.whitescarver.com/james/pubMp3s/WithoutYou.mp3 Without You"
+   },
+   "date": 1201476865000,
+   "author": "BillScarver",
+   "summary": "/* LISTEN TO THE NEW GENERATION OF MUSICAL TALENT */"
+  },
+  {
+   "type": "edit",
+   "id": "77a2d24bfd3cf0e6",
+   "item": {
+    "type": "markdown",
+    "id": "77a2d24bfd3cf0e6",
+    "text": "Http://www.whitescarver.com/erinjeff/Wallpaper/Free Wallpaper.htm Free Computer Backgrounds by Jeff"
+   },
+   "date": 1201476865001
+  },
+  {
+   "type": "add",
+   "id": "63ec13e8bc646b28",
+   "item": {
+    "type": "markdown",
+    "id": "63ec13e8bc646b28",
+    "text": "Http://www.whitescarver.com/gallery/Art-Work-by-Julie/ Art Work by Julie"
+   },
+   "after": "77a2d24bfd3cf0e6",
+   "date": 1201476865002
+  },
+  {
+   "type": "add",
+   "id": "c5a896486d244b1f",
+   "item": {
+    "type": "markdown",
+    "id": "c5a896486d244b1f",
+    "text": "Http://www.whitescarver.com/gallery/phoenix/ Furniture by Tom"
+   },
+   "after": "63ec13e8bc646b28",
+   "date": 1201476865003
+  }
+ ]
+}

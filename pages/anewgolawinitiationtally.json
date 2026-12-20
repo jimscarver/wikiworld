@@ -1,0 +1,112 @@
+{
+ "title": "AnewGoLawInitiationTally",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0fbb215d9ab53150",
+   "text": "This is to quantify who is solving problems and providing solutions in useful laws."
+  },
+  {
+   "type": "markdown",
+   "id": "b80b629d70f54100",
+   "text": "[[PhillipBannigan]] 7 *Who decides this? You?"
+  },
+  {
+   "type": "markdown",
+   "id": "9f19a02b280de84e",
+   "text": "Go to [[AnewGoLaw]] and see who intiated the laws then count. The id of the page creator can be found I believe, but usually it would be the first vote, would it not? Unless someone deliberately alters the order at some later date, purely to increase their tally score. (which would be embarassing when discoverd)"
+  },
+  {
+   "type": "markdown",
+   "id": "a0e10c2e23620dd3",
+   "text": "I believe there is one useful law in [[AnewGoCongress]], but I was waiting for the originator to post their tally themselves."
+  },
+  {
+   "type": "markdown",
+   "id": "7a26a358016c69e4",
+   "text": "A useful law is one that is used. If someone wants to agrue against the usefulness of a particular law, then they could possibly take it up in [[AnewGoCourt]], but I hope it doesn't get that petty. *Is there a reason to keep a tally? The vote is there, are you trying to say \" I created more laws, haha? The point of [[AnewGo]] is not the number of laws, but the quality of them."
+  },
+  {
+   "type": "markdown",
+   "id": "b3949af8ba72f136",
+   "text": "True. I was kind of hoping more citizens would participate. I was also hoping it would allow a statistical tool that may help elections in the future. It is possible that the quality factor is ignored too much and it becomes trite. Oh well, it was worth a try."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoLawInitiationTally",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0fbb215d9ab53150",
+   "item": {
+    "type": "markdown",
+    "id": "0fbb215d9ab53150",
+    "text": "This is to quantify who is solving problems and providing solutions in useful laws."
+   },
+   "date": 1151876418001
+  },
+  {
+   "type": "add",
+   "id": "b80b629d70f54100",
+   "item": {
+    "type": "markdown",
+    "id": "b80b629d70f54100",
+    "text": "[[PhillipBannigan]] 7 *Who decides this? You?"
+   },
+   "after": "0fbb215d9ab53150",
+   "date": 1151876418002
+  },
+  {
+   "type": "add",
+   "id": "9f19a02b280de84e",
+   "item": {
+    "type": "markdown",
+    "id": "9f19a02b280de84e",
+    "text": "Go to [[AnewGoLaw]] and see who intiated the laws then count. The id of the page creator can be found I believe, but usually it would be the first vote, would it not? Unless someone deliberately alters the order at some later date, purely to increase their tally score. (which would be embarassing when discoverd)"
+   },
+   "after": "b80b629d70f54100",
+   "date": 1151876418003
+  },
+  {
+   "type": "add",
+   "id": "a0e10c2e23620dd3",
+   "item": {
+    "type": "markdown",
+    "id": "a0e10c2e23620dd3",
+    "text": "I believe there is one useful law in [[AnewGoCongress]], but I was waiting for the originator to post their tally themselves."
+   },
+   "after": "9f19a02b280de84e",
+   "date": 1151876418004
+  },
+  {
+   "type": "add",
+   "id": "7a26a358016c69e4",
+   "item": {
+    "type": "markdown",
+    "id": "7a26a358016c69e4",
+    "text": "A useful law is one that is used. If someone wants to agrue against the usefulness of a particular law, then they could possibly take it up in [[AnewGoCourt]], but I hope it doesn't get that petty. *Is there a reason to keep a tally? The vote is there, are you trying to say \" I created more laws, haha? The point of [[AnewGo]] is not the number of laws, but the quality of them."
+   },
+   "after": "a0e10c2e23620dd3",
+   "date": 1151876418005
+  },
+  {
+   "type": "add",
+   "id": "b3949af8ba72f136",
+   "item": {
+    "type": "markdown",
+    "id": "b3949af8ba72f136",
+    "text": "True. I was kind of hoping more citizens would participate. I was also hoping it would allow a statistical tool that may help elections in the future. It is possible that the quality factor is ignored too much and it becomes trite. Oh well, it was worth a try."
+   },
+   "after": "7a26a358016c69e4",
+   "date": 1151876418006
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "title": "PopularScience",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2e4e24e8dd4b6d10",
+   "text": "Popular science has become self-righteous and a new religion of lies and false promises. True objectivity demands that we accept that all our theories are wrong and will someday be replaced by better theories. If you jump off a building their is, objectively, a finite possibility that you will fall up. If you put a pot of water on the stove and turn on the heat, there is a finite possibility that it will freeze. Objectivity in Science is very good in predicting what is probable, it is almost useless when it comes to predicting the improbable. StarPilot and other tell me that restoring objectivity to science is not possible. But clearly objectivity is measurable and it can be use when and if we choose to use it."
+  },
+  {
+   "type": "markdown",
+   "id": "8cf87b207de6372f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a2b9afcfd873477a",
+   "text": "==Discussion =="
+  },
+  {
+   "type": "markdown",
+   "id": "e99e3566094468a9",
+   "text": "Have I told you it is impossible to restore objectivity to Science? Or merely to the greater Scientific community?"
+  },
+  {
+   "type": "markdown",
+   "id": "6ff8e1c4f96cebbc",
+   "text": "As far as I know, Science is many things. The narrowest definition of Science I can think of at the moment, is the methods of Science for observing, testing, synthesizing knowledge of what is, and why it is/works that way (tool: methodology and proofing logic). The largest/broadest definition of Science is of the greater Scientific community, which like any community has its own consensual set and preferred [[SeaOfLies]] for its functioning as a community (community). Yes? ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "705316f49143ff35",
+   "text": "Yes star, you are correct.  I believe is is possible that WE employ [[RealScience]]. --JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "ee3f4e391648313f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "1d2ca286c2886070",
+   "text": "See also: [[SeaOfLies]], [[RealScience]], [[Truth]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PopularScience",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2e4e24e8dd4b6d10",
+   "item": {
+    "type": "markdown",
+    "id": "2e4e24e8dd4b6d10",
+    "text": "Popular science has become self-righteous and a new religion of lies and false promises. True objectivity demands that we accept that all our theories are wrong and will someday be replaced by better theories. If you jump off a building their is, objectively, a finite possibility that you will fall up. If you put a pot of water on the stove and turn on the heat, there is a finite possibility that it will freeze. Objectivity in Science is very good in predicting what is probable, it is almost useless when it comes to predicting the improbable. StarPilot and other tell me that restoring objectivity to science is not possible. But clearly objectivity is measurable and it can be use when and if we choose to use it."
+   },
+   "date": 1151876437001
+  },
+  {
+   "type": "add",
+   "id": "8cf87b207de6372f",
+   "item": {
+    "type": "markdown",
+    "id": "8cf87b207de6372f",
+    "text": "---"
+   },
+   "after": "2e4e24e8dd4b6d10",
+   "date": 1151876437002
+  },
+  {
+   "type": "add",
+   "id": "a2b9afcfd873477a",
+   "item": {
+    "type": "markdown",
+    "id": "a2b9afcfd873477a",
+    "text": "==Discussion =="
+   },
+   "after": "8cf87b207de6372f",
+   "date": 1151876437003
+  },
+  {
+   "type": "add",
+   "id": "e99e3566094468a9",
+   "item": {
+    "type": "markdown",
+    "id": "e99e3566094468a9",
+    "text": "Have I told you it is impossible to restore objectivity to Science? Or merely to the greater Scientific community?"
+   },
+   "after": "a2b9afcfd873477a",
+   "date": 1151876437004
+  },
+  {
+   "type": "add",
+   "id": "6ff8e1c4f96cebbc",
+   "item": {
+    "type": "markdown",
+    "id": "6ff8e1c4f96cebbc",
+    "text": "As far as I know, Science is many things. The narrowest definition of Science I can think of at the moment, is the methods of Science for observing, testing, synthesizing knowledge of what is, and why it is/works that way (tool: methodology and proofing logic). The largest/broadest definition of Science is of the greater Scientific community, which like any community has its own consensual set and preferred [[SeaOfLies]] for its functioning as a community (community). Yes? ---StarPilot"
+   },
+   "after": "e99e3566094468a9",
+   "date": 1151876437005
+  },
+  {
+   "type": "add",
+   "id": "705316f49143ff35",
+   "item": {
+    "type": "markdown",
+    "id": "705316f49143ff35",
+    "text": "Yes star, you are correct.  I believe is is possible that WE employ [[RealScience]]. --JimScarver"
+   },
+   "after": "6ff8e1c4f96cebbc",
+   "date": 1151876437006
+  },
+  {
+   "type": "add",
+   "id": "ee3f4e391648313f",
+   "item": {
+    "type": "markdown",
+    "id": "ee3f4e391648313f",
+    "text": "---"
+   },
+   "after": "705316f49143ff35",
+   "date": 1151876437007
+  },
+  {
+   "type": "add",
+   "id": "1d2ca286c2886070",
+   "item": {
+    "type": "markdown",
+    "id": "1d2ca286c2886070",
+    "text": "See also: [[SeaOfLies]], [[RealScience]], [[Truth]]"
+   },
+   "after": "ee3f4e391648313f",
+   "date": 1151876437008
+  }
+ ]
+}

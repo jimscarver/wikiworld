@@ -1,0 +1,191 @@
+{
+ "title": "Anewgo Hive Mind",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d6f4791068d6a46f",
+   "text": "principles of successful human indevidual development, as habits, can be applied for the [[CollectiveIntelligence]] such as from The Seven Habits of Highly Effective People by Stephen R. Covey."
+  },
+  {
+   "type": "markdown",
+   "id": "eca2c79cf30a5288",
+   "text": "Habits:"
+  },
+  {
+   "type": "markdown",
+   "id": "a0835bf3bf9c6e96",
+   "text": "Independence: 1. Be Proactive, not reactive, reaction attacks symptoms rather than problems. 2. Begin with the End In Mind. ( establish goals for each role ) 3. Put First Things First. ( prioritize tasks with respect to immediate progress toward goals )"
+  },
+  {
+   "type": "markdown",
+   "id": "445ae419d8d6565d",
+   "text": "Interdependence 4. Think Win/Win 5. Seek First to Understand, Then to be Understood. 6. Synergize"
+  },
+  {
+   "type": "markdown",
+   "id": "2196e937d387175b",
+   "text": "Improving the process/self 7. Sharpen the saw"
+  },
+  {
+   "type": "markdown",
+   "id": "b30bdc5f9c85b2f1",
+   "text": "And from Covey's new book \"the eighth habit\" (based on my assumptions, I did not read it yet)"
+  },
+  {
+   "type": "markdown",
+   "id": "aa9a6783b48ec8ce",
+   "text": "Making a difference 8. Think [[WinWinWin]] - reaching beyond effectiveness toward fulfillment, contribution, and greatness."
+  },
+  {
+   "type": "markdown",
+   "id": "2c02cd67407ea816",
+   "text": "For benevolence, interdependence can be made a higher priority than independence.  Predefined roles provide purpose and if carefully defined and ordered can aid benevolent behavior without greatly restraining further development. e.g."
+  },
+  {
+   "type": "markdown",
+   "id": "bb22714d4a9bec96",
+   "text": "Roles:"
+  },
+  {
+   "type": "markdown",
+   "id": "b3baa5d66bd165be",
+   "text": "> 1 servant of humanity  \n> 1.1. champion of freedom for all  \n> 1.2. supporter of diversity  \n> 1.3. proponent against entropy  \n> 2. servant of actualized objective truth independent of any  \n> assumptions or preferred perspective  \n> 3. specific primary mission as and when defined  \n> 4. ...  \n> N. servant of self  "
+  },
+  {
+   "type": "markdown",
+   "id": "eac0e3572a7aabf7",
+   "text": "Such a framework is sort of an initial dna expression to seed of the development of the evolutionary process of our individual and collective intelligence with purpose and socialization, in principle at least.  Specific models and tools are available for this and other analogous methodologies.  More than one model should be tried."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Anewgo Hive Mind",
+    "story": []
+   },
+   "date": 1230081070000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "d6f4791068d6a46f",
+   "item": {
+    "type": "markdown",
+    "id": "d6f4791068d6a46f",
+    "text": "principles of successful human indevidual development, as habits, can be applied for the [[CollectiveIntelligence]] such as from The Seven Habits of Highly Effective People by Stephen R. Covey."
+   },
+   "date": 1230081070001
+  },
+  {
+   "type": "add",
+   "id": "eca2c79cf30a5288",
+   "item": {
+    "type": "markdown",
+    "id": "eca2c79cf30a5288",
+    "text": "Habits:"
+   },
+   "after": "d6f4791068d6a46f",
+   "date": 1230081070002
+  },
+  {
+   "type": "add",
+   "id": "a0835bf3bf9c6e96",
+   "item": {
+    "type": "markdown",
+    "id": "a0835bf3bf9c6e96",
+    "text": "Independence: 1. Be Proactive, not reactive, reaction attacks symptoms rather than problems. 2. Begin with the End In Mind. ( establish goals for each role ) 3. Put First Things First. ( prioritize tasks with respect to immediate progress toward goals )"
+   },
+   "after": "eca2c79cf30a5288",
+   "date": 1230081070003
+  },
+  {
+   "type": "add",
+   "id": "445ae419d8d6565d",
+   "item": {
+    "type": "markdown",
+    "id": "445ae419d8d6565d",
+    "text": "Interdependence 4. Think Win/Win 5. Seek First to Understand, Then to be Understood. 6. Synergize"
+   },
+   "after": "a0835bf3bf9c6e96",
+   "date": 1230081070004
+  },
+  {
+   "type": "add",
+   "id": "2196e937d387175b",
+   "item": {
+    "type": "markdown",
+    "id": "2196e937d387175b",
+    "text": "Improving the process/self 7. Sharpen the saw"
+   },
+   "after": "445ae419d8d6565d",
+   "date": 1230081070005
+  },
+  {
+   "type": "add",
+   "id": "b30bdc5f9c85b2f1",
+   "item": {
+    "type": "markdown",
+    "id": "b30bdc5f9c85b2f1",
+    "text": "And from Covey's new book \"the eighth habit\" (based on my assumptions, I did not read it yet)"
+   },
+   "after": "2196e937d387175b",
+   "date": 1230081070006
+  },
+  {
+   "type": "add",
+   "id": "aa9a6783b48ec8ce",
+   "item": {
+    "type": "markdown",
+    "id": "aa9a6783b48ec8ce",
+    "text": "Making a difference 8. Think [[WinWinWin]] - reaching beyond effectiveness toward fulfillment, contribution, and greatness."
+   },
+   "after": "b30bdc5f9c85b2f1",
+   "date": 1230081070007
+  },
+  {
+   "type": "add",
+   "id": "2c02cd67407ea816",
+   "item": {
+    "type": "markdown",
+    "id": "2c02cd67407ea816",
+    "text": "For benevolence, interdependence can be made a higher priority than independence.  Predefined roles provide purpose and if carefully defined and ordered can aid benevolent behavior without greatly restraining further development. e.g."
+   },
+   "after": "aa9a6783b48ec8ce",
+   "date": 1230081070008
+  },
+  {
+   "type": "add",
+   "id": "bb22714d4a9bec96",
+   "item": {
+    "type": "markdown",
+    "id": "bb22714d4a9bec96",
+    "text": "Roles:"
+   },
+   "after": "2c02cd67407ea816",
+   "date": 1230081070009
+  },
+  {
+   "type": "add",
+   "id": "b3baa5d66bd165be",
+   "item": {
+    "type": "markdown",
+    "id": "b3baa5d66bd165be",
+    "text": "> 1 servant of humanity  \n> 1.1. champion of freedom for all  \n> 1.2. supporter of diversity  \n> 1.3. proponent against entropy  \n> 2. servant of actualized objective truth independent of any  \n> assumptions or preferred perspective  \n> 3. specific primary mission as and when defined  \n> 4. ...  \n> N. servant of self  "
+   },
+   "after": "bb22714d4a9bec96",
+   "date": 1230081070010
+  },
+  {
+   "type": "add",
+   "id": "eac0e3572a7aabf7",
+   "item": {
+    "type": "markdown",
+    "id": "eac0e3572a7aabf7",
+    "text": "Such a framework is sort of an initial dna expression to seed of the development of the evolutionary process of our individual and collective intelligence with purpose and socialization, in principle at least.  Specific models and tools are available for this and other analogous methodologies.  More than one model should be tried."
+   },
+   "after": "b3baa5d66bd165be",
+   "date": 1230081070011
+  }
+ ]
+}

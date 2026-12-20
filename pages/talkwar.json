@@ -1,0 +1,50 @@
+{
+ "title": "Talk:War",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "7b67a92427ee933e",
+   "text": "The human race is savage...its not as complicated as you think.  Human compete against other human for the same resources, and the loser fades away.  It just like in the wild.  Two lion fight over the same meal.  The winner is fed, and the loser goes hungry (and possibly dies).  Thats just the way the world is."
+  },
+  {
+   "type": "markdown",
+   "id": "223d64168a0dbb45",
+   "text": "But, there will come the day when humans evolve past this.  It may be necessary that it is that way today but that need not always be true."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:War",
+    "story": []
+   },
+   "date": 1176212762000,
+   "author": "208.190.100.102",
+   "summary": "summary"
+  },
+  {
+   "type": "add",
+   "id": "7b67a92427ee933e",
+   "item": {
+    "type": "markdown",
+    "id": "7b67a92427ee933e",
+    "text": "The human race is savage...its not as complicated as you think.  Human compete against other human for the same resources, and the loser fades away.  It just like in the wild.  Two lion fight over the same meal.  The winner is fed, and the loser goes hungry (and possibly dies).  Thats just the way the world is."
+   },
+   "date": 1176212762001
+  },
+  {
+   "type": "add",
+   "id": "223d64168a0dbb45",
+   "item": {
+    "type": "markdown",
+    "id": "223d64168a0dbb45",
+    "text": "But, there will come the day when humans evolve past this.  It may be necessary that it is that way today but that need not always be true."
+   },
+   "after": "7b67a92427ee933e",
+   "date": 1176588623000,
+   "author": "JimScarver",
+   "summary": "answer"
+  }
+ ]
+}

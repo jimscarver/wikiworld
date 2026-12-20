@@ -1,0 +1,288 @@
+{
+ "title": "HowToUseWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d6b9a66d0d8508a7",
+   "text": "*\"Wiki wiki\"* means \"quick\" in Hawai'ian."
+  },
+  {
+   "type": "markdown",
+   "id": "4bdaaba602ad546e",
+   "text": "**All you really need to know is:**"
+  },
+  {
+   "type": "markdown",
+   "id": "5156314724bbca66",
+   "text": "- To edit any page click on the Edit Text link at the bottom of the page. You should do that right now, and read the source code of this page. It will make more sense.\n- You get italics by surrounding words with two single quotes on either side *like this*.\n- You get **bold text** by using two underscores on either side.\n- And, ***bold italics*** by using both."
+  },
+  {
+   "type": "markdown",
+   "id": "e34e5ce6a2896634",
+   "text": "** You get bullets by using an asterisk ** at the start of the line. * To have plain monospaced font, indent with a space:"
+  },
+  {
+   "type": "code",
+   "id": "d9439415aa650bb2",
+   "text": "this is a poem for sure\nabout monospacing\ni wrote in purple velour\nbut couldn't find a rhyme for monospacing"
+  },
+  {
+   "type": "markdown",
+   "id": "284341a96c108211",
+   "text": "- You can separate paragraphs with an extra blank line. Example:"
+  },
+  {
+   "type": "markdown",
+   "id": "922db46879d440a7",
+   "text": "I am a paragraph."
+  },
+  {
+   "type": "markdown",
+   "id": "05fa06412f260937",
+   "text": "I am a paragraph too. We're just very small paragraphs."
+  },
+  {
+   "type": "markdown",
+   "id": "fae1bf6ba9933e4a",
+   "text": "- You can get horizontal rules with four or more dashes like this:"
+  },
+  {
+   "type": "markdown",
+   "id": "0d8ea3b399e2078f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "9ec5841cacccccf4",
+   "text": "- To create hyperlinks you just capitalize the words and string them together. Let's say you want to create a page about how Steve Wainstead eats worms. All you have to do is capitalize each word and string them together like this: SteveWainsteadEatsLiveWorms. If the page does not exist yet a question mark appears after the link, inviting you to create the page: ThisPageShouldNotExist. (And please don't ruin the example by creating one.)\n- To link to pages outside the Wiki, you can just type in the URL and Wiki will link it for you: [http://www.nytimes.com/ http://www.nytimes.com/]\n- To put images in, just provide the hyperlink in brackets like this: [[http://www.yourhost.yourdomain/images/picture.png http://www.yourhost.yourdomain/images/picture.png]. Image URLs not in brackets will just appear as hyperlinks to the image.\n- Now you are ready to begin AddingPages."
+  },
+  {
+   "type": "markdown",
+   "id": "9e247aa0624cd11d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c9462774b8f7028f",
+   "text": "A [[WikiWikiWeb]] is meant to be fast and easy to edit. It has very simple markup that you can read about in [[TextFormattingRules]]."
+  },
+  {
+   "type": "markdown",
+   "id": "8e8212912a1ea84e",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "f0c833b12749da36",
+   "text": "If you don't like the size of the text editing window you get, you can change it. See UserPreferences."
+  },
+  {
+   "type": "markdown",
+   "id": "3c881914aaa88d72",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "82e9532a123c6124",
+   "text": "PhpWikiDocumentation"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "HowToUseWiki",
+    "story": []
+   },
+   "date": 1151876429000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "d6b9a66d0d8508a7",
+   "item": {
+    "type": "markdown",
+    "id": "d6b9a66d0d8508a7",
+    "text": "*\"Wiki wiki\"* means \"quick\" in Hawai'ian."
+   },
+   "date": 1151876429001
+  },
+  {
+   "type": "add",
+   "id": "4bdaaba602ad546e",
+   "item": {
+    "type": "markdown",
+    "id": "4bdaaba602ad546e",
+    "text": "**All you really need to know is:**"
+   },
+   "after": "d6b9a66d0d8508a7",
+   "date": 1151876429002
+  },
+  {
+   "type": "add",
+   "id": "5156314724bbca66",
+   "item": {
+    "type": "markdown",
+    "id": "5156314724bbca66",
+    "text": "- To edit any page click on the Edit Text link at the bottom of the page. You should do that right now, and read the source code of this page. It will make more sense.\n- You get italics by surrounding words with two single quotes on either side *like this*.\n- You get **bold text** by using two underscores on either side.\n- And, ***bold italics*** by using both."
+   },
+   "after": "4bdaaba602ad546e",
+   "date": 1151876429003
+  },
+  {
+   "type": "add",
+   "id": "e34e5ce6a2896634",
+   "item": {
+    "type": "markdown",
+    "id": "e34e5ce6a2896634",
+    "text": "** You get bullets by using an asterisk ** at the start of the line. * To have plain monospaced font, indent with a space:"
+   },
+   "after": "5156314724bbca66",
+   "date": 1151876429004
+  },
+  {
+   "type": "add",
+   "id": "d9439415aa650bb2",
+   "item": {
+    "type": "code",
+    "id": "d9439415aa650bb2",
+    "text": "this is a poem for sure\nabout monospacing\ni wrote in purple velour\nbut couldn't find a rhyme for monospacing"
+   },
+   "after": "e34e5ce6a2896634",
+   "date": 1151876429005
+  },
+  {
+   "type": "add",
+   "id": "284341a96c108211",
+   "item": {
+    "type": "markdown",
+    "id": "284341a96c108211",
+    "text": "- You can separate paragraphs with an extra blank line. Example:"
+   },
+   "after": "d9439415aa650bb2",
+   "date": 1151876429006
+  },
+  {
+   "type": "add",
+   "id": "922db46879d440a7",
+   "item": {
+    "type": "markdown",
+    "id": "922db46879d440a7",
+    "text": "I am a paragraph."
+   },
+   "after": "284341a96c108211",
+   "date": 1151876429007
+  },
+  {
+   "type": "add",
+   "id": "05fa06412f260937",
+   "item": {
+    "type": "markdown",
+    "id": "05fa06412f260937",
+    "text": "I am a paragraph too. We're just very small paragraphs."
+   },
+   "after": "922db46879d440a7",
+   "date": 1151876429008
+  },
+  {
+   "type": "add",
+   "id": "fae1bf6ba9933e4a",
+   "item": {
+    "type": "markdown",
+    "id": "fae1bf6ba9933e4a",
+    "text": "- You can get horizontal rules with four or more dashes like this:"
+   },
+   "after": "05fa06412f260937",
+   "date": 1151876429009
+  },
+  {
+   "type": "add",
+   "id": "0d8ea3b399e2078f",
+   "item": {
+    "type": "markdown",
+    "id": "0d8ea3b399e2078f",
+    "text": "---"
+   },
+   "after": "fae1bf6ba9933e4a",
+   "date": 1151876429010
+  },
+  {
+   "type": "add",
+   "id": "9ec5841cacccccf4",
+   "item": {
+    "type": "markdown",
+    "id": "9ec5841cacccccf4",
+    "text": "- To create hyperlinks you just capitalize the words and string them together. Let's say you want to create a page about how Steve Wainstead eats worms. All you have to do is capitalize each word and string them together like this: SteveWainsteadEatsLiveWorms. If the page does not exist yet a question mark appears after the link, inviting you to create the page: ThisPageShouldNotExist. (And please don't ruin the example by creating one.)\n- To link to pages outside the Wiki, you can just type in the URL and Wiki will link it for you: [http://www.nytimes.com/ http://www.nytimes.com/]\n- To put images in, just provide the hyperlink in brackets like this: [[http://www.yourhost.yourdomain/images/picture.png http://www.yourhost.yourdomain/images/picture.png]. Image URLs not in brackets will just appear as hyperlinks to the image.\n- Now you are ready to begin AddingPages."
+   },
+   "after": "0d8ea3b399e2078f",
+   "date": 1151876429011
+  },
+  {
+   "type": "add",
+   "id": "9e247aa0624cd11d",
+   "item": {
+    "type": "markdown",
+    "id": "9e247aa0624cd11d",
+    "text": "---"
+   },
+   "after": "9ec5841cacccccf4",
+   "date": 1151876429012
+  },
+  {
+   "type": "add",
+   "id": "c9462774b8f7028f",
+   "item": {
+    "type": "markdown",
+    "id": "c9462774b8f7028f",
+    "text": "A [[WikiWikiWeb]] is meant to be fast and easy to edit. It has very simple markup that you can read about in [[TextFormattingRules]]."
+   },
+   "after": "9e247aa0624cd11d",
+   "date": 1151876429013
+  },
+  {
+   "type": "add",
+   "id": "8e8212912a1ea84e",
+   "item": {
+    "type": "markdown",
+    "id": "8e8212912a1ea84e",
+    "text": "---"
+   },
+   "after": "c9462774b8f7028f",
+   "date": 1151876429014
+  },
+  {
+   "type": "add",
+   "id": "f0c833b12749da36",
+   "item": {
+    "type": "markdown",
+    "id": "f0c833b12749da36",
+    "text": "If you don't like the size of the text editing window you get, you can change it. See UserPreferences."
+   },
+   "after": "8e8212912a1ea84e",
+   "date": 1151876429015
+  },
+  {
+   "type": "add",
+   "id": "3c881914aaa88d72",
+   "item": {
+    "type": "markdown",
+    "id": "3c881914aaa88d72",
+    "text": "---"
+   },
+   "after": "f0c833b12749da36",
+   "date": 1151876429016
+  },
+  {
+   "type": "add",
+   "id": "82e9532a123c6124",
+   "item": {
+    "type": "markdown",
+    "id": "82e9532a123c6124",
+    "text": "PhpWikiDocumentation"
+   },
+   "after": "3c881914aaa88d72",
+   "date": 1151876429017
+  }
+ ]
+}

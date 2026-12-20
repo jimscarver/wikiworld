@@ -1,0 +1,204 @@
+{
+ "title": "WabiSabi",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0e0f9c54a9cf851c",
+   "text": "Since wabi-sabi represents a comprehensive Japanese world view or aesthetic system, it is difficult to explain precisely in western terms.  According to Leonard Koren, wabi-sabi is the most conspicuous and characteristic feature of what we think of as traditional Japanese beauty and it *\"occupies roughly the same position in the Japanese pantheon of aesthetic values as do the Greek ideals of beauty and perfection in the West.\"*"
+  },
+  {
+   "type": "markdown",
+   "id": "fca591599fca4d41",
+   "text": "Wabi-sabi is a beauty of things imperfect, impermanent, and incomplete."
+  },
+  {
+   "type": "markdown",
+   "id": "0e8725d54775b5ab",
+   "text": "It is the beauty of things modest and humble."
+  },
+  {
+   "type": "markdown",
+   "id": "8a33bc433ef90a80",
+   "text": "It is the beauty of things unconventional."
+  },
+  {
+   "type": "markdown",
+   "id": "7f4b9ab50385a9f8",
+   "text": "The concepts of wabi-sabi correlate with the concepts of Zen Buddhism, as the first Japanese involved with wabi-sabi were tea masters, priests, and monks who practiced Zen. Zen Buddhism originated in India, traveled to China in the 6th century, and was first introduced in Japan around the 12th century. Zen emphasizes *\"direct, intuitive insight into transcendental truth beyond all intellectual conception.\"* At the core of wabi-sabi is the importance of transcending ways of looking and thinking about things/existence."
+  },
+  {
+   "type": "markdown",
+   "id": "31888a08a5368a15",
+   "text": "- All things are impermanent\n- All things are imperfect\n- All things are incomplete"
+  },
+  {
+   "type": "markdown",
+   "id": "8fea43d90a767a93",
+   "text": "Material characteristics of wabi-sabi:"
+  },
+  {
+   "type": "markdown",
+   "id": "d9777ee124ad0894",
+   "text": "- suggestion of natural process\n- irregular\n- intimate\n- unpretentious\n- earthy\n- simple"
+  },
+  {
+   "type": "markdown",
+   "id": "c430d881ef6507ac",
+   "text": "For more about wabi-sabi, see [http://www.art.unt.edu/ntieva/artcurr/japan/wabisabi.htm http://www.art.unt.edu/ntieva/artcurr/japan/wabisabi.htm]."
+  },
+  {
+   "type": "markdown",
+   "id": "11db2263ede0b624",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "5f64e64f40585984",
+   "text": "PhpWikiDocumentation"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WabiSabi",
+    "story": []
+   },
+   "date": 1151876444000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0e0f9c54a9cf851c",
+   "item": {
+    "type": "markdown",
+    "id": "0e0f9c54a9cf851c",
+    "text": "Since wabi-sabi represents a comprehensive Japanese world view or aesthetic system, it is difficult to explain precisely in western terms.  According to Leonard Koren, wabi-sabi is the most conspicuous and characteristic feature of what we think of as traditional Japanese beauty and it *\"occupies roughly the same position in the Japanese pantheon of aesthetic values as do the Greek ideals of beauty and perfection in the West.\"*"
+   },
+   "date": 1151876444001
+  },
+  {
+   "type": "add",
+   "id": "fca591599fca4d41",
+   "item": {
+    "type": "markdown",
+    "id": "fca591599fca4d41",
+    "text": "Wabi-sabi is a beauty of things imperfect, impermanent, and incomplete."
+   },
+   "after": "0e0f9c54a9cf851c",
+   "date": 1151876444002
+  },
+  {
+   "type": "add",
+   "id": "0e8725d54775b5ab",
+   "item": {
+    "type": "markdown",
+    "id": "0e8725d54775b5ab",
+    "text": "It is the beauty of things modest and humble."
+   },
+   "after": "fca591599fca4d41",
+   "date": 1151876444003
+  },
+  {
+   "type": "add",
+   "id": "8a33bc433ef90a80",
+   "item": {
+    "type": "markdown",
+    "id": "8a33bc433ef90a80",
+    "text": "It is the beauty of things unconventional."
+   },
+   "after": "0e8725d54775b5ab",
+   "date": 1151876444004
+  },
+  {
+   "type": "add",
+   "id": "7f4b9ab50385a9f8",
+   "item": {
+    "type": "markdown",
+    "id": "7f4b9ab50385a9f8",
+    "text": "The concepts of wabi-sabi correlate with the concepts of Zen Buddhism, as the first Japanese involved with wabi-sabi were tea masters, priests, and monks who practiced Zen. Zen Buddhism originated in India, traveled to China in the 6th century, and was first introduced in Japan around the 12th century. Zen emphasizes *\"direct, intuitive insight into transcendental truth beyond all intellectual conception.\"* At the core of wabi- sabi is the importance of transcending ways of looking and thinking about things/existence."
+   },
+   "after": "8a33bc433ef90a80",
+   "date": 1151876444005
+  },
+  {
+   "type": "add",
+   "id": "31888a08a5368a15",
+   "item": {
+    "type": "markdown",
+    "id": "31888a08a5368a15",
+    "text": "- All things are impermanent\n- All things are imperfect\n- All things are incomplete"
+   },
+   "after": "7f4b9ab50385a9f8",
+   "date": 1151876444006
+  },
+  {
+   "type": "add",
+   "id": "8fea43d90a767a93",
+   "item": {
+    "type": "markdown",
+    "id": "8fea43d90a767a93",
+    "text": "Material characteristics of wabi-sabi:"
+   },
+   "after": "31888a08a5368a15",
+   "date": 1151876444007
+  },
+  {
+   "type": "add",
+   "id": "d9777ee124ad0894",
+   "item": {
+    "type": "markdown",
+    "id": "d9777ee124ad0894",
+    "text": "- suggestion of natural process\n- irregular\n- intimate\n- unpretentious\n- earthy\n- simple"
+   },
+   "after": "8fea43d90a767a93",
+   "date": 1151876444008
+  },
+  {
+   "type": "add",
+   "id": "c430d881ef6507ac",
+   "item": {
+    "type": "markdown",
+    "id": "c430d881ef6507ac",
+    "text": "For more about wabi-sabi, see [http://www.art.unt.edu/ntieva/artcurr/japan/wabisabi.htm http://www.art.unt.edu/ntieva/artcurr/japan/wabisabi.htm]."
+   },
+   "after": "d9777ee124ad0894",
+   "date": 1151876444009
+  },
+  {
+   "type": "add",
+   "id": "11db2263ede0b624",
+   "item": {
+    "type": "markdown",
+    "id": "11db2263ede0b624",
+    "text": "---"
+   },
+   "after": "c430d881ef6507ac",
+   "date": 1151876444010
+  },
+  {
+   "type": "add",
+   "id": "5f64e64f40585984",
+   "item": {
+    "type": "markdown",
+    "id": "5f64e64f40585984",
+    "text": "PhpWikiDocumentation"
+   },
+   "after": "11db2263ede0b624",
+   "date": 1151876444011
+  },
+  {
+   "type": "edit",
+   "id": "7f4b9ab50385a9f8",
+   "item": {
+    "type": "markdown",
+    "id": "7f4b9ab50385a9f8",
+    "text": "The concepts of wabi-sabi correlate with the concepts of Zen Buddhism, as the first Japanese involved with wabi-sabi were tea masters, priests, and monks who practiced Zen. Zen Buddhism originated in India, traveled to China in the 6th century, and was first introduced in Japan around the 12th century. Zen emphasizes *\"direct, intuitive insight into transcendental truth beyond all intellectual conception.\"* At the core of wabi-sabi is the importance of transcending ways of looking and thinking about things/existence."
+   },
+   "date": 1153250795000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  }
+ ]
+}

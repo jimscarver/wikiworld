@@ -1,0 +1,64 @@
+{
+ "title": "WikiSmiles",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "10e299c5cbe7dc93",
+   "text": "[[WikiSmiles]] have no cash value, but represent the smile you get saving money and keeping [[WikiWorld]] free."
+  },
+  {
+   "type": "markdown",
+   "id": "d4efcbead9cacb3d",
+   "text": "Smile==== ^_^"
+  },
+  {
+   "type": "markdown",
+   "id": "48813262033f5ecd",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiSmiles",
+    "story": []
+   },
+   "date": 1151876447000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "10e299c5cbe7dc93",
+   "item": {
+    "type": "markdown",
+    "id": "10e299c5cbe7dc93",
+    "text": "[[WikiSmiles]] have no cash value, but represent the smile you get saving money and keeping [[WikiWorld]] free."
+   },
+   "date": 1151876447001
+  },
+  {
+   "type": "add",
+   "id": "d4efcbead9cacb3d",
+   "item": {
+    "type": "markdown",
+    "id": "d4efcbead9cacb3d",
+    "text": "Smile==== ^_^"
+   },
+   "after": "10e299c5cbe7dc93",
+   "date": 1151876447002
+  },
+  {
+   "type": "add",
+   "id": "48813262033f5ecd",
+   "item": {
+    "type": "markdown",
+    "id": "48813262033f5ecd",
+    "text": "## =="
+   },
+   "after": "d4efcbead9cacb3d",
+   "date": 1151876447003
+  }
+ ]
+}

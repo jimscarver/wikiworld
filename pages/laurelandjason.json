@@ -1,0 +1,326 @@
+{
+ "title": "LaurelandJason",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "937dac50e0ec05fa",
+   "text": "[http://www.facebook.com/lwhitescarvercrockett http://www.facebook.com/lwhitescarvercrockett]"
+  },
+  {
+   "type": "markdown",
+   "id": "19eef12a90897fad",
+   "text": "[http://www.facebook.com/profile.php?id=779340967 http://www.facebook.com/profile.php?id=779340967]   (Krista)"
+  },
+  {
+   "type": "markdown",
+   "id": "be530c38acf55c3f",
+   "text": "[http://www.whitescarver.com/images/LandJ/Cute.jpg http://www.whitescarver.com/images/LandJ/Cute.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "882ac6d1dec1c009",
+   "text": "### Click here to download their Http://4himnet.com/jlcrockett/Prayletter12-13-2003.pdf Latest Newsletter(.PDF file)"
+  },
+  {
+   "type": "markdown",
+   "id": "a774fd757d4fe7a5",
+   "text": "### Click here for their Web Site...[http://4himnet.com/jlcrockett http://4himnet.com/jlcrockett]"
+  },
+  {
+   "type": "markdown",
+   "id": "f42d02f12ad34e3b",
+   "text": "### Africa Photo Gallery  [http://www.whitescarver.com/gallery/Mozambique http://www.whitescarver.com/gallery/Mozambique]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "LaurelandJason",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "882ac6d1dec1c009",
+   "item": {
+    "type": "markdown",
+    "id": "882ac6d1dec1c009",
+    "text": "===Click here to download their [http://4himnet.com/jlcrockett/Prayletter12-13-2003.pdf http://4himnet.com/jlcrockett/Prayletter12-13-2003.pdf] Latest Newsletter(.PDF file)"
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "7c43fa4d911e0891",
+   "item": {
+    "type": "markdown",
+    "id": "7c43fa4d911e0891",
+    "text": "## ="
+   },
+   "after": "882ac6d1dec1c009",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "3545103eadcb1109",
+   "item": {
+    "type": "markdown",
+    "id": "3545103eadcb1109",
+    "text": "===Click here for their Web Site...[http://4himnet.com/jlcrockett http://4himnet.com/jlcrockett]"
+   },
+   "after": "7c43fa4d911e0891",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "8c4b0d8709a615ec",
+   "item": {
+    "type": "markdown",
+    "id": "8c4b0d8709a615ec",
+    "text": "## ="
+   },
+   "after": "3545103eadcb1109",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "d5ec67742222ab27",
+   "item": {
+    "type": "markdown",
+    "id": "d5ec67742222ab27",
+    "text": "===Africa Photo Gallery  [http://www.whitescarver.com/gallery/Mozambique http://www.whitescarver.com/gallery/Mozambique]"
+   },
+   "after": "8c4b0d8709a615ec",
+   "date": 1151876433005
+  },
+  {
+   "type": "add",
+   "id": "5ede5619ad55aa75",
+   "item": {
+    "type": "markdown",
+    "id": "5ede5619ad55aa75",
+    "text": "## ="
+   },
+   "after": "d5ec67742222ab27",
+   "date": 1151876433006
+  },
+  {
+   "type": "add",
+   "id": "82fad94c4a8e8726",
+   "item": {
+    "type": "markdown",
+    "id": "82fad94c4a8e8726",
+    "text": "[http://www.whitescarver.com/images/LandJ/Cute.jpg http://www.whitescarver.com/images/LandJ/Cute.jpg]"
+   },
+   "after": "5ede5619ad55aa75",
+   "date": 1151876433007
+  },
+  {
+   "type": "edit",
+   "id": "882ac6d1dec1c009",
+   "item": {
+    "type": "markdown",
+    "id": "882ac6d1dec1c009",
+    "text": "This site is gay.  Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160671489000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "7c43fa4d911e0891",
+   "date": 1160671489001
+  },
+  {
+   "type": "remove",
+   "id": "3545103eadcb1109",
+   "date": 1160671489002
+  },
+  {
+   "type": "remove",
+   "id": "8c4b0d8709a615ec",
+   "date": 1160671489003
+  },
+  {
+   "type": "remove",
+   "id": "d5ec67742222ab27",
+   "date": 1160671489004
+  },
+  {
+   "type": "remove",
+   "id": "5ede5619ad55aa75",
+   "date": 1160671489005
+  },
+  {
+   "type": "remove",
+   "id": "82fad94c4a8e8726",
+   "date": 1160671489006
+  },
+  {
+   "type": "edit",
+   "id": "882ac6d1dec1c009",
+   "item": {
+    "type": "markdown",
+    "id": "882ac6d1dec1c009",
+    "text": "===Click here to download their Http://4himnet.com/jlcrockett/Prayletter12-13-2003.pdf Latest Newsletter(.PDF file)"
+   },
+   "date": 1160679633000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:Admin|Admin]]"
+  },
+  {
+   "type": "add",
+   "id": "a774fd757d4fe7a5",
+   "item": {
+    "type": "markdown",
+    "id": "a774fd757d4fe7a5",
+    "text": "## ="
+   },
+   "after": "882ac6d1dec1c009",
+   "date": 1160679633001
+  },
+  {
+   "type": "add",
+   "id": "f42d02f12ad34e3b",
+   "item": {
+    "type": "markdown",
+    "id": "f42d02f12ad34e3b",
+    "text": "===Click here for their Web Site...[http://4himnet.com/jlcrockett http://4himnet.com/jlcrockett]"
+   },
+   "after": "a774fd757d4fe7a5",
+   "date": 1160679633002
+  },
+  {
+   "type": "add",
+   "id": "9dbdc5506b35e880",
+   "item": {
+    "type": "markdown",
+    "id": "9dbdc5506b35e880",
+    "text": "## ="
+   },
+   "after": "f42d02f12ad34e3b",
+   "date": 1160679633003
+  },
+  {
+   "type": "add",
+   "id": "7fd4eca593b4de11",
+   "item": {
+    "type": "markdown",
+    "id": "7fd4eca593b4de11",
+    "text": "===Africa Photo Gallery  [http://www.whitescarver.com/gallery/Mozambique http://www.whitescarver.com/gallery/Mozambique]"
+   },
+   "after": "9dbdc5506b35e880",
+   "date": 1160679633004
+  },
+  {
+   "type": "add",
+   "id": "6735e5114233be75",
+   "item": {
+    "type": "markdown",
+    "id": "6735e5114233be75",
+    "text": "## ="
+   },
+   "after": "7fd4eca593b4de11",
+   "date": 1160679633005
+  },
+  {
+   "type": "add",
+   "id": "a673b433f180cda8",
+   "item": {
+    "type": "markdown",
+    "id": "a673b433f180cda8",
+    "text": "[http://www.whitescarver.com/images/LandJ/Cute.jpg http://www.whitescarver.com/images/LandJ/Cute.jpg]"
+   },
+   "after": "6735e5114233be75",
+   "date": 1160679633006
+  },
+  {
+   "type": "edit",
+   "id": "882ac6d1dec1c009",
+   "item": {
+    "type": "markdown",
+    "id": "882ac6d1dec1c009",
+    "text": "### Click here to download their Http://4himnet.com/jlcrockett/Prayletter12-13-2003.pdf Latest Newsletter(.PDF file)"
+   },
+   "date": 1258423412000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "a774fd757d4fe7a5",
+   "item": {
+    "type": "markdown",
+    "id": "a774fd757d4fe7a5",
+    "text": "### Click here for their Web Site...[http://4himnet.com/jlcrockett http://4himnet.com/jlcrockett]"
+   },
+   "date": 1258423412001
+  },
+  {
+   "type": "edit",
+   "id": "f42d02f12ad34e3b",
+   "item": {
+    "type": "markdown",
+    "id": "f42d02f12ad34e3b",
+    "text": "### Africa Photo Gallery  [http://www.whitescarver.com/gallery/Mozambique http://www.whitescarver.com/gallery/Mozambique]"
+   },
+   "date": 1258423412002
+  },
+  {
+   "type": "remove",
+   "id": "9dbdc5506b35e880",
+   "date": 1258423412003
+  },
+  {
+   "type": "remove",
+   "id": "7fd4eca593b4de11",
+   "date": 1258423412004
+  },
+  {
+   "type": "remove",
+   "id": "6735e5114233be75",
+   "date": 1258423412005
+  },
+  {
+   "type": "add",
+   "id": "937dac50e0ec05fa",
+   "item": {
+    "type": "markdown",
+    "id": "937dac50e0ec05fa",
+    "text": "[http://www.facebook.com/lwhitescarvercrockett http://www.facebook.com/lwhitescarvercrockett]"
+   },
+   "date": 1258433879000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "19eef12a90897fad",
+   "item": {
+    "type": "markdown",
+    "id": "19eef12a90897fad",
+    "text": "[http://www.facebook.com/profile.php?id=779340967 http://www.facebook.com/profile.php?id=779340967]   (Krista)"
+   },
+   "after": "937dac50e0ec05fa",
+   "date": 1258433879001
+  },
+  {
+   "type": "add",
+   "id": "be530c38acf55c3f",
+   "item": {
+    "type": "markdown",
+    "id": "be530c38acf55c3f",
+    "text": "[http://www.whitescarver.com/images/LandJ/Cute.jpg http://www.whitescarver.com/images/LandJ/Cute.jpg]"
+   },
+   "after": "19eef12a90897fad",
+   "date": 1258433879002
+  },
+  {
+   "type": "remove",
+   "id": "a673b433f180cda8",
+   "date": 1258433879003
+  }
+ ]
+}

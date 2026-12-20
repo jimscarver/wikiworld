@@ -1,0 +1,752 @@
+{
+ "title": "What is the basis of GR ?",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c331ae14a4144914",
+   "text": "For people, who are unfamiliar with GR, i will cover the overall issue with this quick tutorial"
+  },
+  {
+   "type": "markdown",
+   "id": "65b4e84a9cbf59b2",
+   "text": "The origins of GR curved space"
+  },
+  {
+   "type": "markdown",
+   "id": "1e444d81e4b4724d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "f40728a922d143a0",
+   "text": "In special theory of relativity, space-time interval"
+  },
+  {
+   "type": "markdown",
+   "id": "d65470a58fa6be8b",
+   "text": "ds^2 = (cdt)^2 - (dx^2 + dz^2 +dy^2)"
+  },
+  {
+   "type": "markdown",
+   "id": "ec656b28a7a72b6a",
+   "text": "is constant independent of any frame. In his pursuits of theory of gravity, Einstein realized that"
+  },
+  {
+   "type": "markdown",
+   "id": "2bbf9f4217f9d5ac",
+   "text": "ds^2 = (cdt)^2 - (dx^2 + dz^2 +dy^2) Equ(1)"
+  },
+  {
+   "type": "markdown",
+   "id": "acb9a9f770a91f1f",
+   "text": "was inadequate to cover gravity. Instead he turned the boarder generalization of this formula"
+  },
+  {
+   "type": "markdown",
+   "id": "8fe314a61f9a4854",
+   "text": "ds^2 = g_ab x^a x^b = sum_i sum_j g_ij x_i x_j Equ(2)"
+  },
+  {
+   "type": "markdown",
+   "id": "5a416746476ba37a",
+   "text": "This formula is the heart of curved space geometry. Unlike Equ(1), which has only contributions only from dx^2,dy^2,dz^2, Equ(2) has contribution from dx*dy, dz*dy, dy*dx, etc."
+  },
+  {
+   "type": "markdown",
+   "id": "149d10f422c2dd50",
+   "text": "g_ab is called a metric. Roughly speaking, its components are used to compute length of the curve."
+  },
+  {
+   "type": "markdown",
+   "id": "c4a163916a28669b",
+   "text": "In SR, observers disagree on dt,dx,dz,dy components in different frames. However, they all agree on space time interval ds^2. In GR, observers disagree on any of the components of g_ab. However, they all agree with the value of ds^2."
+  },
+  {
+   "type": "markdown",
+   "id": "c28a185331e0c69c",
+   "text": "Origins of Einstein's Geodesic Equation"
+  },
+  {
+   "type": "markdown",
+   "id": "8b75d57bfe40bd4e",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "958584d00872ae6a",
+   "text": "The geodesic equation can be derived from the principle of least action and from the euler lagrange equations. Here's the summary of what these things are, for the curious ones."
+  },
+  {
+   "type": "markdown",
+   "id": "c916e0f429ac9274",
+   "text": "The Lagragrain is defined as K.E - P.E. In classical mechanics,"
+  },
+  {
+   "type": "markdown",
+   "id": "ca3ee1589aa76393",
+   "text": "L = 1/2 m (dx/dt) ^2 - V(x)"
+  },
+  {
+   "type": "markdown",
+   "id": "7ef6894f3947ebb7",
+   "text": "Action S is defined as"
+  },
+  {
+   "type": "markdown",
+   "id": "f6279d8462991ec3",
+   "text": "S = int_[t=a, t=b] L dt"
+  },
+  {
+   "type": "markdown",
+   "id": "3c3fc30699633f93",
+   "text": "According to principle of least action, the particle will travel a path the minimizes L. From the principle, you ger euler-lagrange equations."
+  },
+  {
+   "type": "markdown",
+   "id": "5b1209bf26f30f7d",
+   "text": "@L/@q - d/dt(@L/@p) = 0"
+  },
+  {
+   "type": "markdown",
+   "id": "e59442acc22ab7cf",
+   "text": "Here q is the generalized position coordinate and p is the generalized momentum coordinate"
+  },
+  {
+   "type": "markdown",
+   "id": "86270124dd4960a1",
+   "text": "In our classical case, q = x, p = dx/dt"
+  },
+  {
+   "type": "markdown",
+   "id": "01d65a8c6fa79776",
+   "text": "@L/@x = -@/@x V(x) From @L/@p = m (dx/dt), d/dt( @L/@p) = m d^2 x/dt^2"
+  },
+  {
+   "type": "markdown",
+   "id": "a8f7eae3e9607ce4",
+   "text": "m d^2 x/dt^2 = - @/@x V(x)"
+  },
+  {
+   "type": "markdown",
+   "id": "278a2b9575009d0f",
+   "text": "This is Netwon's famous 2nd law. This is naturally derived from principle of least action."
+  },
+  {
+   "type": "markdown",
+   "id": "8f537e94a6fc2710",
+   "text": "Einstien's geodesic equation can be derived by assuming"
+  },
+  {
+   "type": "markdown",
+   "id": "76885c27a1f33480",
+   "text": "L = sqrt( g_ab d_x^a /dlamda d_x^b/ dlamda )"
+  },
+  {
+   "type": "markdown",
+   "id": "ee8ea84befc3cf19",
+   "text": "where lamda is some form of proper time"
+  },
+  {
+   "type": "markdown",
+   "id": "3c1a9847b9e7cd6a",
+   "text": "In a way, g_ab are actually a measure of gravitional potential and a body travels along a line of least resistances. Moroever, a body travels along a path that minimizes the metric g_ab."
+  },
+  {
+   "type": "markdown",
+   "id": "a9b04a61720b3299",
+   "text": "Origins of the Field Equation"
+  },
+  {
+   "type": "markdown",
+   "id": "00142828cb177ce8",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "f95b644db9d2d8a7",
+   "text": "Guv = Ruv - (1/2)Rguv"
+  },
+  {
+   "type": "markdown",
+   "id": "36e487260a5e9330",
+   "text": "where R is the ricci tensor, R is the radius of curvature and guv our metric."
+  },
+  {
+   "type": "markdown",
+   "id": "43bf2f6502c77b98",
+   "text": "Although i wouldnt say i fully understand where this comes from, Hilbert derived it also from the principle of least action."
+  },
+  {
+   "type": "markdown",
+   "id": "e71efa170d00e7b2",
+   "text": "Hilbert's action = sqrt(-g)R"
+  },
+  {
+   "type": "markdown",
+   "id": "55341fd7c982c64c",
+   "text": "where g is determinant of the metric matrix g_uv. Btw, compare this to volume element of the Jacobian transformations"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "What is the basis of GR ?",
+    "story": []
+   },
+   "date": 1151876445000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c331ae14a4144914",
+   "item": {
+    "type": "markdown",
+    "id": "c331ae14a4144914",
+    "text": "For people, who are unfamilar with GR, i will cover the overall issue with this quick tutorial"
+   },
+   "date": 1151876445001
+  },
+  {
+   "type": "add",
+   "id": "65b4e84a9cbf59b2",
+   "item": {
+    "type": "markdown",
+    "id": "65b4e84a9cbf59b2",
+    "text": "The orgins of GR curved space"
+   },
+   "after": "c331ae14a4144914",
+   "date": 1151876445002
+  },
+  {
+   "type": "add",
+   "id": "1e444d81e4b4724d",
+   "item": {
+    "type": "markdown",
+    "id": "1e444d81e4b4724d",
+    "text": "---"
+   },
+   "after": "65b4e84a9cbf59b2",
+   "date": 1151876445003
+  },
+  {
+   "type": "add",
+   "id": "f40728a922d143a0",
+   "item": {
+    "type": "markdown",
+    "id": "f40728a922d143a0",
+    "text": "In special theory of relativity, space-time interval"
+   },
+   "after": "1e444d81e4b4724d",
+   "date": 1151876445004
+  },
+  {
+   "type": "add",
+   "id": "d65470a58fa6be8b",
+   "item": {
+    "type": "markdown",
+    "id": "d65470a58fa6be8b",
+    "text": "ds^2 = (cdt)^2 - (dx^2 + dz^2 +dy^2)"
+   },
+   "after": "f40728a922d143a0",
+   "date": 1151876445005
+  },
+  {
+   "type": "add",
+   "id": "ec656b28a7a72b6a",
+   "item": {
+    "type": "markdown",
+    "id": "ec656b28a7a72b6a",
+    "text": "is constant independent of any frame. In his persuits of theory of gravity, Einstien realized that"
+   },
+   "after": "d65470a58fa6be8b",
+   "date": 1151876445006
+  },
+  {
+   "type": "add",
+   "id": "2bbf9f4217f9d5ac",
+   "item": {
+    "type": "markdown",
+    "id": "2bbf9f4217f9d5ac",
+    "text": "ds^2 = (cdt)^2 - (dx^2 + dz^2 +dy^2) Equ(1)"
+   },
+   "after": "ec656b28a7a72b6a",
+   "date": 1151876445007
+  },
+  {
+   "type": "add",
+   "id": "acb9a9f770a91f1f",
+   "item": {
+    "type": "markdown",
+    "id": "acb9a9f770a91f1f",
+    "text": "was inadequeate to cover gravity. Instead he turned the boarder generalization of this formula"
+   },
+   "after": "2bbf9f4217f9d5ac",
+   "date": 1151876445008
+  },
+  {
+   "type": "add",
+   "id": "8fe314a61f9a4854",
+   "item": {
+    "type": "markdown",
+    "id": "8fe314a61f9a4854",
+    "text": "ds^2 <code> g*ab x^a x^b </code> sum*i sum*j g*ij x*i x*j Equ(2)"
+   },
+   "after": "acb9a9f770a91f1f",
+   "date": 1151876445009
+  },
+  {
+   "type": "add",
+   "id": "5a416746476ba37a",
+   "item": {
+    "type": "markdown",
+    "id": "5a416746476ba37a",
+    "text": "This formula is the heart of curved space geometry. Unlike Equ(1), which has only contributions only from dx^2,dy^2,dz^2, Equ(2) has contribution from dx*dy, dz**dy, dy**dx, etc."
+   },
+   "after": "8fe314a61f9a4854",
+   "date": 1151876445010
+  },
+  {
+   "type": "add",
+   "id": "149d10f422c2dd50",
+   "item": {
+    "type": "markdown",
+    "id": "149d10f422c2dd50",
+    "text": "g_ab is called a metric. Roughly speaking, its components are used to compute length of the curve."
+   },
+   "after": "5a416746476ba37a",
+   "date": 1151876445011
+  },
+  {
+   "type": "add",
+   "id": "c4a163916a28669b",
+   "item": {
+    "type": "markdown",
+    "id": "c4a163916a28669b",
+    "text": "In SR, observers disagree on dt,dx,dz,dy components in different frames. However, they all agree on space time interval ds^2. In GR, observers disagree on any of the components of g_ab. However, they all agree with the value of ds^2."
+   },
+   "after": "149d10f422c2dd50",
+   "date": 1151876445012
+  },
+  {
+   "type": "add",
+   "id": "c28a185331e0c69c",
+   "item": {
+    "type": "markdown",
+    "id": "c28a185331e0c69c",
+    "text": "---"
+   },
+   "after": "c4a163916a28669b",
+   "date": 1151876445013
+  },
+  {
+   "type": "add",
+   "id": "3f2bdcbcdaf14d1f",
+   "item": {
+    "type": "markdown",
+    "id": "3f2bdcbcdaf14d1f",
+    "text": "Origins of Einstien's Geodesic Equation"
+   },
+   "after": "c28a185331e0c69c",
+   "date": 1151876445014
+  },
+  {
+   "type": "add",
+   "id": "8b75d57bfe40bd4e",
+   "item": {
+    "type": "markdown",
+    "id": "8b75d57bfe40bd4e",
+    "text": "---"
+   },
+   "after": "3f2bdcbcdaf14d1f",
+   "date": 1151876445015
+  },
+  {
+   "type": "add",
+   "id": "958584d00872ae6a",
+   "item": {
+    "type": "markdown",
+    "id": "958584d00872ae6a",
+    "text": "The geodesic equation can be derived from the principle of least action and from the euler lagrange equations. Here's the summary of what these things are, for the curious ones."
+   },
+   "after": "8b75d57bfe40bd4e",
+   "date": 1151876445016
+  },
+  {
+   "type": "add",
+   "id": "c916e0f429ac9274",
+   "item": {
+    "type": "markdown",
+    "id": "c916e0f429ac9274",
+    "text": "The Lagragrain is defined as K.E - P.E. In classical mechanics,"
+   },
+   "after": "958584d00872ae6a",
+   "date": 1151876445017
+  },
+  {
+   "type": "add",
+   "id": "ca3ee1589aa76393",
+   "item": {
+    "type": "markdown",
+    "id": "ca3ee1589aa76393",
+    "text": "L = 1/2 m (dx/dt) ^2 - V(x)"
+   },
+   "after": "c916e0f429ac9274",
+   "date": 1151876445018
+  },
+  {
+   "type": "add",
+   "id": "7ef6894f3947ebb7",
+   "item": {
+    "type": "markdown",
+    "id": "7ef6894f3947ebb7",
+    "text": "Action S is defined as"
+   },
+   "after": "ca3ee1589aa76393",
+   "date": 1151876445019
+  },
+  {
+   "type": "add",
+   "id": "f6279d8462991ec3",
+   "item": {
+    "type": "markdown",
+    "id": "f6279d8462991ec3",
+    "text": "S <code> int_T</code>a, t=b L dt"
+   },
+   "after": "7ef6894f3947ebb7",
+   "date": 1151876445020
+  },
+  {
+   "type": "add",
+   "id": "3c3fc30699633f93",
+   "item": {
+    "type": "markdown",
+    "id": "3c3fc30699633f93",
+    "text": "According to principle of least action, the particle will travel a path the minimizes L. From the principle, you ger euler-lagrange equations."
+   },
+   "after": "f6279d8462991ec3",
+   "date": 1151876445021
+  },
+  {
+   "type": "add",
+   "id": "5b1209bf26f30f7d",
+   "item": {
+    "type": "markdown",
+    "id": "5b1209bf26f30f7d",
+    "text": "@L/@q - d/dt(@L/@p) = 0"
+   },
+   "after": "3c3fc30699633f93",
+   "date": 1151876445022
+  },
+  {
+   "type": "add",
+   "id": "e59442acc22ab7cf",
+   "item": {
+    "type": "markdown",
+    "id": "e59442acc22ab7cf",
+    "text": "Here q is the generalized position coordinate and p is the generalized momentum coordinate"
+   },
+   "after": "5b1209bf26f30f7d",
+   "date": 1151876445023
+  },
+  {
+   "type": "add",
+   "id": "86270124dd4960a1",
+   "item": {
+    "type": "markdown",
+    "id": "86270124dd4960a1",
+    "text": "In our classical case, q <code> x, p </code> dx/dt"
+   },
+   "after": "e59442acc22ab7cf",
+   "date": 1151876445024
+  },
+  {
+   "type": "add",
+   "id": "01d65a8c6fa79776",
+   "item": {
+    "type": "markdown",
+    "id": "01d65a8c6fa79776",
+    "text": "@L/@x = -@/@x V(x) From @L/@p <code> m (dx/dt), d/dt( @L/@p) </code> m d^2 x/dt^2"
+   },
+   "after": "86270124dd4960a1",
+   "date": 1151876445025
+  },
+  {
+   "type": "add",
+   "id": "a8f7eae3e9607ce4",
+   "item": {
+    "type": "markdown",
+    "id": "a8f7eae3e9607ce4",
+    "text": "m d^2 x/dt^2 = - @/@x V(x)"
+   },
+   "after": "01d65a8c6fa79776",
+   "date": 1151876445026
+  },
+  {
+   "type": "add",
+   "id": "278a2b9575009d0f",
+   "item": {
+    "type": "markdown",
+    "id": "278a2b9575009d0f",
+    "text": "This is Netwon's famous 2nd law. This is naturally derived from principle of least action."
+   },
+   "after": "a8f7eae3e9607ce4",
+   "date": 1151876445027
+  },
+  {
+   "type": "add",
+   "id": "8f537e94a6fc2710",
+   "item": {
+    "type": "markdown",
+    "id": "8f537e94a6fc2710",
+    "text": "Einstien's geodesic equation can be derived by assuming"
+   },
+   "after": "278a2b9575009d0f",
+   "date": 1151876445028
+  },
+  {
+   "type": "add",
+   "id": "76885c27a1f33480",
+   "item": {
+    "type": "markdown",
+    "id": "76885c27a1f33480",
+    "text": "L = sqrt( g*ab d*x^a /dlamda d_x^b/ dlamda )"
+   },
+   "after": "8f537e94a6fc2710",
+   "date": 1151876445029
+  },
+  {
+   "type": "add",
+   "id": "ee8ea84befc3cf19",
+   "item": {
+    "type": "markdown",
+    "id": "ee8ea84befc3cf19",
+    "text": "where lamda is some form of proper time"
+   },
+   "after": "76885c27a1f33480",
+   "date": 1151876445030
+  },
+  {
+   "type": "add",
+   "id": "3c1a9847b9e7cd6a",
+   "item": {
+    "type": "markdown",
+    "id": "3c1a9847b9e7cd6a",
+    "text": "In a way, g_ab are actually a measure of gravitional potential and a body travels along a line of least resistances. Moroever, a body travels along a path that minimizes the metric g_ab."
+   },
+   "after": "ee8ea84befc3cf19",
+   "date": 1151876445031
+  },
+  {
+   "type": "add",
+   "id": "3090563b38fa59cc",
+   "item": {
+    "type": "markdown",
+    "id": "3090563b38fa59cc",
+    "text": "---"
+   },
+   "after": "3c1a9847b9e7cd6a",
+   "date": 1151876445032
+  },
+  {
+   "type": "add",
+   "id": "a9b04a61720b3299",
+   "item": {
+    "type": "markdown",
+    "id": "a9b04a61720b3299",
+    "text": "Origins of the Field Equation"
+   },
+   "after": "3090563b38fa59cc",
+   "date": 1151876445033
+  },
+  {
+   "type": "add",
+   "id": "00142828cb177ce8",
+   "item": {
+    "type": "markdown",
+    "id": "00142828cb177ce8",
+    "text": "---"
+   },
+   "after": "a9b04a61720b3299",
+   "date": 1151876445034
+  },
+  {
+   "type": "add",
+   "id": "f95b644db9d2d8a7",
+   "item": {
+    "type": "markdown",
+    "id": "f95b644db9d2d8a7",
+    "text": "Guv = Ruv - (1/2)Rguv"
+   },
+   "after": "00142828cb177ce8",
+   "date": 1151876445035
+  },
+  {
+   "type": "add",
+   "id": "36e487260a5e9330",
+   "item": {
+    "type": "markdown",
+    "id": "36e487260a5e9330",
+    "text": "where R is the ricci tensor, R is the radius of curvature and guv our metric."
+   },
+   "after": "f95b644db9d2d8a7",
+   "date": 1151876445036
+  },
+  {
+   "type": "add",
+   "id": "43bf2f6502c77b98",
+   "item": {
+    "type": "markdown",
+    "id": "43bf2f6502c77b98",
+    "text": "Although i wouldnt say i fully understand where this comes from, Hilbert derived it also from the principle of least action."
+   },
+   "after": "36e487260a5e9330",
+   "date": 1151876445037
+  },
+  {
+   "type": "add",
+   "id": "e71efa170d00e7b2",
+   "item": {
+    "type": "markdown",
+    "id": "e71efa170d00e7b2",
+    "text": "Hilbert's action = sqrt(-g)R"
+   },
+   "after": "43bf2f6502c77b98",
+   "date": 1151876445038
+  },
+  {
+   "type": "add",
+   "id": "55341fd7c982c64c",
+   "item": {
+    "type": "markdown",
+    "id": "55341fd7c982c64c",
+    "text": "where g is determinant of the metric matrix g_uv. Btw, compare this to volume element of the Jacobian transformations"
+   },
+   "after": "e71efa170d00e7b2",
+   "date": 1151876445039
+  },
+  {
+   "type": "edit",
+   "id": "c331ae14a4144914",
+   "item": {
+    "type": "markdown",
+    "id": "c331ae14a4144914",
+    "text": "For people, who are unfamiliar with GR, i will cover the overall issue with this quick tutorial"
+   },
+   "date": 1157377108000,
+   "author": "KenSchry",
+   "summary": "restoring page not converted in original port"
+  },
+  {
+   "type": "edit",
+   "id": "65b4e84a9cbf59b2",
+   "item": {
+    "type": "markdown",
+    "id": "65b4e84a9cbf59b2",
+    "text": "The origins of GR curved space"
+   },
+   "date": 1157377108001
+  },
+  {
+   "type": "edit",
+   "id": "ec656b28a7a72b6a",
+   "item": {
+    "type": "markdown",
+    "id": "ec656b28a7a72b6a",
+    "text": "is constant independent of any frame. In his pursuits of theory of gravity, Einstein realized that"
+   },
+   "date": 1157377108002
+  },
+  {
+   "type": "edit",
+   "id": "acb9a9f770a91f1f",
+   "item": {
+    "type": "markdown",
+    "id": "acb9a9f770a91f1f",
+    "text": "was inadequate to cover gravity. Instead he turned the boarder generalization of this formula"
+   },
+   "date": 1157377108003
+  },
+  {
+   "type": "edit",
+   "id": "8fe314a61f9a4854",
+   "item": {
+    "type": "markdown",
+    "id": "8fe314a61f9a4854",
+    "text": "ds^2 = g_ab x^a x^b = sum_i sum_j g_ij x_i x_j Equ(2)"
+   },
+   "date": 1157377108004
+  },
+  {
+   "type": "edit",
+   "id": "5a416746476ba37a",
+   "item": {
+    "type": "markdown",
+    "id": "5a416746476ba37a",
+    "text": "This formula is the heart of curved space geometry. Unlike Equ(1), which has only contributions only from dx^2,dy^2,dz^2, Equ(2) has contribution from dx*dy, dz*dy, dy*dx, etc."
+   },
+   "date": 1157377108005
+  },
+  {
+   "type": "edit",
+   "id": "c28a185331e0c69c",
+   "item": {
+    "type": "markdown",
+    "id": "c28a185331e0c69c",
+    "text": "Origins of Einstein's Geodesic Equation"
+   },
+   "date": 1157377108006
+  },
+  {
+   "type": "remove",
+   "id": "3f2bdcbcdaf14d1f",
+   "date": 1157377108007
+  },
+  {
+   "type": "edit",
+   "id": "f6279d8462991ec3",
+   "item": {
+    "type": "markdown",
+    "id": "f6279d8462991ec3",
+    "text": "S = int_[t=a, t=b] L dt"
+   },
+   "date": 1157377108008
+  },
+  {
+   "type": "edit",
+   "id": "86270124dd4960a1",
+   "item": {
+    "type": "markdown",
+    "id": "86270124dd4960a1",
+    "text": "In our classical case, q = x, p = dx/dt"
+   },
+   "date": 1157377108009
+  },
+  {
+   "type": "edit",
+   "id": "01d65a8c6fa79776",
+   "item": {
+    "type": "markdown",
+    "id": "01d65a8c6fa79776",
+    "text": "@L/@x = -@/@x V(x) From @L/@p = m (dx/dt), d/dt( @L/@p) = m d^2 x/dt^2"
+   },
+   "date": 1157377108010
+  },
+  {
+   "type": "edit",
+   "id": "76885c27a1f33480",
+   "item": {
+    "type": "markdown",
+    "id": "76885c27a1f33480",
+    "text": "L = sqrt( g_ab d_x^a /dlamda d_x^b/ dlamda )"
+   },
+   "date": 1157377108011
+  },
+  {
+   "type": "remove",
+   "id": "3090563b38fa59cc",
+   "date": 1157377108012
+  }
+ ]
+}

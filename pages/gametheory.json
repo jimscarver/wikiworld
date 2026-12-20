@@ -1,0 +1,260 @@
+{
+ "title": "GameTheory",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ec02ab599150e6bc",
+   "text": "Definition from [http://whatis.techtarget.com/definition/0,,sid9_gci803205,00.html http://whatis.techtarget.com/definition/0,,sid9_gci803205,00.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "7d250b67818034a2",
+   "text": "Game theory is a branch of mathematics with direct applications in economics, sociology, and psychology. The theory was first devised by John von Neumann. Later contributions were made by John Nash, A. W. Tucker, and others."
+  },
+  {
+   "type": "markdown",
+   "id": "709168477a458510",
+   "text": "Game-theory research involves studies of the interactions among people or groups of people. Because people make use of an ever-increasing number and variety of technologies to achieve desired ends, game theory can be indirectly applied in practical pursuits such as engineering, information technology, and computer science."
+  },
+  {
+   "type": "markdown",
+   "id": "3245d8cf93af0612",
+   "text": "So-called games can range from simple personal or small group encounters or problems to major confrontations between corporations or superpowers. One of the principal aims of game theory is to determine the optimum strategy for dealing with a given situation or confrontation. This can involve such goals as maximizing one's gains, maximizing the probability that a specific goal can be reached, minimizing one's risks or losses, or inflicting the greatest possible damage on adversaries."
+  },
+  {
+   "type": "markdown",
+   "id": "81e56d4666e11f10",
+   "text": "- [http://william-king.www.drexel.edu/top/eco/game/game.html http://william-king.www.drexel.edu/top/eco/game/game.html]\n- [http://www.gametheorysociety.org/ http://www.gametheorysociety.org/]\n- [http://www.gametheory.net/ http://www.gametheory.net/]"
+  },
+  {
+   "type": "markdown",
+   "id": "0dae11985c82428b",
+   "text": "## Sea Also"
+  },
+  {
+   "type": "markdown",
+   "id": "20b68cc98b282639",
+   "text": "See also: [[EvolutionaryGameTheory]], [[ZeroSumGame]]"
+  },
+  {
+   "type": "markdown",
+   "id": "aa18ef761dcf94cd",
+   "text": "## Pages that refer to [[GameTheory]]"
+  },
+  {
+   "type": "markdown",
+   "id": "182880f9d7760f2e",
+   "text": "Click here."
+  },
+  {
+   "type": "markdown",
+   "id": "c18aceed94d9e580",
+   "text": "( was: <?plugin BackLinks noheader=1 ?> )"
+  },
+  {
+   "type": "markdown",
+   "id": "de1e5362a0f70c61",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "49bb676dd3b94774",
+   "text": "Categories: TourOfWikiWorld"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "GameTheory",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ec02ab599150e6bc",
+   "item": {
+    "type": "markdown",
+    "id": "ec02ab599150e6bc",
+    "text": "Definition from [http://whatis.techtarget.com/definition/0,,sid9_gci803205,00.html http://whatis.techtarget.com/definition/0,,sid9_gci803205,00.html]"
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "7d250b67818034a2",
+   "item": {
+    "type": "markdown",
+    "id": "7d250b67818034a2",
+    "text": "Game theory is a branch of mathematics with direct applications in economics, sociology, and psychology. The theory was first devised by John von Neumann. Later contributions were made by John Nash, A. W. Tucker, and others."
+   },
+   "after": "ec02ab599150e6bc",
+   "date": 1151876428002
+  },
+  {
+   "type": "add",
+   "id": "709168477a458510",
+   "item": {
+    "type": "markdown",
+    "id": "709168477a458510",
+    "text": "Game-theory research involves studies of the interactions among people or groups of people. Because people make use of an ever-increasing number and variety of technologies to achieve desired ends, game theory can be indirectly applied in practical pursuits such as engineering, information technology, and computer science."
+   },
+   "after": "7d250b67818034a2",
+   "date": 1151876428003
+  },
+  {
+   "type": "add",
+   "id": "3245d8cf93af0612",
+   "item": {
+    "type": "markdown",
+    "id": "3245d8cf93af0612",
+    "text": "So-called games can range from simple personal or small group encounters or problems to major confrontations between corporations or superpowers. One of the principal aims of game theory is to determine the optimum strategy for dealing with a given situation or confrontation. This can involve such goals as maximizing one's gains, maximizing the probability that a specific goal can be reached, minimizing one's risks or losses, or inflicting the greatest possible damage on adversaries."
+   },
+   "after": "709168477a458510",
+   "date": 1151876428004
+  },
+  {
+   "type": "add",
+   "id": "81e56d4666e11f10",
+   "item": {
+    "type": "markdown",
+    "id": "81e56d4666e11f10",
+    "text": "- [http://william-king.www.drexel.edu/top/eco/game/game.html http://william-king.www.drexel.edu/top/eco/game/game.html]\n- [http://www.gametheorysociety.org/ http://www.gametheorysociety.org/]\n- [http://www.gametheory.net/ http://www.gametheory.net/]"
+   },
+   "after": "3245d8cf93af0612",
+   "date": 1151876428005
+  },
+  {
+   "type": "add",
+   "id": "0dae11985c82428b",
+   "item": {
+    "type": "markdown",
+    "id": "0dae11985c82428b",
+    "text": "See [[EvolutionaryGameTheory]], [[ZeroSumGame]]"
+   },
+   "after": "81e56d4666e11f10",
+   "date": 1151876428006
+  },
+  {
+   "type": "add",
+   "id": "20b68cc98b282639",
+   "item": {
+    "type": "markdown",
+    "id": "20b68cc98b282639",
+    "text": "====Pages that refer to [[GameTheory]]"
+   },
+   "after": "0dae11985c82428b",
+   "date": 1151876428007
+  },
+  {
+   "type": "add",
+   "id": "aa18ef761dcf94cd",
+   "item": {
+    "type": "markdown",
+    "id": "aa18ef761dcf94cd",
+    "text": "## =="
+   },
+   "after": "20b68cc98b282639",
+   "date": 1151876428008
+  },
+  {
+   "type": "add",
+   "id": "182880f9d7760f2e",
+   "item": {
+    "type": "markdown",
+    "id": "182880f9d7760f2e",
+    "text": "<?plugin BackLinks noheader|||=1 ?>"
+   },
+   "after": "aa18ef761dcf94cd",
+   "date": 1151876428009
+  },
+  {
+   "type": "add",
+   "id": "c18aceed94d9e580",
+   "item": {
+    "type": "markdown",
+    "id": "c18aceed94d9e580",
+    "text": "[[TourOfWikiWorld]]"
+   },
+   "after": "182880f9d7760f2e",
+   "date": 1151876428010
+  },
+  {
+   "type": "edit",
+   "id": "0dae11985c82428b",
+   "item": {
+    "type": "markdown",
+    "id": "0dae11985c82428b",
+    "text": "## Sea Also"
+   },
+   "date": 1153252133000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "20b68cc98b282639",
+   "item": {
+    "type": "markdown",
+    "id": "20b68cc98b282639",
+    "text": "See also: [[EvolutionaryGameTheory]], [[ZeroSumGame]]"
+   },
+   "date": 1153252133001
+  },
+  {
+   "type": "edit",
+   "id": "aa18ef761dcf94cd",
+   "item": {
+    "type": "markdown",
+    "id": "aa18ef761dcf94cd",
+    "text": "## Pages that refer to [[GameTheory]]"
+   },
+   "date": 1153252133002
+  },
+  {
+   "type": "edit",
+   "id": "182880f9d7760f2e",
+   "item": {
+    "type": "markdown",
+    "id": "182880f9d7760f2e",
+    "text": "Click here."
+   },
+   "date": 1153252133003
+  },
+  {
+   "type": "edit",
+   "id": "c18aceed94d9e580",
+   "item": {
+    "type": "markdown",
+    "id": "c18aceed94d9e580",
+    "text": "( was: <?plugin BackLinks noheader=1 ?> )"
+   },
+   "date": 1153252133004
+  },
+  {
+   "type": "add",
+   "id": "de1e5362a0f70c61",
+   "item": {
+    "type": "markdown",
+    "id": "de1e5362a0f70c61",
+    "text": "---"
+   },
+   "after": "c18aceed94d9e580",
+   "date": 1153252133005
+  },
+  {
+   "type": "add",
+   "id": "49bb676dd3b94774",
+   "item": {
+    "type": "markdown",
+    "id": "49bb676dd3b94774",
+    "text": "Categories: TourOfWikiWorld"
+   },
+   "after": "de1e5362a0f70c61",
+   "date": 1153252133006
+  }
+ ]
+}

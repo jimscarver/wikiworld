@@ -1,0 +1,366 @@
+{
+ "title": "RelationalObjects",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "67e71503dce538dc",
+   "text": "## Class: [[ObjectWiki]]"
+  },
+  {
+   "type": "markdown",
+   "id": "127c355a37e73976",
+   "text": "### Class Name: Relational Tables"
+  },
+  {
+   "type": "markdown",
+   "id": "68a04de6af669368",
+   "text": "Description: ADODB defines a simple universal support of most any relational database and has free libraries for most languages."
+  },
+  {
+   "type": "markdown",
+   "id": "1f6f1bcf302e6ada",
+   "text": "#### Interface: ADODB"
+  },
+  {
+   "type": "markdown",
+   "id": "db08f7be546688be",
+   "text": "#### Properties:"
+  },
+  {
+   "type": "markdown",
+   "id": "00be2e8b59ba99db",
+   "text": "- address\n- port\n- login\n- password\n- schema\n- permissions\n- etc."
+  },
+  {
+   "type": "markdown",
+   "id": "5f6af87bb4234cf0",
+   "text": "### Class Name: Table Row"
+  },
+  {
+   "type": "markdown",
+   "id": "94f64554644f65e5",
+   "text": "#### Properties:"
+  },
+  {
+   "type": "markdown",
+   "id": "c2da133454fb323e",
+   "text": "- column names\n- description\n- type\n- value"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RelationalObjects",
+    "story": []
+   },
+   "date": 1151876439000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "67e71503dce538dc",
+   "item": {
+    "type": "markdown",
+    "id": "67e71503dce538dc",
+    "text": "====Class: [[ObjectWiki]]"
+   },
+   "date": 1151876439001
+  },
+  {
+   "type": "add",
+   "id": "127c355a37e73976",
+   "item": {
+    "type": "markdown",
+    "id": "127c355a37e73976",
+    "text": "## =="
+   },
+   "after": "67e71503dce538dc",
+   "date": 1151876439002
+  },
+  {
+   "type": "add",
+   "id": "68a04de6af669368",
+   "item": {
+    "type": "markdown",
+    "id": "68a04de6af669368",
+    "text": "====Class Name: Relational Tables"
+   },
+   "after": "127c355a37e73976",
+   "date": 1151876439003
+  },
+  {
+   "type": "add",
+   "id": "1f6f1bcf302e6ada",
+   "item": {
+    "type": "markdown",
+    "id": "1f6f1bcf302e6ada",
+    "text": "## =="
+   },
+   "after": "68a04de6af669368",
+   "date": 1151876439004
+  },
+  {
+   "type": "add",
+   "id": "db08f7be546688be",
+   "item": {
+    "type": "markdown",
+    "id": "db08f7be546688be",
+    "text": "Description: ADODB defines a simple universal support of most any relational database and has free libraries for most languages. ====Interface: ADODB"
+   },
+   "after": "1f6f1bcf302e6ada",
+   "date": 1151876439005
+  },
+  {
+   "type": "add",
+   "id": "58c83f6c6e0cb72e",
+   "item": {
+    "type": "markdown",
+    "id": "58c83f6c6e0cb72e",
+    "text": "## =="
+   },
+   "after": "db08f7be546688be",
+   "date": 1151876439006
+  },
+  {
+   "type": "add",
+   "id": "60ce2bb73fc94c88",
+   "item": {
+    "type": "markdown",
+    "id": "60ce2bb73fc94c88",
+    "text": "====Properties:"
+   },
+   "after": "58c83f6c6e0cb72e",
+   "date": 1151876439007
+  },
+  {
+   "type": "add",
+   "id": "bdff27c6dcb5d325",
+   "item": {
+    "type": "markdown",
+    "id": "bdff27c6dcb5d325",
+    "text": "## =="
+   },
+   "after": "60ce2bb73fc94c88",
+   "date": 1151876439008
+  },
+  {
+   "type": "add",
+   "id": "00be2e8b59ba99db",
+   "item": {
+    "type": "markdown",
+    "id": "00be2e8b59ba99db",
+    "text": "- address\n- port\n- login\n- password\n- schema\n- permissions\n- etc."
+   },
+   "after": "bdff27c6dcb5d325",
+   "date": 1151876439009
+  },
+  {
+   "type": "add",
+   "id": "5f6af87bb4234cf0",
+   "item": {
+    "type": "markdown",
+    "id": "5f6af87bb4234cf0",
+    "text": "====Class Name: Table Row"
+   },
+   "after": "00be2e8b59ba99db",
+   "date": 1151876439010
+  },
+  {
+   "type": "add",
+   "id": "94f64554644f65e5",
+   "item": {
+    "type": "markdown",
+    "id": "94f64554644f65e5",
+    "text": "## =="
+   },
+   "after": "5f6af87bb4234cf0",
+   "date": 1151876439011
+  },
+  {
+   "type": "add",
+   "id": "868b2074bac05c83",
+   "item": {
+    "type": "markdown",
+    "id": "868b2074bac05c83",
+    "text": "====Properties: column names, description, type, value"
+   },
+   "after": "94f64554644f65e5",
+   "date": 1151876439012
+  },
+  {
+   "type": "add",
+   "id": "2b619bca24bedc00",
+   "item": {
+    "type": "markdown",
+    "id": "2b619bca24bedc00",
+    "text": "## =="
+   },
+   "after": "868b2074bac05c83",
+   "date": 1151876439013
+  },
+  {
+   "type": "edit",
+   "id": "67e71503dce538dc",
+   "item": {
+    "type": "markdown",
+    "id": "67e71503dce538dc",
+    "text": "## Class: [[ObjectWiki]]"
+   },
+   "date": 1153506529000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "127c355a37e73976",
+   "item": {
+    "type": "markdown",
+    "id": "127c355a37e73976",
+    "text": "## = Class Name: Relational Tables"
+   },
+   "date": 1153506529001
+  },
+  {
+   "type": "edit",
+   "id": "68a04de6af669368",
+   "item": {
+    "type": "markdown",
+    "id": "68a04de6af669368",
+    "text": "Description: ADODB defines a simple universal support of most any relational database and has free libraries for most languages."
+   },
+   "date": 1153506529002
+  },
+  {
+   "type": "edit",
+   "id": "1f6f1bcf302e6ada",
+   "item": {
+    "type": "markdown",
+    "id": "1f6f1bcf302e6ada",
+    "text": "### Interface: ADODB"
+   },
+   "date": 1153506529003
+  },
+  {
+   "type": "edit",
+   "id": "db08f7be546688be",
+   "item": {
+    "type": "markdown",
+    "id": "db08f7be546688be",
+    "text": "### Properties:"
+   },
+   "date": 1153506529004
+  },
+  {
+   "type": "remove",
+   "id": "58c83f6c6e0cb72e",
+   "date": 1153506529005
+  },
+  {
+   "type": "remove",
+   "id": "60ce2bb73fc94c88",
+   "date": 1153506529006
+  },
+  {
+   "type": "remove",
+   "id": "bdff27c6dcb5d325",
+   "date": 1153506529007
+  },
+  {
+   "type": "edit",
+   "id": "5f6af87bb4234cf0",
+   "item": {
+    "type": "markdown",
+    "id": "5f6af87bb4234cf0",
+    "text": "## Class Name: Table Row"
+   },
+   "date": 1153506529008
+  },
+  {
+   "type": "edit",
+   "id": "94f64554644f65e5",
+   "item": {
+    "type": "markdown",
+    "id": "94f64554644f65e5",
+    "text": "### Properties: column names, description, type, value"
+   },
+   "date": 1153506529009
+  },
+  {
+   "type": "remove",
+   "id": "868b2074bac05c83",
+   "date": 1153506529010
+  },
+  {
+   "type": "remove",
+   "id": "2b619bca24bedc00",
+   "date": 1153506529011
+  },
+  {
+   "type": "edit",
+   "id": "127c355a37e73976",
+   "item": {
+    "type": "markdown",
+    "id": "127c355a37e73976",
+    "text": "### Class Name: Relational Tables"
+   },
+   "date": 1153506547000,
+   "author": "StarPilot",
+   "summary": "/* Class Name: Relational Tables */ fixed typo"
+  },
+  {
+   "type": "edit",
+   "id": "1f6f1bcf302e6ada",
+   "item": {
+    "type": "markdown",
+    "id": "1f6f1bcf302e6ada",
+    "text": "#### Interface: ADODB"
+   },
+   "date": 1153506657000,
+   "author": "StarPilot",
+   "summary": "Changed section levels"
+  },
+  {
+   "type": "edit",
+   "id": "db08f7be546688be",
+   "item": {
+    "type": "markdown",
+    "id": "db08f7be546688be",
+    "text": "#### Properties:"
+   },
+   "date": 1153506657001
+  },
+  {
+   "type": "edit",
+   "id": "5f6af87bb4234cf0",
+   "item": {
+    "type": "markdown",
+    "id": "5f6af87bb4234cf0",
+    "text": "### Class Name: Table Row"
+   },
+   "date": 1153506657002
+  },
+  {
+   "type": "edit",
+   "id": "94f64554644f65e5",
+   "item": {
+    "type": "markdown",
+    "id": "94f64554644f65e5",
+    "text": "#### Properties:"
+   },
+   "date": 1153506657003
+  },
+  {
+   "type": "add",
+   "id": "c2da133454fb323e",
+   "item": {
+    "type": "markdown",
+    "id": "c2da133454fb323e",
+    "text": "- column names\n- description\n- type\n- value"
+   },
+   "after": "94f64554644f65e5",
+   "date": 1153506657004
+  }
+ ]
+}

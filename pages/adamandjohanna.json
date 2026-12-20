@@ -1,0 +1,96 @@
+{
+ "title": "AdamAndJohanna",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d1a9bd0bcba02622",
+   "text": "[http://www.facebook.com/people/Adam_Whitescarver/1312041175 http://www.facebook.com/people/Adam_Whitescarver/1312041175]"
+  },
+  {
+   "type": "markdown",
+   "id": "2c87f1ea77c5f578",
+   "text": "[http://www.facebook.com/profile.php?id=782099737 http://www.facebook.com/profile.php?id=782099737] Jo"
+  },
+  {
+   "type": "markdown",
+   "id": "b9ebe7bc76ecae1c",
+   "text": "[http://www.whitescarver.com/wiki/index.php/Adam_and_Johanna Wedding]"
+  },
+  {
+   "type": "markdown",
+   "id": "27b86392903a3acf",
+   "text": "[http://www.whitescarver.com/gallery/Johanna-Adam Pics]"
+  },
+  {
+   "type": "markdown",
+   "id": "5ff650b3f6550926",
+   "text": "BACK TO [[WhitescarverFamilyIndex]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AdamAndJohanna",
+    "story": []
+   },
+   "date": 1239546756000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "b9ebe7bc76ecae1c",
+   "item": {
+    "type": "markdown",
+    "id": "b9ebe7bc76ecae1c",
+    "text": "[http://www.whitescarver.com/wiki/index.php/Adam_and_Johanna Wedding]"
+   },
+   "date": 1239546756001
+  },
+  {
+   "type": "add",
+   "id": "27b86392903a3acf",
+   "item": {
+    "type": "markdown",
+    "id": "27b86392903a3acf",
+    "text": "[http://www.whitescarver.com/gallery/Johanna-Adam Pics]"
+   },
+   "after": "b9ebe7bc76ecae1c",
+   "date": 1239546756002
+  },
+  {
+   "type": "add",
+   "id": "5ff650b3f6550926",
+   "item": {
+    "type": "markdown",
+    "id": "5ff650b3f6550926",
+    "text": "BACK TO [[WhitescarverFamilyIndex]]"
+   },
+   "after": "27b86392903a3acf",
+   "date": 1239769881000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "d1a9bd0bcba02622",
+   "item": {
+    "type": "markdown",
+    "id": "d1a9bd0bcba02622",
+    "text": "[http://www.facebook.com/people/Adam_Whitescarver/1312041175 http://www.facebook.com/people/Adam_Whitescarver/1312041175]"
+   },
+   "date": 1258431779000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "2c87f1ea77c5f578",
+   "item": {
+    "type": "markdown",
+    "id": "2c87f1ea77c5f578",
+    "text": "[http://www.facebook.com/profile.php?id=782099737 http://www.facebook.com/profile.php?id=782099737] Jo"
+   },
+   "after": "d1a9bd0bcba02622",
+   "date": 1258431779001
+  }
+ ]
+}

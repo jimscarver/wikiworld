@@ -1,0 +1,108 @@
+{
+ "title": "LightCones",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "26ac0628181e4f41",
+   "text": "A light cone is a [http://www.physics.nyu.edu/courses/V85.0020/node39.html space-time diagram]. [http://www.physics.nyu.edu/courses/V85.0020/img185.png http://www.physics.nyu.edu/courses/V85.0020/img185.png]"
+  },
+  {
+   "type": "markdown",
+   "id": "03ec3bce2b135d10",
+   "text": "A light cone consist of a past cone and future cone joined at the point of the here and now. The past maps the space and time of possible events we can receive (at the speed of light) in the present. The future cone maps the time and space (at the speed of light) we can effect in the future. They are our window of observation and effect. As we move through time and space our cone moves with us, changing our observational window and future possibilities."
+  },
+  {
+   "type": "markdown",
+   "id": "ab9b2634ead1aae9",
+   "text": "Every point in space at any time may be represented by a light cone. But only those cones representing actual participants in the universe can be said to exist. In addition, the cones represent possibilities, the only part of the cones that are actually manifest are the discrete change communication event spikes composed of [[BinaryDifferentials]] that actually occur where the cones of two objects intersect. The event spikes themselves are all that we actually perceive and are sufficient to understand all that we perceive including space and time in [[InformationPhysics]]."
+  },
+  {
+   "type": "markdown",
+   "id": "0c8f77a145b95ca1",
+   "text": "Light cones define a [[ReferenceFrame]] and an independent clock for each observer or participant.  Independent light cones are manifest as object manifest independent ticks of their independent clocks as events or communicating [[BinaryDifferentials]] received and propagated, spikes of existence.  [[TheCaseOfTheElectronCollision]] shows how disagreements manifest independent light cones and [[ReferenceFrame]]s."
+  },
+  {
+   "type": "markdown",
+   "id": "95585b7d4c649e9f",
+   "text": "Although the are disagreements in the microcosmic direction of time between reference frames, the ordering of events for any clock (or participant in our universe) are absolute.  No observer sees any clock going backwards.  This is insured because all received information is annihilated entirely before it is propagated.  Quantum interactions are all or nothing.  Once an event is perceived, it can never be perceived again no matter what your perspective is."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "LightCones",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "26ac0628181e4f41",
+   "item": {
+    "type": "markdown",
+    "id": "26ac0628181e4f41",
+    "text": "A light cone is a [http://www.physics.nyu.edu/courses/V85.0020/node39.html http://www.physics.nyu.edu/courses/V85.0020/node39.html] space-time diagram. [http://www.physics.nyu.edu/courses/V85.0020/img185.png http://www.physics.nyu.edu/courses/V85.0020/img185.png]"
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "03ec3bce2b135d10",
+   "item": {
+    "type": "markdown",
+    "id": "03ec3bce2b135d10",
+    "text": "A light cone consist of a past cone and future cone joined at the point of the here and now. The past maps the space and time of possible events we can receive (at the speed of light) in the present. The future cone maps the time and space (at the speed of light) we can effect in the future. They are our window of observation and effect. As we move through time and space our cone moves with us, changing our observational window and future possibilities."
+   },
+   "after": "26ac0628181e4f41",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "ab9b2634ead1aae9",
+   "item": {
+    "type": "markdown",
+    "id": "ab9b2634ead1aae9",
+    "text": "Every point in space at any time may be represented by a light cone. But only those cones representing actual participants in the universe can be said to exist. In addition, the cones represent possibilities, the only part of the cones that are actually manifest are the discrete change communication event spikes composed of [[BinaryDifferentials]] that actually occur where the cones of two objects intersect. The event spikes themselves are all that we actually perceive and are sufficient to understand all that we perceive including space and time in [[InformationPhysics]]."
+   },
+   "after": "03ec3bce2b135d10",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "0c8f77a145b95ca1",
+   "item": {
+    "type": "markdown",
+    "id": "0c8f77a145b95ca1",
+    "text": "Light cones define a [[ReferenceFrame]] and an independent clock for each observer or participant.  Independent light cones are manifest as object manifest independent ticks of their independent clocks as events or communicating [[BinaryDifferentials]] received and propagated, spikes of existence.  [[TheCaseOfTheElectronCollision]] shows how disagreements manifest independent light cones and [[ReferenceFrame]]s."
+   },
+   "after": "ab9b2634ead1aae9",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "95585b7d4c649e9f",
+   "item": {
+    "type": "markdown",
+    "id": "95585b7d4c649e9f",
+    "text": "Although the are disagreements in the microcosmic direction of time between reference frames, the ordering of events for any clock (or participant in our universe) are absolute.  No observer sees any clock going backwards.  This is insured because all received information is annihilated entirely before it is propagated.  Quantum interactions are all or nothing.  Once an event is perceived, it can never be perceived again no matter what your perspective is."
+   },
+   "after": "0c8f77a145b95ca1",
+   "date": 1151876433005
+  },
+  {
+   "type": "edit",
+   "id": "26ac0628181e4f41",
+   "item": {
+    "type": "markdown",
+    "id": "26ac0628181e4f41",
+    "text": "A light cone is a [http://www.physics.nyu.edu/courses/V85.0020/node39.html space-time diagram]. [http://www.physics.nyu.edu/courses/V85.0020/img185.png http://www.physics.nyu.edu/courses/V85.0020/img185.png]"
+   },
+   "date": 1153176221000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  }
+ ]
+}

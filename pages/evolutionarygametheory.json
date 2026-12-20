@@ -1,0 +1,879 @@
+{
+ "title": "EvolutionaryGameTheory",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d3288fe94da8b27c",
+   "text": "## The Game Theory"
+  },
+  {
+   "type": "markdown",
+   "id": "260f041c75219c04",
+   "text": "Evolutionary [[GameTheory]] addresses the behavior (interaction) of communicating players (objects) at the level of composite systems of populations of players competing for finite resources ([[ZeroSumGame]])."
+  },
+  {
+   "type": "markdown",
+   "id": "d69de30666bd4f75",
+   "text": "In light of [[ANewKindOfScience]], Evolutionary Game Theory can be applied to understanding self emergent order in all dimensions exhibiting the requisit completity that simple rules can manifest in aggregate."
+  },
+  {
+   "type": "markdown",
+   "id": "2979c25684489f12",
+   "text": "As we introduce various players, the outcome, show by simulation is roughly as follows (sciam ref etc?)."
+  },
+  {
+   "type": "markdown",
+   "id": "e6bad8cdbec12e49",
+   "text": "- The AlwaysCooperate and TheBully: after 100 generations TheBully dominates\n- Add TitForTat: tit for tat retaliation thrives at 100 generations but TheBully wins at 200.\n- Add GenerousTitForTat: Forgiving 1/3 of the time pays off at generation 200, but TheBully get revenge at 300.\n- Add [[PavlovsDog]] and TheBully is finally defeated.  Pavlov learns optimal behavior like [[DumbAnimals]] following [[SkinnersLaw]].  It is speculated that he wins by never giving a sucker an even break.  Pavlov will always bully an AlwaysCooperate."
+  },
+  {
+   "type": "markdown",
+   "id": "419aee576a5ec3ba",
+   "text": "The challange in evolutionary game theory is finding what is beyond Pavlov.  We can deduce the answer looking at our own evolution."
+  },
+  {
+   "type": "markdown",
+   "id": "5b5b980875c102a0",
+   "text": "- The hunter gatherer:  defeats pavlov by exploiting his predictability.\n- The farmer herder: beats the hunter by building symbiosis.\n- The monarch: thrives by the power of controled masses.\n- TheMasses:  the monarch is ultimately subserviant to the will of the subjects."
+  },
+  {
+   "type": "markdown",
+   "id": "5a6912af3df28e8a",
+   "text": "The factor of success include:"
+  },
+  {
+   "type": "markdown",
+   "id": "01c7fec727c299c1",
+   "text": "1. SelfSynergy: bully, pavlov, hunter, proton. * Propogation (replication, duplication, communication) * Resiliance (lifetime, robustness, flexibility, immutability) * Self reliance * Self awareness * Self realization * Self actualization"
+  },
+  {
+   "type": "markdown",
+   "id": "7de6bdb904ccaad4",
+   "text": "2. SymbioticSynergy: tit for tat, farmer, monarch * partnerships for survival * use of abundant resources to increase order and diversity * Cross actualization"
+  },
+  {
+   "type": "markdown",
+   "id": "fbba8154cba2564d",
+   "text": "3. Solidarity: always cooperate, TheMasses * MobRule * Democracy * live and let live [[SocialContract]] * Composite actualization of [[CollectiveIntelligence]]"
+  },
+  {
+   "type": "markdown",
+   "id": "3c0d6872d443c553",
+   "text": "Although the game is \"zero sum\" at the bottom layer, the [[EmergentBehavior]] is not.  Solidarity wins by maximizing the growth of the entire system."
+  },
+  {
+   "type": "markdown",
+   "id": "c0edf0c82f49c19e",
+   "text": "An enjoyable challenge in designing such contests is deciding what kind of freedoms to give the system in terms of parameters that it can vary.  For example a naive set up cannot 'discover' the merits and weaknesses of a [[PoliceForce]]."
+  },
+  {
+   "type": "markdown",
+   "id": "80a1897e0b9d0775",
+   "text": "With a simple set up, using [[ClassicalLogic]], it is clear that the best option for an individual (in a zero sum game) is to be Pavlov and bully the weak, but using [[QuantumLogic]] like quantum interactions where there is a delayed choice based on [[FutureValue]], the bully is firmly defeated and the meek inherit the universe."
+  },
+  {
+   "type": "markdown",
+   "id": "8d77e9c9a961793a",
+   "text": "### Without [[QuantumLogic]]"
+  },
+  {
+   "type": "markdown",
+   "id": "112a6c1022d9ffbe",
+   "text": "Even without invoking [[QuantumLogic]] non-bully outcomes can be predicted.  It is a sufficient condition is that a group has more power than an individual.  But nobody is going to give you their money with the knowledge that they will ultimately get more back than if they take your money unless they live by [[FutureValue]] logic."
+  },
+  {
+   "type": "markdown",
+   "id": "d02fb9e921bcd375",
+   "text": "### Observations"
+  },
+  {
+   "type": "markdown",
+   "id": "b5e71fb9d40e8de6",
+   "text": "The TV show survivor is a good example to group dynamics in action.  Those who win form loyal collaborations.  Allying with others creating an [[UsAndThem]] mentality beats those who stand alone or in lesser coallitions.  In that game, there is only one winner, in the game of life we can beat those that would defeat us and all win through solidarity.  There is no limit to the [[FutureValue]] we can create."
+  },
+  {
+   "type": "markdown",
+   "id": "34810851b6ae4da8",
+   "text": "- Your example, Survivor (as well as Big Brother 3 in USA), denies your statement. [[CooperativeBully]] strategy wins that game. A small group of Cooperating Bullies wins, with the best Bully in the group winning the game. How does that show solidarity? It doesn't, unless you are talking about the solidarity of a small Us, and embracing an [[UsAndThem]] mindset. --StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "b4cfdd41eaca8168",
+   "text": "- The point is that there is no just one winner in the real world, everybody can win in theory. -[[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "f332f1032e0a7eaf",
+   "text": "- Humm, isn't Survivor, Big Brother, and other such games demonstrations of The Monarch? --StarPilot 16:14, 11 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "e1cce598a6d3b1a7",
+   "text": "## Darwinism and Mutations"
+  },
+  {
+   "type": "markdown",
+   "id": "363bcb49e8785ca8",
+   "text": "The scientific support for Darwinism is overwhelming, yet 54% of Americans favor creationism."
+  },
+  {
+   "type": "markdown",
+   "id": "0105a2bee216130c",
+   "text": "I think what most creationists are uneasy with is the idea that is often associated with Darwinism that random mutations are responsible for evolution."
+  },
+  {
+   "type": "markdown",
+   "id": "4afb509b39345f59",
+   "text": "Like the million monkeys typing randomly will eventually write all the great works of literature, so it is thought by many that random mutations generate the variety of life we see on earth."
+  },
+  {
+   "type": "markdown",
+   "id": "87a6280231a8bdad",
+   "text": "The facts are clear that mutations are generally NOT random, in fact many random errors in the DNA are repaired. It is a highly complex process involving high level switching of alternatives rather than random errors.  *If you doubt this reflect on exactly what you mean by random.  When a single cell is starved of nutrient it makes 'random' changes, but these changes are ones which preferentially affect the system by which it obtains nutrients.*"
+  },
+  {
+   "type": "markdown",
+   "id": "d45bee01352241be",
+   "text": "Died in the wool Darwinists will reject the idea of any directedness to change, 'how can a genome know the future?'.  What they miss is that the genome (and other structures) can obtain meta information through past experience.  This is a powerful evolutionary strategy which even classical Darwinists should see will be selected for by evolution - once mechanistic explanations can be sufficiently clearly presented to them."
+  },
+  {
+   "type": "markdown",
+   "id": "1287018654f18489",
+   "text": "The complexity of the process is sufficient to expect it involves intelligent processes and possibly [[Consciousness]] (why not?)."
+  },
+  {
+   "type": "markdown",
+   "id": "aaa11eb59477d5e7",
+   "text": "## [[HegelianDialectic]]"
+  },
+  {
+   "type": "markdown",
+   "id": "7b1018fcb42aa479",
+   "text": "How is [[HegelianDialectic]] manifest?"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "EvolutionaryGameTheory",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "47ff0093f703612b",
+   "item": {
+    "type": "markdown",
+    "id": "47ff0093f703612b",
+    "text": "The scientific support for Darwinism is overwhelming, yet 54% of Americans favor creationism."
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "254de04248c2017b",
+   "item": {
+    "type": "markdown",
+    "id": "254de04248c2017b",
+    "text": "I think what most creationists are uneasy with is the idea that is often associated with Darwinism that random mutations are responsible for evolution."
+   },
+   "after": "47ff0093f703612b",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "29cc0bd038c0abfb",
+   "item": {
+    "type": "markdown",
+    "id": "29cc0bd038c0abfb",
+    "text": "Like the million monkeys typing randomly will eventually write all the great works of literature, so it is thought by many that random mutations generate the variety of life we see on earth."
+   },
+   "after": "254de04248c2017b",
+   "date": 1151876427003
+  },
+  {
+   "type": "add",
+   "id": "e46e83627f7c1d9e",
+   "item": {
+    "type": "markdown",
+    "id": "e46e83627f7c1d9e",
+    "text": "The facts are clear that mutations are generally NOT random, in fact many random errors in the dna are repaired. It is a highly complex process involving high level switching of alternatives rather than random errors.  *If you doubt this reflect on exactly what you mean by random.  When a single cell is starved of nutrient it makes 'random' changes, but these changes are ones which preferentially affect the system by which it obtains nutrients.*"
+   },
+   "after": "29cc0bd038c0abfb",
+   "date": 1151876427004
+  },
+  {
+   "type": "add",
+   "id": "fdd3f1419f7ce42e",
+   "item": {
+    "type": "markdown",
+    "id": "fdd3f1419f7ce42e",
+    "text": "Died in the wool Darwinists will reject the idea of any directedness to change, 'how can a genome know the future?'.  What they miss is that the genome (and other structures) can obtain meta information through past experience.  This is a powerful evolutionary strategy which even classical Darwinists should see will be selected for by evolution - once mechanistic explanations can be sufficiently clearly presented to them."
+   },
+   "after": "e46e83627f7c1d9e",
+   "date": 1151876427005
+  },
+  {
+   "type": "add",
+   "id": "83661f2a0b85c522",
+   "item": {
+    "type": "markdown",
+    "id": "83661f2a0b85c522",
+    "text": "The complexity of the process is sufficient to expect it involves intelligent processes and possibly [[Consciousness]] (why not?)."
+   },
+   "after": "fdd3f1419f7ce42e",
+   "date": 1151876427006
+  },
+  {
+   "type": "add",
+   "id": "d3288fe94da8b27c",
+   "item": {
+    "type": "markdown",
+    "id": "d3288fe94da8b27c",
+    "text": "---"
+   },
+   "after": "83661f2a0b85c522",
+   "date": 1151876427007
+  },
+  {
+   "type": "add",
+   "id": "260f041c75219c04",
+   "item": {
+    "type": "markdown",
+    "id": "260f041c75219c04",
+    "text": "Evolutionary [[GameTheory]] addresses the behavior (interaction) of communicating players (objects) at the level of composite systems of populations of players competing for finite resources ([[ZeroSumGame]])."
+   },
+   "after": "d3288fe94da8b27c",
+   "date": 1151876427008
+  },
+  {
+   "type": "add",
+   "id": "d69de30666bd4f75",
+   "item": {
+    "type": "markdown",
+    "id": "d69de30666bd4f75",
+    "text": "In light of [[ANewKindOfScience]], Evolutionary Game Theory can be applied to understanding self emergent order in all dimensions exhibiting the requisit completity that simple rules can manifest in aggregate."
+   },
+   "after": "260f041c75219c04",
+   "date": 1151876427009
+  },
+  {
+   "type": "add",
+   "id": "2979c25684489f12",
+   "item": {
+    "type": "markdown",
+    "id": "2979c25684489f12",
+    "text": "As we introduce various players, the outcome, show by simulation is roughly as follows (sciam ref etc?)."
+   },
+   "after": "d69de30666bd4f75",
+   "date": 1151876427010
+  },
+  {
+   "type": "add",
+   "id": "e6bad8cdbec12e49",
+   "item": {
+    "type": "markdown",
+    "id": "e6bad8cdbec12e49",
+    "text": "- The AlwaysCooperate and TheBully: after 100 generations the bully dominates===="
+   },
+   "after": "2979c25684489f12",
+   "date": 1151876427011
+  },
+  {
+   "type": "add",
+   "id": "419aee576a5ec3ba",
+   "item": {
+    "type": "markdown",
+    "id": "419aee576a5ec3ba",
+    "text": "## =="
+   },
+   "after": "e6bad8cdbec12e49",
+   "date": 1151876427012
+  },
+  {
+   "type": "add",
+   "id": "5b5b980875c102a0",
+   "item": {
+    "type": "markdown",
+    "id": "5b5b980875c102a0",
+    "text": "- Add TitForTat: tit for tat retaliation thrives at 100 generations but the bully wins at 200.\n- Add GenerousTitForTat: Forgiving 1/3 of the time pays off at generation 200, but the bully get revenge at 300.\n- Add [[PavlovsDog]] and the bully is finally defeated.  Pavlov learns optimal behavior like [[DumbAnimals]] following [[SkinnersLaw]].  It is speculated that he wins by never giving a sucker an even break.  Pavlov will always bully an AlwaysCooperate."
+   },
+   "after": "419aee576a5ec3ba",
+   "date": 1151876427013
+  },
+  {
+   "type": "add",
+   "id": "a075b121c73a641a",
+   "item": {
+    "type": "markdown",
+    "id": "a075b121c73a641a",
+    "text": "The challange in evolutionary game theory is fining what is beyond Pavlov.  We can deduce the answer looking at our own evolution."
+   },
+   "after": "5b5b980875c102a0",
+   "date": 1151876427014
+  },
+  {
+   "type": "add",
+   "id": "64071635a0c16deb",
+   "item": {
+    "type": "markdown",
+    "id": "64071635a0c16deb",
+    "text": "- The hunter gatherer:  defeats pavlov by exploiting his predictability.\n- The farmer hurder: beats the hunter by building symbiosis.\n- The monarch: thrives by the power of controled masses.\n- TheMasses:  the monarch is ultimately subserviant to the will of the subjects."
+   },
+   "after": "a075b121c73a641a",
+   "date": 1151876427015
+  },
+  {
+   "type": "add",
+   "id": "5a6912af3df28e8a",
+   "item": {
+    "type": "markdown",
+    "id": "5a6912af3df28e8a",
+    "text": "The factor of success include:"
+   },
+   "after": "64071635a0c16deb",
+   "date": 1151876427016
+  },
+  {
+   "type": "add",
+   "id": "01c7fec727c299c1",
+   "item": {
+    "type": "markdown",
+    "id": "01c7fec727c299c1",
+    "text": "==== 1. SelfSynergy: bully, pavlov, hunter, proton."
+   },
+   "after": "5a6912af3df28e8a",
+   "date": 1151876427017
+  },
+  {
+   "type": "add",
+   "id": "7de6bdb904ccaad4",
+   "item": {
+    "type": "markdown",
+    "id": "7de6bdb904ccaad4",
+    "text": "## =="
+   },
+   "after": "01c7fec727c299c1",
+   "date": 1151876427018
+  },
+  {
+   "type": "add",
+   "id": "fbba8154cba2564d",
+   "item": {
+    "type": "markdown",
+    "id": "fbba8154cba2564d",
+    "text": "- Propogation (replication, duplication, communication)\n- Resiliance (lifetime, robustness, flexibility, immutability)\n- Self reliance\n- Self awareness\n- Self realization\n- Self actualization"
+   },
+   "after": "7de6bdb904ccaad4",
+   "date": 1151876427019
+  },
+  {
+   "type": "add",
+   "id": "ba22c1f993cfb9c0",
+   "item": {
+    "type": "markdown",
+    "id": "ba22c1f993cfb9c0",
+    "text": "==== 2. SymbioticSynergy: tit for tat, farmer, monarch"
+   },
+   "after": "fbba8154cba2564d",
+   "date": 1151876427020
+  },
+  {
+   "type": "add",
+   "id": "03811322b1a306e5",
+   "item": {
+    "type": "markdown",
+    "id": "03811322b1a306e5",
+    "text": "## =="
+   },
+   "after": "ba22c1f993cfb9c0",
+   "date": 1151876427021
+  },
+  {
+   "type": "add",
+   "id": "31f1c3f0110d24c0",
+   "item": {
+    "type": "markdown",
+    "id": "31f1c3f0110d24c0",
+    "text": "- partnerships for survival\n- use of abundant resources to increase order and diversity\n- Cross actualization"
+   },
+   "after": "03811322b1a306e5",
+   "date": 1151876427022
+  },
+  {
+   "type": "add",
+   "id": "99ba73f57943b8c0",
+   "item": {
+    "type": "markdown",
+    "id": "99ba73f57943b8c0",
+    "text": "==== 3. Solidarity: always cooperate, the masses"
+   },
+   "after": "31f1c3f0110d24c0",
+   "date": 1151876427023
+  },
+  {
+   "type": "add",
+   "id": "0b6dea6098382ca1",
+   "item": {
+    "type": "markdown",
+    "id": "0b6dea6098382ca1",
+    "text": "## =="
+   },
+   "after": "99ba73f57943b8c0",
+   "date": 1151876427024
+  },
+  {
+   "type": "add",
+   "id": "d8dc94861595ee98",
+   "item": {
+    "type": "markdown",
+    "id": "d8dc94861595ee98",
+    "text": "- MobRule\n- Democracy\n- live and let live [[SocialContract]]\n- Composite actualization of [[CollectiveIntelligence]]"
+   },
+   "after": "0b6dea6098382ca1",
+   "date": 1151876427025
+  },
+  {
+   "type": "add",
+   "id": "3c0d6872d443c553",
+   "item": {
+    "type": "markdown",
+    "id": "3c0d6872d443c553",
+    "text": "Although the game is \"zero sum\" at the bottom layer, the [[EmergentBehavior]] is not.  Solidarity wins by maximizing the growth of the entire system."
+   },
+   "after": "d8dc94861595ee98",
+   "date": 1151876427026
+  },
+  {
+   "type": "add",
+   "id": "c0edf0c82f49c19e",
+   "item": {
+    "type": "markdown",
+    "id": "c0edf0c82f49c19e",
+    "text": "An enjoyable challenge in designing such contests is deciding what kind of freedoms to give the system in terms of parameters that it can vary.  For example a naive set up cannot 'discover' the merits and weaknesses of a [[PoliceForce]]."
+   },
+   "after": "3c0d6872d443c553",
+   "date": 1151876427027
+  },
+  {
+   "type": "add",
+   "id": "80a1897e0b9d0775",
+   "item": {
+    "type": "markdown",
+    "id": "80a1897e0b9d0775",
+    "text": "With a simple set up, using [[ClassicalLogic]], it is clear that the best option for an individual (in a zero sum game) is to be Pavlov and bully the weak, but using [[QuantumLogic]] like quantum interactions where there is a delayed choice based on [[FutureValue]], the bully is firmly defeated and the meek inherit the universe."
+   },
+   "after": "c0edf0c82f49c19e",
+   "date": 1151876427028
+  },
+  {
+   "type": "add",
+   "id": "8d77e9c9a961793a",
+   "item": {
+    "type": "markdown",
+    "id": "8d77e9c9a961793a",
+    "text": "---"
+   },
+   "after": "80a1897e0b9d0775",
+   "date": 1151876427029
+  },
+  {
+   "type": "add",
+   "id": "112a6c1022d9ffbe",
+   "item": {
+    "type": "markdown",
+    "id": "112a6c1022d9ffbe",
+    "text": "Even without invoking [[QuantumLogic]] non-bully outcomes can be predicted.  It is a sufficient condition is that a group has more power than an individual.  But nobody is going to give you their money with the knowledge that they will ultimately get more back than if they take your money unless they live by [[FutureValue]] logic."
+   },
+   "after": "8d77e9c9a961793a",
+   "date": 1151876427030
+  },
+  {
+   "type": "add",
+   "id": "d02fb9e921bcd375",
+   "item": {
+    "type": "markdown",
+    "id": "d02fb9e921bcd375",
+    "text": "---"
+   },
+   "after": "112a6c1022d9ffbe",
+   "date": 1151876427031
+  },
+  {
+   "type": "add",
+   "id": "b5e71fb9d40e8de6",
+   "item": {
+    "type": "markdown",
+    "id": "b5e71fb9d40e8de6",
+    "text": "The TV show survivor is a good examplw to group dynamics in action.  Those who win form loyal collaborations.  Allying with others creating an [[UsAndThem]] mentality beats those who stand alone or in lesser coallitions.  In that game, there is only one winner, in the game of life we can beat those that would defeat us and all win through solidarity.  There is no limit to the [[FutureValue]] we can create."
+   },
+   "after": "d02fb9e921bcd375",
+   "date": 1151876427032
+  },
+  {
+   "type": "add",
+   "id": "34810851b6ae4da8",
+   "item": {
+    "type": "markdown",
+    "id": "34810851b6ae4da8",
+    "text": "> Your example, Survivor (as well as Big Brother 3 in USA), denies your statement. [[CooperativeBully]] strategy wins that game. A small group of Cooperating Bullies wins, with the best Bully in the group winning the game. How does that show solidarity? It doesn't, unless you are talking about the solidarity of a small Us, and embracing an [[UsAndThem]] mindset. --StarPilot  "
+   },
+   "after": "b5e71fb9d40e8de6",
+   "date": 1151876427033
+  },
+  {
+   "type": "add",
+   "id": "b4cfdd41eaca8168",
+   "item": {
+    "type": "markdown",
+    "id": "b4cfdd41eaca8168",
+    "text": "> The point is that there is no just one winner in the real world, everybody can win in theory. -JimScarver  "
+   },
+   "after": "34810851b6ae4da8",
+   "date": 1151876427034
+  },
+  {
+   "type": "add",
+   "id": "f332f1032e0a7eaf",
+   "item": {
+    "type": "markdown",
+    "id": "f332f1032e0a7eaf",
+    "text": "---"
+   },
+   "after": "b4cfdd41eaca8168",
+   "date": 1151876427035
+  },
+  {
+   "type": "add",
+   "id": "7b1018fcb42aa479",
+   "item": {
+    "type": "markdown",
+    "id": "7b1018fcb42aa479",
+    "text": "How is [[HegelianDialectic]] manifest?"
+   },
+   "after": "f332f1032e0a7eaf",
+   "date": 1151876427036
+  },
+  {
+   "type": "add",
+   "id": "5c71538754da0992",
+   "item": {
+    "type": "markdown",
+    "id": "5c71538754da0992",
+    "text": "## Darwinism and Mutations"
+   },
+   "date": 1152648892000,
+   "author": "StarPilot",
+   "summary": "Reformated and new comment/question"
+  },
+  {
+   "type": "edit",
+   "id": "e46e83627f7c1d9e",
+   "item": {
+    "type": "markdown",
+    "id": "e46e83627f7c1d9e",
+    "text": "The facts are clear that mutations are generally NOT random, in fact many random errors in the DNA are repaired. It is a highly complex process involving high level switching of alternatives rather than random errors.  *If you doubt this reflect on exactly what you mean by random.  When a single cell is starved of nutrient it makes 'random' changes, but these changes are ones which preferentially affect the system by which it obtains nutrients.*"
+   },
+   "date": 1152648892001
+  },
+  {
+   "type": "edit",
+   "id": "d3288fe94da8b27c",
+   "item": {
+    "type": "markdown",
+    "id": "d3288fe94da8b27c",
+    "text": "## The Game Theory"
+   },
+   "date": 1152648892002
+  },
+  {
+   "type": "edit",
+   "id": "e6bad8cdbec12e49",
+   "item": {
+    "type": "markdown",
+    "id": "e6bad8cdbec12e49",
+    "text": "- The AlwaysCooperate and TheBully: after 100 generations TheBully dominates\n- Add TitForTat: tit for tat retaliation thrives at 100 generations but TheBully wins at 200.\n- Add GenerousTitForTat: Forgiving 1/3 of the time pays off at generation 200, but TheBully get revenge at 300.\n- Add [[PavlovsDog]] and TheBully is finally defeated.  Pavlov learns optimal behavior like [[DumbAnimals]] following [[SkinnersLaw]].  It is speculated that he wins by never giving a sucker an even break.  Pavlov will always bully an AlwaysCooperate."
+   },
+   "date": 1152648892003
+  },
+  {
+   "type": "edit",
+   "id": "419aee576a5ec3ba",
+   "item": {
+    "type": "markdown",
+    "id": "419aee576a5ec3ba",
+    "text": "The challange in evolutionary game theory is finding what is beyond Pavlov.  We can deduce the answer looking at our own evolution."
+   },
+   "date": 1152648892004
+  },
+  {
+   "type": "edit",
+   "id": "5b5b980875c102a0",
+   "item": {
+    "type": "markdown",
+    "id": "5b5b980875c102a0",
+    "text": "- The hunter gatherer:  defeats pavlov by exploiting his predictability.\n- The farmer herder: beats the hunter by building symbiosis.\n- The monarch: thrives by the power of controled masses.\n- TheMasses:  the monarch is ultimately subserviant to the will of the subjects."
+   },
+   "date": 1152648892005
+  },
+  {
+   "type": "remove",
+   "id": "a075b121c73a641a",
+   "date": 1152648892006
+  },
+  {
+   "type": "remove",
+   "id": "64071635a0c16deb",
+   "date": 1152648892007
+  },
+  {
+   "type": "edit",
+   "id": "01c7fec727c299c1",
+   "item": {
+    "type": "markdown",
+    "id": "01c7fec727c299c1",
+    "text": "1. SelfSynergy: bully, pavlov, hunter, proton. * Propogation (replication, duplication, communication) * Resiliance (lifetime, robustness, flexibility, immutability) * Self reliance * Self awareness * Self realization * Self actualization"
+   },
+   "date": 1152648892008
+  },
+  {
+   "type": "edit",
+   "id": "7de6bdb904ccaad4",
+   "item": {
+    "type": "markdown",
+    "id": "7de6bdb904ccaad4",
+    "text": "2. SymbioticSynergy: tit for tat, farmer, monarch * partnerships for survival * use of abundant resources to increase order and diversity * Cross actualization"
+   },
+   "date": 1152648892009
+  },
+  {
+   "type": "edit",
+   "id": "fbba8154cba2564d",
+   "item": {
+    "type": "markdown",
+    "id": "fbba8154cba2564d",
+    "text": "3. Solidarity: always cooperate, TheMasses * MobRule * Democracy * live and let live [[SocialContract]] * Composite actualization of [[CollectiveIntelligence]]"
+   },
+   "date": 1152648892010
+  },
+  {
+   "type": "remove",
+   "id": "ba22c1f993cfb9c0",
+   "date": 1152648892011
+  },
+  {
+   "type": "remove",
+   "id": "03811322b1a306e5",
+   "date": 1152648892012
+  },
+  {
+   "type": "remove",
+   "id": "31f1c3f0110d24c0",
+   "date": 1152648892013
+  },
+  {
+   "type": "remove",
+   "id": "99ba73f57943b8c0",
+   "date": 1152648892014
+  },
+  {
+   "type": "remove",
+   "id": "0b6dea6098382ca1",
+   "date": 1152648892015
+  },
+  {
+   "type": "remove",
+   "id": "d8dc94861595ee98",
+   "date": 1152648892016
+  },
+  {
+   "type": "edit",
+   "id": "8d77e9c9a961793a",
+   "item": {
+    "type": "markdown",
+    "id": "8d77e9c9a961793a",
+    "text": "### Without [[QuantumLogic]]"
+   },
+   "date": 1152648892017
+  },
+  {
+   "type": "edit",
+   "id": "d02fb9e921bcd375",
+   "item": {
+    "type": "markdown",
+    "id": "d02fb9e921bcd375",
+    "text": "### Observations"
+   },
+   "date": 1152648892018
+  },
+  {
+   "type": "edit",
+   "id": "b5e71fb9d40e8de6",
+   "item": {
+    "type": "markdown",
+    "id": "b5e71fb9d40e8de6",
+    "text": "The TV show survivor is a good example to group dynamics in action.  Those who win form loyal collaborations.  Allying with others creating an [[UsAndThem]] mentality beats those who stand alone or in lesser coallitions.  In that game, there is only one winner, in the game of life we can beat those that would defeat us and all win through solidarity.  There is no limit to the [[FutureValue]] we can create."
+   },
+   "date": 1152648892019
+  },
+  {
+   "type": "edit",
+   "id": "34810851b6ae4da8",
+   "item": {
+    "type": "markdown",
+    "id": "34810851b6ae4da8",
+    "text": "- Your example, Survivor (as well as Big Brother 3 in USA), denies your statement. [[CooperativeBully]] strategy wins that game. A small group of Cooperating Bullies wins, with the best Bully in the group winning the game. How does that show solidarity? It doesn't, unless you are talking about the solidarity of a small Us, and embracing an [[UsAndThem]] mindset. --StarPilot"
+   },
+   "date": 1152648892020
+  },
+  {
+   "type": "edit",
+   "id": "b4cfdd41eaca8168",
+   "item": {
+    "type": "markdown",
+    "id": "b4cfdd41eaca8168",
+    "text": "- The point is that there is no just one winner in the real world, everybody can win in theory. -[[JimScarver]]"
+   },
+   "date": 1152648892021
+  },
+  {
+   "type": "edit",
+   "id": "f332f1032e0a7eaf",
+   "item": {
+    "type": "markdown",
+    "id": "f332f1032e0a7eaf",
+    "text": "- Humm, isn't Survivor, Big Brother, and other such games demonstrations of The Monarch? --StarPilot 16:14, 11 July 2006 (EDT)"
+   },
+   "date": 1152648892022
+  },
+  {
+   "type": "add",
+   "id": "aaa11eb59477d5e7",
+   "item": {
+    "type": "markdown",
+    "id": "aaa11eb59477d5e7",
+    "text": "## [[HegelianDialectic]]"
+   },
+   "after": "f332f1032e0a7eaf",
+   "date": 1152648892023
+  },
+  {
+   "type": "remove",
+   "id": "5c71538754da0992",
+   "date": 1231911145000,
+   "author": "JimScarver",
+   "summary": "reorg"
+  },
+  {
+   "type": "remove",
+   "id": "47ff0093f703612b",
+   "date": 1231911145001
+  },
+  {
+   "type": "remove",
+   "id": "254de04248c2017b",
+   "date": 1231911145002
+  },
+  {
+   "type": "remove",
+   "id": "29cc0bd038c0abfb",
+   "date": 1231911145003
+  },
+  {
+   "type": "remove",
+   "id": "e46e83627f7c1d9e",
+   "date": 1231911145004
+  },
+  {
+   "type": "remove",
+   "id": "fdd3f1419f7ce42e",
+   "date": 1231911145005
+  },
+  {
+   "type": "remove",
+   "id": "83661f2a0b85c522",
+   "date": 1231911145006
+  },
+  {
+   "type": "add",
+   "id": "e1cce598a6d3b1a7",
+   "item": {
+    "type": "markdown",
+    "id": "e1cce598a6d3b1a7",
+    "text": "## Darwinism and Mutations"
+   },
+   "after": "f332f1032e0a7eaf",
+   "date": 1231911145007
+  },
+  {
+   "type": "add",
+   "id": "363bcb49e8785ca8",
+   "item": {
+    "type": "markdown",
+    "id": "363bcb49e8785ca8",
+    "text": "The scientific support for Darwinism is overwhelming, yet 54% of Americans favor creationism."
+   },
+   "after": "e1cce598a6d3b1a7",
+   "date": 1231911145008
+  },
+  {
+   "type": "add",
+   "id": "0105a2bee216130c",
+   "item": {
+    "type": "markdown",
+    "id": "0105a2bee216130c",
+    "text": "I think what most creationists are uneasy with is the idea that is often associated with Darwinism that random mutations are responsible for evolution."
+   },
+   "after": "363bcb49e8785ca8",
+   "date": 1231911145009
+  },
+  {
+   "type": "add",
+   "id": "4afb509b39345f59",
+   "item": {
+    "type": "markdown",
+    "id": "4afb509b39345f59",
+    "text": "Like the million monkeys typing randomly will eventually write all the great works of literature, so it is thought by many that random mutations generate the variety of life we see on earth."
+   },
+   "after": "0105a2bee216130c",
+   "date": 1231911145010
+  },
+  {
+   "type": "add",
+   "id": "87a6280231a8bdad",
+   "item": {
+    "type": "markdown",
+    "id": "87a6280231a8bdad",
+    "text": "The facts are clear that mutations are generally NOT random, in fact many random errors in the DNA are repaired. It is a highly complex process involving high level switching of alternatives rather than random errors.  *If you doubt this reflect on exactly what you mean by random.  When a single cell is starved of nutrient it makes 'random' changes, but these changes are ones which preferentially affect the system by which it obtains nutrients.*"
+   },
+   "after": "4afb509b39345f59",
+   "date": 1231911145011
+  },
+  {
+   "type": "add",
+   "id": "d45bee01352241be",
+   "item": {
+    "type": "markdown",
+    "id": "d45bee01352241be",
+    "text": "Died in the wool Darwinists will reject the idea of any directedness to change, 'how can a genome know the future?'.  What they miss is that the genome (and other structures) can obtain meta information through past experience.  This is a powerful evolutionary strategy which even classical Darwinists should see will be selected for by evolution - once mechanistic explanations can be sufficiently clearly presented to them."
+   },
+   "after": "87a6280231a8bdad",
+   "date": 1231911145012
+  },
+  {
+   "type": "add",
+   "id": "1287018654f18489",
+   "item": {
+    "type": "markdown",
+    "id": "1287018654f18489",
+    "text": "The complexity of the process is sufficient to expect it involves intelligent processes and possibly [[Consciousness]] (why not?)."
+   },
+   "after": "d45bee01352241be",
+   "date": 1231911145013
+  }
+ ]
+}

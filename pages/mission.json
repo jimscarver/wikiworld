@@ -1,0 +1,31 @@
+{
+ "title": "MISSION",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8ec9fa4203d5bcb9",
+   "text": "## GOTO [https://docs.google.com/Doc?docid=0AR77RiKee7zAZGN4cDZnMzRfMzY1Y3N6OTk1Zjg&hl=en ScarvNet Broadband Alliance LLC MISSION]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "MISSION",
+    "story": []
+   },
+   "date": 1266325544000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "8ec9fa4203d5bcb9",
+   "item": {
+    "type": "markdown",
+    "id": "8ec9fa4203d5bcb9",
+    "text": "## GOTO [https://docs.google.com/Doc?docid=0AR77RiKee7zAZGN4cDZnMzRfMzY1Y3N6OTk1Zjg&hl=en ScarvNet Broadband Alliance LLC MISSION]"
+   },
+   "date": 1266325544001
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "title": "Talk:How you know",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b88d85d57ec47600",
+   "text": "In the case of"
+  },
+  {
+   "type": "markdown",
+   "id": "02aa41df09f7c1fd",
+   "text": "## Who you are 'equating to'"
+  },
+  {
+   "type": "markdown",
+   "id": "870d553335c7af27",
+   "text": "1. What you know.\n1. Who you are a child of.\n1. Who you know."
+  },
+  {
+   "type": "markdown",
+   "id": "483c08beda71cfd9",
+   "text": "Should we not include *How we know? After all, if [[WE]] fail to learn We fail to earn"
+  },
+  {
+   "type": "markdown",
+   "id": "3883a2787bf5cd9d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "efe4bec4eeccd685",
+   "text": "I do not believe it does matter how you know. For example, you could spend 8 years getting higher degrees, or just pay an off-shore university $250 to grant you a PhD. Studies of \"earned\" degrees, \"for sale\" degrees, and false degrees have shown the actual earning power is the same. Monetarily speaking, it only matters that you have the letters for your company forms, not that you actually learned anything. Or were you speaking of something else? ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "e235fa401175a8f4",
+   "text": "as an [[InformationPhysicist]], how I know is all imporant.  -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "0aef87a93c3950c1",
+   "text": "*Is it really important in all things that you know? Or is it only important to be able to defend what you know (for peer reviews and such), and how you came to your conclusions (useful for spreading your knowledge and derivative conclusions to others/teaching)? I know that causing harm to others is a bad thing if it isn't a necessary requirement to protect those I care about. How do I know? Because I think everyone should not be interfered with unnecessarily, especially not in their living [[TheGoodLife]]. But does it matter how I learned this? Whether I learned it in a book, or came to this conclusion through simple living and observing what enables people (including myself) to try and live [[TheGoodLife]], and what interferes with being able to do so?*"
+  },
+  {
+   "type": "markdown",
+   "id": "2b1f1b4ba3c1f65c",
+   "text": "*I can try to spread my belief that we shouldn't interfere with each other in a negative way all I like. Where that thought came from is unimportant, as it is not of a scientific matter; rather, it is a philosophic or ethical matter. In science, we examine the theories, the underlieing theories, and the data, to see if there are any flaws (ie, data that doesn't support the theory or hypothesis, or that the underlieing hypothesi have not been \"disproven\"). In everything else, people don't really care about the underlying facts or theories, only if it \"feels\" right to them. So, in all things non-scientific in nature, it really doesn't matter how we know what we know. It only matters how we feel about it, and how we can get others to feel similarly.* --StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:How you know",
+    "story": []
+   },
+   "date": 1152281241000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "b50c29a65e6d3abe",
+   "item": {
+    "type": "markdown",
+    "id": "b50c29a65e6d3abe",
+    "text": "---"
+   },
+   "date": 1152281241001
+  },
+  {
+   "type": "add",
+   "id": "b88d85d57ec47600",
+   "item": {
+    "type": "markdown",
+    "id": "b88d85d57ec47600",
+    "text": "In the case of"
+   },
+   "after": "b50c29a65e6d3abe",
+   "date": 1152281241002
+  },
+  {
+   "type": "add",
+   "id": "02aa41df09f7c1fd",
+   "item": {
+    "type": "markdown",
+    "id": "02aa41df09f7c1fd",
+    "text": "## Who you are 'equating to'"
+   },
+   "after": "b88d85d57ec47600",
+   "date": 1152281241003
+  },
+  {
+   "type": "add",
+   "id": "870d553335c7af27",
+   "item": {
+    "type": "markdown",
+    "id": "870d553335c7af27",
+    "text": "1. What you know.\n1. Who you are a child of.\n1. Who you know."
+   },
+   "after": "02aa41df09f7c1fd",
+   "date": 1152281241004
+  },
+  {
+   "type": "add",
+   "id": "483c08beda71cfd9",
+   "item": {
+    "type": "markdown",
+    "id": "483c08beda71cfd9",
+    "text": "Should we not include *How we know? After all, if [[WE]] fail to learn We fail to earn"
+   },
+   "after": "870d553335c7af27",
+   "date": 1152281241005
+  },
+  {
+   "type": "add",
+   "id": "3883a2787bf5cd9d",
+   "item": {
+    "type": "markdown",
+    "id": "3883a2787bf5cd9d",
+    "text": "---"
+   },
+   "after": "483c08beda71cfd9",
+   "date": 1152281241006
+  },
+  {
+   "type": "add",
+   "id": "efe4bec4eeccd685",
+   "item": {
+    "type": "markdown",
+    "id": "efe4bec4eeccd685",
+    "text": "I do not believe it does matter how you know. For example, you could spend 8 years getting higher degrees, or just pay an off-shore university $250 to grant you a PhD. Studies of \"earned\" degrees, \"for sale\" degrees, and false degrees have shown the actual earning power is the same. Monetarily speaking, it only matters that you have the letters for your company forms, not that you actually learned anything. Or were you speaking of something else? ---StarPilot"
+   },
+   "after": "3883a2787bf5cd9d",
+   "date": 1152281241007
+  },
+  {
+   "type": "add",
+   "id": "e235fa401175a8f4",
+   "item": {
+    "type": "markdown",
+    "id": "e235fa401175a8f4",
+    "text": "as an [[InformationPhysicist]], how I know is all imporant.  -- [[JimScarver]]"
+   },
+   "after": "efe4bec4eeccd685",
+   "date": 1152281241008
+  },
+  {
+   "type": "add",
+   "id": "0aef87a93c3950c1",
+   "item": {
+    "type": "markdown",
+    "id": "0aef87a93c3950c1",
+    "text": "*Is it really important in all things that you know? Or is it only important to be able to defend what you know (for peer reviews and such), and how you came to your conclusions (useful for spreading your knowledge and derivative conclusions to others/teaching)? I know that causing harm to others is a bad thing if it isn't a necessary requirement to protect those I care about. How do I know? Because I think everyone should not be interfered with unnecessarily, especially not in their living [[TheGoodLife]]. But does it matter how I learned this? Whether I learned it in a book, or came to this conclusion through simple living and observing what enables people (including myself) to try and live [[TheGoodLife]], and what interferes with being able to do so?*"
+   },
+   "after": "e235fa401175a8f4",
+   "date": 1152281241009
+  },
+  {
+   "type": "add",
+   "id": "2b1f1b4ba3c1f65c",
+   "item": {
+    "type": "markdown",
+    "id": "2b1f1b4ba3c1f65c",
+    "text": "*I can try to spread my belief that we shouldn't interfere with each other in a negative way all I like. Where that thought came from is unimportant, as it is not of a scientific matter; rather, it is a philosophic or ethical matter. In science, we examine the theories, the underlieing theories, and the data, to see if there are any flaws (ie, data that doesn't support the theory or hypothesis, or that the underlieing hypothesi have not been \"disproven\"). In everything else, people don't really care about the underlying facts or theories, only if it \"feels\" right to them. So, in all things non-scientific in nature, it really doesn't matter how we know what we know. It only matters how we feel about it, and how we can get others to feel similarly.* --StarPilot"
+   },
+   "after": "0aef87a93c3950c1",
+   "date": 1152281241010
+  },
+  {
+   "type": "remove",
+   "id": "b50c29a65e6d3abe",
+   "date": 1152281749000,
+   "author": "Alle van Meeteren"
+  }
+ ]
+}

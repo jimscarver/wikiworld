@@ -1,0 +1,326 @@
+{
+ "title": "JamesCrook",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5875a55df7133741",
+   "text": "{}"
+  },
+  {
+   "type": "markdown",
+   "id": "f8ee70c507b36030",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "cfbbd7e1db390529",
+   "text": "Here is an intelligent and competent reseasercher who's Obsessive Compulsive Disorder (OCD) complells him to fix spelling errors whenever he encounturs them."
+  },
+  {
+   "type": "markdown",
+   "id": "616f05066d091675",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "353cfceb893e0b1c",
+   "text": "He is a [[WikiElf]] -- the shoemaker"
+  },
+  {
+   "type": "markdown",
+   "id": "a3eada8d4b0151de",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7819de894df79f62",
+   "text": "Hey, what a guy, comes for a visit and cleans your house!"
+  },
+  {
+   "type": "markdown",
+   "id": "8c0ed09aaafff7e0",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "861a640e5d08c640",
+   "text": "Must be nice to know you leave the [[WikiWorld]] a nicer place than when you found it.  Thanks. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "f2d9931d2d014957",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a730ef2fd8efc120",
+   "text": "He also is adept at bilocation existing simultaneously here and on [http://c2.com/cgi/wiki?JamesCrook http://c2.com/cgi/wiki?JamesCrook]"
+  },
+  {
+   "type": "markdown",
+   "id": "3dc8cee79777662c",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4e44180e634cbe2e",
+   "text": "There are HuntersAndFarmers, together they make [[TheGoodLife]] for all of us.  I think you are a farmer and I am a hunter. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "b2679dad16942dda",
+   "text": "I disagree quite stongly.  I may seem like a farmer to you, but am more interested in teraforming than in farming.  My focus is self-sustaining systems, not ones that requires constant work - as farming does.  I do though strongly believe the farmer principle 'LeaveTheLandBetterThanYouFoundIt'."
+  },
+  {
+   "type": "markdown",
+   "id": "76940c2b21632b62",
+   "text": "And you Jim are not a hunter.  Where are your razor sharp teeth and cutting claws?"
+  },
+  {
+   "type": "markdown",
+   "id": "10272fda5e56ad71",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "848c5233494b0f0c",
+   "text": "Categories: HomePage"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JamesCrook",
+    "story": []
+   },
+   "date": 1151876430000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "5875a55df7133741",
+   "item": {
+    "type": "markdown",
+    "id": "5875a55df7133741",
+    "text": "{}"
+   },
+   "date": 1151876430001
+  },
+  {
+   "type": "add",
+   "id": "f8ee70c507b36030",
+   "item": {
+    "type": "markdown",
+    "id": "f8ee70c507b36030",
+    "text": "---"
+   },
+   "after": "5875a55df7133741",
+   "date": 1151876430002
+  },
+  {
+   "type": "add",
+   "id": "cfbbd7e1db390529",
+   "item": {
+    "type": "markdown",
+    "id": "cfbbd7e1db390529",
+    "text": "Here is an intelligent and competent reseasercher who's Obsessive Compulsive Disorder (OCD) complells him to fix spelling errors whenever he encounturs them."
+   },
+   "after": "f8ee70c507b36030",
+   "date": 1151876430003
+  },
+  {
+   "type": "add",
+   "id": "616f05066d091675",
+   "item": {
+    "type": "markdown",
+    "id": "616f05066d091675",
+    "text": "---"
+   },
+   "after": "cfbbd7e1db390529",
+   "date": 1151876430004
+  },
+  {
+   "type": "add",
+   "id": "353cfceb893e0b1c",
+   "item": {
+    "type": "markdown",
+    "id": "353cfceb893e0b1c",
+    "text": "He is a [[WikiElf]] -- the shoemaker"
+   },
+   "after": "616f05066d091675",
+   "date": 1151876430005
+  },
+  {
+   "type": "add",
+   "id": "a3eada8d4b0151de",
+   "item": {
+    "type": "markdown",
+    "id": "a3eada8d4b0151de",
+    "text": "---"
+   },
+   "after": "353cfceb893e0b1c",
+   "date": 1151876430006
+  },
+  {
+   "type": "add",
+   "id": "7819de894df79f62",
+   "item": {
+    "type": "markdown",
+    "id": "7819de894df79f62",
+    "text": "Hey, what a guy, comes for a visit and cleans your house===="
+   },
+   "after": "a3eada8d4b0151de",
+   "date": 1151876430007
+  },
+  {
+   "type": "add",
+   "id": "694b97a873248ee1",
+   "item": {
+    "type": "markdown",
+    "id": "694b97a873248ee1",
+    "text": "## =="
+   },
+   "after": "7819de894df79f62",
+   "date": 1151876430008
+  },
+  {
+   "type": "add",
+   "id": "8c0ed09aaafff7e0",
+   "item": {
+    "type": "markdown",
+    "id": "8c0ed09aaafff7e0",
+    "text": "---"
+   },
+   "after": "694b97a873248ee1",
+   "date": 1151876430009
+  },
+  {
+   "type": "add",
+   "id": "861a640e5d08c640",
+   "item": {
+    "type": "markdown",
+    "id": "861a640e5d08c640",
+    "text": "Must be nice to know you leave the [[WikiWorld]] a nicer place than when you found it.  Thanks. -- [[JimScarver]]"
+   },
+   "after": "8c0ed09aaafff7e0",
+   "date": 1151876430010
+  },
+  {
+   "type": "add",
+   "id": "f2d9931d2d014957",
+   "item": {
+    "type": "markdown",
+    "id": "f2d9931d2d014957",
+    "text": "---"
+   },
+   "after": "861a640e5d08c640",
+   "date": 1151876430011
+  },
+  {
+   "type": "add",
+   "id": "a730ef2fd8efc120",
+   "item": {
+    "type": "markdown",
+    "id": "a730ef2fd8efc120",
+    "text": "He also is adept at bilocation existing simultaneously here and on [http://c2.com/cgi/wiki?JamesCrook http://c2.com/cgi/wiki?JamesCrook]"
+   },
+   "after": "f2d9931d2d014957",
+   "date": 1151876430012
+  },
+  {
+   "type": "add",
+   "id": "3dc8cee79777662c",
+   "item": {
+    "type": "markdown",
+    "id": "3dc8cee79777662c",
+    "text": "---"
+   },
+   "after": "a730ef2fd8efc120",
+   "date": 1151876430013
+  },
+  {
+   "type": "add",
+   "id": "4e44180e634cbe2e",
+   "item": {
+    "type": "markdown",
+    "id": "4e44180e634cbe2e",
+    "text": "There are HuntersAndFarmers, together they make [[TheGoodLife]] for all of us.  I think you are a farmer and I am a hunter. -- [[JimScarver]]"
+   },
+   "after": "3dc8cee79777662c",
+   "date": 1151876430014
+  },
+  {
+   "type": "add",
+   "id": "b2679dad16942dda",
+   "item": {
+    "type": "markdown",
+    "id": "b2679dad16942dda",
+    "text": "I disagree quite stongly.  I may seem like a farmer to you, but am more interested in teraforming than in farming.  My focus is self-sustaining systems, not ones that requires constant work - as farming does.  I do though strongly believe the farmer principle 'LeaveTheLandBetterThanYouFoundIt'."
+   },
+   "after": "4e44180e634cbe2e",
+   "date": 1151876430015
+  },
+  {
+   "type": "add",
+   "id": "76940c2b21632b62",
+   "item": {
+    "type": "markdown",
+    "id": "76940c2b21632b62",
+    "text": "And you Jim are not a hunter.  Where are your razor sharp teeth and cutting claws?"
+   },
+   "after": "b2679dad16942dda",
+   "date": 1151876430016
+  },
+  {
+   "type": "add",
+   "id": "10272fda5e56ad71",
+   "item": {
+    "type": "markdown",
+    "id": "10272fda5e56ad71",
+    "text": "---"
+   },
+   "after": "76940c2b21632b62",
+   "date": 1151876430017
+  },
+  {
+   "type": "add",
+   "id": "848c5233494b0f0c",
+   "item": {
+    "type": "markdown",
+    "id": "848c5233494b0f0c",
+    "text": "[[CategoryHomePage]]"
+   },
+   "after": "10272fda5e56ad71",
+   "date": 1151876430018
+  },
+  {
+   "type": "edit",
+   "id": "7819de894df79f62",
+   "item": {
+    "type": "markdown",
+    "id": "7819de894df79f62",
+    "text": "Hey, what a guy, comes for a visit and cleans your house!"
+   },
+   "date": 1153945728000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "694b97a873248ee1",
+   "date": 1153945728001
+  },
+  {
+   "type": "edit",
+   "id": "848c5233494b0f0c",
+   "item": {
+    "type": "markdown",
+    "id": "848c5233494b0f0c",
+    "text": "Categories: HomePage"
+   },
+   "date": 1153945728002
+  }
+ ]
+}

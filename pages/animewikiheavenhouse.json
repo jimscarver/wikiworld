@@ -1,0 +1,96 @@
+{
+ "title": "AnimeWikiHeavenHouse",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d76882a6efcd6c91",
+   "text": "You have the fortune of living in the good section of heaven. You live in a 4 story mansion with a 5 jointed cheap big screen TV on which you play DOOM all day using your State-Of-The-Art glove technology| ([[DearDiary.2003-07-11]]). (Yes DavidSiegel, it is a reality. =D)"
+  },
+  {
+   "type": "markdown",
+   "id": "98e21c1e0ab6c8ed",
+   "text": "You live [[TheGoodLife]]."
+  },
+  {
+   "type": "markdown",
+   "id": "41fefaa4266b4dc9",
+   "text": "You spend eternity doing the same thing everyday, oblivious to whats happening in your community. Your neighbors consider you eccentric and won't float near your house. Even though for 100000 years you go on oblivious, you eventually become lonely, and ask God just to end your misery."
+  },
+  {
+   "type": "markdown",
+   "id": "6a3681fe89c0bfd8",
+   "text": "You are smited."
+  },
+  {
+   "type": "markdown",
+   "id": "5c242181b0af308b",
+   "text": "The End."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiHeavenHouse",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "d76882a6efcd6c91",
+   "item": {
+    "type": "markdown",
+    "id": "d76882a6efcd6c91",
+    "text": "You have the fortune of living in the good section of heaven. You live in a 4 story mansion with a 5 jointed cheap big screen TV on which you play DOOM all day using your State-Of-The-Art glove technology| ([[DearDiary.2003-07-11]]). (Yes DavidSiegel, it is a reality. =D)"
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "98e21c1e0ab6c8ed",
+   "item": {
+    "type": "markdown",
+    "id": "98e21c1e0ab6c8ed",
+    "text": "You live [[TheGoodLife]]."
+   },
+   "after": "d76882a6efcd6c91",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "41fefaa4266b4dc9",
+   "item": {
+    "type": "markdown",
+    "id": "41fefaa4266b4dc9",
+    "text": "You spend eternity doing the same thing everyday, oblivious to whats happening in your community. Your neighbors consider you eccentric and won't float near your house. Even though for 100000 years you go on oblivious, you eventually become lonely, and ask God just to end your misery."
+   },
+   "after": "98e21c1e0ab6c8ed",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "6a3681fe89c0bfd8",
+   "item": {
+    "type": "markdown",
+    "id": "6a3681fe89c0bfd8",
+    "text": "You are smited."
+   },
+   "after": "41fefaa4266b4dc9",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "5c242181b0af308b",
+   "item": {
+    "type": "markdown",
+    "id": "5c242181b0af308b",
+    "text": "The End."
+   },
+   "after": "6a3681fe89c0bfd8",
+   "date": 1151876419005
+  }
+ ]
+}

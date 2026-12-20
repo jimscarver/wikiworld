@@ -1,0 +1,47 @@
+{
+ "title": "Tom",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "392879a00842f7fa",
+   "text": "[http://www.whitescarver.com/gallery/tom Tom Pics]"
+  },
+  {
+   "type": "markdown",
+   "id": "7c9cb16de330c9ec",
+   "text": "[[Tommy]] We will miss you..."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Tom",
+    "story": []
+   },
+   "date": 1239550233000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "392879a00842f7fa",
+   "item": {
+    "type": "markdown",
+    "id": "392879a00842f7fa",
+    "text": "[http://www.whitescarver.com/gallery/tom Tom Pics]"
+   },
+   "date": 1239550233001
+  },
+  {
+   "type": "add",
+   "id": "7c9cb16de330c9ec",
+   "item": {
+    "type": "markdown",
+    "id": "7c9cb16de330c9ec",
+    "text": "[[Tommy]] We will miss you..."
+   },
+   "after": "392879a00842f7fa",
+   "date": 1239550233002
+  }
+ ]
+}

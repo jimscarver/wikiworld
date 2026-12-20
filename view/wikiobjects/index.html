@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WikiObjects — WikiWorld</title>
+    <meta name="description" content="I propose a collaboration and http://c2.com/cgi/wiki?OpenSource effort to standardize and implement collaboration objects as an extention of WikiWiki and a bases for ObjectWiki.…" />
+    <link rel="canonical" href="https://wikiworld.com/view/wikiobjects/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/wikiobjects.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>WikiObjects</h1>
+      <article class="article"><p>I propose a collaboration and <a href="http://c2.com/cgi/wiki?OpenSource" target="_blank" rel="noopener nofollow">http://c2.com/cgi/wiki?OpenSource</a> effort to standardize and implement collaboration objects as an extention of <a class="internal" href="/view/wikiwiki/" data-slug="wikiwiki">WikiWiki</a> and a bases for <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>.  This is a continuation of the <a class="internal" href="/view/eies-legacy/" data-slug="eies-legacy">EIES Legacy</a> and a step in creating a general purpose <a class="internal" href="/view/collaborativehypermedia/" data-slug="collaborativehypermedia">CollaborativeHypermedia</a> system. See <a href="http://synergy.xanthusinc.com/%7Ejim/eies/ais97.html" target="_blank" rel="noopener nofollow">OpenSource</a> and the presentation slides, <a href="http://synergy.xanthusinc.com/%7Ejim/eies/ais97" target="_blank" rel="noopener nofollow">http://synergy.xanthusinc.com/%7Ejim/eies/ais97</a> for some background on my thoughts on collaborative systems. -- <a class="internal" href="/view/jimscarver/" data-slug="jimscarver">JimScarver</a></p>
+<p>Someday we will have <a class="internal" href="/view/firstclassobjectsontheweb/" data-slug="firstclassobjectsontheweb">FirstClassObjectsOnTheWeb</a>, in the mean time, how about wiki objects?  We can gateway to web objects once they are available and not have to wait-- not to mention that Wiki can be an easy and fun way for ubiquidous collaborative knowledge object synthesis.</p>
+<p>It employs the notions of * semi-structured text (<a class="internal" href="/view/thomasmalone/" data-slug="thomasmalone">ThomasMalone</a>), * active text, * interface languages, * content addressability, and * collaborative objects.</p>
+<p>to keep this text a proposal, i moved comments to: <a class="internal" href="/view/wikiobjectcomments/" data-slug="wikiobjectcomments">WikiObjectComments</a> -- <a class="internal" href="/view/clemensfischer/" data-slug="clemensfischer">ClemensFischer</a></p>
+<p>Below we have tried to define a syntax that * minimizes complexity in the wiki tradition extending <a class="internal" href="/view/wikireference/" data-slug="wikireference">WikiReference</a> * allows ordinary wiki items and their contents to be treated as objects * maximizing power and * flexibility. * See <a class="internal" href="/view/collaborativewebobjects/" data-slug="collaborativewebobjects">CollaborativeWebObjects</a>, <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a></p>
+<p>SmallTalk is a simple but general <a class="internal" href="/view/languageofobjects/" data-slug="languageofobjects">LanguageOfObjects</a> we can borrow from in defining the language <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>,  we can call the language <a class="internal" href="/view/wikitalk/" data-slug="wikitalk">WikiTalk</a>.</p>
+<p>It is difficult to keep this page up to date as we are still inventing the language and experimenting with simplifications in our use cases and filling in holes as we go along.  See <a class="internal" href="/view/wikitalk/" data-slug="wikitalk">WikiTalk</a>, <a class="internal" href="/view/wikireference/" data-slug="wikireference">WikiReference</a>, <a class="internal" href="/view/wikiobjectuses/" data-slug="wikiobjectuses">WikiObjectUses</a>.</p>
+<p>We don't have to impliment <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> before writing in it.  Let us begin.</p>
+<hr />
+<p>name: proposed wiki semi-structured text rules version 0.5</p>
+<p>nameFormat:  <a class="internal" href="/view/wikiname/" data-slug="wikiname">WikiName</a>:WikiWord.component...  e.g. this component can be globally addressed as <a class="internal" href="/view/wikiworld/" data-slug="wikiworld">WikiWorld</a>:WikiObjects.nameFormat or simply <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a>.nameFormat within the local wiki, or just nameFormat in this page.</p>
+<p>====nameScope:</p>
+<h2>==</h2>
+<p>A name followed by a colon introduces a named component.  Text on the same line indicates  the name applies to the text on that line only (see list exception).  End of line after a name indicates that the name applies until the next name (at the same level) is introduced or the section end indicated by a horizontal rule (----).  The name of a section is the value of the element name: in that section if introduced.</p>
+<p>lists: are created by using wiki numbered or bullet list formats, by labels that are repeated more than once, or by ambiguous references. * components may be addressed by number or name with # being the number of elements. * the most recently introduced name, even if one line format is used applies to wiki lists. * names: can be used to address list elements as well * lists in object references use parentesis (<a class="internal" href="/view/wikiworld/" data-slug="wikiworld">WikiWorld</a>:WikiObjects.(nameScope,lists.names) * numbering starts at one, zero can be used to give the element introducing the list or the initial unnamed part of the text item. * ranges: 1--5 references the first to the fifth</p>
+<p>====Text Element Components:</p>
+<h2>==</h2>
+<ul>
+<li>p1s1w1 references paragraph one, sentence one, word one</li>
+<li>ranges: p2--p5 references the second to the fifth paragraph</li>
+<li>sections: s5.p3 references the third paragraph in the fifth section (as separated by horizontal rules(----).</li>
+<li>headings (with blanks removed?) can be used as references to their content.</li>
+</ul>
+<p>contentElementAddressing: * <code></code>pattern - componant is identicle to pattern * =pattern - component is like the pattern using unix file globbing characters * =~~pattern - component is like the pattern using perl regular expressions * =%pattern - component is like the pattern using SQL patterns * ~~<code></code>value, ~~<code>pattern, ~~</code>~~pattern, ~~=%pattern - not like the pattern * ranges: pattern--pattern</p>
+<p>quoting:  names and patterens may be quoted to include special charaters, |" protects a quote in quotes, | represents the backslash, other unix/c sytle escaps may be used in quoted strings, e.g. 255</p>
+<p>====operations: braces are shown instead of brackets due to phpWiki bug)</p>
+<h2>==</h2>
+<ul>
+<li>link: {display||reference} use wiki link syntax (left bracket, display value, virticle bar, link value, right bracket)  If the display part is empty the link part is evaluated but no link is shown in normal page view.  If the link part os empty the display part is evaluated and displayed but not linked.</li>
+<li>fetch: {objectReference||privs}.fetch or objectReference? within a reference</li>
+<li>assign: {objectReference||value||privs}.store</li>
+<li>perform: {objectReference||arguments and environment initialization list||privs}.do</li>
+<li>insert: {objectReference||value||privs}.before or .after</li>
+<li>delete: {objectReference||privs}.delete</li>
+<li>input: {objectReference||class:<code>aTemplate format:</code>aFormat}.input</li>
+<li>trigger: {eventReference}.trigger (built in will include create and update events)</li>
+<li>catch: {eventReferenence||stuff to do}.catch</li>
+</ul>
+<p>====events:</p>
+<h2>==</h2>
+<ul>
+<li>date/time</li>
+<li>access</li>
+<li>update</li>
+<li>meta info update</li>
+<li>new</li>
+<li>any specific operation on any oject or class</li>
+</ul>
+<p>====language Support:</p>
+<h2>==</h2>
+<ul>
+<li>minimal built in functionality</li>
+<li>http web services</li>
+</ul>
+<p>*** querystring *** formdata <em>'</em> SOAP (WikiObject analog) * (blanks in component names are discouraged as they are not valid or must be protected in names in most languages.) * the intent is to support any language, notably Smalltalk, Java, Javascript, Scheme, Prolog, Python and Unix Shell.  (Perl and PHP are likely when native to the wiki) * special laguage objects will execute the code via web service. * languageObject {code} executes code with the readers priveliges (nobody if not logged in). * my.languageObject {code} executes code with the code owners priveliges. ====flow and program control:</p>
+<h2>==</h2>
+<p>WikiObject analog of SMIL (simple multimedia interface lanuage) and WSFL (web services flow languag) * serial and parollell presentaion/evaluation * conditionals * repetition</p>
+<p>====submission and delivery:</p>
+<h2>==</h2>
+<p>(to be defined, the list processing capabilities enable this functionality directly but an email gateway/interface would be desirable)</p>
+<p>====roles and permissions:</p>
+<h2>==</h2>
+<p>(to be defined similar to LDAP/X500, the list processing capabilities enable management of this functionality which must be enforsed by the software)</p>
+<p>implicite components: if not explicite, components are searched in this order. # body: visible text # header: rfc822 values plus initial header fields if item stars with a header lable (headed fields should not normally be displayed) # classes: list of inherited components (technically part of header?)</p>
+<p>See also: <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> <a class="internal" href="/view/objectwikiclassroom/" data-slug="objectwikiclassroom">ObjectWikiClassroom</a> <a class="internal" href="/view/objectwikidesignlab/" data-slug="objectwikidesignlab">ObjectWikiDesignLab</a></p></article><footer class="page-foot"><p>1 revision, 2006, by Admin.</p><p class="meta"><a href="/wikiobjects.json">Page JSON</a> · <a href="/#/wikiobjects">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20WikiObjects">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

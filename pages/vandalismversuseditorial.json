@@ -1,0 +1,64 @@
+{
+ "title": "VandalismVersusEditorial",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "972289fa1d47eb0a",
+   "text": "StarPilot has brought up an excellent question which he said he got from [[UsersBlockedFromWikiWorld]]. What is considered Editorials, and what is Vandalism? We have started the arguement in [[WikiWorldCourt]]."
+  },
+  {
+   "type": "markdown",
+   "id": "86a889c97adca13e",
+   "text": "===Discussion:"
+  },
+  {
+   "type": "markdown",
+   "id": "6f77388be6ff2e0d",
+   "text": "## ="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "VandalismVersusEditorial",
+    "story": []
+   },
+   "date": 1151876444000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "972289fa1d47eb0a",
+   "item": {
+    "type": "markdown",
+    "id": "972289fa1d47eb0a",
+    "text": "StarPilot has brought up an excellent question which he said he got from [[UsersBlockedFromWikiWorld]]. What is considered Editorials, and what is Vandalism? We have started the arguement in [[WikiWorldCourt]]."
+   },
+   "date": 1151876444001
+  },
+  {
+   "type": "add",
+   "id": "86a889c97adca13e",
+   "item": {
+    "type": "markdown",
+    "id": "86a889c97adca13e",
+    "text": "===Discussion:"
+   },
+   "after": "972289fa1d47eb0a",
+   "date": 1151876444002
+  },
+  {
+   "type": "add",
+   "id": "6f77388be6ff2e0d",
+   "item": {
+    "type": "markdown",
+    "id": "6f77388be6ff2e0d",
+    "text": "## ="
+   },
+   "after": "86a889c97adca13e",
+   "date": 1151876444003
+  }
+ ]
+}

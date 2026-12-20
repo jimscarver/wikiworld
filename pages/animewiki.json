@@ -1,0 +1,148 @@
+{
+ "title": "AnimeWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "50e0506ffd130f6a",
+   "text": "You are standing in a blank, white void."
+  },
+  {
+   "type": "markdown",
+   "id": "76ec3e86c438c03d",
+   "text": "*Great*, you think. *A wiki written in the style of a text adventure. And it's called [[AnimeWiki]]. This'll be \"fun\".*"
+  },
+  {
+   "type": "markdown",
+   "id": "4e6817775ecbb37f",
+   "text": "A goddess materializes in the nothingness. \"Welcome to [[AnimeWiki]]!\" she says. \"Watch your step!\""
+  },
+  {
+   "type": "markdown",
+   "id": "a95ae2063d1e0a67",
+   "text": "\"Huh?\" you ask, looking around for something you'd need to watch your step on, but just then you lose your footing in the whiteness and fall out of the void, landing in the middle of a grass field."
+  },
+  {
+   "type": "markdown",
+   "id": "b63fdc2bebf21d69",
+   "text": "You: Stand up ([[AnimeWikiX5Y5]])"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWiki",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "50e0506ffd130f6a",
+   "item": {
+    "type": "markdown",
+    "id": "50e0506ffd130f6a",
+    "text": "You are standing in a blank, white void. *Great*, you think *a wiki written in the style of a text adventure. And it's called [[AnimeWiki]]. This'll be \"fun\".*"
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "76ec3e86c438c03d",
+   "item": {
+    "type": "markdown",
+    "id": "76ec3e86c438c03d",
+    "text": "A goddess materializes in the nothingness. \"Welcome to [[AnimeWiki]]====\" she says. \"Watch your step!\""
+   },
+   "after": "50e0506ffd130f6a",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "4e6817775ecbb37f",
+   "item": {
+    "type": "markdown",
+    "id": "4e6817775ecbb37f",
+    "text": "## =="
+   },
+   "after": "76ec3e86c438c03d",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "a95ae2063d1e0a67",
+   "item": {
+    "type": "markdown",
+    "id": "a95ae2063d1e0a67",
+    "text": "\"Huh?\" you ask, looking around for something you'd need to watch your step on, but just then you lose your footing in the whiteness and fall out of the void, landing in the middle of a field."
+   },
+   "after": "4e6817775ecbb37f",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "b63fdc2bebf21d69",
+   "item": {
+    "type": "markdown",
+    "id": "b63fdc2bebf21d69",
+    "text": "**Stand up| ([[AnimeWikiX5Y5]])**"
+   },
+   "after": "a95ae2063d1e0a67",
+   "date": 1151876419005
+  },
+  {
+   "type": "edit",
+   "id": "50e0506ffd130f6a",
+   "item": {
+    "type": "markdown",
+    "id": "50e0506ffd130f6a",
+    "text": "You are standing in a blank, white void."
+   },
+   "date": 1153174019000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "76ec3e86c438c03d",
+   "item": {
+    "type": "markdown",
+    "id": "76ec3e86c438c03d",
+    "text": "*Great*, you think. *A wiki written in the style of a text adventure. And it's called [[AnimeWiki]]. This'll be \"fun\".*"
+   },
+   "date": 1153174019001
+  },
+  {
+   "type": "edit",
+   "id": "4e6817775ecbb37f",
+   "item": {
+    "type": "markdown",
+    "id": "4e6817775ecbb37f",
+    "text": "A goddess materializes in the nothingness. \"Welcome to [[AnimeWiki]]!\" she says. \"Watch your step!\""
+   },
+   "date": 1153174019002
+  },
+  {
+   "type": "edit",
+   "id": "a95ae2063d1e0a67",
+   "item": {
+    "type": "markdown",
+    "id": "a95ae2063d1e0a67",
+    "text": "\"Huh?\" you ask, looking around for something you'd need to watch your step on, but just then you lose your footing in the whiteness and fall out of the void, landing in the middle of a grass field."
+   },
+   "date": 1153174019003
+  },
+  {
+   "type": "edit",
+   "id": "b63fdc2bebf21d69",
+   "item": {
+    "type": "markdown",
+    "id": "b63fdc2bebf21d69",
+    "text": "You: Stand up ([[AnimeWikiX5Y5]])"
+   },
+   "date": 1153174019004
+  }
+ ]
+}

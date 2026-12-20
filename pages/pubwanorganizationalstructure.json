@@ -1,0 +1,192 @@
+{
+ "title": "PubWanOrganizationalStructure",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b9539e10f272084a",
+   "text": "A pubwan \"cell\" might (or might not) consist of the following:"
+  },
+  {
+   "type": "markdown",
+   "id": "caf347dd8dab00ac",
+   "text": "- taxonomer\n- \"mystery shopper\"\n- interstitial liaison\n- catch weight clerk"
+  },
+  {
+   "type": "markdown",
+   "id": "ba131590d4592664",
+   "text": "In practice, a \"many-to-many\" relationship between roles and volunteers might be most feasible, although some volunteers will no doubt have a tendency to \"specialize\".  As with individual volunteers, pubwan cells themselves might well specialize:"
+  },
+  {
+   "type": "markdown",
+   "id": "897b3f29800568cb",
+   "text": "- legal cell--researching IP status of price tags and other stuff traditionally taken for granted as fair (use) game.  Strategies for defending the pubwan movement (or the larger \"open systems movement\") against lawsuits, etc."
+  },
+  {
+   "type": "markdown",
+   "id": "7110dad0910fb94c",
+   "text": "- software development cell-- developing nonproprietary protocols for sharing of files relevant to the project.  Developing public domain software for data entry and user interface with pubwan base tables."
+  },
+  {
+   "type": "markdown",
+   "id": "dae61cde2bd96c07",
+   "text": "- hardware development cell--developing devices for data capture, and perhaps sometimes for STEALTH.  Also \"maximally ported\" household appliances could prove useful."
+  },
+  {
+   "type": "markdown",
+   "id": "1c721d1d83b885e4",
+   "text": "- mobile cell--A mobile cell might be a small group of volunteers travelling in a mobile home, or perhaps a tag-team semi tractor.  These cells might attach themselves to pubwan trailer parks or pubwan semi trailer gatherings, respectively.  This idea is probably all wet, and I will probably get explained why in short order as there be trucking industry types in [[WikiWorld]]."
+  },
+  {
+   "type": "markdown",
+   "id": "d5fbb39091cf2240",
+   "text": "- publishing cell--Compilation of low-entropy excerpts of pubwan data for \"unwired\" users, for publication as periodicals, \"catalogs\", reference books and other publications media that don't need batteries."
+  },
+  {
+   "type": "markdown",
+   "id": "23427d302d59f421",
+   "text": "- research cell--Researching \"fair uses\" of scientific data about subjects such as humyn nutrition, economics, statutory \"product class definitions\", ingredient chemistry, and other \"disciplines\" relevant to the project.  Encoding of such information when necessary to machine-readible or \"tabular\" formats."
+  },
+  {
+   "type": "markdown",
+   "id": "f7795ab2cbd4bd82",
+   "text": "- [http://www.thetransitioner.org/wen/tiki-index.php?page=CI%20Teams http://www.thetransitioner.org/wen/tiki-index.php?page=CI%20Teams] CI Teams===="
+  },
+  {
+   "type": "markdown",
+   "id": "7c5ed7c487473cfc",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PubWanOrganizationalStructure",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "b9539e10f272084a",
+   "item": {
+    "type": "markdown",
+    "id": "b9539e10f272084a",
+    "text": "A pubwan \"cell\" might (or might not) consist of the following:"
+   },
+   "date": 1151876437001
+  },
+  {
+   "type": "add",
+   "id": "caf347dd8dab00ac",
+   "item": {
+    "type": "markdown",
+    "id": "caf347dd8dab00ac",
+    "text": "- taxonomer\n- \"mystery shopper\"\n- interstitial liaison\n- catch weight clerk"
+   },
+   "after": "b9539e10f272084a",
+   "date": 1151876437002
+  },
+  {
+   "type": "add",
+   "id": "ba131590d4592664",
+   "item": {
+    "type": "markdown",
+    "id": "ba131590d4592664",
+    "text": "In practice, a \"many-to-many\" relationship between roles and volunteers might be most feasible, although some volunteers will no doubt have a tendency to \"specialize\".  As with individual volunteers, pubwan cells themselves might well specialize:"
+   },
+   "after": "caf347dd8dab00ac",
+   "date": 1151876437003
+  },
+  {
+   "type": "add",
+   "id": "897b3f29800568cb",
+   "item": {
+    "type": "markdown",
+    "id": "897b3f29800568cb",
+    "text": "- legal cell--researching IP status of price tags and other stuff traditionally taken for granted as fair (use) game.  Strategies for defending the pubwan movement (or the larger \"open systems movement\") against lawsuits, etc."
+   },
+   "after": "ba131590d4592664",
+   "date": 1151876437004
+  },
+  {
+   "type": "add",
+   "id": "7110dad0910fb94c",
+   "item": {
+    "type": "markdown",
+    "id": "7110dad0910fb94c",
+    "text": "- software development cell-- developing nonproprietary protocols for sharing of files relevant to the project.  Developing public domain software for data entry and user interface with pubwan base tables."
+   },
+   "after": "897b3f29800568cb",
+   "date": 1151876437005
+  },
+  {
+   "type": "add",
+   "id": "dae61cde2bd96c07",
+   "item": {
+    "type": "markdown",
+    "id": "dae61cde2bd96c07",
+    "text": "- hardware development cell--developing devices for data capture, and perhaps sometimes for STEALTH.  Also \"maximally ported\" household appliances could prove useful."
+   },
+   "after": "7110dad0910fb94c",
+   "date": 1151876437006
+  },
+  {
+   "type": "add",
+   "id": "1c721d1d83b885e4",
+   "item": {
+    "type": "markdown",
+    "id": "1c721d1d83b885e4",
+    "text": "- mobile cell--A mobile cell might be a small group of volunteers travelling in a mobile home, or perhaps a tag-team semi tractor.  These cells might attach themselves to pubwan trailer parks or pubwan semi trailer gatherings, respectively.  This idea is probably all wet, and I will probably get explained why in short order as there be trucking industry types in [[WikiWorld]]."
+   },
+   "after": "dae61cde2bd96c07",
+   "date": 1151876437007
+  },
+  {
+   "type": "add",
+   "id": "d5fbb39091cf2240",
+   "item": {
+    "type": "markdown",
+    "id": "d5fbb39091cf2240",
+    "text": "- publishing cell--Compilation of low-entropy excerpts of pubwan data for \"unwired\" users, for publication as periodicals, \"catalogs\", reference books and other publications media that don't need batteries."
+   },
+   "after": "1c721d1d83b885e4",
+   "date": 1151876437008
+  },
+  {
+   "type": "add",
+   "id": "23427d302d59f421",
+   "item": {
+    "type": "markdown",
+    "id": "23427d302d59f421",
+    "text": "- research cell--Researching \"fair uses\" of scientific data about subjects such as humyn nutrition, economics, statutory \"product class definitions\", ingredient chemistry, and other \"disciplines\" relevant to the project.  Encoding of such information when necessary to machine-readible or \"tabular\" formats."
+   },
+   "after": "d5fbb39091cf2240",
+   "date": 1151876437009
+  },
+  {
+   "type": "add",
+   "id": "f7795ab2cbd4bd82",
+   "item": {
+    "type": "markdown",
+    "id": "f7795ab2cbd4bd82",
+    "text": "- [http://www.thetransitioner.org/wen/tiki-index.php?page=CI%20Teams http://www.thetransitioner.org/wen/tiki-index.php?page=CI%20Teams] CI Teams===="
+   },
+   "after": "23427d302d59f421",
+   "date": 1151876437010
+  },
+  {
+   "type": "add",
+   "id": "7c5ed7c487473cfc",
+   "item": {
+    "type": "markdown",
+    "id": "7c5ed7c487473cfc",
+    "text": "## =="
+   },
+   "after": "f7795ab2cbd4bd82",
+   "date": 1151876437011
+  }
+ ]
+}

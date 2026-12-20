@@ -1,0 +1,316 @@
+{
+ "title": "JokeOfTheDay.2004-01-01",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b9e261a50115b218",
+   "text": "## Introduction"
+  },
+  {
+   "type": "markdown",
+   "id": "dabd246f637573f9",
+   "text": "This was the first joke of the day, from last week actually, but I figured [[JokeOfTheDay]] might as well start in 2004.  Enjoy."
+  },
+  {
+   "type": "markdown",
+   "id": "5da7234dd63b815f",
+   "text": "## The Joke"
+  },
+  {
+   "type": "markdown",
+   "id": "81b79ae8faeb442e",
+   "text": "A husband is at home watching a football game when his wife interrupts, \"Honey, could you fix the light in the hallway? It's been flickering for weeks now\""
+  },
+  {
+   "type": "markdown",
+   "id": "c9c41b7c936a4392",
+   "text": "He looks at her and says angrily, \"fix the light, now? Does it look like I have an electrician’s logo printed on my forehead? I don't think so\""
+  },
+  {
+   "type": "markdown",
+   "id": "b8173c156dca2cde",
+   "text": "The wife asks, \"Well then, could you fix the fridge door? It won't close right.\""
+  },
+  {
+   "type": "markdown",
+   "id": "f9ef50f3f954b923",
+   "text": "To which he replied, \"Fix the fridge door? Does it look like I have hotpoint written on my forehead? I don't think so.\""
+  },
+  {
+   "type": "markdown",
+   "id": "1237293b07e545f4",
+   "text": "\"Fine,\" she says, \"then you could you at least fix the steps to the front door? They're about to break.\""
+  },
+  {
+   "type": "markdown",
+   "id": "0986dece448c40d7",
+   "text": "\"I’m not a damn carpenter and I don't want to fix the steps\", he says. \"Does it look like I have ‘Woodies DIY’ written on my forehead? I don't think so. I've had enough of you. I'm going to the bar\""
+  },
+  {
+   "type": "markdown",
+   "id": "a8968230ef8a60b6",
+   "text": "So he goes to the bar and drinks for a couple of hours. He starts to feel guilty about how he treated his wife, and decides to go home and help out. As he walks into the house he notices the steps are already fixed. As he enters the house, he sees the hall light is working. As he goes to get a beer, he notices the fridge door is fixed."
+  },
+  {
+   "type": "markdown",
+   "id": "3679a3ad4733e090",
+   "text": "\"Honey\", he asks, \"how'd all this get fixed?\""
+  },
+  {
+   "type": "markdown",
+   "id": "42369f898c2fb442",
+   "text": "She said, \"Well, when you left I sat outside and cried. Just then a nice young man asked me what was wrong, and I told him. He offered to do all the repairs, and all I had to do was either go to bed with him or bake a cake."
+  },
+  {
+   "type": "markdown",
+   "id": "5cba6ba737be50a2",
+   "text": "\"He said, \"so what kind of cake did you bake him?\" she replied, \"hellooooo.......do you see Sara Lee written on my forehead? I don't think so!\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2004-01-01",
+    "story": []
+   },
+   "date": 1151876431000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "b9e261a50115b218",
+   "item": {
+    "type": "markdown",
+    "id": "b9e261a50115b218",
+    "text": "This was the first joke of the day, from last week actually, but I figured [[JokeOfTheDay]] might as well start in 2004.  Enjoy===="
+   },
+   "date": 1151876431001
+  },
+  {
+   "type": "add",
+   "id": "dabd246f637573f9",
+   "item": {
+    "type": "markdown",
+    "id": "dabd246f637573f9",
+    "text": "## =="
+   },
+   "after": "b9e261a50115b218",
+   "date": 1151876431002
+  },
+  {
+   "type": "add",
+   "id": "5da7234dd63b815f",
+   "item": {
+    "type": "markdown",
+    "id": "5da7234dd63b815f",
+    "text": "---"
+   },
+   "after": "dabd246f637573f9",
+   "date": 1151876431003
+  },
+  {
+   "type": "add",
+   "id": "81b79ae8faeb442e",
+   "item": {
+    "type": "markdown",
+    "id": "81b79ae8faeb442e",
+    "text": "A HUSBAND IS AT HOME WATCHING A FOOTBALL GAME WHEN HIS WIFE INTERRUPTS, \"HONEY, COULD YOU FIX THE LIGHT IN THE HALLWAY? IT'S BEEN FLICKERING"
+   },
+   "after": "5da7234dd63b815f",
+   "date": 1151876431004
+  },
+  {
+   "type": "add",
+   "id": "c9c41b7c936a4392",
+   "item": {
+    "type": "markdown",
+    "id": "c9c41b7c936a4392",
+    "text": "FOR WEEKS NOW\" HE LOOKS AT HER AND SAYS ANGRILY; \"FIX THE LIGHT, NOW? DOES IT LOOK LIKE I HAVE AN ELECTRICIANS LOGO PRINTED ON MY FOREHEAD? I DON'T THINK SO====\" THE WIFE ASKS, \"WELL THEN, COULD YOU FIX THE FRIDGE DOOR? IT WON'T CLOSE RIGHT.\" TO WHICH HE REPLIED, \"FIX THE FRIDGE DOOR? DOES IT LOOK LIKE I HAVE HOTPOINT WRITTEN ON MY FOREHEAD? I DON'T THINK SO.\" FINE, SHE SAYS, \"THEN YOU COULD AT LEAST FIX THE STEPS TO THE FRONT DOOR?\" THEY'RE ABOUT TO BREAK.\" \"I'M NOT A DAMN CARPENTER AND I DON'T WANT TO FIX THE STEPS\", HE SAYS. \"DOES IT LOOK LIKE I HAVE WOODIES DIY WRITTEN ON MY FOREHEAD? I DON'T THINK SO. I'VE HAD ENOUGH OF YOU. I'M GOING TO THE BAR== \""
+   },
+   "after": "81b79ae8faeb442e",
+   "date": 1151876431005
+  },
+  {
+   "type": "add",
+   "id": "b8173c156dca2cde",
+   "item": {
+    "type": "markdown",
+    "id": "b8173c156dca2cde",
+    "text": "## =="
+   },
+   "after": "c9c41b7c936a4392",
+   "date": 1151876431006
+  },
+  {
+   "type": "add",
+   "id": "f9ef50f3f954b923",
+   "item": {
+    "type": "markdown",
+    "id": "f9ef50f3f954b923",
+    "text": "SO HE GOES TO THE BAR AND DRINKS FOR A COUPLE OF HOURS. HE STARTS TO FEEL GUILTY ABOUT HOW HE TREATED HIS WIFE, AND DECIDES TO GO HOME AND HELP OUT. AS HE WALKS INTO THE HOUSE HE NOTICES THE STEPS ARE ALREADY FIXED. AS HE ENTERS THE HOUSE, HE SEES THE HALL LIGHT IS WORKING. AS HE GOES TO GET A BEER, HE NOTICES THE FRIDGE DOOR IS FIXED."
+   },
+   "after": "b8173c156dca2cde",
+   "date": 1151876431007
+  },
+  {
+   "type": "add",
+   "id": "1237293b07e545f4",
+   "item": {
+    "type": "markdown",
+    "id": "1237293b07e545f4",
+    "text": "\"HONEY\", HE ASKS, \"HOW'D ALL THIS GET FIXED?\" SHE SAID, \"WELL, WHEN YOU LEFT I SAT OUTSIDE AND CRIED.JUST THEN A NICE YOUNG MAN ASKED ME W HAT WAS WRONG, AND I TOLD HIM.HE OFFERED TO DO ALL THE REPAIRS, AND ALL I HAD TO DO WAS EITHER GO TO BED WITH HIM OR BAKE A CAKE.\" HE SAID, \"SO WHAT KIND OF CAKE DID YOU BAKE HIM?\" SHE REPLIED, \"HELLOOOOO.......DO YOU SEE SARA LEE WRITTEN ON MY FOREHEAD? I DON'T THINK SO====\""
+   },
+   "after": "f9ef50f3f954b923",
+   "date": 1151876431008
+  },
+  {
+   "type": "add",
+   "id": "0986dece448c40d7",
+   "item": {
+    "type": "markdown",
+    "id": "0986dece448c40d7",
+    "text": "## =="
+   },
+   "after": "1237293b07e545f4",
+   "date": 1151876431009
+  },
+  {
+   "type": "edit",
+   "id": "b9e261a50115b218",
+   "item": {
+    "type": "markdown",
+    "id": "b9e261a50115b218",
+    "text": "## Introduction"
+   },
+   "date": 1152829378000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "dabd246f637573f9",
+   "item": {
+    "type": "markdown",
+    "id": "dabd246f637573f9",
+    "text": "This was the first joke of the day, from last week actually, but I figured [[JokeOfTheDay]] might as well start in 2004.  Enjoy."
+   },
+   "date": 1152829378001
+  },
+  {
+   "type": "edit",
+   "id": "5da7234dd63b815f",
+   "item": {
+    "type": "markdown",
+    "id": "5da7234dd63b815f",
+    "text": "## The Joke"
+   },
+   "date": 1152829378002
+  },
+  {
+   "type": "edit",
+   "id": "81b79ae8faeb442e",
+   "item": {
+    "type": "markdown",
+    "id": "81b79ae8faeb442e",
+    "text": "A husband is at home watching a football game when his wife interrupts, \"Honey, could you fix the light in the hallway? It's been flickering for weeks now\""
+   },
+   "date": 1152829378003
+  },
+  {
+   "type": "edit",
+   "id": "c9c41b7c936a4392",
+   "item": {
+    "type": "markdown",
+    "id": "c9c41b7c936a4392",
+    "text": "He looks at her and says angrily, \"fix the light, now? Does it look like I have an electrician’s logo printed on my forehead? I don't think so\""
+   },
+   "date": 1152829378004
+  },
+  {
+   "type": "edit",
+   "id": "b8173c156dca2cde",
+   "item": {
+    "type": "markdown",
+    "id": "b8173c156dca2cde",
+    "text": "The wife asks, \"Well then, could you fix the fridge door? It won't close right.\""
+   },
+   "date": 1152829378005
+  },
+  {
+   "type": "edit",
+   "id": "f9ef50f3f954b923",
+   "item": {
+    "type": "markdown",
+    "id": "f9ef50f3f954b923",
+    "text": "To which he replied, \"Fix the fridge door? Does it look like I have hotpoint written on my forehead? I don't think so.\""
+   },
+   "date": 1152829378006
+  },
+  {
+   "type": "edit",
+   "id": "1237293b07e545f4",
+   "item": {
+    "type": "markdown",
+    "id": "1237293b07e545f4",
+    "text": "\"Fine,\" she says, \"then you could you at least fix the steps to the front door? They're about to break.\""
+   },
+   "date": 1152829378007
+  },
+  {
+   "type": "edit",
+   "id": "0986dece448c40d7",
+   "item": {
+    "type": "markdown",
+    "id": "0986dece448c40d7",
+    "text": "\"I’m not a damn carpenter and I don't want to fix the steps\", he says. \"Does it look like I have ‘Woodies DIY’ written on my forehead? I don't think so. I've had enough of you. I'm going to the bar\""
+   },
+   "date": 1152829378008
+  },
+  {
+   "type": "add",
+   "id": "a8968230ef8a60b6",
+   "item": {
+    "type": "markdown",
+    "id": "a8968230ef8a60b6",
+    "text": "So he goes to the bar and drinks for a couple of hours. He starts to feel guilty about how he treated his wife, and decides to go home and help out. As he walks into the house he notices the steps are already fixed. As he enters the house, he sees the hall light is working. As he goes to get a beer, he notices the fridge door is fixed."
+   },
+   "after": "0986dece448c40d7",
+   "date": 1152829378009
+  },
+  {
+   "type": "add",
+   "id": "3679a3ad4733e090",
+   "item": {
+    "type": "markdown",
+    "id": "3679a3ad4733e090",
+    "text": "\"Honey\", he asks, \"how'd all this get fixed?\""
+   },
+   "after": "a8968230ef8a60b6",
+   "date": 1152829378010
+  },
+  {
+   "type": "add",
+   "id": "42369f898c2fb442",
+   "item": {
+    "type": "markdown",
+    "id": "42369f898c2fb442",
+    "text": "She said, \"Well, when you left I sat outside and cried. Just then a nice young man asked me what was wrong, and I told him. He offered to do all the repairs, and all I had to do was either go to bed with him or bake a cake."
+   },
+   "after": "3679a3ad4733e090",
+   "date": 1152829378011
+  },
+  {
+   "type": "add",
+   "id": "5cba6ba737be50a2",
+   "item": {
+    "type": "markdown",
+    "id": "5cba6ba737be50a2",
+    "text": "\"He said, \"so what kind of cake did you bake him?\" she replied, \"hellooooo.......do you see Sara Lee written on my forehead? I don't think so!\""
+   },
+   "after": "42369f898c2fb442",
+   "date": 1152829378012
+  }
+ ]
+}

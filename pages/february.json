@@ -1,0 +1,271 @@
+{
+ "title": "FeBruary",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ab2c475c5f4cc0a5",
+   "text": "As of February 2005"
+  },
+  {
+   "type": "markdown",
+   "id": "1ba0a2df97dd71fd",
+   "text": "Yahoo Groups wants me to use to or lose my mailing list, so I take this opportunity to say hello to my friends & family. Winter has been quite mild here in the Washington area this year. The temperature has reached into the 60's making me feel as if I were back in Florida. We visited the Orlando area over the holidays and returned with upper respiratory infections from our grandchildren. It was all worth it."
+  },
+  {
+   "type": "markdown",
+   "id": "0a3564cad7980fdf",
+   "text": "My mother underwent triple [[ByPass]] surgery (2/05)"
+  },
+  {
+   "type": "markdown",
+   "id": "ebb0e692dc8b73fb",
+   "text": "Roadway slows down and Bill makes the move to [[YellowTransportation]]"
+  },
+  {
+   "type": "markdown",
+   "id": "c13ffbbcdbe81683",
+   "text": "[[MullerFest]] was a blast  Thank you Rosalie!"
+  },
+  {
+   "type": "markdown",
+   "id": "d192a42749565ccf",
+   "text": "Phyllis takes a career detour."
+  },
+  {
+   "type": "markdown",
+   "id": "1d240dbdaebb6398",
+   "text": "Bill switches gears and joins [[TeamsterLocal]] 639 in Washington D.C(rev.11/04)"
+  },
+  {
+   "type": "markdown",
+   "id": "7f265fc8df8b3e6d",
+   "text": "[[TheKids]](rev.11/04)"
+  },
+  {
+   "type": "markdown",
+   "id": "8ac7adec057c8c1d",
+   "text": "The [[CarWreck]], Phyllis recovers, it's an uphill battle.(rev,11/04)"
+  },
+  {
+   "type": "markdown",
+   "id": "ed4002353bb6760d",
+   "text": "Bill and Phyl spend time with old friends [[AtChurch]](rev.11/04)"
+  },
+  {
+   "type": "markdown",
+   "id": "692ff172a2b4dac4",
+   "text": "Phyllis [[TakesaTrip]] at the mall(rev.11/04)"
+  },
+  {
+   "type": "markdown",
+   "id": "5843c4ffc78ff51c",
+   "text": "Destination: [[FairfaxVa]] for [[BillScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "e7eb21da8056a82b",
+   "text": "[[ConsolidatedFreightways]] goes Chapter 11,  [[BillScarver]] Sees another opportunity for a career/life change on his 54th birthday"
+  },
+  {
+   "type": "markdown",
+   "id": "06d3e44dd5936ae4",
+   "text": "[[PhylScarver]] finds a home in Government Information Technology Industry(rev.11/04)"
+  },
+  {
+   "type": "markdown",
+   "id": "ee3a71c46d9e94f7",
+   "text": "[[Ted and Esther]]"
+  },
+  {
+   "type": "markdown",
+   "id": "ae6e65353ca8848c",
+   "text": "Back to [[BillAndPhyl]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "FeBruary",
+    "story": []
+   },
+   "date": 1199321956000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "1ba0a2df97dd71fd",
+   "item": {
+    "type": "markdown",
+    "id": "1ba0a2df97dd71fd",
+    "text": "Yahoo Groups wants me to use to or lose my mailing list, so I take this opportunity to say hello to my friends & family. Winter has been quite mild here in the Washington area this year. The temperature has reached into the 60's making me feel as if I were back in Florida. We visited the Orlando area over the holidays and returned with upper respiratory infections from our grandchildren. It was all worth it."
+   },
+   "date": 1199321956001
+  },
+  {
+   "type": "add",
+   "id": "ae6e65353ca8848c",
+   "item": {
+    "type": "markdown",
+    "id": "ae6e65353ca8848c",
+    "text": "Back to [[BillAndPhyl]]"
+   },
+   "after": "1ba0a2df97dd71fd",
+   "date": 1199321956002
+  },
+  {
+   "type": "add",
+   "id": "ab2c475c5f4cc0a5",
+   "item": {
+    "type": "markdown",
+    "id": "ab2c475c5f4cc0a5",
+    "text": "As of February 2005"
+   },
+   "date": 1231091793000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "0a3564cad7980fdf",
+   "item": {
+    "type": "markdown",
+    "id": "0a3564cad7980fdf",
+    "text": "My mother underwent triple [[ByPass]] surgery (2/05)"
+   },
+   "after": "1ba0a2df97dd71fd",
+   "date": 1231091793001
+  },
+  {
+   "type": "add",
+   "id": "ebb0e692dc8b73fb",
+   "item": {
+    "type": "markdown",
+    "id": "ebb0e692dc8b73fb",
+    "text": "Roadway slows down and Bill makes the move to [[YellowTransportation]]"
+   },
+   "after": "0a3564cad7980fdf",
+   "date": 1231091793002
+  },
+  {
+   "type": "add",
+   "id": "c13ffbbcdbe81683",
+   "item": {
+    "type": "markdown",
+    "id": "c13ffbbcdbe81683",
+    "text": "[[MullerFest]] was a blast  Thank you Rosalie!"
+   },
+   "after": "ebb0e692dc8b73fb",
+   "date": 1231091793003
+  },
+  {
+   "type": "add",
+   "id": "d192a42749565ccf",
+   "item": {
+    "type": "markdown",
+    "id": "d192a42749565ccf",
+    "text": "Phyllis takes a career detour."
+   },
+   "after": "c13ffbbcdbe81683",
+   "date": 1231091793004
+  },
+  {
+   "type": "add",
+   "id": "1d240dbdaebb6398",
+   "item": {
+    "type": "markdown",
+    "id": "1d240dbdaebb6398",
+    "text": "Bill switches gears and joins [[TeamsterLocal]] 639 in Washington D.C(rev.11/04)"
+   },
+   "after": "d192a42749565ccf",
+   "date": 1231091793005
+  },
+  {
+   "type": "add",
+   "id": "7f265fc8df8b3e6d",
+   "item": {
+    "type": "markdown",
+    "id": "7f265fc8df8b3e6d",
+    "text": "[[TheKids]](rev.11/04)"
+   },
+   "after": "1d240dbdaebb6398",
+   "date": 1231091793006
+  },
+  {
+   "type": "add",
+   "id": "8ac7adec057c8c1d",
+   "item": {
+    "type": "markdown",
+    "id": "8ac7adec057c8c1d",
+    "text": "The [[CarWreck]], Phyllis recovers, it's an uphill battle.(rev,11/04)"
+   },
+   "after": "7f265fc8df8b3e6d",
+   "date": 1231091793007
+  },
+  {
+   "type": "add",
+   "id": "ed4002353bb6760d",
+   "item": {
+    "type": "markdown",
+    "id": "ed4002353bb6760d",
+    "text": "Bill and Phyl spend time with old friends [[AtChurch]](rev.11/04)"
+   },
+   "after": "8ac7adec057c8c1d",
+   "date": 1231091793008
+  },
+  {
+   "type": "add",
+   "id": "692ff172a2b4dac4",
+   "item": {
+    "type": "markdown",
+    "id": "692ff172a2b4dac4",
+    "text": "Phyllis [[TakesaTrip]] at the mall(rev.11/04)"
+   },
+   "after": "ed4002353bb6760d",
+   "date": 1231091793009
+  },
+  {
+   "type": "add",
+   "id": "5843c4ffc78ff51c",
+   "item": {
+    "type": "markdown",
+    "id": "5843c4ffc78ff51c",
+    "text": "Destination: [[FairfaxVa]] for [[BillScarver]]"
+   },
+   "after": "692ff172a2b4dac4",
+   "date": 1231091793010
+  },
+  {
+   "type": "add",
+   "id": "e7eb21da8056a82b",
+   "item": {
+    "type": "markdown",
+    "id": "e7eb21da8056a82b",
+    "text": "[[ConsolidatedFreightways]] goes Chapter 11,  [[BillScarver]] Sees another opportunity for a career/life change on his 54th birthday"
+   },
+   "after": "5843c4ffc78ff51c",
+   "date": 1231091793011
+  },
+  {
+   "type": "add",
+   "id": "06d3e44dd5936ae4",
+   "item": {
+    "type": "markdown",
+    "id": "06d3e44dd5936ae4",
+    "text": "[[PhylScarver]] finds a home in Government Information Technology Industry(rev.11/04)"
+   },
+   "after": "e7eb21da8056a82b",
+   "date": 1231091793012
+  },
+  {
+   "type": "add",
+   "id": "ee3a71c46d9e94f7",
+   "item": {
+    "type": "markdown",
+    "id": "ee3a71c46d9e94f7",
+    "text": "[[Ted and Esther]]"
+   },
+   "after": "06d3e44dd5936ae4",
+   "date": 1231091793013
+  }
+ ]
+}

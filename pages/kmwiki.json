@@ -1,0 +1,128 @@
+{
+ "title": "KmWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f740621d77f1f7ff",
+   "text": "[[KmWiki]]:KmWiki - Knowledge Management Wiki"
+  },
+  {
+   "type": "markdown",
+   "id": "67501c22e01af4ed",
+   "text": "no list of WIKIS is complete without noting Denham Grey's awesome repository of Knowledge Management found at [[KmWiki]]:DenhamGrey. An exhaustive, very complete and well organized WIKI built and maintained by Denham, he permits those of us who contribute to keep specialized repositories -- e.g. my own [[KmWiki]]:SpecificallyBankingLinks  ( [[BelaDona]] )"
+  },
+  {
+   "type": "markdown",
+   "id": "eb9b6e65e03b70be",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8cdaf4e36c8e25a1",
+   "text": "Great Stuff===="
+  },
+  {
+   "type": "markdown",
+   "id": "8bb56528a605f0b0",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "fe02b0864f42be74",
+   "text": "We did have a link to [[KmWiki]] but I glad you showed us around a little, I really like [[KmWiki]]:StealthKnowledgeManagement too."
+  },
+  {
+   "type": "markdown",
+   "id": "09bba52c84cbb2ec",
+   "text": "> -- [[JimScarver]]  "
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "KmWiki",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f740621d77f1f7ff",
+   "item": {
+    "type": "markdown",
+    "id": "f740621d77f1f7ff",
+    "text": "[[KmWiki]]:KmWiki - Knowledge Management Wiki"
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "67501c22e01af4ed",
+   "item": {
+    "type": "markdown",
+    "id": "67501c22e01af4ed",
+    "text": "no list of WIKIS is complete without noting Denham Grey's awesome repository of Knowledge Management found at [[KmWiki]]:DenhamGrey. An exhaustive, very complete and well organized WIKI built and maintained by Denham, he permits those of us who contribute to keep specialized repositories -- e.g. my own [[KmWiki]]:SpecificallyBankingLinks  ( [[BelaDona]] )"
+   },
+   "after": "f740621d77f1f7ff",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "eb9b6e65e03b70be",
+   "item": {
+    "type": "markdown",
+    "id": "eb9b6e65e03b70be",
+    "text": "---"
+   },
+   "after": "67501c22e01af4ed",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "8cdaf4e36c8e25a1",
+   "item": {
+    "type": "markdown",
+    "id": "8cdaf4e36c8e25a1",
+    "text": "Great Stuff===="
+   },
+   "after": "eb9b6e65e03b70be",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "8bb56528a605f0b0",
+   "item": {
+    "type": "markdown",
+    "id": "8bb56528a605f0b0",
+    "text": "## =="
+   },
+   "after": "8cdaf4e36c8e25a1",
+   "date": 1151876433005
+  },
+  {
+   "type": "add",
+   "id": "fe02b0864f42be74",
+   "item": {
+    "type": "markdown",
+    "id": "fe02b0864f42be74",
+    "text": "We did have a link to [[KmWiki]] but I glad you showed us around a little, I really like [[KmWiki]]:StealthKnowledgeManagement too."
+   },
+   "after": "8bb56528a605f0b0",
+   "date": 1151876433006
+  },
+  {
+   "type": "add",
+   "id": "09bba52c84cbb2ec",
+   "item": {
+    "type": "markdown",
+    "id": "09bba52c84cbb2ec",
+    "text": "> -- [[JimScarver]]  "
+   },
+   "after": "fe02b0864f42be74",
+   "date": 1151876433007
+  }
+ ]
+}

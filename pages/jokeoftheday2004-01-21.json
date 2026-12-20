@@ -1,0 +1,200 @@
+{
+ "title": "JokeOfTheDay.2004-01-21",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ba8e1d7f63af64a1",
+   "text": "A first grade teacher explains to her class that she is a Colorado Avalanche fan. She asks her students to raise their hands if they are Avalanche fans too."
+  },
+  {
+   "type": "markdown",
+   "id": "29650ebf3d2e701b",
+   "text": "Not really knowing what an Avalanche fan is, but wanting to be liked by their teacher, their hands fly into the air. There is, however, one exception. A little girl has not gone along with the crowd."
+  },
+  {
+   "type": "markdown",
+   "id": "93e55e26d06d6f09",
+   "text": "The teacher asks her why she has decided to be different."
+  },
+  {
+   "type": "markdown",
+   "id": "9fae98356d02b919",
+   "text": "\"Because I'm not an Avalanche fan,\" she retorts."
+  },
+  {
+   "type": "markdown",
+   "id": "78ae157ad17d8280",
+   "text": "\"Then,\" asks her teacher, \"what are you?\""
+  },
+  {
+   "type": "markdown",
+   "id": "5ca26258853d9ff6",
+   "text": "\"I'm a proud Detroit Red Wings Fan,\" boasts the little girl."
+  },
+  {
+   "type": "markdown",
+   "id": "8b0e103b31bf04c7",
+   "text": "The teacher is a little perturbed now, her face slightly red. She asks the little girl why she is a Wings fan."
+  },
+  {
+   "type": "markdown",
+   "id": "939a2faa69e7d78f",
+   "text": "\"Well, my Dad and Mom are Wings fans, so I'm a Wings fan too,\" she responds."
+  },
+  {
+   "type": "markdown",
+   "id": "d2a6fd4fd94be978",
+   "text": "The teacher is now angry. \"That's no reason,\" she says loudly. \"What if your Mom was a moron and your Dad was an idiot. What would you be then?\""
+  },
+  {
+   "type": "markdown",
+   "id": "709da9e99a16c540",
+   "text": "\"Oh,\" says the little girl. \"Well, then I'd be an Avalanche fan.\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2004-01-21",
+    "story": []
+   },
+   "date": 1151876432000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ba8e1d7f63af64a1",
+   "item": {
+    "type": "markdown",
+    "id": "ba8e1d7f63af64a1",
+    "text": "A first grade teacher explains to her class that she is a Colorado Avalanche fan. She asks her students to raise their hands if they are Avalanche fans too. Not really knowing what an Avalanche fan is, but wanting to be liked by their teacher, their hands fly into the air. There is, however, one exception. A little girl has not gone along with the crowd. The teacher asks her why she has decided to be different. “Because I’m not an Avalanche fan,” she retorts. “Then,” asks her teacher, “what are you?” “I’m a proud Detroit Red Wings Fan,” boasts the little girl. The teacher is a little perturbed now, her face slightly red. She asks the little girl why she is a Wings fan. “Well, my Dad and Mom are Wings fans, so I’m a Wings fan too,” she responds. The teacher is now angry. “That’s no reason,” she says loudly. “What if your Mom was a moron and your Dad was an idiot. What would you be then?” “Oh,” says the little girl. “Well, then I’d be an Avalanche fan.”"
+   },
+   "date": 1151876432001
+  },
+  {
+   "type": "edit",
+   "id": "ba8e1d7f63af64a1",
+   "item": {
+    "type": "markdown",
+    "id": "ba8e1d7f63af64a1",
+    "text": "A first grade teacher explains to her class that she is a Colorado Avalanche fan. She asks her students to raise their hands if they are Avalanche fans too. Not really knowing what an Avalanche fan is, but wanting to be liked by their teacher, their hands fly into the air. There is, however, one exception. A little girl has not gone along with the crowd. The teacher asks her why she has decided to be different.<br> \"Because I'm not an Avalanche fan,\" she retorts.<br> \"Then,\" asks her teacher, \"what are you?\"<br> \"I'm a proud Detroit Red Wings Fan,\" boasts the little girl. The teacher is a little perturbed now, her face slightly red. <br>She asks the little girl why she is a Wings fan.<br> \"Well, my Dad and Mom are Wings fans, so I'm a Wings fan too,\" she responds.<br> The teacher is now angry. \"That's no reason,\" she says loudly.<br> \"What if your Mom was a moron and your Dad was an idiot. What would you be then?\"<br> \"Oh,\" says the little girl. \"Well, then I'd be an Avalanche fan.\""
+   },
+   "date": 1153518261000,
+   "author": "KenSchry",
+   "summary": "formatting"
+  },
+  {
+   "type": "edit",
+   "id": "ba8e1d7f63af64a1",
+   "item": {
+    "type": "markdown",
+    "id": "ba8e1d7f63af64a1",
+    "text": "A first grade teacher explains to her class that she is a Colorado Avalanche fan. She asks her students to raise their hands if they are Avalanche fans too."
+   },
+   "date": 1153777746000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "add",
+   "id": "29650ebf3d2e701b",
+   "item": {
+    "type": "markdown",
+    "id": "29650ebf3d2e701b",
+    "text": "Not really knowing what an Avalanche fan is, but wanting to be liked by their teacher, their hands fly into the air. There is, however, one exception. A little girl has not gone along with the crowd."
+   },
+   "after": "ba8e1d7f63af64a1",
+   "date": 1153777746001
+  },
+  {
+   "type": "add",
+   "id": "93e55e26d06d6f09",
+   "item": {
+    "type": "markdown",
+    "id": "93e55e26d06d6f09",
+    "text": "The teacher asks her why she has decided to be different."
+   },
+   "after": "29650ebf3d2e701b",
+   "date": 1153777746002
+  },
+  {
+   "type": "add",
+   "id": "9fae98356d02b919",
+   "item": {
+    "type": "markdown",
+    "id": "9fae98356d02b919",
+    "text": "\"Because I'm not an Avalanche fan,\" she retorts."
+   },
+   "after": "93e55e26d06d6f09",
+   "date": 1153777746003
+  },
+  {
+   "type": "add",
+   "id": "78ae157ad17d8280",
+   "item": {
+    "type": "markdown",
+    "id": "78ae157ad17d8280",
+    "text": "\"Then,\" asks her teacher, \"what are you?\""
+   },
+   "after": "9fae98356d02b919",
+   "date": 1153777746004
+  },
+  {
+   "type": "add",
+   "id": "5ca26258853d9ff6",
+   "item": {
+    "type": "markdown",
+    "id": "5ca26258853d9ff6",
+    "text": "\"I'm a proud Detroit Red Wings Fan,\" boasts the little girl."
+   },
+   "after": "78ae157ad17d8280",
+   "date": 1153777746005
+  },
+  {
+   "type": "add",
+   "id": "8b0e103b31bf04c7",
+   "item": {
+    "type": "markdown",
+    "id": "8b0e103b31bf04c7",
+    "text": "The teacher is a little perturbed now, her face slightly red. She asks the little girl why she is a Wings fan."
+   },
+   "after": "5ca26258853d9ff6",
+   "date": 1153777746006
+  },
+  {
+   "type": "add",
+   "id": "939a2faa69e7d78f",
+   "item": {
+    "type": "markdown",
+    "id": "939a2faa69e7d78f",
+    "text": "\"Well, my Dad and Mom are Wings fans, so I'm a Wings fan too,\" she responds."
+   },
+   "after": "8b0e103b31bf04c7",
+   "date": 1153777746007
+  },
+  {
+   "type": "add",
+   "id": "d2a6fd4fd94be978",
+   "item": {
+    "type": "markdown",
+    "id": "d2a6fd4fd94be978",
+    "text": "The teacher is now angry. \"That's no reason,\" she says loudly. \"What if your Mom was a moron and your Dad was an idiot. What would you be then?\""
+   },
+   "after": "939a2faa69e7d78f",
+   "date": 1153777746008
+  },
+  {
+   "type": "add",
+   "id": "709da9e99a16c540",
+   "item": {
+    "type": "markdown",
+    "id": "709da9e99a16c540",
+    "text": "\"Oh,\" says the little girl. \"Well, then I'd be an Avalanche fan.\""
+   },
+   "after": "d2a6fd4fd94be978",
+   "date": 1153777746009
+  }
+ ]
+}

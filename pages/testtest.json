@@ -1,0 +1,64 @@
+{
+ "title": "TestTest",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8d2c14ed5a350465",
+   "text": "testtest is an exploratory area."
+  },
+  {
+   "type": "markdown",
+   "id": "75b8c06ae338b687",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "6d73921f498a33b2",
+   "text": "Looks like you [[GetIt]]. Welcome to [[WikiWorld]]. -- StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "TestTest",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8d2c14ed5a350465",
+   "item": {
+    "type": "markdown",
+    "id": "8d2c14ed5a350465",
+    "text": "testtest is an exploratory area."
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "75b8c06ae338b687",
+   "item": {
+    "type": "markdown",
+    "id": "75b8c06ae338b687",
+    "text": "---"
+   },
+   "after": "8d2c14ed5a350465",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "6d73921f498a33b2",
+   "item": {
+    "type": "markdown",
+    "id": "6d73921f498a33b2",
+    "text": "Looks like you [[GetIt]]. Welcome to [[WikiWorld]]. -- StarPilot"
+   },
+   "after": "75b8c06ae338b687",
+   "date": 1151876441003
+  }
+ ]
+}

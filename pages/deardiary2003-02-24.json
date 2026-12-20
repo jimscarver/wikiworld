@@ -1,0 +1,141 @@
+{
+ "title": "DearDiary.2003-02-24",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d6ad998b6835b047",
+   "text": "[[DearDiary]]"
+  },
+  {
+   "type": "markdown",
+   "id": "05b614e69244232c",
+   "text": "[[TikiWiki]] is a really cool wiki with features and programmability up the kazoo. We are experimenting at:"
+  },
+  {
+   "type": "markdown",
+   "id": "692ef58603160095",
+   "text": "[http://WikiWorld.com/tiki http://WikiWorld.com/tiki]"
+  },
+  {
+   "type": "markdown",
+   "id": "0da24f724a444d72",
+   "text": "wiki pages there will be overwritten by pages from here when we switch which WE expect to do some days from now."
+  },
+  {
+   "type": "markdown",
+   "id": "3dbfd42bbc17301d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "6b52af203670f866",
+   "text": "Follow up note: No more [[TikiWiki]]. We've gone [[MediaWiki]] instead. --StarPilot 16:18, 11 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "4fc50e13b8f8d0c5",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2003-02-24",
+    "story": []
+   },
+   "date": 1151876423000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "d6ad998b6835b047",
+   "item": {
+    "type": "markdown",
+    "id": "d6ad998b6835b047",
+    "text": "[[DearDiary]]"
+   },
+   "date": 1151876423001
+  },
+  {
+   "type": "add",
+   "id": "05b614e69244232c",
+   "item": {
+    "type": "markdown",
+    "id": "05b614e69244232c",
+    "text": "[[TikiWiki]] is a really cool wiki with features and prgramability up the kazoo. We are expeimenting at:"
+   },
+   "after": "d6ad998b6835b047",
+   "date": 1151876423002
+  },
+  {
+   "type": "add",
+   "id": "692ef58603160095",
+   "item": {
+    "type": "markdown",
+    "id": "692ef58603160095",
+    "text": "[http://WikiWorld.com/tiki http://WikiWorld.com/tiki]"
+   },
+   "after": "05b614e69244232c",
+   "date": 1151876423003
+  },
+  {
+   "type": "add",
+   "id": "0da24f724a444d72",
+   "item": {
+    "type": "markdown",
+    "id": "0da24f724a444d72",
+    "text": "wiki pages there will be overwritten by pages from here when we switch which WE expect to do some days from now."
+   },
+   "after": "692ef58603160095",
+   "date": 1151876423004
+  },
+  {
+   "type": "add",
+   "id": "4fc50e13b8f8d0c5",
+   "item": {
+    "type": "markdown",
+    "id": "4fc50e13b8f8d0c5",
+    "text": "Categories: DearDiary"
+   },
+   "after": "0da24f724a444d72",
+   "date": 1151972816000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "05b614e69244232c",
+   "item": {
+    "type": "markdown",
+    "id": "05b614e69244232c",
+    "text": "[[TikiWiki]] is a really cool wiki with features and programmability up the kazoo. We are experimenting at:"
+   },
+   "date": 1152649117000,
+   "author": "StarPilot",
+   "summary": "Follow up"
+  },
+  {
+   "type": "add",
+   "id": "3dbfd42bbc17301d",
+   "item": {
+    "type": "markdown",
+    "id": "3dbfd42bbc17301d",
+    "text": "---"
+   },
+   "after": "0da24f724a444d72",
+   "date": 1152649117001
+  },
+  {
+   "type": "add",
+   "id": "6b52af203670f866",
+   "item": {
+    "type": "markdown",
+    "id": "6b52af203670f866",
+    "text": "Follow up note: No more [[TikiWiki]]. We've gone [[MediaWiki]] instead. --StarPilot 16:18, 11 July 2006 (EDT)"
+   },
+   "after": "3dbfd42bbc17301d",
+   "date": 1152649117002
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "title": "WhatWeCanDo",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "fb85a5c5521b258e",
+   "text": "Suppose WE have learned right from wrong, found a better way, have a vision of a better world. What can we do?"
+  },
+  {
+   "type": "markdown",
+   "id": "45a02321d1d72ad7",
+   "text": "When people ask me what they can do it wrenches me inside that I can not direct them clearly. We all should ask what we can do for our nation and our world. We are part of the problem if we are not part of the solution."
+  },
+  {
+   "type": "markdown",
+   "id": "acdf3a7674de5660",
+   "text": "Each of us must independently answer, What can I do? Some ideas are listed in [[SocialDuty]]."
+  },
+  {
+   "type": "markdown",
+   "id": "70c20f20cc714031",
+   "text": "The inertia of the present system seems near impossible to budge. Yet change is constant."
+  },
+  {
+   "type": "markdown",
+   "id": "1d5c33e4c9ff481c",
+   "text": "We can effect one person at a time and they can carry the message and within a chain of 7 people effecting 7 people the world can change, ([[OneHundredMonkeys]])"
+  },
+  {
+   "type": "markdown",
+   "id": "c1386878a9156efa",
+   "text": "We can create persistant positive feedback connections in other ways too."
+  },
+  {
+   "type": "markdown",
+   "id": "784a64aae6f8d20e",
+   "text": "1. introduce those with common goals so they can work together\n1. write ideas online or publish them so many can share them\n1. add links between important related activities and resources at [[WikiWorld]] and elsewhere."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WhatWeCanDo",
+    "story": []
+   },
+   "date": 1151876445000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "fb85a5c5521b258e",
+   "item": {
+    "type": "markdown",
+    "id": "fb85a5c5521b258e",
+    "text": "Suppose WE have learned right from wrong, found a better way, have a vision of a better world. What can we do?"
+   },
+   "date": 1151876445001
+  },
+  {
+   "type": "add",
+   "id": "45a02321d1d72ad7",
+   "item": {
+    "type": "markdown",
+    "id": "45a02321d1d72ad7",
+    "text": "When people ask me what they can do it wrenches me inside that I can not direct them clearly. We all should ask what we can do for our nation and our world. We are part of the problem if we are not part of the solution."
+   },
+   "after": "fb85a5c5521b258e",
+   "date": 1151876445002
+  },
+  {
+   "type": "add",
+   "id": "acdf3a7674de5660",
+   "item": {
+    "type": "markdown",
+    "id": "acdf3a7674de5660",
+    "text": "Each of us must independently answer, What can I do? Some ideas are listed in [[SocialDuty]]."
+   },
+   "after": "45a02321d1d72ad7",
+   "date": 1151876445003
+  },
+  {
+   "type": "add",
+   "id": "70c20f20cc714031",
+   "item": {
+    "type": "markdown",
+    "id": "70c20f20cc714031",
+    "text": "The inertia of the present system seems near impossible to budge. Yet change is constant."
+   },
+   "after": "acdf3a7674de5660",
+   "date": 1151876445004
+  },
+  {
+   "type": "add",
+   "id": "1d5c33e4c9ff481c",
+   "item": {
+    "type": "markdown",
+    "id": "1d5c33e4c9ff481c",
+    "text": "We can effect one person at a time and they can carry the message and within a chain of 7 people effecting 7 people the world can change, ([[OneHundredMonkeys]])"
+   },
+   "after": "70c20f20cc714031",
+   "date": 1151876445005
+  },
+  {
+   "type": "add",
+   "id": "c1386878a9156efa",
+   "item": {
+    "type": "markdown",
+    "id": "c1386878a9156efa",
+    "text": "We can create persistant positive feedback connections in other ways too."
+   },
+   "after": "1d5c33e4c9ff481c",
+   "date": 1151876445006
+  },
+  {
+   "type": "add",
+   "id": "784a64aae6f8d20e",
+   "item": {
+    "type": "markdown",
+    "id": "784a64aae6f8d20e",
+    "text": "1. introduce those with common goals so the can work together\n1. write ideas online or publish them so many can share them\n1. add links between important related activities and resources at [[WikiWorld]] and elsewhere."
+   },
+   "after": "c1386878a9156efa",
+   "date": 1151876445007
+  },
+  {
+   "type": "edit",
+   "id": "784a64aae6f8d20e",
+   "item": {
+    "type": "markdown",
+    "id": "784a64aae6f8d20e",
+    "text": "1. introduce those with common goals so they can work together\n1. write ideas online or publish them so many can share them\n1. add links between important related activities and resources at [[WikiWorld]] and elsewhere."
+   },
+   "date": 1167146415000,
+   "author": "213.156.55.134"
+  }
+ ]
+}

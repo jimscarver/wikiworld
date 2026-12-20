@@ -1,0 +1,48 @@
+{
+ "title": "BlindSpotProblem",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2e38b8d3371b9ede",
+   "text": "**Definition** A [[BlindSpotProblem]] is a problem which it is hard for you to see.  For example everyone (apart perhaps from some advanced Yogis) carries excess tension as stress somewhere in their body.  (hint: often lower back).  Can you find where you yourself hold extra tension?  Yeah, it's as easy as finding your visual blind spot.  That is a [[BlindSpotProblem]]."
+  },
+  {
+   "type": "markdown",
+   "id": "b23524a0d8929701",
+   "text": "---"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BlindSpotProblem",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2e38b8d3371b9ede",
+   "item": {
+    "type": "markdown",
+    "id": "2e38b8d3371b9ede",
+    "text": "**Definition** A [[BlindSpotProblem]] is a problem which it is hard for you to see.  For example everyone (apart perhaps from some advanced Yogis) carries excess tension as stress somewhere in their body.  (hint: often lower back).  Can you find where you yourself hold extra tension?  Yeah, it's as easy as finding your visual blind spot.  That is a [[BlindSpotProblem]]."
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "b23524a0d8929701",
+   "item": {
+    "type": "markdown",
+    "id": "b23524a0d8929701",
+    "text": "---"
+   },
+   "after": "2e38b8d3371b9ede",
+   "date": 1151876421002
+  }
+ ]
+}

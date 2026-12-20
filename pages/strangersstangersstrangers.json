@@ -1,0 +1,320 @@
+{
+ "title": "StrangersStangersStrangers",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c748892a5fc98570",
+   "text": "Strangers Meeting And Greeting Strangers And At What Point Are They No Longer A Stranger..."
+  },
+  {
+   "type": "markdown",
+   "id": "5c1e795afc1c9fcc",
+   "text": "monday:"
+  },
+  {
+   "type": "markdown",
+   "id": "ec4ac10cd7bd8eaa",
+   "text": "a stranger recently suggested that i try saying good morning to everyone i see on my way to the subway, that it brings her fabulous results, even if sometimes people seem to think she may be crazy. i have a similar practice, though on my way to the subway, instead of saying &#8220;good morning&#8221;, i say &#8220;strawberries====&#8221; to see what kind of reaction i will get out of the various people."
+  },
+  {
+   "type": "markdown",
+   "id": "2b08fc8a52b91d38",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ecff639bf8848118",
+   "text": "i will share with you this morning&#8217;s responses: a thug replied, &#8220;jesus loves you&#8221;. two young twins replied in tandum, &#8220;watch out for that tree====&#8221; though it was too late&#8230;"
+  },
+  {
+   "type": "markdown",
+   "id": "cf830d0ebb8b0798",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "bba893feaf3de4f0",
+   "text": "as my head knocked the tree, i yelled &#8220;strawberries====&#8221; and a bird who witnessed the event sang a joyouspeaceful song about old friends."
+  },
+  {
+   "type": "markdown",
+   "id": "206cd847abe2b0e6",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "dc81db6aadcf925e",
+   "text": "the lady in the token booth also replied, &#8220;strawberries====&#8221;."
+  },
+  {
+   "type": "markdown",
+   "id": "bd8b23d0aae7ac11",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "693057f2afdb91a3",
+   "text": "and as i exited the subway system, i passed a fruit seller in china town and said, &#8220;hello&#8221;, and he asked me, &#8220;strawberries?&#8221; and i said &#8220;thank you, no&#8221;, and purchased, instead, a banana, an apple, and a kiwi. i remember their bright smiles&#8230;"
+  },
+  {
+   "type": "markdown",
+   "id": "a9d5e4d0d480cc0f",
+   "text": "tuesday:"
+  },
+  {
+   "type": "markdown",
+   "id": "52cc8fbef917adc3",
+   "text": "i tried saying \"good morning\", for a change, this morning on the way to the subway instead of my usual &#8220;strawberries====&#8221;. a man with white hair, missing teeth, and blue eyes that went on forever replied, \"vincent... how you've grown, so good to see you after so many years\" i did not tell him that my name was not vincent. his dog sniffed my shoe and a bee landed on the dog's paw but did not sting. i will never forget their eyes."
+  },
+  {
+   "type": "markdown",
+   "id": "0ee04d34960ce70e",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "9f788790e82f742e",
+   "text": "i was grateful that the bee did not sting the dog, but i have to admit to having had a bizzy day. bzzzzz."
+  },
+  {
+   "type": "markdown",
+   "id": "4598cd6f4b32381e",
+   "text": "-RozNerd"
+  },
+  {
+   "type": "markdown",
+   "id": "0e3b6d904829f88d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "2c2f7a9a246151c1",
+   "text": "Thank you for sharing.  When I was in tenth grade I remember telling someone (I don't even remember who) in some normal conversation that I wished I were popular.  By my senior year, the class for some reason I can't fathom elected me \"most popular\".  It is probably illustrative of some means by which the collective intelligence perpogates spurious mensajes and other dubious statements, occasionally in ways that find their way into archival volumes such as school yearbooks.  It is also spookily reminiscent of the old Biblical saw about AskAndThouShaltReceive."
+  },
+  {
+   "type": "markdown",
+   "id": "9079acad594f0dba",
+   "text": "-LorraineLee"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "StrangersStangersStrangers",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c748892a5fc98570",
+   "item": {
+    "type": "markdown",
+    "id": "c748892a5fc98570",
+    "text": "Strangers Meeting And Greeting Strangers And At What Point Are They No Longer A Stranger..."
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "5c1e795afc1c9fcc",
+   "item": {
+    "type": "markdown",
+    "id": "5c1e795afc1c9fcc",
+    "text": "monday:"
+   },
+   "after": "c748892a5fc98570",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "ec4ac10cd7bd8eaa",
+   "item": {
+    "type": "markdown",
+    "id": "ec4ac10cd7bd8eaa",
+    "text": "a stranger recently suggested that i try saying good morning to everyone i see on my way to the subway, that it brings her fabulous results, even if sometimes people seem to think she may be crazy. i have a similar practice, though on my way to the subway, instead of saying &#8220;good morning&#8221;, i say &#8220;strawberries====&#8221; to see what kind of reaction i will get out of the various people."
+   },
+   "after": "5c1e795afc1c9fcc",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "2b08fc8a52b91d38",
+   "item": {
+    "type": "markdown",
+    "id": "2b08fc8a52b91d38",
+    "text": "## =="
+   },
+   "after": "ec4ac10cd7bd8eaa",
+   "date": 1151876441004
+  },
+  {
+   "type": "add",
+   "id": "ecff639bf8848118",
+   "item": {
+    "type": "markdown",
+    "id": "ecff639bf8848118",
+    "text": "i will share with you this morning&#8217;s responses: a thug replied, &#8220;jesus loves you&#8221;. two young twins replied in tandum, &#8220;watch out for that tree====&#8221; though it was too late&#8230;"
+   },
+   "after": "2b08fc8a52b91d38",
+   "date": 1151876441005
+  },
+  {
+   "type": "add",
+   "id": "cf830d0ebb8b0798",
+   "item": {
+    "type": "markdown",
+    "id": "cf830d0ebb8b0798",
+    "text": "## =="
+   },
+   "after": "ecff639bf8848118",
+   "date": 1151876441006
+  },
+  {
+   "type": "add",
+   "id": "bba893feaf3de4f0",
+   "item": {
+    "type": "markdown",
+    "id": "bba893feaf3de4f0",
+    "text": "as my head knocked the tree, i yelled &#8220;strawberries====&#8221; and a bird who witnessed the event sang a joyouspeaceful song about old friends."
+   },
+   "after": "cf830d0ebb8b0798",
+   "date": 1151876441007
+  },
+  {
+   "type": "add",
+   "id": "206cd847abe2b0e6",
+   "item": {
+    "type": "markdown",
+    "id": "206cd847abe2b0e6",
+    "text": "## =="
+   },
+   "after": "bba893feaf3de4f0",
+   "date": 1151876441008
+  },
+  {
+   "type": "add",
+   "id": "dc81db6aadcf925e",
+   "item": {
+    "type": "markdown",
+    "id": "dc81db6aadcf925e",
+    "text": "the lady in the token booth also replied, &#8220;strawberries====&#8221;."
+   },
+   "after": "206cd847abe2b0e6",
+   "date": 1151876441009
+  },
+  {
+   "type": "add",
+   "id": "bd8b23d0aae7ac11",
+   "item": {
+    "type": "markdown",
+    "id": "bd8b23d0aae7ac11",
+    "text": "## =="
+   },
+   "after": "dc81db6aadcf925e",
+   "date": 1151876441010
+  },
+  {
+   "type": "add",
+   "id": "693057f2afdb91a3",
+   "item": {
+    "type": "markdown",
+    "id": "693057f2afdb91a3",
+    "text": "and as i exited the subway system, i passed a fruit seller in china town and said, &#8220;hello&#8221;, and he asked me, &#8220;strawberries?&#8221; and i said &#8220;thank you, no&#8221;, and purchased, instead, a banana, an apple, and a kiwi. i remember their bright smiles&#8230;"
+   },
+   "after": "bd8b23d0aae7ac11",
+   "date": 1151876441011
+  },
+  {
+   "type": "add",
+   "id": "a9d5e4d0d480cc0f",
+   "item": {
+    "type": "markdown",
+    "id": "a9d5e4d0d480cc0f",
+    "text": "tuesday:"
+   },
+   "after": "693057f2afdb91a3",
+   "date": 1151876441012
+  },
+  {
+   "type": "add",
+   "id": "52cc8fbef917adc3",
+   "item": {
+    "type": "markdown",
+    "id": "52cc8fbef917adc3",
+    "text": "i tried saying \"good morning\", for a change, this morning on the way to the subway instead of my usual &#8220;strawberries====&#8221;. a man with white hair, missing teeth, and blue eyes that went on forever replied, \"vincent... how you've grown, so good to see you after so many years\" i did not tell him that my name was not vincent. his dog sniffed my shoe and a bee landed on the dog's paw but did not sting. i will never forget their eyes."
+   },
+   "after": "a9d5e4d0d480cc0f",
+   "date": 1151876441013
+  },
+  {
+   "type": "add",
+   "id": "0ee04d34960ce70e",
+   "item": {
+    "type": "markdown",
+    "id": "0ee04d34960ce70e",
+    "text": "## =="
+   },
+   "after": "52cc8fbef917adc3",
+   "date": 1151876441014
+  },
+  {
+   "type": "add",
+   "id": "9f788790e82f742e",
+   "item": {
+    "type": "markdown",
+    "id": "9f788790e82f742e",
+    "text": "i was grateful that the bee did not sting the dog, but i have to admit to having had a bizzy day. bzzzzz."
+   },
+   "after": "0ee04d34960ce70e",
+   "date": 1151876441015
+  },
+  {
+   "type": "add",
+   "id": "4598cd6f4b32381e",
+   "item": {
+    "type": "markdown",
+    "id": "4598cd6f4b32381e",
+    "text": "-RozNerd"
+   },
+   "after": "9f788790e82f742e",
+   "date": 1151876441016
+  },
+  {
+   "type": "add",
+   "id": "0e3b6d904829f88d",
+   "item": {
+    "type": "markdown",
+    "id": "0e3b6d904829f88d",
+    "text": "---"
+   },
+   "after": "4598cd6f4b32381e",
+   "date": 1151876441017
+  },
+  {
+   "type": "add",
+   "id": "2c2f7a9a246151c1",
+   "item": {
+    "type": "markdown",
+    "id": "2c2f7a9a246151c1",
+    "text": "Thank you for sharing.  When I was in tenth grade I remember telling someone (I don't even remember who) in some normal conversation that I wished I were popular.  By my senior year, the class for some reason I can't fathom elected me \"most popular\".  It is probably illustrative of some means by which the collective intelligence perpogates spurious mensajes and other dubious statements, occasionally in ways that find their way into archival volumes such as school yearbooks.  It is also spookily reminiscent of the old Biblical saw about AskAndThouShaltReceive."
+   },
+   "after": "0e3b6d904829f88d",
+   "date": 1151876441018
+  },
+  {
+   "type": "add",
+   "id": "9079acad594f0dba",
+   "item": {
+    "type": "markdown",
+    "id": "9079acad594f0dba",
+    "text": "-LorraineLee"
+   },
+   "after": "2c2f7a9a246151c1",
+   "date": 1151876441019
+  }
+ ]
+}

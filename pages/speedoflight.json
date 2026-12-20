@@ -1,0 +1,1175 @@
+{
+ "title": "SpeedOfLight",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "87db49ce3389c69b",
+   "text": "## Introduction"
+  },
+  {
+   "type": "markdown",
+   "id": "4724ce82f7ee01e9",
+   "text": "Experiments in the late nineteenth century began to cast doubts on the accuracy of Newton's model. Then early twentieth century Einstein noticed a slight problem. It had been determined by experiment that light had a finite speed. Einstein reasoned that if you could exceed the speed of light you would turn cause and effect topsy-turvy. For Einstein this was absolutely absurd and clearly the universe could not work this way. It must be impossible to get someplace before you left. It was apparent that Newton's truths had limited context. But Einstein created a mathimagical extrapolation between Newton's physics and the world of relativity. He postulated a constant speed of light in the mathematical realm where there is no preferred observer as the speed limit of the universe."
+  },
+  {
+   "type": "markdown",
+   "id": "74e8aacee15ed440",
+   "text": "Newton's laws work perfectly well for the traveler, there is no limit to how fast you can get somewhere.  This is due ultimately to there being independent time reference frames which a time independence manifest as space.  To the unpreferred observer the traveler's clock seems to slow down, their length is contracted and their mass is increasing as they seem to approach the speed of light.  In actuality, motion is a relative phenomenon and nothing at all weird is happening to the traveler.  It simply turns out that space is a manifestation of time and traveling though space advances them through time with respect to stationary observers.  Infinite speed to the traveler would be perceived as the speed of light to the stationary observer."
+  },
+  {
+   "type": "markdown",
+   "id": "5a42dac512f8d947",
+   "text": "See: [[UnitarianSpaceTravelExperience]], [[ClockParadox]]"
+  },
+  {
+   "type": "markdown",
+   "id": "cca9325b8a8dc821",
+   "text": "## Speed of Light in [[InformationPhysics]]"
+  },
+  {
+   "type": "markdown",
+   "id": "9cba55c309e0102a",
+   "text": "In the [[InformationUniverse]] independent [[LightCones]], or [[ReferenceFrame]]s, manifest independent clocks.  Space is a manifestation of time independence."
+  },
+  {
+   "type": "markdown",
+   "id": "7cc716e89a377c9d",
+   "text": "Event time is orderings of events. The orderings can manifest space and or time depending on your relative motion ([[ReferenceFrame]]).  Space manifests time at the speed of light, to the nearest event."
+  },
+  {
+   "type": "markdown",
+   "id": "3fba276579be70d8",
+   "text": "Super luminal, faster than light teleportation breaks all the laws, the speed of light is the speed of information. It is instantaneous from the point of view of the light, our distorted perception that there was a delay is what we call space."
+  },
+  {
+   "type": "markdown",
+   "id": "709fba0a74ff1b2e",
+   "text": "## Light speed in a medium"
+  },
+  {
+   "type": "markdown",
+   "id": "b36d052d0f9b8a02",
+   "text": "We perceive light traveling slower through a medium as a function of increasing frequency of the photons and increasing mass density of the medium."
+  },
+  {
+   "type": "markdown",
+   "id": "e428c8d2a429a588",
+   "text": "The reasons for this can be found in general relativity.  Higher frequencies define shorter wavelengths.  The photon actually travels a greater distance by following the gravitational warp of each atom than the external dimension of the object.  From the outside, it appears that the light is going slower since it takes longer to pass through the medium."
+  },
+  {
+   "type": "markdown",
+   "id": "92a168eff6848821",
+   "text": "From the quantum theory perspective, quantum state is defined in four dimensions.  Some physicists liken this to having a extra dimension curled up inside of atoms.  In effect high frequency wave travel through some of this inner space delaying their trip through the object."
+  },
+  {
+   "type": "markdown",
+   "id": "b46cdec4dbde3b8f",
+   "text": "Most frequencies are absorbed by the mass in electromagnetic interactions.  These are not the issue however, it is the photons that are of frequencies that are too high to be received electromagnetically that pass through without any interaction."
+  },
+  {
+   "type": "markdown",
+   "id": "74bd6e817b6acfbc",
+   "text": "You could assume that they bounce around inside causes them to take a longer path, but then why would mass density and frequency increase the effect, and why would they follow any predictable path?"
+  },
+  {
+   "type": "markdown",
+   "id": "d9394e67c8abbfca",
+   "text": "It is clear that the frequencies at issue are those that nether reflect or interact at all.  You can say they are absorbed momentarily and emitted, but how is that related to mass density and frequency?"
+  },
+  {
+   "type": "markdown",
+   "id": "01d39c2d14e2f069",
+   "text": "Assume for the moment that you can approximate an object with a [[BlackHole]] of the same mass, and Hawkings hair the size of the object (quantum electrodynamics effects).  The effective internal distance through the object would include the internal dimension of the black hole."
+  },
+  {
+   "type": "markdown",
+   "id": "fb71c6f9a7c99bb5",
+   "text": "Most calculations of the inner dimensions of a [[BlackHole]] would indeed have Einstein rolling in his grave.  The one I have seem most frequently is that the inside dimension is the surface area of the horizon times the length of time the black hole existed.   This model assume space is \"falling in\" at the speed of light but has no relevance to an external observer."
+  },
+  {
+   "type": "markdown",
+   "id": "09057b10eae890ec",
+   "text": "The proper calculation is calculate the warp due to the gravitational effects of the mass across a diameter of the object.  As you approach the [[BlackHole]] horizon the warp gets greater and greater until it reaches 90% at the horizon. Inside the [[BlackHole]] moving toward the center, the warp decreases until it reaches zero in the center where the mass is pulling in all direction equally.  This results in a finite inner dimension dependent only on mass/energy."
+  },
+  {
+   "type": "markdown",
+   "id": "5718afc33e28e066",
+   "text": "See diagram:  (upside down? increasing acceleration is shown in downward direction)"
+  },
+  {
+   "type": "markdown",
+   "id": "03bedd19847e8c15",
+   "text": "[http://www.xanthus.net/jim/masscurve.gif http://www.xanthus.net/jim/masscurve.gif]"
+  },
+  {
+   "type": "markdown",
+   "id": "839a97d0baeede88",
+   "text": "If you used two [[BlackHole]] of half the mass each would have half the inner distance, if you model each atom and a [[BlackHole]] of equivalent mass then extra space is dispersed in the mass density of the object."
+  },
+  {
+   "type": "markdown",
+   "id": "d8c1fae8c3de972f",
+   "text": "The change in the speed of light through a medium is a fairly small percentage and this model is consistent with the observed effects.  If it is correct it would predict the exact values for light travel time.  I have not done the calculations."
+  },
+  {
+   "type": "markdown",
+   "id": "7699751fad3229c9",
+   "text": "The vacuum speed of light is the speed light travels through the [[ZPE]], suprisingly empty space has a significant mass density.  Should we find places where the [[ZPE]] is lower, light would go faster there."
+  },
+  {
+   "type": "markdown",
+   "id": "9b87a9586c0bb3b7",
+   "text": "The quantum explaination, inner dimensions, is harder to quantify, but should ultimately provide a more accurate answer due to the discrete quantum effects involved."
+  },
+  {
+   "type": "markdown",
+   "id": "6303ba9fe4b1a118",
+   "text": "See also: [[HyperHelixStructureOfMatter]], [[InformationUniverse]], [[InformationPhysics]], [[ExperienceModel]], [[BinaryHarmonicCosmology]], [[InformationPhysicsVirtualClassroom]], [[LightCones]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SpeedOfLight",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "87db49ce3389c69b",
+   "item": {
+    "type": "markdown",
+    "id": "87db49ce3389c69b",
+    "text": "Experiments in the late nineteenth century began to cast doubts on the accuracy of Newton’s model. Then early last century Einstein noticed a slight problem. It had been determined by experiment that light had a finite speed. Einstein reasoned that if you could exceed the speed of light you would turn cause and effect topsy-turvy. For Einstein this was absolutely absurd and clearly the universe could not work this way. It must be impossible to get someplace before you arrive. It was apparent that Newton’s truths had limited context. But Einstein created a mathimagical extrapolation between Newton’s physics and the world of relativity. He postulated a constant speed of light in the mathematical realm where there is no preferred observer as the speed limit of the universe."
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "4724ce82f7ee01e9",
+   "item": {
+    "type": "markdown",
+    "id": "4724ce82f7ee01e9",
+    "text": "Newton's laws work perfectly well for the traveler, there is no limit to how fast you can get some where.  This is due ultimately to there being independent time reference frames which a time independence manifest as space.  To the unpreferred observer the travelers clock seems to slow down, their length is contracted and their mass is increasing as they seems approach the speed limit of the speed of light.  In actuality, motion is a relative phenomenon and nothing at all weird is happening to the traveler.  It simply turns out that space is a manifestation of time and traveling though space advances them through time with respect to stationary observers.  Infinite speed to the traveler would be perceived as the speed of light to the stationary observer."
+   },
+   "after": "87db49ce3389c69b",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "74e8aacee15ed440",
+   "item": {
+    "type": "markdown",
+    "id": "74e8aacee15ed440",
+    "text": "See [[UnitarianSpaceTravelExperience]] [[ClockParadox]]"
+   },
+   "after": "4724ce82f7ee01e9",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "9cba55c309e0102a",
+   "item": {
+    "type": "markdown",
+    "id": "9cba55c309e0102a",
+    "text": "In the [[InformationUniverse]] independent [[LightCones]], or [[ReferenceFrame]]s, manifest independent clocks.  Space is a manifestation of time independence."
+   },
+   "after": "74e8aacee15ed440",
+   "date": 1151876441004
+  },
+  {
+   "type": "add",
+   "id": "7cc716e89a377c9d",
+   "item": {
+    "type": "markdown",
+    "id": "7cc716e89a377c9d",
+    "text": "Event time is orderings of events. the orderings can manifest space and or time depending on your relative motion ([[ReferenceFrame]]).  Space manifests time at the speed of light, to the nearest event."
+   },
+   "after": "9cba55c309e0102a",
+   "date": 1151876441005
+  },
+  {
+   "type": "add",
+   "id": "3fba276579be70d8",
+   "item": {
+    "type": "markdown",
+    "id": "3fba276579be70d8",
+    "text": "Super luminal, faster than light teleportation breaks all the laws, the speed of light is the speed of information. It is instantaneous from the point of view of the light, our distorted perception that there was a delay is what we call space."
+   },
+   "after": "7cc716e89a377c9d",
+   "date": 1151876441006
+  },
+  {
+   "type": "add",
+   "id": "709fba0a74ff1b2e",
+   "item": {
+    "type": "markdown",
+    "id": "709fba0a74ff1b2e",
+    "text": "====Light speed in a medium."
+   },
+   "after": "3fba276579be70d8",
+   "date": 1151876441007
+  },
+  {
+   "type": "add",
+   "id": "e4640d593920057b",
+   "item": {
+    "type": "markdown",
+    "id": "e4640d593920057b",
+    "text": "## =="
+   },
+   "after": "709fba0a74ff1b2e",
+   "date": 1151876441008
+  },
+  {
+   "type": "add",
+   "id": "b36d052d0f9b8a02",
+   "item": {
+    "type": "markdown",
+    "id": "b36d052d0f9b8a02",
+    "text": "We perceive light traveling slower through a medium as a function of increasing frequency of the photons and increasing mass density of the medium."
+   },
+   "after": "e4640d593920057b",
+   "date": 1151876441009
+  },
+  {
+   "type": "add",
+   "id": "e428c8d2a429a588",
+   "item": {
+    "type": "markdown",
+    "id": "e428c8d2a429a588",
+    "text": "The reasons for this can be found in general relativity.  Higher frequencies define shorter wavelengths.  The photon actually travels a greater distance by following the gravitational warp of each atom than the external dimension of the object.  From the outside, it appears that the light is going slower since it takes longer to pass through the medium."
+   },
+   "after": "b36d052d0f9b8a02",
+   "date": 1151876441010
+  },
+  {
+   "type": "add",
+   "id": "92a168eff6848821",
+   "item": {
+    "type": "markdown",
+    "id": "92a168eff6848821",
+    "text": "From the quantum theory perspective, quantum state is defined in four dimensions.  Some physicists liken this to having a extra dimension curled up inside of atoms.  In effect high frequency wave travel through some of this inner space delaying their trip through the object."
+   },
+   "after": "e428c8d2a429a588",
+   "date": 1151876441011
+  },
+  {
+   "type": "add",
+   "id": "b46cdec4dbde3b8f",
+   "item": {
+    "type": "markdown",
+    "id": "b46cdec4dbde3b8f",
+    "text": "Most frequencies are absorbed by the mass in electromagnetic interactions.  These are not the issue however, it is the photons that are of frequencies that are too high to be received electromagnetically that pass through without any interaction."
+   },
+   "after": "92a168eff6848821",
+   "date": 1151876441012
+  },
+  {
+   "type": "add",
+   "id": "74bd6e817b6acfbc",
+   "item": {
+    "type": "markdown",
+    "id": "74bd6e817b6acfbc",
+    "text": "You could assume that they bounce around inside causes them to take a longer path, but then why would mass density and frequency increase the effect, and why would they follow any predictable path?"
+   },
+   "after": "b46cdec4dbde3b8f",
+   "date": 1151876441013
+  },
+  {
+   "type": "add",
+   "id": "d9394e67c8abbfca",
+   "item": {
+    "type": "markdown",
+    "id": "d9394e67c8abbfca",
+    "text": "It is clear that the frequencies at issue are those that nether reflect or interact at all.  You can say they are absorbed momentarily and emitted, but how is that related to mass density and frequency?"
+   },
+   "after": "74bd6e817b6acfbc",
+   "date": 1151876441014
+  },
+  {
+   "type": "add",
+   "id": "01d39c2d14e2f069",
+   "item": {
+    "type": "markdown",
+    "id": "01d39c2d14e2f069",
+    "text": "Assume for the moment that you can approximate an object with a black hole of the same mass, and Hawkings hair the size of the object (quantum electrodynamics effects).  The effective internal distance through the object would include the internal dimension of the black hole."
+   },
+   "after": "d9394e67c8abbfca",
+   "date": 1151876441015
+  },
+  {
+   "type": "add",
+   "id": "fb71c6f9a7c99bb5",
+   "item": {
+    "type": "markdown",
+    "id": "fb71c6f9a7c99bb5",
+    "text": "Most calculations of the inner dimensions of a black hole would indeed have Einstein rolling in his grave.  The one I have seem most frequently is that the inside dimension is the surface area of the horizon times the length of time the black hole existed.   This model assume space is \"falling in\" at the speed of light but has no rerelevanceor an external observer."
+   },
+   "after": "01d39c2d14e2f069",
+   "date": 1151876441016
+  },
+  {
+   "type": "add",
+   "id": "09057b10eae890ec",
+   "item": {
+    "type": "markdown",
+    "id": "09057b10eae890ec",
+    "text": "The proper calculation is calculate the warp due to the gravitational effects of the mass across a diameter of the object.  As you approach the black hole horizon the warp gets greater and greater until it reaches 90% at the horizon. Inside the black hole moving toward the center, the warp decreases until it reaches zero in the center where the mass is pulling in all direction equally.  This results in a finite inner dimension dependent only on mass/energy."
+   },
+   "after": "fb71c6f9a7c99bb5",
+   "date": 1151876441017
+  },
+  {
+   "type": "add",
+   "id": "5718afc33e28e066",
+   "item": {
+    "type": "markdown",
+    "id": "5718afc33e28e066",
+    "text": "See diagram:  (upside down? increasing acceleration is shown in downward direction)"
+   },
+   "after": "09057b10eae890ec",
+   "date": 1151876441018
+  },
+  {
+   "type": "add",
+   "id": "03bedd19847e8c15",
+   "item": {
+    "type": "markdown",
+    "id": "03bedd19847e8c15",
+    "text": "[http://www.xanthus.net/jim/masscurve.gif http://www.xanthus.net/jim/masscurve.gif]"
+   },
+   "after": "5718afc33e28e066",
+   "date": 1151876441019
+  },
+  {
+   "type": "add",
+   "id": "839a97d0baeede88",
+   "item": {
+    "type": "markdown",
+    "id": "839a97d0baeede88",
+    "text": "If you used two black holes of half the mass each would have half the inner distance, if you model each atom and a black hole of equivalent mass then extra space is dispersed in the mass density of the object."
+   },
+   "after": "03bedd19847e8c15",
+   "date": 1151876441020
+  },
+  {
+   "type": "add",
+   "id": "d8c1fae8c3de972f",
+   "item": {
+    "type": "markdown",
+    "id": "d8c1fae8c3de972f",
+    "text": "The change in the speed of light through a medium is a fairly small percentage and this model is consistent with the observed effects.  If it is correct it would predict the exact values for light travel time.  I have not done the calculations."
+   },
+   "after": "839a97d0baeede88",
+   "date": 1151876441021
+  },
+  {
+   "type": "add",
+   "id": "7699751fad3229c9",
+   "item": {
+    "type": "markdown",
+    "id": "7699751fad3229c9",
+    "text": "The vacuum speed of light is the speed light travels through the [[ZPE]], suprisingly empty space has a significant mass density.  Should we find places where the [[ZPE]] is lower, light would go faster there."
+   },
+   "after": "d8c1fae8c3de972f",
+   "date": 1151876441022
+  },
+  {
+   "type": "add",
+   "id": "9b87a9586c0bb3b7",
+   "item": {
+    "type": "markdown",
+    "id": "9b87a9586c0bb3b7",
+    "text": "The quantum explanation, inner dimensions, is harder to quantify, but should ultimately provide a more accurate answer due to the discrete quantum effects involved."
+   },
+   "after": "7699751fad3229c9",
+   "date": 1151876441023
+  },
+  {
+   "type": "add",
+   "id": "6303ba9fe4b1a118",
+   "item": {
+    "type": "markdown",
+    "id": "6303ba9fe4b1a118",
+    "text": "[[HyperHelixStructureOfMatter]], [[InformationUniverse]], [[InformationPhysics]], [[ExperienceModel]], [[BinaryHarmonicCosmology]], [[InformationPhysicsVirtualClassroom]], [[LightCones]]"
+   },
+   "after": "9b87a9586c0bb3b7",
+   "date": 1151876441024
+  },
+  {
+   "type": "edit",
+   "id": "87db49ce3389c69b",
+   "item": {
+    "type": "markdown",
+    "id": "87db49ce3389c69b",
+    "text": "## Introduction"
+   },
+   "date": 1153344072000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "4724ce82f7ee01e9",
+   "item": {
+    "type": "markdown",
+    "id": "4724ce82f7ee01e9",
+    "text": "Experiments in the late nineteenth century began to cast doubts on the accuracy of Newton's model. Then early twentieth century Einstein noticed a slight problem. It had been determined by experiment that light had a finite speed. Einstein reasoned that if you could exceed the speed of light you would turn cause and effect topsy-turvy. For Einstein this was absolutely absurd and clearly the universe could not work this way. It must be impossible to get someplace before you left. It was apparent that Newton's truths had limited context. But Einstein created a mathimagical extrapolation between Newton's physics and the world of relativity. He postulated a constant speed of light in the mathematical realm where there is no preferred observer as the speed limit of the universe."
+   },
+   "date": 1153344072001
+  },
+  {
+   "type": "edit",
+   "id": "74e8aacee15ed440",
+   "item": {
+    "type": "markdown",
+    "id": "74e8aacee15ed440",
+    "text": "Newton's laws work perfectly well for the traveler, there is no limit to how fast you can get somewhere.  This is due ultimately to there being independent time reference frames which a time independence manifest as space.  To the unpreferred observer the traveler's clock seems to slow down, their length is contracted and their mass is increasing as they seem to approach the speed of light.  In actuality, motion is a relative phenomenon and nothing at all weird is happening to the traveler.  It simply turns out that space is a manifestation of time and traveling though space advances them through time with respect to stationary observers.  Infinite speed to the traveler would be perceived as the speed of light to the stationary observer."
+   },
+   "date": 1153344072002
+  },
+  {
+   "type": "add",
+   "id": "5a42dac512f8d947",
+   "item": {
+    "type": "markdown",
+    "id": "5a42dac512f8d947",
+    "text": "See: [[UnitarianSpaceTravelExperience]], [[ClockParadox]]"
+   },
+   "after": "74e8aacee15ed440",
+   "date": 1153344072003
+  },
+  {
+   "type": "add",
+   "id": "cca9325b8a8dc821",
+   "item": {
+    "type": "markdown",
+    "id": "cca9325b8a8dc821",
+    "text": "## Speed of Light in [[InformationPhysics]]"
+   },
+   "after": "5a42dac512f8d947",
+   "date": 1153344072004
+  },
+  {
+   "type": "edit",
+   "id": "7cc716e89a377c9d",
+   "item": {
+    "type": "markdown",
+    "id": "7cc716e89a377c9d",
+    "text": "Event time is orderings of events. The orderings can manifest space and or time depending on your relative motion ([[ReferenceFrame]]).  Space manifests time at the speed of light, to the nearest event."
+   },
+   "date": 1153344072005
+  },
+  {
+   "type": "edit",
+   "id": "709fba0a74ff1b2e",
+   "item": {
+    "type": "markdown",
+    "id": "709fba0a74ff1b2e",
+    "text": "## Light speed in a medium"
+   },
+   "date": 1153344072006
+  },
+  {
+   "type": "remove",
+   "id": "e4640d593920057b",
+   "date": 1153344072007
+  },
+  {
+   "type": "edit",
+   "id": "01d39c2d14e2f069",
+   "item": {
+    "type": "markdown",
+    "id": "01d39c2d14e2f069",
+    "text": "Assume for the moment that you can approximate an object with a [[BlackHole]] of the same mass, and Hawkings hair the size of the object (quantum electrodynamics effects).  The effective internal distance through the object would include the internal dimension of the black hole."
+   },
+   "date": 1153344072008
+  },
+  {
+   "type": "edit",
+   "id": "fb71c6f9a7c99bb5",
+   "item": {
+    "type": "markdown",
+    "id": "fb71c6f9a7c99bb5",
+    "text": "Most calculations of the inner dimensions of a [[BlackHole]] would indeed have Einstein rolling in his grave.  The one I have seem most frequently is that the inside dimension is the surface area of the horizon times the length of time the black hole existed.   This model assume space is \"falling in\" at the speed of light but has no relevance to an external observer."
+   },
+   "date": 1153344072009
+  },
+  {
+   "type": "edit",
+   "id": "09057b10eae890ec",
+   "item": {
+    "type": "markdown",
+    "id": "09057b10eae890ec",
+    "text": "The proper calculation is calculate the warp due to the gravitational effects of the mass across a diameter of the object.  As you approach the [[BlackHole]] horizon the warp gets greater and greater until it reaches 90% at the horizon. Inside the [[BlackHole]] moving toward the center, the warp decreases until it reaches zero in the center where the mass is pulling in all direction equally.  This results in a finite inner dimension dependent only on mass/energy."
+   },
+   "date": 1153344072010
+  },
+  {
+   "type": "edit",
+   "id": "839a97d0baeede88",
+   "item": {
+    "type": "markdown",
+    "id": "839a97d0baeede88",
+    "text": "If you used two [[BlackHole]] of half the mass each would have half the inner distance, if you model each atom and a [[BlackHole]] of equivalent mass then extra space is dispersed in the mass density of the object."
+   },
+   "date": 1153344072011
+  },
+  {
+   "type": "edit",
+   "id": "9b87a9586c0bb3b7",
+   "item": {
+    "type": "markdown",
+    "id": "9b87a9586c0bb3b7",
+    "text": "The quantum explaination, inner dimensions, is harder to quantify, but should ultimately provide a more accurate answer due to the discrete quantum effects involved."
+   },
+   "date": 1153344072012
+  },
+  {
+   "type": "edit",
+   "id": "6303ba9fe4b1a118",
+   "item": {
+    "type": "markdown",
+    "id": "6303ba9fe4b1a118",
+    "text": "See also: [[HyperHelixStructureOfMatter]], [[InformationUniverse]], [[InformationPhysics]], [[ExperienceModel]], [[BinaryHarmonicCosmology]], [[InformationPhysicsVirtualClassroom]], [[LightCones]]"
+   },
+   "date": 1153344072013
+  },
+  {
+   "type": "edit",
+   "id": "87db49ce3389c69b",
+   "item": {
+    "type": "markdown",
+    "id": "87db49ce3389c69b",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284000,
+   "author": "Ken Schry"
+  },
+  {
+   "type": "edit",
+   "id": "4724ce82f7ee01e9",
+   "item": {
+    "type": "markdown",
+    "id": "4724ce82f7ee01e9",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284001
+  },
+  {
+   "type": "edit",
+   "id": "74e8aacee15ed440",
+   "item": {
+    "type": "markdown",
+    "id": "74e8aacee15ed440",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284002
+  },
+  {
+   "type": "edit",
+   "id": "5a42dac512f8d947",
+   "item": {
+    "type": "markdown",
+    "id": "5a42dac512f8d947",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284003
+  },
+  {
+   "type": "edit",
+   "id": "cca9325b8a8dc821",
+   "item": {
+    "type": "markdown",
+    "id": "cca9325b8a8dc821",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284004
+  },
+  {
+   "type": "edit",
+   "id": "9cba55c309e0102a",
+   "item": {
+    "type": "markdown",
+    "id": "9cba55c309e0102a",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284005
+  },
+  {
+   "type": "edit",
+   "id": "7cc716e89a377c9d",
+   "item": {
+    "type": "markdown",
+    "id": "7cc716e89a377c9d",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284006
+  },
+  {
+   "type": "edit",
+   "id": "3fba276579be70d8",
+   "item": {
+    "type": "markdown",
+    "id": "3fba276579be70d8",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284007
+  },
+  {
+   "type": "edit",
+   "id": "709fba0a74ff1b2e",
+   "item": {
+    "type": "markdown",
+    "id": "709fba0a74ff1b2e",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284008
+  },
+  {
+   "type": "edit",
+   "id": "b36d052d0f9b8a02",
+   "item": {
+    "type": "markdown",
+    "id": "b36d052d0f9b8a02",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284009
+  },
+  {
+   "type": "edit",
+   "id": "e428c8d2a429a588",
+   "item": {
+    "type": "markdown",
+    "id": "e428c8d2a429a588",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284010
+  },
+  {
+   "type": "edit",
+   "id": "92a168eff6848821",
+   "item": {
+    "type": "markdown",
+    "id": "92a168eff6848821",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284011
+  },
+  {
+   "type": "edit",
+   "id": "b46cdec4dbde3b8f",
+   "item": {
+    "type": "markdown",
+    "id": "b46cdec4dbde3b8f",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284012
+  },
+  {
+   "type": "edit",
+   "id": "74bd6e817b6acfbc",
+   "item": {
+    "type": "markdown",
+    "id": "74bd6e817b6acfbc",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284013
+  },
+  {
+   "type": "edit",
+   "id": "d9394e67c8abbfca",
+   "item": {
+    "type": "markdown",
+    "id": "d9394e67c8abbfca",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284014
+  },
+  {
+   "type": "edit",
+   "id": "01d39c2d14e2f069",
+   "item": {
+    "type": "markdown",
+    "id": "01d39c2d14e2f069",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284015
+  },
+  {
+   "type": "edit",
+   "id": "fb71c6f9a7c99bb5",
+   "item": {
+    "type": "markdown",
+    "id": "fb71c6f9a7c99bb5",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284016
+  },
+  {
+   "type": "edit",
+   "id": "09057b10eae890ec",
+   "item": {
+    "type": "markdown",
+    "id": "09057b10eae890ec",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284017
+  },
+  {
+   "type": "edit",
+   "id": "5718afc33e28e066",
+   "item": {
+    "type": "markdown",
+    "id": "5718afc33e28e066",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284018
+  },
+  {
+   "type": "edit",
+   "id": "03bedd19847e8c15",
+   "item": {
+    "type": "markdown",
+    "id": "03bedd19847e8c15",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284019
+  },
+  {
+   "type": "edit",
+   "id": "839a97d0baeede88",
+   "item": {
+    "type": "markdown",
+    "id": "839a97d0baeede88",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284020
+  },
+  {
+   "type": "edit",
+   "id": "d8c1fae8c3de972f",
+   "item": {
+    "type": "markdown",
+    "id": "d8c1fae8c3de972f",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284021
+  },
+  {
+   "type": "edit",
+   "id": "7699751fad3229c9",
+   "item": {
+    "type": "markdown",
+    "id": "7699751fad3229c9",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284022
+  },
+  {
+   "type": "edit",
+   "id": "9b87a9586c0bb3b7",
+   "item": {
+    "type": "markdown",
+    "id": "9b87a9586c0bb3b7",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284023
+  },
+  {
+   "type": "edit",
+   "id": "6303ba9fe4b1a118",
+   "item": {
+    "type": "markdown",
+    "id": "6303ba9fe4b1a118",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057284024
+  },
+  {
+   "type": "add",
+   "id": "8c25f3a1c0b6a4a0",
+   "item": {
+    "type": "markdown",
+    "id": "8c25f3a1c0b6a4a0",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "6303ba9fe4b1a118",
+   "date": 1164057284025
+  },
+  {
+   "type": "add",
+   "id": "54be9736c7861774",
+   "item": {
+    "type": "markdown",
+    "id": "54be9736c7861774",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "8c25f3a1c0b6a4a0",
+   "date": 1164057284026
+  },
+  {
+   "type": "add",
+   "id": "8112b044f8c182f1",
+   "item": {
+    "type": "markdown",
+    "id": "8112b044f8c182f1",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "54be9736c7861774",
+   "date": 1164057284027
+  },
+  {
+   "type": "add",
+   "id": "6edcfe418fdfeac8",
+   "item": {
+    "type": "markdown",
+    "id": "6edcfe418fdfeac8",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "8112b044f8c182f1",
+   "date": 1164057284028
+  },
+  {
+   "type": "add",
+   "id": "035fa53777b453eb",
+   "item": {
+    "type": "markdown",
+    "id": "035fa53777b453eb",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "6edcfe418fdfeac8",
+   "date": 1164057284029
+  },
+  {
+   "type": "add",
+   "id": "aae2872f82329b02",
+   "item": {
+    "type": "markdown",
+    "id": "aae2872f82329b02",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "035fa53777b453eb",
+   "date": 1164057284030
+  },
+  {
+   "type": "add",
+   "id": "335228196bd2f583",
+   "item": {
+    "type": "markdown",
+    "id": "335228196bd2f583",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "aae2872f82329b02",
+   "date": 1164057284031
+  },
+  {
+   "type": "add",
+   "id": "586d45a6e64bb4f8",
+   "item": {
+    "type": "markdown",
+    "id": "586d45a6e64bb4f8",
+    "text": "(image: Spanish_wikiworld_logo.jpg)"
+   },
+   "after": "335228196bd2f583",
+   "date": 1164057284032
+  },
+  {
+   "type": "edit",
+   "id": "87db49ce3389c69b",
+   "item": {
+    "type": "markdown",
+    "id": "87db49ce3389c69b",
+    "text": "## Introduction"
+   },
+   "date": 1164061208000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/Ken Schry|Ken Schry]] ([[User_talk:Ken Schry|Talk]]); changed back to last version by [[User:StarPilot|StarPilot]]"
+  },
+  {
+   "type": "edit",
+   "id": "4724ce82f7ee01e9",
+   "item": {
+    "type": "markdown",
+    "id": "4724ce82f7ee01e9",
+    "text": "Experiments in the late nineteenth century began to cast doubts on the accuracy of Newton's model. Then early twentieth century Einstein noticed a slight problem. It had been determined by experiment that light had a finite speed. Einstein reasoned that if you could exceed the speed of light you would turn cause and effect topsy-turvy. For Einstein this was absolutely absurd and clearly the universe could not work this way. It must be impossible to get someplace before you left. It was apparent that Newton's truths had limited context. But Einstein created a mathimagical extrapolation between Newton's physics and the world of relativity. He postulated a constant speed of light in the mathematical realm where there is no preferred observer as the speed limit of the universe."
+   },
+   "date": 1164061208001
+  },
+  {
+   "type": "edit",
+   "id": "74e8aacee15ed440",
+   "item": {
+    "type": "markdown",
+    "id": "74e8aacee15ed440",
+    "text": "Newton's laws work perfectly well for the traveler, there is no limit to how fast you can get somewhere.  This is due ultimately to there being independent time reference frames which a time independence manifest as space.  To the unpreferred observer the traveler's clock seems to slow down, their length is contracted and their mass is increasing as they seem to approach the speed of light.  In actuality, motion is a relative phenomenon and nothing at all weird is happening to the traveler.  It simply turns out that space is a manifestation of time and traveling though space advances them through time with respect to stationary observers.  Infinite speed to the traveler would be perceived as the speed of light to the stationary observer."
+   },
+   "date": 1164061208002
+  },
+  {
+   "type": "edit",
+   "id": "5a42dac512f8d947",
+   "item": {
+    "type": "markdown",
+    "id": "5a42dac512f8d947",
+    "text": "See: [[UnitarianSpaceTravelExperience]], [[ClockParadox]]"
+   },
+   "date": 1164061208003
+  },
+  {
+   "type": "edit",
+   "id": "cca9325b8a8dc821",
+   "item": {
+    "type": "markdown",
+    "id": "cca9325b8a8dc821",
+    "text": "## Speed of Light in [[InformationPhysics]]"
+   },
+   "date": 1164061208004
+  },
+  {
+   "type": "edit",
+   "id": "9cba55c309e0102a",
+   "item": {
+    "type": "markdown",
+    "id": "9cba55c309e0102a",
+    "text": "In the [[InformationUniverse]] independent [[LightCones]], or [[ReferenceFrame]]s, manifest independent clocks.  Space is a manifestation of time independence."
+   },
+   "date": 1164061208005
+  },
+  {
+   "type": "edit",
+   "id": "7cc716e89a377c9d",
+   "item": {
+    "type": "markdown",
+    "id": "7cc716e89a377c9d",
+    "text": "Event time is orderings of events. The orderings can manifest space and or time depending on your relative motion ([[ReferenceFrame]]).  Space manifests time at the speed of light, to the nearest event."
+   },
+   "date": 1164061208006
+  },
+  {
+   "type": "edit",
+   "id": "3fba276579be70d8",
+   "item": {
+    "type": "markdown",
+    "id": "3fba276579be70d8",
+    "text": "Super luminal, faster than light teleportation breaks all the laws, the speed of light is the speed of information. It is instantaneous from the point of view of the light, our distorted perception that there was a delay is what we call space."
+   },
+   "date": 1164061208007
+  },
+  {
+   "type": "edit",
+   "id": "709fba0a74ff1b2e",
+   "item": {
+    "type": "markdown",
+    "id": "709fba0a74ff1b2e",
+    "text": "## Light speed in a medium"
+   },
+   "date": 1164061208008
+  },
+  {
+   "type": "edit",
+   "id": "b36d052d0f9b8a02",
+   "item": {
+    "type": "markdown",
+    "id": "b36d052d0f9b8a02",
+    "text": "We perceive light traveling slower through a medium as a function of increasing frequency of the photons and increasing mass density of the medium."
+   },
+   "date": 1164061208009
+  },
+  {
+   "type": "edit",
+   "id": "e428c8d2a429a588",
+   "item": {
+    "type": "markdown",
+    "id": "e428c8d2a429a588",
+    "text": "The reasons for this can be found in general relativity.  Higher frequencies define shorter wavelengths.  The photon actually travels a greater distance by following the gravitational warp of each atom than the external dimension of the object.  From the outside, it appears that the light is going slower since it takes longer to pass through the medium."
+   },
+   "date": 1164061208010
+  },
+  {
+   "type": "edit",
+   "id": "92a168eff6848821",
+   "item": {
+    "type": "markdown",
+    "id": "92a168eff6848821",
+    "text": "From the quantum theory perspective, quantum state is defined in four dimensions.  Some physicists liken this to having a extra dimension curled up inside of atoms.  In effect high frequency wave travel through some of this inner space delaying their trip through the object."
+   },
+   "date": 1164061208011
+  },
+  {
+   "type": "edit",
+   "id": "b46cdec4dbde3b8f",
+   "item": {
+    "type": "markdown",
+    "id": "b46cdec4dbde3b8f",
+    "text": "Most frequencies are absorbed by the mass in electromagnetic interactions.  These are not the issue however, it is the photons that are of frequencies that are too high to be received electromagnetically that pass through without any interaction."
+   },
+   "date": 1164061208012
+  },
+  {
+   "type": "edit",
+   "id": "74bd6e817b6acfbc",
+   "item": {
+    "type": "markdown",
+    "id": "74bd6e817b6acfbc",
+    "text": "You could assume that they bounce around inside causes them to take a longer path, but then why would mass density and frequency increase the effect, and why would they follow any predictable path?"
+   },
+   "date": 1164061208013
+  },
+  {
+   "type": "edit",
+   "id": "d9394e67c8abbfca",
+   "item": {
+    "type": "markdown",
+    "id": "d9394e67c8abbfca",
+    "text": "It is clear that the frequencies at issue are those that nether reflect or interact at all.  You can say they are absorbed momentarily and emitted, but how is that related to mass density and frequency?"
+   },
+   "date": 1164061208014
+  },
+  {
+   "type": "edit",
+   "id": "01d39c2d14e2f069",
+   "item": {
+    "type": "markdown",
+    "id": "01d39c2d14e2f069",
+    "text": "Assume for the moment that you can approximate an object with a [[BlackHole]] of the same mass, and Hawkings hair the size of the object (quantum electrodynamics effects).  The effective internal distance through the object would include the internal dimension of the black hole."
+   },
+   "date": 1164061208015
+  },
+  {
+   "type": "edit",
+   "id": "fb71c6f9a7c99bb5",
+   "item": {
+    "type": "markdown",
+    "id": "fb71c6f9a7c99bb5",
+    "text": "Most calculations of the inner dimensions of a [[BlackHole]] would indeed have Einstein rolling in his grave.  The one I have seem most frequently is that the inside dimension is the surface area of the horizon times the length of time the black hole existed.   This model assume space is \"falling in\" at the speed of light but has no relevance to an external observer."
+   },
+   "date": 1164061208016
+  },
+  {
+   "type": "edit",
+   "id": "09057b10eae890ec",
+   "item": {
+    "type": "markdown",
+    "id": "09057b10eae890ec",
+    "text": "The proper calculation is calculate the warp due to the gravitational effects of the mass across a diameter of the object.  As you approach the [[BlackHole]] horizon the warp gets greater and greater until it reaches 90% at the horizon. Inside the [[BlackHole]] moving toward the center, the warp decreases until it reaches zero in the center where the mass is pulling in all direction equally.  This results in a finite inner dimension dependent only on mass/energy."
+   },
+   "date": 1164061208017
+  },
+  {
+   "type": "edit",
+   "id": "5718afc33e28e066",
+   "item": {
+    "type": "markdown",
+    "id": "5718afc33e28e066",
+    "text": "See diagram:  (upside down? increasing acceleration is shown in downward direction)"
+   },
+   "date": 1164061208018
+  },
+  {
+   "type": "edit",
+   "id": "03bedd19847e8c15",
+   "item": {
+    "type": "markdown",
+    "id": "03bedd19847e8c15",
+    "text": "[http://www.xanthus.net/jim/masscurve.gif http://www.xanthus.net/jim/masscurve.gif]"
+   },
+   "date": 1164061208019
+  },
+  {
+   "type": "edit",
+   "id": "839a97d0baeede88",
+   "item": {
+    "type": "markdown",
+    "id": "839a97d0baeede88",
+    "text": "If you used two [[BlackHole]] of half the mass each would have half the inner distance, if you model each atom and a [[BlackHole]] of equivalent mass then extra space is dispersed in the mass density of the object."
+   },
+   "date": 1164061208020
+  },
+  {
+   "type": "edit",
+   "id": "d8c1fae8c3de972f",
+   "item": {
+    "type": "markdown",
+    "id": "d8c1fae8c3de972f",
+    "text": "The change in the speed of light through a medium is a fairly small percentage and this model is consistent with the observed effects.  If it is correct it would predict the exact values for light travel time.  I have not done the calculations."
+   },
+   "date": 1164061208021
+  },
+  {
+   "type": "edit",
+   "id": "7699751fad3229c9",
+   "item": {
+    "type": "markdown",
+    "id": "7699751fad3229c9",
+    "text": "The vacuum speed of light is the speed light travels through the [[ZPE]], suprisingly empty space has a significant mass density.  Should we find places where the [[ZPE]] is lower, light would go faster there."
+   },
+   "date": 1164061208022
+  },
+  {
+   "type": "edit",
+   "id": "9b87a9586c0bb3b7",
+   "item": {
+    "type": "markdown",
+    "id": "9b87a9586c0bb3b7",
+    "text": "The quantum explaination, inner dimensions, is harder to quantify, but should ultimately provide a more accurate answer due to the discrete quantum effects involved."
+   },
+   "date": 1164061208023
+  },
+  {
+   "type": "edit",
+   "id": "6303ba9fe4b1a118",
+   "item": {
+    "type": "markdown",
+    "id": "6303ba9fe4b1a118",
+    "text": "See also: [[HyperHelixStructureOfMatter]], [[InformationUniverse]], [[InformationPhysics]], [[ExperienceModel]], [[BinaryHarmonicCosmology]], [[InformationPhysicsVirtualClassroom]], [[LightCones]]"
+   },
+   "date": 1164061208024
+  },
+  {
+   "type": "remove",
+   "id": "8c25f3a1c0b6a4a0",
+   "date": 1164061208025
+  },
+  {
+   "type": "remove",
+   "id": "54be9736c7861774",
+   "date": 1164061208026
+  },
+  {
+   "type": "remove",
+   "id": "8112b044f8c182f1",
+   "date": 1164061208027
+  },
+  {
+   "type": "remove",
+   "id": "6edcfe418fdfeac8",
+   "date": 1164061208028
+  },
+  {
+   "type": "remove",
+   "id": "035fa53777b453eb",
+   "date": 1164061208029
+  },
+  {
+   "type": "remove",
+   "id": "aae2872f82329b02",
+   "date": 1164061208030
+  },
+  {
+   "type": "remove",
+   "id": "335228196bd2f583",
+   "date": 1164061208031
+  },
+  {
+   "type": "remove",
+   "id": "586d45a6e64bb4f8",
+   "date": 1164061208032
+  }
+ ]
+}

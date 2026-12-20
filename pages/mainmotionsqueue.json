@@ -1,0 +1,272 @@
+{
+ "title": "MainMotionsQueue",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ff031fac0fcdb06b",
+   "text": "Only a Chair may modify this page. After a [[MainMotion]] has been placed on the page [[NewMainMotions]] and seconded, it is moved from that page to this one by a Chair."
+  },
+  {
+   "type": "markdown",
+   "id": "a55f499c59093de1",
+   "text": "While it is here, changes to the motion may be suggested in normal wiki-style on the motion's page, but they are only suggestions, and the mover is entitled to have the final say on how it is worded (if there is a problem with someone editing the motion against the mover's will, the mover may email a Chair saying what the *real* text of the motion is). Seconders may withdraw their seconds if a motion if modified. If a motion is too long without enough seconds, a Chair may drop it out of the queue."
+  },
+  {
+   "type": "markdown",
+   "id": "879b3a34a593bf82",
+   "text": "After Main Motions reach the top of the queue, they are moved from this page to [[CurrentMainMotions]] as spots on that page become available."
+  },
+  {
+   "type": "markdown",
+   "id": "92739c7aecbd7e10",
+   "text": "By general consent, a Chair may choose a motion that is not at the top of the [[MainMotionsQueue]] to be moved onto [[CurrentMainMotions]]. But, any one may make a PointOfOrder in PointsOfOrderMain that the motion is not at the top of the queue, and then the chair has the option either to"
+  },
+  {
+   "type": "markdown",
+   "id": "d2db3dc64292c7ed",
+   "text": "- put that motion back and replace it with the motion at the top of the [[MainMotionsQueue]]\n- or to put that motion back and replace it with a special undebatable IncidentalMotion that the motion in question be [[FastTrack]] ed."
+  },
+  {
+   "type": "markdown",
+   "id": "fa0968bcc2adfda7",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "fe795e18b0861f94",
+   "text": "=== The [[MainMotionsQueue]]:"
+  },
+  {
+   "type": "markdown",
+   "id": "872a9ce2b9c3202a",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "776d3f53ea895423",
+   "text": "ExampleMotionFive"
+  },
+  {
+   "type": "markdown",
+   "id": "6f3807e420f97150",
+   "text": "ExampleMotionFour"
+  },
+  {
+   "type": "markdown",
+   "id": "8b16f2d24999c1bd",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "cc2dbed10a31f57c",
+   "text": "=== References"
+  },
+  {
+   "type": "markdown",
+   "id": "1e439ff4ab2f5093",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "bfdd6c4418c9a14d",
+   "text": "Robert's Rules Part I, Article I, Section 2 | has some information on amending motions. There is not really any comparable process to the Queue, though, because Robert's Rules are more linear than ours."
+  },
+  {
+   "type": "markdown",
+   "id": "6ce7e329dbe3e3aa",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "217483bbc642a9b0",
+   "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "MainMotionsQueue",
+    "story": []
+   },
+   "date": 1151876434000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ff031fac0fcdb06b",
+   "item": {
+    "type": "markdown",
+    "id": "ff031fac0fcdb06b",
+    "text": "Only a Chair may modify this page. After a [[MainMotion]] has been placed on the page [[NewMainMotions]] and seconded, it is moved from that page to this one by a Chair."
+   },
+   "date": 1151876434001
+  },
+  {
+   "type": "add",
+   "id": "a55f499c59093de1",
+   "item": {
+    "type": "markdown",
+    "id": "a55f499c59093de1",
+    "text": "While it is here, changes to the motion may be suggested in normal wiki-style on the motion's page, but they are only suggestions, and the mover is entitled to have the final say on how it is worded (if there is a problem with someone editing the motion against the mover's will, the mover may email a Chair saying what the *real* text of the motion is). Seconders may withdraw their seconds if a motion if modified. If a motion is too long without enough seconds, a Chair may drop it out of the queue."
+   },
+   "after": "ff031fac0fcdb06b",
+   "date": 1151876434002
+  },
+  {
+   "type": "add",
+   "id": "879b3a34a593bf82",
+   "item": {
+    "type": "markdown",
+    "id": "879b3a34a593bf82",
+    "text": "After Main Motions reach the top of the queue, they are moved from this page to [[CurrentMainMotions]] as spots on that page become available."
+   },
+   "after": "a55f499c59093de1",
+   "date": 1151876434003
+  },
+  {
+   "type": "add",
+   "id": "92739c7aecbd7e10",
+   "item": {
+    "type": "markdown",
+    "id": "92739c7aecbd7e10",
+    "text": "By general consent, a Chair may choose a motion that is not at the top of the [[MainMotionsQueue]] to be moved onto [[CurrentMainMotions]]. But, any one may make a PointOfOrder in PointsOfOrderMain that the motion is not at the top of the queue, and then the chair has the option either to"
+   },
+   "after": "879b3a34a593bf82",
+   "date": 1151876434004
+  },
+  {
+   "type": "add",
+   "id": "d2db3dc64292c7ed",
+   "item": {
+    "type": "markdown",
+    "id": "d2db3dc64292c7ed",
+    "text": "- put that motion back and replace it with the motion at the top of the [[MainMotionsQueue]]\n- or to put that motion back and replace it with a special undebatable IncidentalMotion that the motion in question be [[FastTrack]] ed."
+   },
+   "after": "92739c7aecbd7e10",
+   "date": 1151876434005
+  },
+  {
+   "type": "add",
+   "id": "fa0968bcc2adfda7",
+   "item": {
+    "type": "markdown",
+    "id": "fa0968bcc2adfda7",
+    "text": "---"
+   },
+   "after": "d2db3dc64292c7ed",
+   "date": 1151876434006
+  },
+  {
+   "type": "add",
+   "id": "fe795e18b0861f94",
+   "item": {
+    "type": "markdown",
+    "id": "fe795e18b0861f94",
+    "text": "=== The [[MainMotionsQueue]]:"
+   },
+   "after": "fa0968bcc2adfda7",
+   "date": 1151876434007
+  },
+  {
+   "type": "add",
+   "id": "872a9ce2b9c3202a",
+   "item": {
+    "type": "markdown",
+    "id": "872a9ce2b9c3202a",
+    "text": "## ="
+   },
+   "after": "fe795e18b0861f94",
+   "date": 1151876434008
+  },
+  {
+   "type": "add",
+   "id": "776d3f53ea895423",
+   "item": {
+    "type": "markdown",
+    "id": "776d3f53ea895423",
+    "text": "ExampleMotionFive"
+   },
+   "after": "872a9ce2b9c3202a",
+   "date": 1151876434009
+  },
+  {
+   "type": "add",
+   "id": "6f3807e420f97150",
+   "item": {
+    "type": "markdown",
+    "id": "6f3807e420f97150",
+    "text": "ExampleMotionFour"
+   },
+   "after": "776d3f53ea895423",
+   "date": 1151876434010
+  },
+  {
+   "type": "add",
+   "id": "8b16f2d24999c1bd",
+   "item": {
+    "type": "markdown",
+    "id": "8b16f2d24999c1bd",
+    "text": "---"
+   },
+   "after": "6f3807e420f97150",
+   "date": 1151876434011
+  },
+  {
+   "type": "add",
+   "id": "cc2dbed10a31f57c",
+   "item": {
+    "type": "markdown",
+    "id": "cc2dbed10a31f57c",
+    "text": "=== References"
+   },
+   "after": "8b16f2d24999c1bd",
+   "date": 1151876434012
+  },
+  {
+   "type": "add",
+   "id": "1e439ff4ab2f5093",
+   "item": {
+    "type": "markdown",
+    "id": "1e439ff4ab2f5093",
+    "text": "## ="
+   },
+   "after": "cc2dbed10a31f57c",
+   "date": 1151876434013
+  },
+  {
+   "type": "add",
+   "id": "bfdd6c4418c9a14d",
+   "item": {
+    "type": "markdown",
+    "id": "bfdd6c4418c9a14d",
+    "text": "Robert's Rules Part I, Article I, Section 2 | has some information on amending motions. There is not really any comparable process to the Queue, though, because Robert's Rules are more linear than ours."
+   },
+   "after": "1e439ff4ab2f5093",
+   "date": 1151876434014
+  },
+  {
+   "type": "add",
+   "id": "6ce7e329dbe3e3aa",
+   "item": {
+    "type": "markdown",
+    "id": "6ce7e329dbe3e3aa",
+    "text": "---"
+   },
+   "after": "bfdd6c4418c9a14d",
+   "date": 1151876434015
+  },
+  {
+   "type": "add",
+   "id": "217483bbc642a9b0",
+   "item": {
+    "type": "markdown",
+    "id": "217483bbc642a9b0",
+    "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+   },
+   "after": "6ce7e329dbe3e3aa",
+   "date": 1151876434016
+  }
+ ]
+}

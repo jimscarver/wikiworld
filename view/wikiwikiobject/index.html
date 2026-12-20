@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WikiWikiObject — WikiWorld</title>
+    <meta name="description" content="====Class: WikiObject" />
+    <link rel="canonical" href="https://wikiworld.com/view/wikiwikiobject/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/wikiwikiobject.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>WikiWikiObject</h1>
+      <article class="article"><p>====Class: WikiObject</p>
+<h2>==</h2>
+<p>====Class Name: <a class="internal" href="/view/wikiwiki/" data-slug="wikiwiki">WikiWiki</a> Systems Online</p>
+<h2>==</h2>
+<p>====Description:</p>
+<h2>==</h2>
+<p>Everything you need to know about an operating Wiki system to integrate it into <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> and make it WikiBot friendly (when allowed).</p>
+<p>====Interface: <a class="internal" href="/view/wikiwikiobject/" data-slug="wikiwikiobject">WikiWikiObject</a></p>
+<h2>==</h2>
+<ul>
+<li>Name of wiki:</li>
+<li>Name of Administartor(s):</li>
+<li>Description (max 255 chars):</li>
+<li>Copyright policy (e.g. a wiki used for Open Source documentation would probably GPL its pages):</li>
+<li>Log in required:</li>
+<li>Password required:</li>
+<li>Web spiders welcome:</li>
+<li>Base Url:</li>
+<li>Url for page name list: || default := ."Base Url","AllPages"</li>
+<li>Url for page families list:  || default := ."Base Url","<a class="internal" href="/view/categorycategory/" data-slug="categorycategory">CategoryCategory</a>"</li>
+<li>Url for page templates list:</li>
+<li>Url for front page:</li>
+<li>Url for viewing pages:</li>
+<li>Url for retrieving 'raw pages':</li>
+<li>Url for retrieving backlinks:</li>
+<li>Url for recent changes:</li>
+<li>Ftp location for download of complete set of pages (if provided====):</li>
+</ul>
+<h2>==</h2>
+<ul>
+<li>Total number of pages in the wiki:</li>
+<li>Wiki engine name / version / variant:</li>
+<li>Mark up rules (suitably codifed):</li>
+<li>Page name rules (as a perl regexp):</li>
+<li>Date and time of last synchronization:</li>
+<li>Status:</li>
+<li>Availability: DateTimeObject.new || default := now</li>
+</ul>
+<p>====Event Schedule:</p>
+<h2>==</h2>
+<ul>
+<li>new: Send email to Jim Whitescarver ||MailBotObject.send||to :<code><a class="internal" href="/view/jimscarver/" data-slug="jimscarver">JimScarver</a>."Email Address"; subject:</code>."Class Name",": new wiki"; text:=Description</li>
+<li>new: WikiMasterList.add || name:<code>."Name of Wiki", value:</code>self</li>
+</ul></article><footer class="page-foot"><p>1 revision, 2006, by Admin.</p><p class="meta"><a href="/wikiwikiobject.json">Page JSON</a> · <a href="/#/wikiwikiobject">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20WikiWikiObject">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

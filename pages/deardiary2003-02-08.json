@@ -1,0 +1,173 @@
+{
+ "title": "DearDiary.2003-02-08",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "295762afd93cf4a0",
+   "text": "it is a shame the synergy pics got lost.... <pre> friday"
+  },
+  {
+   "type": "markdown",
+   "id": "9f909ff8e502e404",
+   "text": "[http://synergy.xanthusinc.com/~jim/0302mobirth/01.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/01.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/02clif.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/02clif.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/02tom.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/02tom.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "834b84d2db066def",
+   "text": "saturday"
+  },
+  {
+   "type": "markdown",
+   "id": "7028643f7540fb64",
+   "text": "[http://synergy.xanthusinc.com/~jim/0302mobirth/03oops.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/03oops.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/04fell.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/04fell.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/05close.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/05close.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/06close.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/06close.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "ff9476e4131cb954",
+   "text": "saturday night"
+  },
+  {
+   "type": "markdown",
+   "id": "a899190027833166",
+   "text": "[http://synergy.xanthusinc.com/~jim/0302mobirth/08hat.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/08hat.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/09girls.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/09girls.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/10.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/10.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/11scarey.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/11scarey.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "922b82caa4e7b37a",
+   "text": "sunday"
+  },
+  {
+   "type": "markdown",
+   "id": "a50fa68788d8108d",
+   "text": "[http://synergy.xanthusinc.com/~jim/0302mobirth/12.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/12.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/13.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/13.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/14domestic.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/14domestic.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "c9a8a4a25321680c",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2003-02-08",
+    "story": []
+   },
+   "date": 1151876423000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "295762afd93cf4a0",
+   "item": {
+    "type": "markdown",
+    "id": "295762afd93cf4a0",
+    "text": "friday"
+   },
+   "date": 1151876423001
+  },
+  {
+   "type": "add",
+   "id": "9f909ff8e502e404",
+   "item": {
+    "type": "markdown",
+    "id": "9f909ff8e502e404",
+    "text": "[http://synergy.xanthusinc.com/~jim/0302mobirth/01.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/01.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/02clif.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/02clif.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/02tom.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/02tom.jpg]"
+   },
+   "after": "295762afd93cf4a0",
+   "date": 1151876423002
+  },
+  {
+   "type": "add",
+   "id": "834b84d2db066def",
+   "item": {
+    "type": "markdown",
+    "id": "834b84d2db066def",
+    "text": "saturday"
+   },
+   "after": "9f909ff8e502e404",
+   "date": 1151876423003
+  },
+  {
+   "type": "add",
+   "id": "7028643f7540fb64",
+   "item": {
+    "type": "markdown",
+    "id": "7028643f7540fb64",
+    "text": "[http://synergy.xanthusinc.com/~jim/0302mobirth/03oops.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/03oops.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/04fell.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/04fell.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/05close.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/05close.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/06close.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/06close.jpg]"
+   },
+   "after": "834b84d2db066def",
+   "date": 1151876423004
+  },
+  {
+   "type": "add",
+   "id": "ff9476e4131cb954",
+   "item": {
+    "type": "markdown",
+    "id": "ff9476e4131cb954",
+    "text": "saturday night"
+   },
+   "after": "7028643f7540fb64",
+   "date": 1151876423005
+  },
+  {
+   "type": "add",
+   "id": "a899190027833166",
+   "item": {
+    "type": "markdown",
+    "id": "a899190027833166",
+    "text": "[http://synergy.xanthusinc.com/~jim/0302mobirth/08hat.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/08hat.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/09girls.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/09girls.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/10.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/10.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/11scarey.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/11scarey.jpg]"
+   },
+   "after": "ff9476e4131cb954",
+   "date": 1151876423006
+  },
+  {
+   "type": "add",
+   "id": "922b82caa4e7b37a",
+   "item": {
+    "type": "markdown",
+    "id": "922b82caa4e7b37a",
+    "text": "sunday"
+   },
+   "after": "a899190027833166",
+   "date": 1151876423007
+  },
+  {
+   "type": "add",
+   "id": "a50fa68788d8108d",
+   "item": {
+    "type": "markdown",
+    "id": "a50fa68788d8108d",
+    "text": "[http://synergy.xanthusinc.com/~jim/0302mobirth/12.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/12.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/13.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/13.jpg] [http://synergy.xanthusinc.com/~jim/0302mobirth/14domestic.jpg http://synergy.xanthusinc.com/~jim/0302mobirth/14domestic.jpg]"
+   },
+   "after": "922b82caa4e7b37a",
+   "date": 1151876423008
+  },
+  {
+   "type": "add",
+   "id": "c9a8a4a25321680c",
+   "item": {
+    "type": "markdown",
+    "id": "c9a8a4a25321680c",
+    "text": "Categories: DearDiary"
+   },
+   "after": "a50fa68788d8108d",
+   "date": 1151972164000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "295762afd93cf4a0",
+   "item": {
+    "type": "markdown",
+    "id": "295762afd93cf4a0",
+    "text": "it is a shame the synergy pics got lost.... <pre> friday"
+   },
+   "date": 1153821996000,
+   "author": "JimScarver",
+   "summary": "it is a shame the synergy pics got lost...."
+  }
+ ]
+}

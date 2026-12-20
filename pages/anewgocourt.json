@@ -1,0 +1,128 @@
+{
+ "title": "AnewGoCourt",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "828586a720f6d77f",
+   "text": "I'm guessing, a basis of [[WikiCourtroom]]? With AnewGoFlaming and [[AnewGoCourtroom]]?"
+  },
+  {
+   "type": "markdown",
+   "id": "ea201662143cf9aa",
+   "text": "[[AnewGo]] court will be the redesigned courtroom of the future.  It will utilize the best decision support tools available.  In the mean time it will use [[WikiCourtroom]] to serve [[AnewGo]] and the [[USW]]"
+  },
+  {
+   "type": "markdown",
+   "id": "9c01fa778458f862",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "ccbf6e788394b4e4",
+   "text": "File your complaint at [[AnewGoCourtroom]]"
+  },
+  {
+   "type": "markdown",
+   "id": "4a1a2f71f377df0f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "997c5296271aeede",
+   "text": "[[AnewGoErasureAct]] invoked: [[AnewGoErasureAct]] 5/8/03 [[AnewGo]] material no longer relevant"
+  },
+  {
+   "type": "markdown",
+   "id": "c65194ee7459d732",
+   "text": "[[AnewGoErasureAct]] invoked: [[AnewGo]] 5/9/03 [[AnewGo]] material no longer relevant"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoCourt",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "828586a720f6d77f",
+   "item": {
+    "type": "markdown",
+    "id": "828586a720f6d77f",
+    "text": "I'm guessing, a basis of [[WikiCourtroom]]? With AnewGoFlaming and [[AnewGoCourtroom]]?"
+   },
+   "date": 1151876418001
+  },
+  {
+   "type": "add",
+   "id": "ea201662143cf9aa",
+   "item": {
+    "type": "markdown",
+    "id": "ea201662143cf9aa",
+    "text": "[[AnewGo]] court will be the redesigned courtroom of the future.  It will utilize the best decision support tools available.  In the mean time it will use [[WikiCourtroom]] to serve [[AnewGo]] and the [[USW]]"
+   },
+   "after": "828586a720f6d77f",
+   "date": 1151876418002
+  },
+  {
+   "type": "add",
+   "id": "9c01fa778458f862",
+   "item": {
+    "type": "markdown",
+    "id": "9c01fa778458f862",
+    "text": "---"
+   },
+   "after": "ea201662143cf9aa",
+   "date": 1151876418003
+  },
+  {
+   "type": "add",
+   "id": "ccbf6e788394b4e4",
+   "item": {
+    "type": "markdown",
+    "id": "ccbf6e788394b4e4",
+    "text": "File your complaint at [[AnewGoCourtroom]]"
+   },
+   "after": "9c01fa778458f862",
+   "date": 1151876418004
+  },
+  {
+   "type": "add",
+   "id": "4a1a2f71f377df0f",
+   "item": {
+    "type": "markdown",
+    "id": "4a1a2f71f377df0f",
+    "text": "---"
+   },
+   "after": "ccbf6e788394b4e4",
+   "date": 1151876418005
+  },
+  {
+   "type": "add",
+   "id": "997c5296271aeede",
+   "item": {
+    "type": "markdown",
+    "id": "997c5296271aeede",
+    "text": "[[AnewGoErasureAct]] invoked: [[AnewGoErasureAct]] 5/8/03 [[AnewGo]] material no longer relevant"
+   },
+   "after": "4a1a2f71f377df0f",
+   "date": 1151876418006
+  },
+  {
+   "type": "add",
+   "id": "c65194ee7459d732",
+   "item": {
+    "type": "markdown",
+    "id": "c65194ee7459d732",
+    "text": "[[AnewGoErasureAct]] invoked: [[AnewGo]] 5/9/03 [[AnewGo]] material no longer relevant"
+   },
+   "after": "997c5296271aeede",
+   "date": 1151876418007
+  }
+ ]
+}

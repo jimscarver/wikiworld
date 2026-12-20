@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ObjectWikiDesignLab — WikiWorld</title>
+    <meta name="description" content="ObjectWiki is a challenging design effort. Competing requirements have somewhat stalled the effort here. This page is for brainstorming design concerns and resolving them so that…" />
+    <link rel="canonical" href="https://wikiworld.com/view/objectwikidesignlab/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/objectwikidesignlab.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>ObjectWikiDesignLab</h1>
+      <article class="article"><p><a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> is a challenging design effort.  Competing requirements have somewhat stalled the effort here.  This page is for brainstorming design concerns and resolving them so that the effort may go forward in a timely manner.</p>
+<p><a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> is to be a "light weight" object environment designed to capitalize on the <a class="internal" href="/view/webservices/" data-slug="webservices">WebServices</a>, the <a class="internal" href="/view/semanticweb/" data-slug="semanticweb">SemanticWeb</a>, and <a class="internal" href="/view/firstclassobjectsontheweb/" data-slug="firstclassobjectsontheweb">FirstClassObjectsOnTheWeb</a>.  It objectifies not only wiki pages and their cocomponents but also Internet resources in general including HTML pages, media files, data bases and other <a class="internal" href="/view/webservices/" data-slug="webservices">WebServices</a>.</p>
+<p>See <a class="internal" href="/view/collaborativewebobjects/" data-slug="collaborativewebobjects">CollaborativeWebObjects</a>, <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>, <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a>, <a class="internal" href="/view/wikitalk/" data-slug="wikitalk">WikiTalk</a>, <a class="internal" href="/view/wikireference/" data-slug="wikireference">WikiReference</a>, <a class="internal" href="/view/wikiobjectuses/" data-slug="wikiobjectuses">WikiObjectUses</a>,  <a class="internal" href="/view/objectwikiclassroom/" data-slug="objectwikiclassroom">ObjectWikiClassroom</a></p>
+<hr />
+<p>=== Design concerns:</p>
+<h2>=</h2>
+<p>==== Clear mapping between Wiki pages, HTML pages, and XML</p>
+<h2>==</h2>
+<p>The <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> DocumentObjectModel (DOM) is, at present, simple, flexible, and ambiguous.  Text objects are simple lists of sections, paragraphs, sentences, phrases and words, with attribute tags introduced by titles or colons (tag: value) and content value addressability.</p>
+<p>The model needs to be completed to allow simple, intuitive, complete expression of formal XML entities in plain text. <a href="http://www.w3.org/XML/Activity" target="_blank" rel="noopener nofollow">http://www.w3.org/XML/Activity</a></p>
+<p>==== Compatibility with XPATH, XSLT, and RDF</p>
+<h2>==</h2>
+<ol>
+<li>references compatible with or convertible to XPATH <a href="http://www.w3.org/TR/xpath" target="_blank" rel="noopener nofollow">http://www.w3.org/TR/xpath</a></li>
+<li>procedures compatible with or convertible to XSLT <a href="http://www.w3.org/TR/xslt" target="_blank" rel="noopener nofollow">http://www.w3.org/TR/xslt</a> (and later XQUERY <a href="http://www.w3.org/TR/xquery-operators/" target="_blank" rel="noopener nofollow">http://www.w3.org/TR/xquery-operators/</a>)</li>
+<li>knowledge definition compatible with RDF (<a class="internal" href="/view/semanticweb/" data-slug="semanticweb">SemanticWeb</a>).</li>
+</ol>
+<p>==== Expression evaluation</p>
+<h2>==</h2>
+<p>There are several flavors of <a class="internal" href="/view/wikitalk/" data-slug="wikitalk">WikiTalk</a> around and I am not happy with them.  Using the <a class="internal" href="/view/phpwiki/" data-slug="phpwiki">PhpWiki</a> link format is convienient, but it also obscures the code. I am struggling to decide between some combinations of alternatives.</p>
+<ol>
+<li>Use : for literal assignment, use := for evaluated assignment.</li>
+</ol>
+<ul>
+<li>x: <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>  assigns x the value "<a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>" * x:= <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> assigns x the reference to the object (page) <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>. # always evaluate unquoted object references identified by and imbedded period * <a class="internal" href="/view/objectwikidesignlab/" data-slug="objectwikidesignlab">ObjectWikiDesignLab</a>{1}.get gets replaced with the first section of this page. # use x.do to evaluate the string x.</li>
+</ul>
+<p>An objective for this "meta" system is to allow free mixing of program and data.</p>
+<p>==== Context definition management and clearity</p>
+<h2>==</h2>
+<p>The contexts of an object includes the self (this), its inheritance heirarchy, user, privleges, system, and environment.  Each of these add attributes to any particular object use instance process.  It may make sence to distigush these contexts in attribute assignment. e.g</p>
+<p>Class.include: WikiPage Class: CIS410 Intro to <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> Room: 405 ITC</p>
+<p>would distinguish between the class or inheritance heirarchy and an instance attribute called "Class"</p>
+<p>==== To what extent should wiki Categories be imployed to define behavior of wiki pages.</p>
+<h2>==</h2>
+<p>==== Code trust issues</p>
+<h2>==</h2>
+<p>Sharing programs involves trust, and trust often involves ownership.  Users cannot review every program they run to make sure it doesn't do anything bad.  A lot of code can run well with "nobodies" priveleges, but code that takes action on your behalf, or on behalf of the program author requires the nesessary priveleges.</p>
+<p>==== class contraints</p>
+<h2>==</h2>
+<p>If x is a String, it might also be in a subclass Word, Number, Alphanumeric, etc.  We need to be able to specify the class we wish to impose on it and be clear that such usage is valid. * We can cast a object to an arbitrary class with prepended parenthesis (Word)x.  A <em>validate:</em> method in the class Word would be needed to validate that x is a valid Word.</p>
+<p>==== wildcard methods</p>
+<h2>==</h2>
+<p>In smalltalk, there is the message <em>doesNotUnderstand</em> that is a catchall for messages not specifically defined for the object.  Defining <em>doesNotUnderstand</em> allows error handling and proxy objects to be defined that resend messages to othe objects.  Wild card methods in <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> would allow a more flexible definition of the language of objects.  It could allow clauses such as are used in SQL to be defined. e.g.</p>
+<p>Class: RemoteObject <strong>: HTTP.get(url:=address?</strong>) ... address: <a href="http://objects.com/12345" target="_blank" rel="noopener nofollow">http://objects.com/12345</a></p>
+<p>this."the answer is"</p>
+<p>==== Globals</p>
+<h2>==</h2>
+<p>==== <a class="internal" href="/view/relaxng/" data-slug="relaxng">RelaxNg</a> <a class="internal" href="/view/wikitalk/" data-slug="wikitalk">WikiTalk</a> already out there?</p>
+<h2>==</h2>
+<p>RELAX NG <a href="http://www.oasis-open.org/committees/relax-ng/compact-20021121.html" target="_blank" rel="noopener nofollow">http://www.oasis-open.org/committees/relax-ng/compact-20021121.html</a></p>
+<p>RELAX NG Compact Syntax Committee Specification 21 November 2002</p>
+<p>The trick is to take the human version of RELAX NG, without all the &lt;&gt; characters and redundancies, make it <a class="internal" href="/view/phpwiki/" data-slug="phpwiki">PhpWiki</a> friendly (WikiDiffs), and extend it to general object specification, XSLT/XQUERY/XPATH etc. programming, and then finally a natural language like operating environment at the top level (<a class="internal" href="/view/wikitalk/" data-slug="wikitalk">WikiTalk</a> 2?).</p></article><footer class="page-foot"><p>1 revision, 2006, by Admin.</p><p class="meta"><a href="/objectwikidesignlab.json">Page JSON</a> · <a href="/#/objectwikidesignlab">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20ObjectWikiDesignLab">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

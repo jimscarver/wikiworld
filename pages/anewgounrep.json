@@ -1,0 +1,228 @@
+{
+ "title": "AnewGoUnRep",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1f399d0fe3f19e12",
+   "text": "## Responsibilities"
+  },
+  {
+   "type": "markdown",
+   "id": "1c18e6b5d9dd2712",
+   "text": "1. Represents the interests of [[AnewGo]] citizens at the United Nations."
+  },
+  {
+   "type": "markdown",
+   "id": "06f361fa62257f8d",
+   "text": "## Candidates"
+  },
+  {
+   "type": "markdown",
+   "id": "f8de039baa2cefc3",
+   "text": "1. [[PhillipBannigan]] {AKA [[AnewGo]]} (votes: [[JimScarver]], KenSchry )"
+  },
+  {
+   "type": "markdown",
+   "id": "a202ac1b9a8c52a5",
+   "text": "I accept. Please feel free to edit [[AnewGoInternationalPolicy]]"
+  },
+  {
+   "type": "markdown",
+   "id": "2e4681cce754a532",
+   "text": "2004-01-05 I resign as i am moving to [[AnewGoPacifica]]"
+  },
+  {
+   "type": "markdown",
+   "id": "2ea7b7a3cda10b63",
+   "text": "2004-01-05 From the space ship of the StarPilot: Your resignation is not accepted. You are still a part of [[AnewGo]]. We expect you to represent [[AnewGo]] when we get enough participants. All who support you understand you choose to turn the other cheek over any form of physical response. I doubt it will be a significant issue with the original participants of our virtual community."
+  },
+  {
+   "type": "markdown",
+   "id": "4fdb5778ee086f93",
+   "text": "2004-01-06 I second the non-acceptance of your resignation.  OpenRepresentation implies we do not need your consent to choose you as our representative.  Although [[AnewGoPacifica]] may have its own charter it is still part of [[AnewGo]].  I humbly request that you recant you reignation, as although I  support fighting for freedom when required, i advocate passive resistance, and your pacific views most closely adhere to my foreign policy stance. -- [[JimScarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoUnRep",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1f399d0fe3f19e12",
+   "item": {
+    "type": "markdown",
+    "id": "1f399d0fe3f19e12",
+    "text": "====Responsibilities:"
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "b1ad2548e5468e83",
+   "item": {
+    "type": "markdown",
+    "id": "b1ad2548e5468e83",
+    "text": "## =="
+   },
+   "after": "1f399d0fe3f19e12",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "1c18e6b5d9dd2712",
+   "item": {
+    "type": "markdown",
+    "id": "1c18e6b5d9dd2712",
+    "text": "1. Represents the interests of [[AnewGo]] citizens at the United Nations."
+   },
+   "after": "b1ad2548e5468e83",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "06f361fa62257f8d",
+   "item": {
+    "type": "markdown",
+    "id": "06f361fa62257f8d",
+    "text": "====Candidates:"
+   },
+   "after": "1c18e6b5d9dd2712",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "36e78fe4f287a3ff",
+   "item": {
+    "type": "markdown",
+    "id": "36e78fe4f287a3ff",
+    "text": "## =="
+   },
+   "after": "06f361fa62257f8d",
+   "date": 1151876419005
+  },
+  {
+   "type": "add",
+   "id": "f8de039baa2cefc3",
+   "item": {
+    "type": "markdown",
+    "id": "f8de039baa2cefc3",
+    "text": "1. [[PhillipBannigan]] {AKA [[AnewGo]]} (votes: [[JimScarver]], KenSchry )"
+   },
+   "after": "36e78fe4f287a3ff",
+   "date": 1151876419006
+  },
+  {
+   "type": "add",
+   "id": "a202ac1b9a8c52a5",
+   "item": {
+    "type": "markdown",
+    "id": "a202ac1b9a8c52a5",
+    "text": "I accept. Please feel free to edit [[AnewGoInternationalPolicy]]"
+   },
+   "after": "f8de039baa2cefc3",
+   "date": 1151876419007
+  },
+  {
+   "type": "add",
+   "id": "2e4681cce754a532",
+   "item": {
+    "type": "markdown",
+    "id": "2e4681cce754a532",
+    "text": "2004-1-5 I resign as i am moving to [[AnewGoPacifica]]"
+   },
+   "after": "a202ac1b9a8c52a5",
+   "date": 1151876419008
+  },
+  {
+   "type": "add",
+   "id": "2ea7b7a3cda10b63",
+   "item": {
+    "type": "markdown",
+    "id": "2ea7b7a3cda10b63",
+    "text": "2004-1-5 From the space ship of the StarPilot: Your resignation is not accepted. You are still a part of [[AnewGo]]. We expect you to represent [[AnewGo]] when we get enough participants. All who support you understand you choose to turn the other cheek over any form of physical response. I doubt it will be a significant issue with the original participants of our virtual community."
+   },
+   "after": "2e4681cce754a532",
+   "date": 1151876419009
+  },
+  {
+   "type": "add",
+   "id": "4fdb5778ee086f93",
+   "item": {
+    "type": "markdown",
+    "id": "4fdb5778ee086f93",
+    "text": "2004-1-6 I second the non-acceptance of your resignation.  OpenRepresentation implies we do not need your consent to choose you as our representative.  Although [[AnewGoPacifica]] may have its own charter it is still part of [[AnewGo]].  I humbly request that you recant you reignation, as although I  support fighting for freedom when required, i advocate passive resistance, and your pacific views most closely adhere to my foreign policy stance. -- [[JimScarver]]"
+   },
+   "after": "2ea7b7a3cda10b63",
+   "date": 1151876419010
+  },
+  {
+   "type": "edit",
+   "id": "1f399d0fe3f19e12",
+   "item": {
+    "type": "markdown",
+    "id": "1f399d0fe3f19e12",
+    "text": "## Responsibilities"
+   },
+   "date": 1153254601000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "b1ad2548e5468e83",
+   "date": 1153254601001
+  },
+  {
+   "type": "edit",
+   "id": "06f361fa62257f8d",
+   "item": {
+    "type": "markdown",
+    "id": "06f361fa62257f8d",
+    "text": "## Candidates"
+   },
+   "date": 1153254601002
+  },
+  {
+   "type": "remove",
+   "id": "36e78fe4f287a3ff",
+   "date": 1153254601003
+  },
+  {
+   "type": "edit",
+   "id": "2e4681cce754a532",
+   "item": {
+    "type": "markdown",
+    "id": "2e4681cce754a532",
+    "text": "2004-01-05 I resign as i am moving to [[AnewGoPacifica]]"
+   },
+   "date": 1153254601004
+  },
+  {
+   "type": "edit",
+   "id": "2ea7b7a3cda10b63",
+   "item": {
+    "type": "markdown",
+    "id": "2ea7b7a3cda10b63",
+    "text": "2004-01-05 From the space ship of the StarPilot: Your resignation is not accepted. You are still a part of [[AnewGo]]. We expect you to represent [[AnewGo]] when we get enough participants. All who support you understand you choose to turn the other cheek over any form of physical response. I doubt it will be a significant issue with the original participants of our virtual community."
+   },
+   "date": 1153254601005
+  },
+  {
+   "type": "edit",
+   "id": "4fdb5778ee086f93",
+   "item": {
+    "type": "markdown",
+    "id": "4fdb5778ee086f93",
+    "text": "2004-01-06 I second the non-acceptance of your resignation.  OpenRepresentation implies we do not need your consent to choose you as our representative.  Although [[AnewGoPacifica]] may have its own charter it is still part of [[AnewGo]].  I humbly request that you recant you reignation, as although I  support fighting for freedom when required, i advocate passive resistance, and your pacific views most closely adhere to my foreign policy stance. -- [[JimScarver]]"
+   },
+   "date": 1153254601006
+  }
+ ]
+}

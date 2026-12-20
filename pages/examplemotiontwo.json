@@ -1,0 +1,576 @@
+{
+ "title": "ExampleMotionTwo",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "11e97e1ca43b6fe2",
+   "text": "This page is an example of a [[MainMotion]] which is currently *put before the assembly*. In this example, the main motion is not the *immediately pending question*; instead, there is a SubsidiaryMotion to commit this motion to a committee."
+  },
+  {
+   "type": "markdown",
+   "id": "d7ff607da33aec81",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8f26d1ca38c73c08",
+   "text": "=== Status:"
+  },
+  {
+   "type": "markdown",
+   "id": "cce3b2dcf8dc47f0",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "96b6d8d39ba9ec32",
+   "text": "This [[MainMotion]] is currently before the assembly."
+  },
+  {
+   "type": "markdown",
+   "id": "d821bec0d2189bd0",
+   "text": "The immediately pending question is: To refer this motion to the ExampleCommittee (that is, to table it until they report back about it)"
+  },
+  {
+   "type": "markdown",
+   "id": "4273ba929578c64b",
+   "text": "-- [[ChairPerson]] ExampleChairPerson"
+  },
+  {
+   "type": "markdown",
+   "id": "423ece1c563f4765",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "f61ea8728aa6877e",
+   "text": "=== SubsidiaryMotion s:"
+  },
+  {
+   "type": "markdown",
+   "id": "739287eb9db19a00",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "0e862fe1d0f3df4d",
+   "text": "MotionToCommit: I motion that we refer the main motion to the ExampleCommittee. -- ExamplePersonEleven I second -- ExamplePersonNine"
+  },
+  {
+   "type": "markdown",
+   "id": "bfef2f6b936e4c1f",
+   "text": "> I second -- ExamplePersonEight  \n> OK, you have enough seconds. This is now the pending question (see above). -- ExampleChairPerson  "
+  },
+  {
+   "type": "markdown",
+   "id": "fdbc8afef645bd3a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "532abe8c76140114",
+   "text": "=== The motion at hand:"
+  },
+  {
+   "type": "markdown",
+   "id": "93b8322c21646a99",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "fc80b0c96c5eb21c",
+   "text": "Whereas that blah blah blah, it is resolved that blah blah blah."
+  },
+  {
+   "type": "markdown",
+   "id": "169df605e7c35c97",
+   "text": "Moved by ExamplePersonOne."
+  },
+  {
+   "type": "markdown",
+   "id": "e1b21663441c3f48",
+   "text": "Seconded by ExamplePersonTwo, ExamplePersonThree."
+  },
+  {
+   "type": "markdown",
+   "id": "924e748349ea4fab",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "6ae6f74f26fb5d54",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "fb747e93b8e5ed49",
+   "text": "=== Discussion on the motion to commit to committee"
+  },
+  {
+   "type": "markdown",
+   "id": "90b9113ce464604f",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "85fe2374ea3fd392",
+   "text": "Yeah, may as well -- ExamplePersonOne"
+  },
+  {
+   "type": "markdown",
+   "id": "d57dc39ab27b488f",
+   "text": "O.K. -- ExamplePersonFour"
+  },
+  {
+   "type": "markdown",
+   "id": "e549572521ab3c2a",
+   "text": "=== Discussion on the [[MainMotion]]"
+  },
+  {
+   "type": "markdown",
+   "id": "7ca5bdd2f2c9eb08",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "3b214d48fbd5d320",
+   "text": "This motion stinks -- ExamplePersonFour"
+  },
+  {
+   "type": "markdown",
+   "id": "d419c806deb0fa68",
+   "text": "Heck, I like it -- ExamplePersonFive"
+  },
+  {
+   "type": "markdown",
+   "id": "aa5562a8256ac4e3",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "1b7358147c85cda1",
+   "text": "=== Pre-declared votes on the main motion"
+  },
+  {
+   "type": "markdown",
+   "id": "26831440befa110c",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "571cf2e79e1bbe31",
+   "text": "(in case you are absent during the [[VotingPeriod]]):"
+  },
+  {
+   "type": "markdown",
+   "id": "48f5b85f9f78d007",
+   "text": "I'm against -- ExamplePersonFour"
+  },
+  {
+   "type": "markdown",
+   "id": "b75e4d67f2db8376",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "75e24bc2be085af8",
+   "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ExampleMotionTwo",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "11e97e1ca43b6fe2",
+   "item": {
+    "type": "markdown",
+    "id": "11e97e1ca43b6fe2",
+    "text": "This page is an example of a [[MainMotion]] which is currently *put before the assembly*. In this example, the main motion is not the *immediately pending question*; instead, there is a SubsidiaryMotion to commit this motion to a committee."
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "d7ff607da33aec81",
+   "item": {
+    "type": "markdown",
+    "id": "d7ff607da33aec81",
+    "text": "---"
+   },
+   "after": "11e97e1ca43b6fe2",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "8f26d1ca38c73c08",
+   "item": {
+    "type": "markdown",
+    "id": "8f26d1ca38c73c08",
+    "text": "=== Status:"
+   },
+   "after": "d7ff607da33aec81",
+   "date": 1151876427003
+  },
+  {
+   "type": "add",
+   "id": "cce3b2dcf8dc47f0",
+   "item": {
+    "type": "markdown",
+    "id": "cce3b2dcf8dc47f0",
+    "text": "## ="
+   },
+   "after": "8f26d1ca38c73c08",
+   "date": 1151876427004
+  },
+  {
+   "type": "add",
+   "id": "96b6d8d39ba9ec32",
+   "item": {
+    "type": "markdown",
+    "id": "96b6d8d39ba9ec32",
+    "text": "This [[MainMotion]] is currently before the assembly."
+   },
+   "after": "cce3b2dcf8dc47f0",
+   "date": 1151876427005
+  },
+  {
+   "type": "add",
+   "id": "d821bec0d2189bd0",
+   "item": {
+    "type": "markdown",
+    "id": "d821bec0d2189bd0",
+    "text": "The immediately pending question is: To refer this motion to the ExampleCommittee (that is, to table it until they report back about it)"
+   },
+   "after": "96b6d8d39ba9ec32",
+   "date": 1151876427006
+  },
+  {
+   "type": "add",
+   "id": "4273ba929578c64b",
+   "item": {
+    "type": "markdown",
+    "id": "4273ba929578c64b",
+    "text": "-- [[ChairPerson]] ExampleChairPerson"
+   },
+   "after": "d821bec0d2189bd0",
+   "date": 1151876427007
+  },
+  {
+   "type": "add",
+   "id": "423ece1c563f4765",
+   "item": {
+    "type": "markdown",
+    "id": "423ece1c563f4765",
+    "text": "---"
+   },
+   "after": "4273ba929578c64b",
+   "date": 1151876427008
+  },
+  {
+   "type": "add",
+   "id": "f61ea8728aa6877e",
+   "item": {
+    "type": "markdown",
+    "id": "f61ea8728aa6877e",
+    "text": "=== SubsidiaryMotion s:"
+   },
+   "after": "423ece1c563f4765",
+   "date": 1151876427009
+  },
+  {
+   "type": "add",
+   "id": "739287eb9db19a00",
+   "item": {
+    "type": "markdown",
+    "id": "739287eb9db19a00",
+    "text": "## ="
+   },
+   "after": "f61ea8728aa6877e",
+   "date": 1151876427010
+  },
+  {
+   "type": "add",
+   "id": "0e862fe1d0f3df4d",
+   "item": {
+    "type": "markdown",
+    "id": "0e862fe1d0f3df4d",
+    "text": "MotionToCommit: I motion that we refer the main motion to the ExampleCommittee. -- ExamplePersonEleven I second -- ExamplePersonNine"
+   },
+   "after": "739287eb9db19a00",
+   "date": 1151876427011
+  },
+  {
+   "type": "add",
+   "id": "bfef2f6b936e4c1f",
+   "item": {
+    "type": "markdown",
+    "id": "bfef2f6b936e4c1f",
+    "text": "> I second -- ExamplePersonEight  \n> OK, you have enough seconds. This is now the pending question (see above). -- ExampleChairPerson  "
+   },
+   "after": "0e862fe1d0f3df4d",
+   "date": 1151876427012
+  },
+  {
+   "type": "add",
+   "id": "fdbc8afef645bd3a",
+   "item": {
+    "type": "markdown",
+    "id": "fdbc8afef645bd3a",
+    "text": "---"
+   },
+   "after": "bfef2f6b936e4c1f",
+   "date": 1151876427013
+  },
+  {
+   "type": "add",
+   "id": "532abe8c76140114",
+   "item": {
+    "type": "markdown",
+    "id": "532abe8c76140114",
+    "text": "=== The motion at hand:"
+   },
+   "after": "fdbc8afef645bd3a",
+   "date": 1151876427014
+  },
+  {
+   "type": "add",
+   "id": "93b8322c21646a99",
+   "item": {
+    "type": "markdown",
+    "id": "93b8322c21646a99",
+    "text": "## ="
+   },
+   "after": "532abe8c76140114",
+   "date": 1151876427015
+  },
+  {
+   "type": "add",
+   "id": "fc80b0c96c5eb21c",
+   "item": {
+    "type": "markdown",
+    "id": "fc80b0c96c5eb21c",
+    "text": "Whereas that blah blah blah, it is resolved that blah blah blah."
+   },
+   "after": "93b8322c21646a99",
+   "date": 1151876427016
+  },
+  {
+   "type": "add",
+   "id": "169df605e7c35c97",
+   "item": {
+    "type": "markdown",
+    "id": "169df605e7c35c97",
+    "text": "Moved by ExamplePersonOne."
+   },
+   "after": "fc80b0c96c5eb21c",
+   "date": 1151876427017
+  },
+  {
+   "type": "add",
+   "id": "e1b21663441c3f48",
+   "item": {
+    "type": "markdown",
+    "id": "e1b21663441c3f48",
+    "text": "Seconded by ExamplePersonTwo, ExamplePersonThree."
+   },
+   "after": "169df605e7c35c97",
+   "date": 1151876427018
+  },
+  {
+   "type": "add",
+   "id": "924e748349ea4fab",
+   "item": {
+    "type": "markdown",
+    "id": "924e748349ea4fab",
+    "text": "---"
+   },
+   "after": "e1b21663441c3f48",
+   "date": 1151876427019
+  },
+  {
+   "type": "add",
+   "id": "6ae6f74f26fb5d54",
+   "item": {
+    "type": "markdown",
+    "id": "6ae6f74f26fb5d54",
+    "text": "---"
+   },
+   "after": "924e748349ea4fab",
+   "date": 1151876427020
+  },
+  {
+   "type": "add",
+   "id": "fb747e93b8e5ed49",
+   "item": {
+    "type": "markdown",
+    "id": "fb747e93b8e5ed49",
+    "text": "=== Discussion on the motion to commit to committee"
+   },
+   "after": "6ae6f74f26fb5d54",
+   "date": 1151876427021
+  },
+  {
+   "type": "add",
+   "id": "90b9113ce464604f",
+   "item": {
+    "type": "markdown",
+    "id": "90b9113ce464604f",
+    "text": "## ="
+   },
+   "after": "fb747e93b8e5ed49",
+   "date": 1151876427022
+  },
+  {
+   "type": "add",
+   "id": "85fe2374ea3fd392",
+   "item": {
+    "type": "markdown",
+    "id": "85fe2374ea3fd392",
+    "text": "Yeah, may as well -- ExamplePersonOne"
+   },
+   "after": "90b9113ce464604f",
+   "date": 1151876427023
+  },
+  {
+   "type": "add",
+   "id": "d57dc39ab27b488f",
+   "item": {
+    "type": "markdown",
+    "id": "d57dc39ab27b488f",
+    "text": "O.K. -- ExamplePersonFour"
+   },
+   "after": "85fe2374ea3fd392",
+   "date": 1151876427024
+  },
+  {
+   "type": "add",
+   "id": "e549572521ab3c2a",
+   "item": {
+    "type": "markdown",
+    "id": "e549572521ab3c2a",
+    "text": "=== Discussion on the [[MainMotion]]"
+   },
+   "after": "d57dc39ab27b488f",
+   "date": 1151876427025
+  },
+  {
+   "type": "add",
+   "id": "7ca5bdd2f2c9eb08",
+   "item": {
+    "type": "markdown",
+    "id": "7ca5bdd2f2c9eb08",
+    "text": "## ="
+   },
+   "after": "e549572521ab3c2a",
+   "date": 1151876427026
+  },
+  {
+   "type": "add",
+   "id": "3b214d48fbd5d320",
+   "item": {
+    "type": "markdown",
+    "id": "3b214d48fbd5d320",
+    "text": "This motion stinks -- ExamplePersonFour"
+   },
+   "after": "7ca5bdd2f2c9eb08",
+   "date": 1151876427027
+  },
+  {
+   "type": "add",
+   "id": "d419c806deb0fa68",
+   "item": {
+    "type": "markdown",
+    "id": "d419c806deb0fa68",
+    "text": "Heck, I like it -- ExamplePersonFive"
+   },
+   "after": "3b214d48fbd5d320",
+   "date": 1151876427028
+  },
+  {
+   "type": "add",
+   "id": "aa5562a8256ac4e3",
+   "item": {
+    "type": "markdown",
+    "id": "aa5562a8256ac4e3",
+    "text": "---"
+   },
+   "after": "d419c806deb0fa68",
+   "date": 1151876427029
+  },
+  {
+   "type": "add",
+   "id": "1b7358147c85cda1",
+   "item": {
+    "type": "markdown",
+    "id": "1b7358147c85cda1",
+    "text": "=== Pre-declared votes on the main motion"
+   },
+   "after": "aa5562a8256ac4e3",
+   "date": 1151876427030
+  },
+  {
+   "type": "add",
+   "id": "26831440befa110c",
+   "item": {
+    "type": "markdown",
+    "id": "26831440befa110c",
+    "text": "## ="
+   },
+   "after": "1b7358147c85cda1",
+   "date": 1151876427031
+  },
+  {
+   "type": "add",
+   "id": "571cf2e79e1bbe31",
+   "item": {
+    "type": "markdown",
+    "id": "571cf2e79e1bbe31",
+    "text": "(in case you are absent during the [[VotingPeriod]]):"
+   },
+   "after": "26831440befa110c",
+   "date": 1151876427032
+  },
+  {
+   "type": "add",
+   "id": "48f5b85f9f78d007",
+   "item": {
+    "type": "markdown",
+    "id": "48f5b85f9f78d007",
+    "text": "I'm against -- ExamplePersonFour"
+   },
+   "after": "571cf2e79e1bbe31",
+   "date": 1151876427033
+  },
+  {
+   "type": "add",
+   "id": "b75e4d67f2db8376",
+   "item": {
+    "type": "markdown",
+    "id": "b75e4d67f2db8376",
+    "text": "---"
+   },
+   "after": "48f5b85f9f78d007",
+   "date": 1151876427034
+  },
+  {
+   "type": "add",
+   "id": "75e24bc2be085af8",
+   "item": {
+    "type": "markdown",
+    "id": "75e24bc2be085af8",
+    "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+   },
+   "after": "b75e4d67f2db8376",
+   "date": 1151876427035
+  }
+ ]
+}

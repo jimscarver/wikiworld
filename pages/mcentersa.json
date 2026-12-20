@@ -1,0 +1,112 @@
+{
+ "title": "McenterSa",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "6bb4daa1b14b4838",
+   "text": "===HOME AND SCHOOL INFORMATION FOR SA FROM MEDIA CENTER"
+  },
+  {
+   "type": "markdown",
+   "id": "da345b5790ce7ce6",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "bc897fe6ca020e4a",
+   "text": "We can list helpful hints for lessons at home here."
+  },
+  {
+   "type": "markdown",
+   "id": "b5a7308e7e92286d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "dde95b91d0bb775f",
+   "text": "We can discuss plans for the playground here."
+  },
+  {
+   "type": "markdown",
+   "id": "205009ed2fdb2957",
+   "text": "---"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "McenterSa",
+    "story": []
+   },
+   "date": 1151876434000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "6bb4daa1b14b4838",
+   "item": {
+    "type": "markdown",
+    "id": "6bb4daa1b14b4838",
+    "text": "===HOME AND SCHOOL INFORMATION FOR SA FROM MEDIA CENTER"
+   },
+   "date": 1151876434001
+  },
+  {
+   "type": "add",
+   "id": "da345b5790ce7ce6",
+   "item": {
+    "type": "markdown",
+    "id": "da345b5790ce7ce6",
+    "text": "## ="
+   },
+   "after": "6bb4daa1b14b4838",
+   "date": 1151876434002
+  },
+  {
+   "type": "add",
+   "id": "bc897fe6ca020e4a",
+   "item": {
+    "type": "markdown",
+    "id": "bc897fe6ca020e4a",
+    "text": "We can list helpful hints for lessons at home here."
+   },
+   "after": "da345b5790ce7ce6",
+   "date": 1151876434003
+  },
+  {
+   "type": "add",
+   "id": "b5a7308e7e92286d",
+   "item": {
+    "type": "markdown",
+    "id": "b5a7308e7e92286d",
+    "text": "---"
+   },
+   "after": "bc897fe6ca020e4a",
+   "date": 1151876434004
+  },
+  {
+   "type": "add",
+   "id": "dde95b91d0bb775f",
+   "item": {
+    "type": "markdown",
+    "id": "dde95b91d0bb775f",
+    "text": "We can discuss plans for the playground here."
+   },
+   "after": "b5a7308e7e92286d",
+   "date": 1151876434005
+  },
+  {
+   "type": "add",
+   "id": "205009ed2fdb2957",
+   "item": {
+    "type": "markdown",
+    "id": "205009ed2fdb2957",
+    "text": "---"
+   },
+   "after": "dde95b91d0bb775f",
+   "date": 1151876434006
+  }
+ ]
+}

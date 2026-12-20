@@ -1,0 +1,48 @@
+{
+ "title": "WsmHarmonics",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2d652533ee59f91f",
+   "text": "Although many of the members of [[WSM]] arrived at their view by thinking about matter and waves as regards atomic particles, [[RayTomes]] arrived at the view by a more circuitous route. He studied cycles in all things from the largest and slowest to the smallest and fastest and found that there existed a pattern of harmonically related periods (or frequencies). This is fully discussed at [http://homepages.ihug.co.nz/~ray.tomes/ http://homepages.ihug.co.nz/~ray.tomes/] so only the parts particularly relevant to [[WSM]] are listed below."
+  },
+  {
+   "type": "markdown",
+   "id": "d258f20e2797c3ba",
+   "text": "- The Harmonics theory predicts the distance scale of structure from the Hubble scale down, including galaxies, stars, planets, moons, ... cells, atoms, nucleons. This shows clearly that they are all a common type of wave.\n- The Harmonics theory predicted a new particle with mass ~34.76Mev in 1994 and a particle of about this mass was discovered and reported in 1995 at KARMEN.\n- Larger scale waves act as focussing devices (partial containment) for smaller scale waves) and without this understanding any theory, [[WSM]] or standard, is doomed to fauilure.\n- The universe is not static, it is evolving because the basic wave equation is non-linear and that forces all waves to lose energy to their harmonics."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WsmHarmonics",
+    "story": []
+   },
+   "date": 1151876448000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2d652533ee59f91f",
+   "item": {
+    "type": "markdown",
+    "id": "2d652533ee59f91f",
+    "text": "Although many of the members of [[WSM]] arrived at their view by thinking about matter and waves as regards atomic particles, [[RayTomes]] arrived at the view by a more circuitous route. He studied cycles in all things from the largest and slowest to the smallest and fastest and found that there existed a pattern of harmonically related periods (or frequencies). This is fully discussed at [http://homepages.ihug.co.nz/~ray.tomes/ http://homepages.ihug.co.nz/~ray.tomes/] so only the parts particularly relevant to [[WSM]] are listed below."
+   },
+   "date": 1151876448001
+  },
+  {
+   "type": "add",
+   "id": "d258f20e2797c3ba",
+   "item": {
+    "type": "markdown",
+    "id": "d258f20e2797c3ba",
+    "text": "- The Harmonics theory predicts the distance scale of structure from the Hubble scale down, including galaxies, stars, planets, moons, ... cells, atoms, nucleons. This shows clearly that they are all a common type of wave.\n- The Harmonics theory predicted a new particle with mass ~34.76Mev in 1994 and a particle of about this mass was discovered and reported in 1995 at KARMEN.\n- Larger scale waves act as focussing devices (partial containment) for smaller scale waves) and without this understanding any theory, [[WSM]] or standard, is doomed to fauilure.\n- The universe is not static, it is evolving because the basic wave equation is non-linear and that forces all waves to lose energy to their harmonics."
+   },
+   "after": "2d652533ee59f91f",
+   "date": 1151876448002
+  }
+ ]
+}

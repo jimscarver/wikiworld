@@ -1,0 +1,741 @@
+{
+ "title": "WE (from I and You to WE)",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9af0c3e7416db060",
+   "text": "## [[WE]]"
+  },
+  {
+   "type": "markdown",
+   "id": "fe055d29e6e19593",
+   "text": "You can choose to be part of this [[CollectiveIntelligence]], here at [[WikiWorld]] and become part of our voice, speaking as [[WE]]"
+  },
+  {
+   "type": "markdown",
+   "id": "eb6aa0f3ad156fa2",
+   "text": "## Who we are"
+  },
+  {
+   "type": "markdown",
+   "id": "7881fd32e22c8883",
+   "text": "[[WE]] present ourselves in the article [[WE]]. Because we act by the principle [[ConsensusByDefault]], this presentation is only momentary. Who we are is ever changing, according to the persons who want to be part of our collective. Everyone of us can correct this presentation in his vision on our collective."
+  },
+  {
+   "type": "markdown",
+   "id": "3ea881063712740b",
+   "text": "## Who you are"
+  },
+  {
+   "type": "markdown",
+   "id": "cbd97e3f339a33bc",
+   "text": "### for us"
+  },
+  {
+   "type": "markdown",
+   "id": "90a3449fd7f6c6fb",
+   "text": "For us you are just the person you want to show to us."
+  },
+  {
+   "type": "markdown",
+   "id": "01b2f46130263672",
+   "text": "### for yourself"
+  },
+  {
+   "type": "markdown",
+   "id": "caeab6c7408c6ef1",
+   "text": "Who you are for yourself will always be a secret for us. We respect that secret and you as a person."
+  },
+  {
+   "type": "markdown",
+   "id": "4bf8271e8d57a2cd",
+   "text": "## Our voice"
+  },
+  {
+   "type": "markdown",
+   "id": "cbb26f0ce6933152",
+   "text": "The articles on [[WikiWorld]] are the result of our voice."
+  },
+  {
+   "type": "markdown",
+   "id": "7e1d0eb192794235",
+   "text": "Individual persons are lending their capabilities to write. But their personalities are hidden behind our articles. We are not discussing with each other inside an article."
+  },
+  {
+   "type": "markdown",
+   "id": "a3d526afe2041fd8",
+   "text": "See also: [[Writing on WikiWorld]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WE (from I and You to WE)",
+    "story": []
+   },
+   "date": 1152941764000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "9af0c3e7416db060",
+   "item": {
+    "type": "markdown",
+    "id": "9af0c3e7416db060",
+    "text": "## [[WE]]"
+   },
+   "date": 1152941764001
+  },
+  {
+   "type": "add",
+   "id": "fe055d29e6e19593",
+   "item": {
+    "type": "markdown",
+    "id": "fe055d29e6e19593",
+    "text": "[[WE]] choose to be part of a [[CollectiveIntelligence]] here at [[WikiWorld]] and through all our connections everywhere."
+   },
+   "after": "9af0c3e7416db060",
+   "date": 1152941764002
+  },
+  {
+   "type": "add",
+   "id": "7079f2e476945645",
+   "item": {
+    "type": "markdown",
+    "id": "7079f2e476945645",
+    "text": "---"
+   },
+   "after": "fe055d29e6e19593",
+   "date": 1152941764003
+  },
+  {
+   "type": "add",
+   "id": "32a309cc14355d88",
+   "item": {
+    "type": "markdown",
+    "id": "32a309cc14355d88",
+    "text": "[[WE]] are emerging [[CollectiveIntelligence]], not what we once thought were true. Growth requires that we recognize how what may have been right at one time to believe is changing in the evolution of civilization and what truths we are losing that continue to be relevant in the emerging new civilization."
+   },
+   "after": "7079f2e476945645",
+   "date": 1152941764004
+  },
+  {
+   "type": "add",
+   "id": "dc38fa67c5a144d7",
+   "item": {
+    "type": "markdown",
+    "id": "dc38fa67c5a144d7",
+    "text": "[[WE]] are a multi-national collaboration applying our shared principles, reason and resources toward a better tommorow of sustained growth and populating the ([[Talk:Populating the Marsfrontier]]) [[MarsFrontier]], the galaxy and beyond."
+   },
+   "after": "32a309cc14355d88",
+   "date": 1152941764005
+  },
+  {
+   "type": "add",
+   "id": "2ea59df53bf3efad",
+   "item": {
+    "type": "markdown",
+    "id": "2ea59df53bf3efad",
+    "text": "---"
+   },
+   "after": "dc38fa67c5a144d7",
+   "date": 1152941764006
+  },
+  {
+   "type": "add",
+   "id": "eb72c89bd92b3ff7",
+   "item": {
+    "type": "markdown",
+    "id": "eb72c89bd92b3ff7",
+    "text": "See also: [[NetworkTheory]], [[SocialContract]]"
+   },
+   "after": "2ea59df53bf3efad",
+   "date": 1152941764007
+  },
+  {
+   "type": "add",
+   "id": "c4f2c6e05d23bdc7",
+   "item": {
+    "type": "markdown",
+    "id": "c4f2c6e05d23bdc7",
+    "text": "---"
+   },
+   "after": "eb72c89bd92b3ff7",
+   "date": 1152941764008
+  },
+  {
+   "type": "add",
+   "id": "17c60081c698869c",
+   "item": {
+    "type": "markdown",
+    "id": "17c60081c698869c",
+    "text": "- It's not what you know it's who you know. [[WE]] know everybody.\n- In so far as we can agree or agree to disagree [[WE]] can do anything."
+   },
+   "after": "c4f2c6e05d23bdc7",
+   "date": 1152941764009
+  },
+  {
+   "type": "add",
+   "id": "6d3e11355451f69a",
+   "item": {
+    "type": "markdown",
+    "id": "6d3e11355451f69a",
+    "text": "## Who you are"
+   },
+   "after": "17c60081c698869c",
+   "date": 1152941764010
+  },
+  {
+   "type": "add",
+   "id": "2a9cf6461a2deb57",
+   "item": {
+    "type": "markdown",
+    "id": "2a9cf6461a2deb57",
+    "text": "### for us"
+   },
+   "after": "6d3e11355451f69a",
+   "date": 1152941764011
+  },
+  {
+   "type": "add",
+   "id": "f9915d7f6b2211d3",
+   "item": {
+    "type": "markdown",
+    "id": "f9915d7f6b2211d3",
+    "text": "1. What you know.\n1. Who you are a child of.\n1. Who you know. "
+   },
+   "after": "2a9cf6461a2deb57",
+   "date": 1152941764012
+  },
+  {
+   "type": "add",
+   "id": "fdbb9391d998a571",
+   "item": {
+    "type": "markdown",
+    "id": "fdbb9391d998a571",
+    "text": "Your personal knowledge comes first, then your social inheritance, and finally who you know."
+   },
+   "after": "f9915d7f6b2211d3",
+   "date": 1152941764013
+  },
+  {
+   "type": "add",
+   "id": "442e22173d582aed",
+   "item": {
+    "type": "markdown",
+    "id": "442e22173d582aed",
+    "text": "Your bio-social inheritance will affect and continue to influence who you know. It determines who you know, and it always will so long as people continue to meet face to face."
+   },
+   "after": "fdbb9391d998a571",
+   "date": 1152941764014
+  },
+  {
+   "type": "add",
+   "id": "d791fa394efa5744",
+   "item": {
+    "type": "markdown",
+    "id": "d791fa394efa5744",
+    "text": "### for yourself"
+   },
+   "after": "442e22173d582aed",
+   "date": 1152941764015
+  },
+  {
+   "type": "add",
+   "id": "1e34d8bb78f2e3dc",
+   "item": {
+    "type": "markdown",
+    "id": "1e34d8bb78f2e3dc",
+    "text": "Who you are for yourself will always be a secret for us. We respect that secret and you as a person."
+   },
+   "after": "d791fa394efa5744",
+   "date": 1152941764016
+  },
+  {
+   "type": "add",
+   "id": "e701c681d9edaba1",
+   "item": {
+    "type": "markdown",
+    "id": "e701c681d9edaba1",
+    "text": "## Our voice"
+   },
+   "after": "1e34d8bb78f2e3dc",
+   "date": 1152941764017
+  },
+  {
+   "type": "add",
+   "id": "309681046595dbd6",
+   "item": {
+    "type": "markdown",
+    "id": "309681046595dbd6",
+    "text": "The articles on [[WikiWorld]] are the result of our voice."
+   },
+   "after": "e701c681d9edaba1",
+   "date": 1152941764018
+  },
+  {
+   "type": "add",
+   "id": "9d555367c2e03831",
+   "item": {
+    "type": "markdown",
+    "id": "9d555367c2e03831",
+    "text": "Individual persons are lending their capabilities to write. But their personalities are hidden behind our articles. We are not discussing with each other inside an article."
+   },
+   "after": "309681046595dbd6",
+   "date": 1152941764019
+  },
+  {
+   "type": "add",
+   "id": "6bcd087a2b0fce78",
+   "item": {
+    "type": "markdown",
+    "id": "6bcd087a2b0fce78",
+    "text": "See also: [[Writing on WikiWorld]]"
+   },
+   "after": "9d555367c2e03831",
+   "date": 1152941764020
+  },
+  {
+   "type": "edit",
+   "id": "9af0c3e7416db060",
+   "item": {
+    "type": "markdown",
+    "id": "9af0c3e7416db060",
+    "text": "## What's the point?"
+   },
+   "date": 1153167220000,
+   "author": "StarPilot",
+   "summary": "What is the purpose of this page?"
+  },
+  {
+   "type": "edit",
+   "id": "fe055d29e6e19593",
+   "item": {
+    "type": "markdown",
+    "id": "fe055d29e6e19593",
+    "text": "What's the point of this page?"
+   },
+   "date": 1153167220001
+  },
+  {
+   "type": "edit",
+   "id": "7079f2e476945645",
+   "item": {
+    "type": "markdown",
+    "id": "7079f2e476945645",
+    "text": "This isn't an alternative, it was a snapshot of the page influx, and was struck down by [[ConsensusByDefault]] as unacceptable. Are you positting that there is an alternative reality and this is the Consensus, or just not confident enough in your idea of the [[WE]] page to put it back to what you think it should be? [[ConsensusByDefault]] is to change or add on to the page, not post alternatives."
+   },
+   "date": 1153167220002
+  },
+  {
+   "type": "edit",
+   "id": "32a309cc14355d88",
+   "item": {
+    "type": "markdown",
+    "id": "32a309cc14355d88",
+    "text": "Check the current [[WE]]. Is it missing a concept of the [[WE]]? It has simply been refactored. Compared to this page, the only info I can think of that is missing is the \"Who am I\" sidebar (which is noted in the [[WE]] page's discussion tab), but that is because that info should be refactored into its own page and discussion. Would you like to write that article? Feel free. All are welcome to add and refine at [[WikiWorld]]."
+   },
+   "date": 1153167220003
+  },
+  {
+   "type": "edit",
+   "id": "dc38fa67c5a144d7",
+   "item": {
+    "type": "markdown",
+    "id": "dc38fa67c5a144d7",
+    "text": "So, why put this one snapshot here? What reason is it needed? And why wasn't that info added/refactored onto the [[WE]] page?"
+   },
+   "date": 1153167220004
+  },
+  {
+   "type": "edit",
+   "id": "2ea59df53bf3efad",
+   "item": {
+    "type": "markdown",
+    "id": "2ea59df53bf3efad",
+    "text": "(For original page as it was created, see: [http://www.wikiworld.com/wiki/index.php?title=WE_alternative&oldid=3622 http://www.wikiworld.com/wiki/index.php?title=WE_alternative&oldid=3622] )"
+   },
+   "date": 1153167220005
+  },
+  {
+   "type": "edit",
+   "id": "eb72c89bd92b3ff7",
+   "item": {
+    "type": "markdown",
+    "id": "eb72c89bd92b3ff7",
+    "text": "---StarPilot 16:13, 17 July 2006 (EDT)"
+   },
+   "date": 1153167220006
+  },
+  {
+   "type": "remove",
+   "id": "c4f2c6e05d23bdc7",
+   "date": 1153167220007
+  },
+  {
+   "type": "remove",
+   "id": "17c60081c698869c",
+   "date": 1153167220008
+  },
+  {
+   "type": "remove",
+   "id": "6d3e11355451f69a",
+   "date": 1153167220009
+  },
+  {
+   "type": "remove",
+   "id": "2a9cf6461a2deb57",
+   "date": 1153167220010
+  },
+  {
+   "type": "remove",
+   "id": "f9915d7f6b2211d3",
+   "date": 1153167220011
+  },
+  {
+   "type": "remove",
+   "id": "fdbb9391d998a571",
+   "date": 1153167220012
+  },
+  {
+   "type": "remove",
+   "id": "442e22173d582aed",
+   "date": 1153167220013
+  },
+  {
+   "type": "remove",
+   "id": "d791fa394efa5744",
+   "date": 1153167220014
+  },
+  {
+   "type": "remove",
+   "id": "1e34d8bb78f2e3dc",
+   "date": 1153167220015
+  },
+  {
+   "type": "remove",
+   "id": "e701c681d9edaba1",
+   "date": 1153167220016
+  },
+  {
+   "type": "remove",
+   "id": "309681046595dbd6",
+   "date": 1153167220017
+  },
+  {
+   "type": "remove",
+   "id": "9d555367c2e03831",
+   "date": 1153167220018
+  },
+  {
+   "type": "remove",
+   "id": "6bcd087a2b0fce78",
+   "date": 1153167220019
+  },
+  {
+   "type": "edit",
+   "id": "9af0c3e7416db060",
+   "item": {
+    "type": "markdown",
+    "id": "9af0c3e7416db060",
+    "text": "## [[WE]]"
+   },
+   "date": 1153670932000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "fe055d29e6e19593",
+   "item": {
+    "type": "markdown",
+    "id": "fe055d29e6e19593",
+    "text": "[[WE]] choose to be part of a [[CollectiveIntelligence]] here at [[WikiWorld]] and through all our connections everywhere."
+   },
+   "date": 1153670932001
+  },
+  {
+   "type": "edit",
+   "id": "7079f2e476945645",
+   "item": {
+    "type": "markdown",
+    "id": "7079f2e476945645",
+    "text": "---"
+   },
+   "date": 1153670932002
+  },
+  {
+   "type": "edit",
+   "id": "32a309cc14355d88",
+   "item": {
+    "type": "markdown",
+    "id": "32a309cc14355d88",
+    "text": "[[WE]] are emerging [[CollectiveIntelligence]], not what we once thought were true. Growth requires that we recognize how what may have been right at one time to believe is changing in the evolution of civilization and what truths we are losing that continue to be relevant in the emerging new civilization."
+   },
+   "date": 1153670932003
+  },
+  {
+   "type": "edit",
+   "id": "dc38fa67c5a144d7",
+   "item": {
+    "type": "markdown",
+    "id": "dc38fa67c5a144d7",
+    "text": "[[WE]] are a multi-national collaboration applying our shared principles, reason and resources toward a better tommorow of sustained growth and populating the ([[Talk:Populating the Marsfrontier]]) [[MarsFrontier]], the galaxy and beyond."
+   },
+   "date": 1153670932004
+  },
+  {
+   "type": "edit",
+   "id": "2ea59df53bf3efad",
+   "item": {
+    "type": "markdown",
+    "id": "2ea59df53bf3efad",
+    "text": "---"
+   },
+   "date": 1153670932005
+  },
+  {
+   "type": "edit",
+   "id": "eb72c89bd92b3ff7",
+   "item": {
+    "type": "markdown",
+    "id": "eb72c89bd92b3ff7",
+    "text": "See also: [[NetworkTheory]], [[SocialContract]]"
+   },
+   "date": 1153670932006
+  },
+  {
+   "type": "add",
+   "id": "24aec66c847ab973",
+   "item": {
+    "type": "markdown",
+    "id": "24aec66c847ab973",
+    "text": "---"
+   },
+   "after": "eb72c89bd92b3ff7",
+   "date": 1153670932007
+  },
+  {
+   "type": "add",
+   "id": "c872d4207290f06a",
+   "item": {
+    "type": "markdown",
+    "id": "c872d4207290f06a",
+    "text": "- It's not what you know it's who you know. [[WE]] know everybody.\n- In so far as we can agree or agree to disagree [[WE]] can do anything."
+   },
+   "after": "24aec66c847ab973",
+   "date": 1153670932008
+  },
+  {
+   "type": "add",
+   "id": "3ea881063712740b",
+   "item": {
+    "type": "markdown",
+    "id": "3ea881063712740b",
+    "text": "## Who you are"
+   },
+   "after": "c872d4207290f06a",
+   "date": 1153670932009
+  },
+  {
+   "type": "add",
+   "id": "cbd97e3f339a33bc",
+   "item": {
+    "type": "markdown",
+    "id": "cbd97e3f339a33bc",
+    "text": "### for us"
+   },
+   "after": "3ea881063712740b",
+   "date": 1153670932010
+  },
+  {
+   "type": "add",
+   "id": "90a3449fd7f6c6fb",
+   "item": {
+    "type": "markdown",
+    "id": "90a3449fd7f6c6fb",
+    "text": "1. What you know.\n1. Who you are a child of.\n1. Who you know. "
+   },
+   "after": "cbd97e3f339a33bc",
+   "date": 1153670932011
+  },
+  {
+   "type": "add",
+   "id": "d9e6592a26e42854",
+   "item": {
+    "type": "markdown",
+    "id": "d9e6592a26e42854",
+    "text": "Your personal knowledge comes first, then your social inheritance, and finally who you know."
+   },
+   "after": "90a3449fd7f6c6fb",
+   "date": 1153670932012
+  },
+  {
+   "type": "add",
+   "id": "4257e56ddb7b73f6",
+   "item": {
+    "type": "markdown",
+    "id": "4257e56ddb7b73f6",
+    "text": "Your bio-social inheritance will affect and continue to influence who you know. It determines who you know, and it always will so long as people continue to meet face to face."
+   },
+   "after": "d9e6592a26e42854",
+   "date": 1153670932013
+  },
+  {
+   "type": "add",
+   "id": "01b2f46130263672",
+   "item": {
+    "type": "markdown",
+    "id": "01b2f46130263672",
+    "text": "### for yourself"
+   },
+   "after": "4257e56ddb7b73f6",
+   "date": 1153670932014
+  },
+  {
+   "type": "add",
+   "id": "caeab6c7408c6ef1",
+   "item": {
+    "type": "markdown",
+    "id": "caeab6c7408c6ef1",
+    "text": "Who you are for yourself will always be a secret for us. We respect that secret and you as a person."
+   },
+   "after": "01b2f46130263672",
+   "date": 1153670932015
+  },
+  {
+   "type": "add",
+   "id": "4bf8271e8d57a2cd",
+   "item": {
+    "type": "markdown",
+    "id": "4bf8271e8d57a2cd",
+    "text": "## Our voice"
+   },
+   "after": "caeab6c7408c6ef1",
+   "date": 1153670932016
+  },
+  {
+   "type": "add",
+   "id": "cbb26f0ce6933152",
+   "item": {
+    "type": "markdown",
+    "id": "cbb26f0ce6933152",
+    "text": "The articles on [[WikiWorld]] are the result of our voice."
+   },
+   "after": "4bf8271e8d57a2cd",
+   "date": 1153670932017
+  },
+  {
+   "type": "add",
+   "id": "7e1d0eb192794235",
+   "item": {
+    "type": "markdown",
+    "id": "7e1d0eb192794235",
+    "text": "Individual persons are lending their capabilities to write. But their personalities are hidden behind our articles. We are not discussing with each other inside an article."
+   },
+   "after": "cbb26f0ce6933152",
+   "date": 1153670932018
+  },
+  {
+   "type": "add",
+   "id": "a3d526afe2041fd8",
+   "item": {
+    "type": "markdown",
+    "id": "a3d526afe2041fd8",
+    "text": "See also: [[Writing on WikiWorld]]"
+   },
+   "after": "7e1d0eb192794235",
+   "date": 1153670932019
+  },
+  {
+   "type": "edit",
+   "id": "fe055d29e6e19593",
+   "item": {
+    "type": "markdown",
+    "id": "fe055d29e6e19593",
+    "text": "You can choose to be part of this [[CollectiveIntelligence]], here at [[WikiWorld]] and become part of our voice, speaking as [[WE]]"
+   },
+   "date": 1153671354000,
+   "author": "Alle van Meeteren",
+   "summary": "/* [[WE]] */"
+  },
+  {
+   "type": "remove",
+   "id": "7079f2e476945645",
+   "date": 1153671354001
+  },
+  {
+   "type": "remove",
+   "id": "32a309cc14355d88",
+   "date": 1153671354002
+  },
+  {
+   "type": "remove",
+   "id": "dc38fa67c5a144d7",
+   "date": 1153671354003
+  },
+  {
+   "type": "remove",
+   "id": "2ea59df53bf3efad",
+   "date": 1153671354004
+  },
+  {
+   "type": "remove",
+   "id": "eb72c89bd92b3ff7",
+   "date": 1153671354005
+  },
+  {
+   "type": "remove",
+   "id": "24aec66c847ab973",
+   "date": 1153671354006
+  },
+  {
+   "type": "remove",
+   "id": "c872d4207290f06a",
+   "date": 1153671354007
+  },
+  {
+   "type": "add",
+   "id": "eb6aa0f3ad156fa2",
+   "item": {
+    "type": "markdown",
+    "id": "eb6aa0f3ad156fa2",
+    "text": "## Who we are"
+   },
+   "after": "fe055d29e6e19593",
+   "date": 1153671753000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "7881fd32e22c8883",
+   "item": {
+    "type": "markdown",
+    "id": "7881fd32e22c8883",
+    "text": "[[WE]] present ourselves in the article [[WE]]. Because we act by the principle [[ConsensusByDefault]], this presentation is only momentary. Who we are is ever changing, according to the persons who want to be part of our collective. Everyone of us can correct this presentation in his vision on our collective."
+   },
+   "after": "eb6aa0f3ad156fa2",
+   "date": 1153671753001
+  },
+  {
+   "type": "edit",
+   "id": "90a3449fd7f6c6fb",
+   "item": {
+    "type": "markdown",
+    "id": "90a3449fd7f6c6fb",
+    "text": "For us you are just the person you want to show to us."
+   },
+   "date": 1153671753002
+  },
+  {
+   "type": "remove",
+   "id": "d9e6592a26e42854",
+   "date": 1153671753003
+  },
+  {
+   "type": "remove",
+   "id": "4257e56ddb7b73f6",
+   "date": 1153671753004
+  }
+ ]
+}

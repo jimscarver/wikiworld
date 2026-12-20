@@ -1,0 +1,273 @@
+{
+ "title": "ErinAndJames",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b4fc6390e1767b4f",
+   "text": "Emery Chase Whitescarver born to [[ErinAndJames]], 8lbs 7oz, 12:42am Wed April 28, 2004 (just 42 minutes after arriving at the hospital)"
+  },
+  {
+   "type": "markdown",
+   "id": "ad4ca18e9413d464",
+   "text": "Here is a 30 Second movie of Emery at 7 weeks"
+  },
+  {
+   "type": "markdown",
+   "id": "7f9c318968278fe5",
+   "text": "[http://whitescarver.com/erinjames/Emery1stMPEG.mpg http://whitescarver.com/erinjames/Emery1stMPEG.mpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "0fa6db2017037b9a",
+   "text": "[http://www.xanthus.net/jim/images/EmeryErinJames.jpg http://www.xanthus.net/jim/images/EmeryErinJames.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "09ef0aaa1464b2fe",
+   "text": "[http://www.xanthus.net/jim/images/EmeryErin2.jpg http://www.xanthus.net/jim/images/EmeryErin2.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "d6acb0ae3956635f",
+   "text": "[http://www.xanthus.net/jim/images/EmeryErin1.jpg http://www.xanthus.net/jim/images/EmeryErin1.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "b4f2c129624ad8db",
+   "text": "See [[DearDiary.2004-05-03]] for more on Emory and family"
+  },
+  {
+   "type": "markdown",
+   "id": "c60f9b7eb611f68c",
+   "text": "[http://www.whitescarver.com/erinjames/ErinAndJames.jpg http://www.whitescarver.com/erinjames/ErinAndJames.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "0fc84a852b42418c",
+   "text": "> Welcome Erin! ([http://synergy.xanthusinc.com/~jim/erinjames/ jim's pics], [http://www.whitescarver.com/erinjames/thumbnails.html thumbnails], Jeff&Erin's pics, [http://www.whitescarver.com/images/James%20and%20Erin/ More pics from Bill])"
+  },
+  {
+   "type": "markdown",
+   "id": "c0e1ba8b55a2c27d",
+   "text": "[http://Malcolmbliss.com http://Malcolmbliss.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "94215233affe29e2",
+   "text": "[http://www.facebook.com/james.whitescarver http://www.facebook.com/james.whitescarver]"
+  },
+  {
+   "type": "markdown",
+   "id": "bb77d206cb255c66",
+   "text": "[[Whitescarver]]s"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ErinAndJames",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "b4fc6390e1767b4f",
+   "item": {
+    "type": "markdown",
+    "id": "b4fc6390e1767b4f",
+    "text": "Emery Chase Whitescarver born to [[ErinAndJames]], 8lbs 7oz, 12:42am Wed April 28, 2004 (just 42 minutes after arriving at the hospital)"
+   },
+   "date": 1151876426001
+  },
+  {
+   "type": "add",
+   "id": "ad4ca18e9413d464",
+   "item": {
+    "type": "markdown",
+    "id": "ad4ca18e9413d464",
+    "text": "Here is a 30 Second movie of Emery at 7 weeks===="
+   },
+   "after": "b4fc6390e1767b4f",
+   "date": 1151876426002
+  },
+  {
+   "type": "add",
+   "id": "408ace1104baa209",
+   "item": {
+    "type": "markdown",
+    "id": "408ace1104baa209",
+    "text": "## =="
+   },
+   "after": "ad4ca18e9413d464",
+   "date": 1151876426003
+  },
+  {
+   "type": "add",
+   "id": "7f9c318968278fe5",
+   "item": {
+    "type": "markdown",
+    "id": "7f9c318968278fe5",
+    "text": "[http://whitescarver.com/erinjames/Emery1stMPEG.mpg http://whitescarver.com/erinjames/Emery1stMPEG.mpg]"
+   },
+   "after": "408ace1104baa209",
+   "date": 1151876426004
+  },
+  {
+   "type": "add",
+   "id": "0fa6db2017037b9a",
+   "item": {
+    "type": "markdown",
+    "id": "0fa6db2017037b9a",
+    "text": "[http://www.xanthus.net/jim/images/EmeryErinJames.jpg http://www.xanthus.net/jim/images/EmeryErinJames.jpg]"
+   },
+   "after": "7f9c318968278fe5",
+   "date": 1151876426005
+  },
+  {
+   "type": "add",
+   "id": "09ef0aaa1464b2fe",
+   "item": {
+    "type": "markdown",
+    "id": "09ef0aaa1464b2fe",
+    "text": "[http://www.xanthus.net/jim/images/EmeryErin2.jpg http://www.xanthus.net/jim/images/EmeryErin2.jpg]"
+   },
+   "after": "0fa6db2017037b9a",
+   "date": 1151876426006
+  },
+  {
+   "type": "add",
+   "id": "d6acb0ae3956635f",
+   "item": {
+    "type": "markdown",
+    "id": "d6acb0ae3956635f",
+    "text": "[http://www.xanthus.net/jim/images/EmeryErin1.jpg http://www.xanthus.net/jim/images/EmeryErin1.jpg]"
+   },
+   "after": "09ef0aaa1464b2fe",
+   "date": 1151876426007
+  },
+  {
+   "type": "add",
+   "id": "b4f2c129624ad8db",
+   "item": {
+    "type": "markdown",
+    "id": "b4f2c129624ad8db",
+    "text": "See [[DearDiary.2004-05-03]] for more on Emory and family"
+   },
+   "after": "d6acb0ae3956635f",
+   "date": 1151876426008
+  },
+  {
+   "type": "add",
+   "id": "c60f9b7eb611f68c",
+   "item": {
+    "type": "markdown",
+    "id": "c60f9b7eb611f68c",
+    "text": "[http://www.whitescarver.com/erinjames/ErinAndJames.jpg http://www.whitescarver.com/erinjames/ErinAndJames.jpg] %%% Welcome Erin==== ([http://synergy.xanthusinc.com/~jim/erinjames/ http://synergy.xanthusinc.com/~jim/erinjames/] jim's pics||[http://www.whitescarver.com/erinjames/thumbnails.html http://www.whitescarver.com/erinjames/thumbnails.html], Jeff&Erin's pics"
+   },
+   "after": "b4f2c129624ad8db",
+   "date": 1151876426009
+  },
+  {
+   "type": "add",
+   "id": "0fc84a852b42418c",
+   "item": {
+    "type": "markdown",
+    "id": "0fc84a852b42418c",
+    "text": "## =="
+   },
+   "after": "c60f9b7eb611f68c",
+   "date": 1151876426010
+  },
+  {
+   "type": "add",
+   "id": "f8560a334d4ff2b8",
+   "item": {
+    "type": "markdown",
+    "id": "f8560a334d4ff2b8",
+    "text": "[http://www.whitescarver.com/images/James%20and%20Erin/ http://www.whitescarver.com/images/James%20and%20Erin/] More pics from Bill)"
+   },
+   "after": "0fc84a852b42418c",
+   "date": 1151876426011
+  },
+  {
+   "type": "add",
+   "id": "c0e1ba8b55a2c27d",
+   "item": {
+    "type": "markdown",
+    "id": "c0e1ba8b55a2c27d",
+    "text": "[http://Malcolmbliss.com http://Malcolmbliss.com]"
+   },
+   "after": "f8560a334d4ff2b8",
+   "date": 1151876426012
+  },
+  {
+   "type": "add",
+   "id": "bb77d206cb255c66",
+   "item": {
+    "type": "markdown",
+    "id": "bb77d206cb255c66",
+    "text": "[[Whitescarver]]s"
+   },
+   "after": "c0e1ba8b55a2c27d",
+   "date": 1151876426013
+  },
+  {
+   "type": "edit",
+   "id": "ad4ca18e9413d464",
+   "item": {
+    "type": "markdown",
+    "id": "ad4ca18e9413d464",
+    "text": "Here is a 30 Second movie of Emery at 7 weeks"
+   },
+   "date": 1153255566000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "408ace1104baa209",
+   "date": 1153255566001
+  },
+  {
+   "type": "edit",
+   "id": "c60f9b7eb611f68c",
+   "item": {
+    "type": "markdown",
+    "id": "c60f9b7eb611f68c",
+    "text": "[http://www.whitescarver.com/erinjames/ErinAndJames.jpg http://www.whitescarver.com/erinjames/ErinAndJames.jpg]"
+   },
+   "date": 1153255566002
+  },
+  {
+   "type": "edit",
+   "id": "0fc84a852b42418c",
+   "item": {
+    "type": "markdown",
+    "id": "0fc84a852b42418c",
+    "text": "> Welcome Erin! ([http://synergy.xanthusinc.com/~jim/erinjames/ jim's pics], [http://www.whitescarver.com/erinjames/thumbnails.html thumbnails], Jeff&Erin's pics, [http://www.whitescarver.com/images/James%20and%20Erin/ More pics from Bill])"
+   },
+   "date": 1153255566003
+  },
+  {
+   "type": "remove",
+   "id": "f8560a334d4ff2b8",
+   "date": 1153255566004
+  },
+  {
+   "type": "add",
+   "id": "94215233affe29e2",
+   "item": {
+    "type": "markdown",
+    "id": "94215233affe29e2",
+    "text": "[http://www.facebook.com/james.whitescarver http://www.facebook.com/james.whitescarver]"
+   },
+   "after": "c0e1ba8b55a2c27d",
+   "date": 1258433566000,
+   "author": "BillScarver"
+  }
+ ]
+}

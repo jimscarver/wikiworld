@@ -1,0 +1,74 @@
+<pre> # phpMyAdmin MySQL-Dump # version 2.2.0 # <a href="http://phpwizard.net/phpMyAdmin/" target="_blank" rel="noopener nofollow">http://phpwizard.net/phpMyAdmin/</a> # <a href="http://phpmyadmin.sourceforge.net/" target="_blank" rel="noopener nofollow">http://phpmyadmin.sourceforge.net/</a> (download page) # # Host: localhost # Generation Time: January 2, 2003, 7:43 am # Server version: 3.23.40 # PHP Version: 4.1.2 # Database : `PubWan` # --------------------------------------------------------
+<ol>
+<li></li>
+<li>Table structure for table <code>SandBox</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE <a class="internal" href="#/sandbox" data-slug="sandbox">SandBox</a> ( who varchar(80) default NULL, what text, when timestamp(14) NOT NULL, where text, why text, how text, quantity int(11) NOT NULL default '1' ) TYPE<code>MyISAM COMMENT</code>'This is for playing with SQL';</p>
+<ol>
+<li></li>
+<li>Dumping data for table <code>SandBox</code></li>
+<li></li>
+</ol>
+<p>INSERT INTO <a class="internal" href="#/sandbox" data-slug="sandbox">SandBox</a> VALUES ('<a class="internal" href="#/jimscarver" data-slug="jimscarver">JimScarver</a>','Created <a class="internal" href="#/sandbox" data-slug="sandbox">SandBox</a> table in <a class="internal" href="#/pubwan" data-slug="pubwan">PubWan</a>',20021227074559,'Newark','Big fun.','myPhpAdmin',1); INSERT INTO <a class="internal" href="#/sandbox" data-slug="sandbox">SandBox</a> VALUES ('<a class="internal" href="#/jimscarver" data-slug="jimscarver">JimScarver</a>','invites you to add rows (data), fields and do queries',20021227080050,'here in the <a class="internal" href="#/pubwan" data-slug="pubwan">PubWan</a> database','to play and learn SQL','trial and error and reading the documentation available and maybe the SqlClassroom',1); # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>adjective</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE adjective ( key bigint(20) default NULL, adjective text ) TYPE=MyISAM;</p>
+<ol>
+<li></li>
+<li>Dumping data for table <code>adjective</code></li>
+<li></li>
+</ol>
+<p>INSERT INTO adjective VALUES (1,'clover '); INSERT INTO adjective VALUES (2,'crunchy '); INSERT INTO adjective VALUES (3,'dark '); INSERT INTO adjective VALUES (4,'hot '); INSERT INTO adjective VALUES (5,'natural '); INSERT INTO adjective VALUES (6,'onion '); INSERT INTO adjective VALUES (7,'pure '); INSERT INTO adjective VALUES (8,'sage '); INSERT INTO adjective VALUES (9,'toasted '); INSERT INTO adjective VALUES (10,'wheat '); # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>brand</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE brand ( key bigint(20) default NULL, brand text ) TYPE=MyISAM;</p>
+<ol>
+<li></li>
+<li>Dumping data for table <code>brand</code></li>
+<li></li>
+</ol>
+<p>INSERT INTO brand VALUES (1,'Brownberry® '); INSERT INTO brand VALUES (2,'Karo® '); INSERT INTO brand VALUES (3,'Krema® '); INSERT INTO brand VALUES (4,'Meijer® '); INSERT INTO brand VALUES (5,'Quaker® Kretschmer® '); INSERT INTO brand VALUES (6,'Ralston® '); # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>noun</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE noun ( key bigint(20) default NULL, noun text ) TYPE=MyISAM;</p>
+<ol>
+<li></li>
+<li>Dumping data for table <code>noun</code></li>
+<li></li>
+</ol>
+<p>INSERT INTO noun VALUES (1,'honey '); INSERT INTO noun VALUES (2,'crouton '); INSERT INTO noun VALUES (3,'cereal '); INSERT INTO noun VALUES (4,'peanut butter '); INSERT INTO noun VALUES (5,'wheat germ '); INSERT INTO noun VALUES (6,'corn syrup '); # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>package</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE package ( key bigint(20) default NULL, system tinyint(4) default NULL, upc1 bigint(20) default NULL, upc2 bigint(20) default NULL, check tinyint(4) default NULL, brand bigint(20) default NULL, noun bigint(20) default NULL, net_mass float default NULL ) TYPE=MyISAM;</p>
+<ol>
+<li></li>
+<li>Dumping data for table <code>package</code></li>
+<li></li>
+</ol>
+<p>INSERT INTO package VALUES (1,<em>,41250,96481,</em>,4,1,'2.27'); INSERT INTO package VALUES (2,<em>,73410,1671,8,1,2,'0.397'); INSERT INTO package VALUES (3,</em>,91669,10045,2,6,3,'0.567'); INSERT INTO package VALUES (4,<em>,79311,99,3,3,4,'0.453'); INSERT INTO package VALUES (5,</em>,30000,2270,2,5,5,'0.567'); INSERT INTO package VALUES (6,<em>,48001,5010,5,2,6,</em>); # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>package_adjective</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE package_adjective ( key bigint(20) default NULL, package bigint(20) default NULL, adjective bigint(20) default NULL ) TYPE=MyISAM;</p>
+<ol>
+<li></li>
+<li>Dumping data for table <code>package_adjective</code></li>
+<li></li>
+</ol>
+<p>INSERT INTO package_adjective VALUES (1,1,7); INSERT INTO package_adjective VALUES (2,1,1); INSERT INTO package_adjective VALUES (3,2,8); INSERT INTO package_adjective VALUES (4,2,6); INSERT INTO package_adjective VALUES (5,3,10); INSERT INTO package_adjective VALUES (6,3,4); INSERT INTO package_adjective VALUES (7,4,5); INSERT INTO package_adjective VALUES (8,4,2); INSERT INTO package_adjective VALUES (9,5,9); INSERT INTO package_adjective VALUES (10,6,3); </verbatim></p>
+<p class="history">1 revision, 2006, by Admin.</p>

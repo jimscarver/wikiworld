@@ -1,0 +1,240 @@
+{
+ "title": "4chanOnTrial",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "78a539fd8e2f032b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "b20c17ee59d5109e",
+   "text": "Prelimanary Hearing on [[4chan]] (Taken from [[JimScarverToDo]]): *Examine 4chan and consider how much to keep, and what might need trimming to a more friendly page for all. Does this issue need to go to WikiCourt? --StarPilot *The page seems fine as it is.  I am dissapointed they removed our comments.  Proper action would be to move them to a disscussion page.  I hate entropy. --JimScarver - it seems okay at this point, i think we should be tolerant, \"that's your thing man, thats far out....but i don't get/dig it.\"  It seems like a rather harmless adadolescentommunity.  It is important to me to treat every human being respectfully and discourage negativity with love.  Negativity just breeds negativity.  We need to rise above that and use ReversePsycology. --JimScarver -That's true, only to a point. As many have done, they create a simple page to advertise their wiki, and we visit it, comment and that's it. Central topic of the named Wiki aside, all that page produces is a bunch of other members coming here and editing insults, whines, and rants into that WikiPage. I agree with StarPilot. This, if anything, should be the balancing point of deciding what the limits of FreedomOfExpression are. What ever good theory does, always needs an application. --KenSchry *I am duplicating my comment here, in case one of the 4chan denizens decides to delete the discussion again: *'*This is the unofficial FAQ for the website [http://www.4chan.net http://www.4chan.net] , which has been deleted from DNS right now but is still up at [http://66.111.38.62 http://66.111.38.62] . I could not find any free website providers to host a Wiki, and [[WikiWorld]] did allow anything, so I decided to set it up here. I apologise if it was confusing. --NotMoot -AH==== So, this is your FAQ for your site? Ok, that explains about the detailing. However, what's it gaining [[4chan]]? Your members are still editting it here. So why not put up a basic \"About 4chan/FAQ\" on 4chan, and lock it to keep out all the member on member flaming, etc? That's what Wiki locks are for... to keep a page from being editted by everyone. FAQs and basic directory pages are often locked for that very reason."
+  },
+  {
+   "type": "markdown",
+   "id": "4d72cea962f51b0f",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "9e59159ce0246b1d",
+   "text": "> -And as I said elsewhere, interesting discussions and debate are always welcome here. But we just aren't into basic member gossip. Not until we know the people, anyways. ;-) ---StarPilot  "
+  },
+  {
+   "type": "markdown",
+   "id": "42d1828271cddf13",
+   "text": "- We support freedom of expression affimatively. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "b3a5670580d53e36",
+   "text": "- I own and run this website. The person who started this FAQ is not affiliated with the site, other than being a normal user. I have put up my own FAQ and request that this one be taken down, as it serves no purpose anymore and is in fact, unofficial. --moot"
+  },
+  {
+   "type": "markdown",
+   "id": "4a912b535d2086a1",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0483b8a899ea7d89",
+   "text": "I removed this from the main courtroom page, as it is closed. Moot: You can delete the content on the 4chan page if you wish, or Jim will."
+  },
+  {
+   "type": "markdown",
+   "id": "6eb94ac864a6f1a9",
+   "text": "If Jim could \"nuke\" it that would be good. I deleted it myself though. --moot"
+  },
+  {
+   "type": "markdown",
+   "id": "70326e705c47a3eb",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "021e1a24f75f950d",
+   "text": "I'd still be interested on what StarPilot defines as \"Freedom Of Art\", so we can continue that somewhere else. --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "0ca6b3e1c86a0438",
+   "text": "> Ok then KenSchry... then start a new conversation at [[FreedomOfArt]]. :-) ---StarPilot  "
+  },
+  {
+   "type": "markdown",
+   "id": "377205dd6e163504",
+   "text": "I see that the comments themselves are logged in the various \"past revisions\" feature of the Wiki. If someone removes your comments, would you like the rest of us to restore it if you're not around? --Concerned Members of 4chan."
+  },
+  {
+   "type": "markdown",
+   "id": "011941a210279ece",
+   "text": "Concerned Members of 4chan, who were you speaking to? Jim doesn't like Entropy. That's why we have version history here. You can BURY a comment you don't like on a Wiki page here deep in history, but a record of it remains. ---StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "4chanOnTrial",
+    "story": []
+   },
+   "date": 1151876417000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "78a539fd8e2f032b",
+   "item": {
+    "type": "markdown",
+    "id": "78a539fd8e2f032b",
+    "text": "---"
+   },
+   "date": 1151876417001
+  },
+  {
+   "type": "add",
+   "id": "b20c17ee59d5109e",
+   "item": {
+    "type": "markdown",
+    "id": "b20c17ee59d5109e",
+    "text": "Prelimanary Hearing on [[4chan]] (Taken from [[JimScarverToDo]]): *Examine 4chan and consider how much to keep, and what might need trimming to a more friendly page for all. Does this issue need to go to WikiCourt? --StarPilot *The page seems fine as it is.  I am dissapointed they removed our comments.  Proper action would be to move them to a disscussion page.  I hate entropy. --JimScarver - it seems okay at this point, i think we should be tolerant, \"that's your thing man, thats far out....but i don't get/dig it.\"  It seems like a rather harmless adadolescentommunity.  It is important to me to treat every human being respectfully and discourage negativity with love.  Negativity just breeds negativity.  We need to rise above that and use ReversePsycology. --JimScarver -That's true, only to a point. As many have done, they create a simple page to advertise their wiki, and we visit it, comment and that's it. Central topic of the named Wiki aside, all that page produces is a bunch of other members coming here and editing insults, whines, and rants into that WikiPage. I agree with StarPilot. This, if anything, should be the balancing point of deciding what the limits of FreedomOfExpression are. What ever good theory does, always needs an application. --KenSchry *I am duplicating my comment here, in case one of the 4chan denizens decides to delete the discussion again: *'*This is the unofficial FAQ for the website [http://www.4chan.net http://www.4chan.net] , which has been deleted from DNS right now but is still up at [http://66.111.38.62 http://66.111.38.62] . I could not find any free website providers to host a Wiki, and [[WikiWorld]] did allow anything, so I decided to set it up here. I apologise if it was confusing. --NotMoot -AH==== So, this is your FAQ for your site? Ok, that explains about the detailing. However, what's it gaining [[4chan]]? Your members are still editting it here. So why not put up a basic \"About 4chan/FAQ\" on 4chan, and lock it to keep out all the member on member flaming, etc? That's what Wiki locks are for... to keep a page from being editted by everyone. FAQs and basic directory pages are often locked for that very reason."
+   },
+   "after": "78a539fd8e2f032b",
+   "date": 1151876417002
+  },
+  {
+   "type": "add",
+   "id": "4d72cea962f51b0f",
+   "item": {
+    "type": "markdown",
+    "id": "4d72cea962f51b0f",
+    "text": "## =="
+   },
+   "after": "b20c17ee59d5109e",
+   "date": 1151876417003
+  },
+  {
+   "type": "add",
+   "id": "9e59159ce0246b1d",
+   "item": {
+    "type": "markdown",
+    "id": "9e59159ce0246b1d",
+    "text": "> -And as I said elsewhere, interesting discussions and debate are always welcome here. But we just aren't into basic member gossip. Not until we know the people, anyways. ;-) ---StarPilot  "
+   },
+   "after": "4d72cea962f51b0f",
+   "date": 1151876417004
+  },
+  {
+   "type": "add",
+   "id": "42d1828271cddf13",
+   "item": {
+    "type": "markdown",
+    "id": "42d1828271cddf13",
+    "text": "- We support freedom of expression affimatively. -- [[JimScarver]]"
+   },
+   "after": "9e59159ce0246b1d",
+   "date": 1151876417005
+  },
+  {
+   "type": "add",
+   "id": "b3a5670580d53e36",
+   "item": {
+    "type": "markdown",
+    "id": "b3a5670580d53e36",
+    "text": "- I own and run this website. The person who started this FAQ is not affiliated with the site, other than being a normal user. I have put up my own FAQ and request that this one be taken down, as it serves no purpose anymore and is in fact, unofficial. --moot"
+   },
+   "after": "42d1828271cddf13",
+   "date": 1151876417006
+  },
+  {
+   "type": "add",
+   "id": "4a912b535d2086a1",
+   "item": {
+    "type": "markdown",
+    "id": "4a912b535d2086a1",
+    "text": "---"
+   },
+   "after": "b3a5670580d53e36",
+   "date": 1151876417007
+  },
+  {
+   "type": "add",
+   "id": "0483b8a899ea7d89",
+   "item": {
+    "type": "markdown",
+    "id": "0483b8a899ea7d89",
+    "text": "I removed this from the main courtroom page, as it is closed. Moot: You can delete the content on the 4chan page if you wish, or Jim will."
+   },
+   "after": "4a912b535d2086a1",
+   "date": 1151876417008
+  },
+  {
+   "type": "add",
+   "id": "6eb94ac864a6f1a9",
+   "item": {
+    "type": "markdown",
+    "id": "6eb94ac864a6f1a9",
+    "text": "If Jim could \"nuke\" it that would be good. I deleted it myself though. --moot"
+   },
+   "after": "0483b8a899ea7d89",
+   "date": 1151876417009
+  },
+  {
+   "type": "add",
+   "id": "70326e705c47a3eb",
+   "item": {
+    "type": "markdown",
+    "id": "70326e705c47a3eb",
+    "text": "---"
+   },
+   "after": "6eb94ac864a6f1a9",
+   "date": 1151876417010
+  },
+  {
+   "type": "add",
+   "id": "021e1a24f75f950d",
+   "item": {
+    "type": "markdown",
+    "id": "021e1a24f75f950d",
+    "text": "I'd still be interested on what StarPilot defines as \"Freedom Of Art\", so we can continue that somewhere else. --KenSchry"
+   },
+   "after": "70326e705c47a3eb",
+   "date": 1151876417011
+  },
+  {
+   "type": "add",
+   "id": "0ca6b3e1c86a0438",
+   "item": {
+    "type": "markdown",
+    "id": "0ca6b3e1c86a0438",
+    "text": "> Ok then KenSchry... then start a new conversation at [[FreedomOfArt]]. :-) ---StarPilot  "
+   },
+   "after": "021e1a24f75f950d",
+   "date": 1151876417012
+  },
+  {
+   "type": "add",
+   "id": "377205dd6e163504",
+   "item": {
+    "type": "markdown",
+    "id": "377205dd6e163504",
+    "text": "I see that the comments themselves are logged in the various \"past revisions\" feature of the Wiki. If someone removes your comments, would you like the rest of us to restore it if you're not around? --Concerned Members of 4chan."
+   },
+   "after": "0ca6b3e1c86a0438",
+   "date": 1151876417013
+  },
+  {
+   "type": "add",
+   "id": "011941a210279ece",
+   "item": {
+    "type": "markdown",
+    "id": "011941a210279ece",
+    "text": "Concerned Members of 4chan, who were you speaking to? Jim doesn't like Entropy. That's why we have version history here. You can BURY a comment you don't like on a Wiki page here deep in history, but a record of it remains. ---StarPilot"
+   },
+   "after": "377205dd6e163504",
+   "date": 1151876417014
+  }
+ ]
+}

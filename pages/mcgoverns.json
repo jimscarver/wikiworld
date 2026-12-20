@@ -1,0 +1,382 @@
+{
+ "title": "McGoverns",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1751dcda71e12678",
+   "text": "I've been going to [[McGoverns]] for 30 years, off and on."
+  },
+  {
+   "type": "markdown",
+   "id": "b10a27d470355aec",
+   "text": "Skipper retired today."
+  },
+  {
+   "type": "markdown",
+   "id": "c8c3a54c31e45cc0",
+   "text": "[http://www.xanthus.net/jim/images/skipper.jpg http://www.xanthus.net/jim/images/skipper.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "1c3b671ae31bf08c",
+   "text": "Skipper was thrilled that I made it, and announced his usual greeting.  \"Jimbo, A hell of an man.  Good to see you.\""
+  },
+  {
+   "type": "markdown",
+   "id": "649b980e70eceaac",
+   "text": "[http://www.xanthus.net/jim/images/skipperKey.jpg http://www.xanthus.net/jim/images/skipperKey.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "4ba42c57f76ee442",
+   "text": "I think Scully's (Bill) internment (after selling the place) is about over too."
+  },
+  {
+   "type": "markdown",
+   "id": "bf067c17b15acb04",
+   "text": "[http://www.xanthus.net/jim/images/scully.jpg http://www.xanthus.net/jim/images/scully.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "a52fbf6f407ac238",
+   "text": "He also gave me a warm welcome and hug, Scully has always been a \"god\" to me.  He acknowleged my presents loudly,  \"Jimbo, A legend in his own mind ([[LegendInMyOwnMind]]).\""
+  },
+  {
+   "type": "markdown",
+   "id": "d8120cad5bca3c19",
+   "text": "For some reason the party was at Hamelton's, a bar named for Skipper's son who is no longer a partner in that business.  I guess the party room is bigger.  The two \"restaurants are \"family\" to all of us anyhow."
+  },
+  {
+   "type": "markdown",
+   "id": "e89912ff86e94a1b",
+   "text": "[http://www.xanthus.net/jim/images/hamiltonPub.jpg http://www.xanthus.net/jim/images/hamiltonPub.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "f14052e6267668f7",
+   "text": "To bad I didn't bring my camera today, it was a real zoo."
+  },
+  {
+   "type": "markdown",
+   "id": "f9d2b34994c0cdc9",
+   "text": "In any case, for good food and drink and company, check em out"
+  },
+  {
+   "type": "markdown",
+   "id": "ee6b43d5dbbba2a9",
+   "text": "--JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "b3f36fecce7feaab",
+   "text": "[[DearDiary.2003-12-18]]"
+  },
+  {
+   "type": "markdown",
+   "id": "aaebac50f2686cf5",
+   "text": "## Update 25 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "278f62264933525e",
+   "text": "[[JimScarver]] 07:10, 25 July 2006 (EDT) I frequented [[McGoverns]] 1974 till 2001, when I was not at TheJasmine, I was really full of myself that night being such a celebrity and all. Scully put me in my place like noone since Zappa live in 69, \"You are Groovey Man!\" in a catharsis of jazz perfection, with the cresendo falling deeply into \"You ain't gone nowhere Man....\", immediatly invoking melodic orchestration from heaven far beyond mear mortal imagination."
+  },
+  {
+   "type": "markdown",
+   "id": "497286b2bbae45ee",
+   "text": "Skipper's son \"Mikey\" has since bought another bar in Newark on University near Raymond, across the street, east of Essex county college.  I got pics somewhere...."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "McGoverns",
+    "story": []
+   },
+   "date": 1151876434000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1751dcda71e12678",
+   "item": {
+    "type": "markdown",
+    "id": "1751dcda71e12678",
+    "text": "I've been going to [[McGoverns]] for 30 years, off and on."
+   },
+   "date": 1151876434001
+  },
+  {
+   "type": "add",
+   "id": "b10a27d470355aec",
+   "item": {
+    "type": "markdown",
+    "id": "b10a27d470355aec",
+    "text": "Skipper retired today."
+   },
+   "after": "1751dcda71e12678",
+   "date": 1151876434002
+  },
+  {
+   "type": "add",
+   "id": "c8c3a54c31e45cc0",
+   "item": {
+    "type": "markdown",
+    "id": "c8c3a54c31e45cc0",
+    "text": "[http://www.xanthus.net/jim/images/skipper.jpg http://www.xanthus.net/jim/images/skipper.jpg]"
+   },
+   "after": "b10a27d470355aec",
+   "date": 1151876434003
+  },
+  {
+   "type": "add",
+   "id": "1c3b671ae31bf08c",
+   "item": {
+    "type": "markdown",
+    "id": "1c3b671ae31bf08c",
+    "text": "Skipper was thrilled that I made it, and gave his usual greeting.  \"Jimbo, He's a hell of an man.\""
+   },
+   "after": "c8c3a54c31e45cc0",
+   "date": 1151876434004
+  },
+  {
+   "type": "add",
+   "id": "649b980e70eceaac",
+   "item": {
+    "type": "markdown",
+    "id": "649b980e70eceaac",
+    "text": "[http://www.xanthus.net/jim/images/skipperKey.jpg http://www.xanthus.net/jim/images/skipperKey.jpg]"
+   },
+   "after": "1c3b671ae31bf08c",
+   "date": 1151876434005
+  },
+  {
+   "type": "add",
+   "id": "4ba42c57f76ee442",
+   "item": {
+    "type": "markdown",
+    "id": "4ba42c57f76ee442",
+    "text": "I think Scully's (Bill) internment (after selling the place) is about over too."
+   },
+   "after": "649b980e70eceaac",
+   "date": 1151876434006
+  },
+  {
+   "type": "add",
+   "id": "bf067c17b15acb04",
+   "item": {
+    "type": "markdown",
+    "id": "bf067c17b15acb04",
+    "text": "[http://www.xanthus.net/jim/images/scully.jpg http://www.xanthus.net/jim/images/scully.jpg]"
+   },
+   "after": "4ba42c57f76ee442",
+   "date": 1151876434007
+  },
+  {
+   "type": "add",
+   "id": "a52fbf6f407ac238",
+   "item": {
+    "type": "markdown",
+    "id": "a52fbf6f407ac238",
+    "text": "He also gave me a warm welcome and hug, \"Jimbo, He's a legend in his own mind.\"  Scully has always been a \"god\" to me."
+   },
+   "after": "bf067c17b15acb04",
+   "date": 1151876434008
+  },
+  {
+   "type": "add",
+   "id": "d8120cad5bca3c19",
+   "item": {
+    "type": "markdown",
+    "id": "d8120cad5bca3c19",
+    "text": "For some reason the party was at Hamelton's, a bar named for his son who is no longer a partner in that business.  I guess the party room is bigger.  The two \"rrestaurants are \"family\" to all of us anyhow."
+   },
+   "after": "a52fbf6f407ac238",
+   "date": 1151876434009
+  },
+  {
+   "type": "add",
+   "id": "e89912ff86e94a1b",
+   "item": {
+    "type": "markdown",
+    "id": "e89912ff86e94a1b",
+    "text": "[http://www.xanthus.net/jim/images/hamiltonPub.jpg http://www.xanthus.net/jim/images/hamiltonPub.jpg]"
+   },
+   "after": "d8120cad5bca3c19",
+   "date": 1151876434010
+  },
+  {
+   "type": "add",
+   "id": "f14052e6267668f7",
+   "item": {
+    "type": "markdown",
+    "id": "f14052e6267668f7",
+    "text": "To bad I didn't bring my camera today, it was a real zoo."
+   },
+   "after": "e89912ff86e94a1b",
+   "date": 1151876434011
+  },
+  {
+   "type": "add",
+   "id": "f9d2b34994c0cdc9",
+   "item": {
+    "type": "markdown",
+    "id": "f9d2b34994c0cdc9",
+    "text": "In any case, for good food and drink and company, check em out===="
+   },
+   "after": "f14052e6267668f7",
+   "date": 1151876434012
+  },
+  {
+   "type": "add",
+   "id": "de779caadf012708",
+   "item": {
+    "type": "markdown",
+    "id": "de779caadf012708",
+    "text": "## =="
+   },
+   "after": "f9d2b34994c0cdc9",
+   "date": 1151876434013
+  },
+  {
+   "type": "add",
+   "id": "ee6b43d5dbbba2a9",
+   "item": {
+    "type": "markdown",
+    "id": "ee6b43d5dbbba2a9",
+    "text": "--JimScarver"
+   },
+   "after": "de779caadf012708",
+   "date": 1151876434014
+  },
+  {
+   "type": "add",
+   "id": "b3f36fecce7feaab",
+   "item": {
+    "type": "markdown",
+    "id": "b3f36fecce7feaab",
+    "text": "[[DearDiary.2003-12-18]]"
+   },
+   "after": "ee6b43d5dbbba2a9",
+   "date": 1151876434015
+  },
+  {
+   "type": "edit",
+   "id": "f9d2b34994c0cdc9",
+   "item": {
+    "type": "markdown",
+    "id": "f9d2b34994c0cdc9",
+    "text": "In any case, for good food and drink and company, check em out"
+   },
+   "date": 1152311028000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "de779caadf012708",
+   "date": 1152311028001
+  },
+  {
+   "type": "edit",
+   "id": "d8120cad5bca3c19",
+   "item": {
+    "type": "markdown",
+    "id": "d8120cad5bca3c19",
+    "text": "For some reason the party was at Hamelton's, a bar named for Skipper's son who is no longer a partner in that business.  I guess the party room is bigger.  The two \"restaurants are \"family\" to all of us anyhow."
+   },
+   "date": 1153825813000,
+   "author": "JimScarver",
+   "summary": "update"
+  },
+  {
+   "type": "add",
+   "id": "aaebac50f2686cf5",
+   "item": {
+    "type": "markdown",
+    "id": "aaebac50f2686cf5",
+    "text": "---"
+   },
+   "after": "b3f36fecce7feaab",
+   "date": 1153825813001
+  },
+  {
+   "type": "add",
+   "id": "278f62264933525e",
+   "item": {
+    "type": "markdown",
+    "id": "278f62264933525e",
+    "text": "[[JimScarver]] 07:10, 25 July 2006 (EDT) I frequented [[McGoverns]] 1974 till 2001, when I was not at TheJasmine, I was really full of myself that night being such a celebrity and all. Scully put me in my place like noone since Zappa live in 69, \"You are Groovey Man!\" in a catharsis of jazz perfection, with the cresendo falling deeply into \"You ain't gone nowhere Man....\", imediatly invoking melodic orchestration from heavin far beyond mear mortal imagination."
+   },
+   "after": "aaebac50f2686cf5",
+   "date": 1153825813002
+  },
+  {
+   "type": "add",
+   "id": "497286b2bbae45ee",
+   "item": {
+    "type": "markdown",
+    "id": "497286b2bbae45ee",
+    "text": "Skipper's son \"Mikey\" has since bought another bar in Newark on University near Raymond, across the street, east of Essex county college.  I got pics somewhere...."
+   },
+   "after": "278f62264933525e",
+   "date": 1153825813003
+  },
+  {
+   "type": "edit",
+   "id": "1c3b671ae31bf08c",
+   "item": {
+    "type": "markdown",
+    "id": "1c3b671ae31bf08c",
+    "text": "Skipper was thrilled that I made it, and announced his usual greeting.  \"Jimbo, A hell of an man.  Good to see you.\""
+   },
+   "date": 1153827685000,
+   "author": "JimScarver",
+   "summary": "cleaning and linking"
+  },
+  {
+   "type": "edit",
+   "id": "a52fbf6f407ac238",
+   "item": {
+    "type": "markdown",
+    "id": "a52fbf6f407ac238",
+    "text": "He also gave me a warm welcome and hug, Scully has always been a \"god\" to me.  He ackknowleged my presents loudly,  \"Jimbo, A legend in his own mind ([[LegendInMyOwnMind]]).\""
+   },
+   "date": 1153827685001
+  },
+  {
+   "type": "edit",
+   "id": "a52fbf6f407ac238",
+   "item": {
+    "type": "markdown",
+    "id": "a52fbf6f407ac238",
+    "text": "He also gave me a warm welcome and hug, Scully has always been a \"god\" to me.  He acknowleged my presents loudly,  \"Jimbo, A legend in his own mind ([[LegendInMyOwnMind]]).\""
+   },
+   "date": 1153866258000,
+   "author": "StarPilot",
+   "summary": "Spelling and link fix"
+  },
+  {
+   "type": "edit",
+   "id": "aaebac50f2686cf5",
+   "item": {
+    "type": "markdown",
+    "id": "aaebac50f2686cf5",
+    "text": "## Update 25 July 2006 (EDT)"
+   },
+   "date": 1153866258001
+  },
+  {
+   "type": "edit",
+   "id": "278f62264933525e",
+   "item": {
+    "type": "markdown",
+    "id": "278f62264933525e",
+    "text": "[[JimScarver]] 07:10, 25 July 2006 (EDT) I frequented [[McGoverns]] 1974 till 2001, when I was not at TheJasmine, I was really full of myself that night being such a celebrity and all. Scully put me in my place like noone since Zappa live in 69, \"You are Groovey Man!\" in a catharsis of jazz perfection, with the cresendo falling deeply into \"You ain't gone nowhere Man....\", immediatly invoking melodic orchestration from heaven far beyond mear mortal imagination."
+   },
+   "date": 1153866258002
+  }
+ ]
+}

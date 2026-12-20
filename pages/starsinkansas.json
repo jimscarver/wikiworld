@@ -1,0 +1,256 @@
+{
+ "title": "StarsInKansas",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5cda0d8480cf6937",
+   "text": "Stars in Kansas"
+  },
+  {
+   "type": "markdown",
+   "id": "c78d56c8ac4d352c",
+   "text": "There may be a few things that defy description.  Of this I am not certian.  I am certian of very few things in this life.  Though if there is only one thing of which I am certian this would be it.  If anything defies description it would be stars in Kansas."
+  },
+  {
+   "type": "markdown",
+   "id": "9ec13a08dd50045f",
+   "text": "Kansas doesn't have stars.  What?\" you might ask.  \"Kansas has a great veiw of the stars.\"  The trouble with Kansas, as with all states, is they don't exists.  Nor do stars for that matter."
+  },
+  {
+   "type": "markdown",
+   "id": "8b3691c18b4115bb",
+   "text": "Kansas is a complex system of ideas, thoughts and beliefes that exists only in the minds of the people who choose to be motivated by it."
+  },
+  {
+   "type": "markdown",
+   "id": "04070605e4d86573",
+   "text": "What is a place, truly?  Can we define a place outside the realm of our mind?  If I say Kansas is a place, I would be correct in the most conventional sense of the term.  I could drive to this place and I would know when I arrived.  In fact a sign would most likely welcome me when I drove accross the border.  But is this truly a place?  Suppose every person and all signs of the human race vanished from the face of the earth.  Then supose a new person crawls out of the nearest pond and wanders accross the land.  There would be no sign to greet the weary traveler to the wonderfull state of Kansas.  There would be no roads to help him on his way.  How would he know where he was?  He might find a meadow filled with slow stupid rabitts.  He would name that place Old Country Buffett."
+  },
+  {
+   "type": "markdown",
+   "id": "c62917a0eb20322d",
+   "text": "Do our eyes and mind conspire to deceive us?  Do they work together to keep us in a box of unimagination? We refuse to live outside the realm of our eyes and mind and yet we refuse to realy live in it.  How much of our world is a mirage an illusion?  How much of it do we realy experience or even notice?"
+  },
+  {
+   "type": "markdown",
+   "id": "e17b4644d454e2bb",
+   "text": "Do these questions drive you or mearly distract?"
+  },
+  {
+   "type": "markdown",
+   "id": "ceabf118d683bebd",
+   "text": "---DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "42322cea58fdae41",
+   "text": "• these questions have driven me consistently since I was an infant. the first one, that many children really -get- is the one about color:"
+  },
+  {
+   "type": "markdown",
+   "id": "f4c124bce90df00a",
+   "text": "When I see blue, and you see blue, how does -anyone- know you aren't seeing what I see as red, and calling it blue?"
+  },
+  {
+   "type": "markdown",
+   "id": "4685f96c4937dab7",
+   "text": "Now, probably, some scientist has 'answered' this. I'm interested in seeing such answers, and just as interested in contradicting them, most likely :)"
+  },
+  {
+   "type": "markdown",
+   "id": "efaca5b644a21047",
+   "text": "My work, and life, are intricately bound with these questions, and until my society succeds in finally extinguishing my human person, I will remain at the service of mutual rescue, uplift, and -real- exploration. Preferably in community, but just as passionately in isolation, if circumstances demand as much."
+  },
+  {
+   "type": "markdown",
+   "id": "a4a9cd30f35c1dc2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "477cab45ad303a2b",
+   "text": "You know, some of my best friends growing up, were color blind. One was mono-chromatic, and one could see yellow. Sometimes, what I called green, they called other things. And sometimes, they couldn't distinguish it at all versus other neighboring colors."
+  },
+  {
+   "type": "markdown",
+   "id": "993814d531534924",
+   "text": "How do we know we see the same thing? We don't. We can communicate and we presume. But even when there is nothing to prevent you from seeing something, does not mean you are conscious of it. Seeing is more of a mental process then a physical one. As any mental process, it is easy for our minds to miss something, or fool itself."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "StarsInKansas",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "5cda0d8480cf6937",
+   "item": {
+    "type": "markdown",
+    "id": "5cda0d8480cf6937",
+    "text": "Stars in Kansas"
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "c78d56c8ac4d352c",
+   "item": {
+    "type": "markdown",
+    "id": "c78d56c8ac4d352c",
+    "text": "There may be a few things that defy description.  Of this I am not certian.  I am certian of very few things in this life.  Though if there is only one thing of which I am certian this would be it.  If anything defies description it would be stars in Kansas."
+   },
+   "after": "5cda0d8480cf6937",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "9ec13a08dd50045f",
+   "item": {
+    "type": "markdown",
+    "id": "9ec13a08dd50045f",
+    "text": "Kansas doesn't have stars.  What?\" you might ask.  \"Kansas has a great veiw of the stars.\"  The trouble with Kansas, as with all states, is they don't exists.  Nor do stars for that matter."
+   },
+   "after": "c78d56c8ac4d352c",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "8b3691c18b4115bb",
+   "item": {
+    "type": "markdown",
+    "id": "8b3691c18b4115bb",
+    "text": "Kansas is a complex system of ideas, thoughts and beliefes that exists only in the minds of the people who choose to be motivated by it."
+   },
+   "after": "9ec13a08dd50045f",
+   "date": 1151876441004
+  },
+  {
+   "type": "add",
+   "id": "04070605e4d86573",
+   "item": {
+    "type": "markdown",
+    "id": "04070605e4d86573",
+    "text": "What is a place, truly?  Can we define a place outside the realm of our mind?  If I say Kansas is a place, I would be correct in the most conventional sense of the term.  I could drive to this place and I would know when I arrived.  In fact a sign would most likely welcome me when I drove accross the border.  But is this truly a place?  Suppose every person and all signs of the human race vanished from the face of the earth.  Then supose a new person crawls out of the nearest pond and wanders accross the land.  There would be no sign to greet the weary traveler to the wonderfull state of Kansas.  There would be no roads to help him on his way.  How would he know where he was?  He might find a meadow filled with slow stupid rabitts.  He would name that place Old Country Buffett."
+   },
+   "after": "8b3691c18b4115bb",
+   "date": 1151876441005
+  },
+  {
+   "type": "add",
+   "id": "c62917a0eb20322d",
+   "item": {
+    "type": "markdown",
+    "id": "c62917a0eb20322d",
+    "text": "Do our eyes and mind conspire to deceive us?  Do they work together to keep us in a box of unimagination? We refuse to live outside the realm of our eyes and mind and yet we refuse to realy live in it.  How much of our world is a mirage an illusion?  How much of it do we realy experience or even notice?"
+   },
+   "after": "04070605e4d86573",
+   "date": 1151876441006
+  },
+  {
+   "type": "add",
+   "id": "e17b4644d454e2bb",
+   "item": {
+    "type": "markdown",
+    "id": "e17b4644d454e2bb",
+    "text": "Do these questions drive you or mearly distract?"
+   },
+   "after": "c62917a0eb20322d",
+   "date": 1151876441007
+  },
+  {
+   "type": "add",
+   "id": "ceabf118d683bebd",
+   "item": {
+    "type": "markdown",
+    "id": "ceabf118d683bebd",
+    "text": "---DavidSiegel"
+   },
+   "after": "e17b4644d454e2bb",
+   "date": 1151876441008
+  },
+  {
+   "type": "add",
+   "id": "42322cea58fdae41",
+   "item": {
+    "type": "markdown",
+    "id": "42322cea58fdae41",
+    "text": "• these questions have driven me consistently since I was an infant. the first one, that many children really -get- is the one about color:"
+   },
+   "after": "ceabf118d683bebd",
+   "date": 1151876441009
+  },
+  {
+   "type": "add",
+   "id": "f4c124bce90df00a",
+   "item": {
+    "type": "markdown",
+    "id": "f4c124bce90df00a",
+    "text": "When I see blue, and you see blue, how does -anyone- know you aren't seeing what I see as red, and calling it blue?"
+   },
+   "after": "42322cea58fdae41",
+   "date": 1151876441010
+  },
+  {
+   "type": "add",
+   "id": "4685f96c4937dab7",
+   "item": {
+    "type": "markdown",
+    "id": "4685f96c4937dab7",
+    "text": "Now, probably, some scientist has 'answered' this. I'm interested in seeing such answers, and just as interested in contradicting them, most likely :)"
+   },
+   "after": "f4c124bce90df00a",
+   "date": 1151876441011
+  },
+  {
+   "type": "add",
+   "id": "efaca5b644a21047",
+   "item": {
+    "type": "markdown",
+    "id": "efaca5b644a21047",
+    "text": "My work, and life, are intricately bound with these questions, and until my society succeds in finally extinguishing my human person, I will remain at the service of mutual rescue, uplift, and -real- exploration. Preferably in community, but just as passionately in isolation, if circumstances demand as much."
+   },
+   "after": "4685f96c4937dab7",
+   "date": 1151876441012
+  },
+  {
+   "type": "add",
+   "id": "a4a9cd30f35c1dc2",
+   "item": {
+    "type": "markdown",
+    "id": "a4a9cd30f35c1dc2",
+    "text": "---"
+   },
+   "after": "efaca5b644a21047",
+   "date": 1151876441013
+  },
+  {
+   "type": "add",
+   "id": "477cab45ad303a2b",
+   "item": {
+    "type": "markdown",
+    "id": "477cab45ad303a2b",
+    "text": "You know, some of my best friends growing up, were color blind. One was mono-chromatic, and one could see yellow. Sometimes, what I called green, they called other things. And sometimes, they couldn't distinguish it at all versus other neighboring colors."
+   },
+   "after": "a4a9cd30f35c1dc2",
+   "date": 1151876441014
+  },
+  {
+   "type": "add",
+   "id": "993814d531534924",
+   "item": {
+    "type": "markdown",
+    "id": "993814d531534924",
+    "text": "How do we know we see the same thing? We don't. We can communicate and we presume. But even when there is nothing to prevent you from seeing something, does not mean you are conscious of it. Seeing is more of a mental process then a physical one. As any mental process, it is easy for our minds to miss something, or fool itself."
+   },
+   "after": "477cab45ad303a2b",
+   "date": 1151876441015
+  }
+ ]
+}

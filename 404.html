@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Not found — WikiWorld</title>
+    <link rel="stylesheet" href="/assets/wiki.css" />
+    <script>
+      // Old MediaWiki addresses (wikiworld.com/wiki/index.php/<Title>, /wiki/<Title>,
+      // /wiki/index.php?title=<Title>) go to the same page here.
+      (async () => {
+        const p = location.pathname;
+        let m = p.match(/^\/(?:wiki\/)?index\.php\/(.+?)\/?$/) || p.match(/^\/wiki\/(?!index\.php)(.+?)\/?$/);
+        let title = m ? m[1] : new URLSearchParams(location.search).get("title");
+        if (!title && /^\/wiki\/?(index\.php)?\/?$/.test(p)) { location.replace("/"); return; }
+        if (!title) return;
+        try { title = decodeURIComponent(title); } catch (e) {}
+        let slug = null;
+        try {
+          const legacy = await fetch("/wiki/legacy.json").then((r) => r.json());
+          slug = legacy[title] || legacy[title.replace(/ /g, "_")];
+        } catch (e) {}
+        if (!slug) slug = title.replace(/_/g, " ").replace(/\s/g, "-").replace(/[^A-Za-z0-9-]/g, "").toLowerCase();
+        location.replace("/#/" + slug);
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="top"><a class="brand" href="/">Wiki<span>World</span></a></header>
+    <main>
+      <h1>Page not found</h1>
+      <p>Nothing lives at this address. Try the <a href="/">reader</a> or <a href="/view/">all pages</a>.</p>
+    </main>
+  </body>
+</html>

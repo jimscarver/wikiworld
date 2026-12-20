@@ -1,0 +1,91 @@
+{
+ "title": "WsmMembers",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9b67b09389fe8ff8",
+   "text": "List of **Members of WSM** and personal web sites. Please add your details in the same format"
+  },
+  {
+   "type": "markdown",
+   "id": "5260256ab9d6b4c7",
+   "text": "- MiloWolff [http://www.quantummatter.com/ http://www.quantummatter.com/]\n- GeoffHaselhurst [http://www.SpaceandMotion.com http://www.SpaceandMotion.com]\n- [[RayTomes]] [http://homepages.ihug.co.nz/~ray.tomes/ http://homepages.ihug.co.nz/~ray.tomes/]\n- [[NicoBenschop]] [http://home.iae.nl/users/benschop http://home.iae.nl/users/benschop] , [http://members.chello.nl/~n.benschop http://members.chello.nl/~n.benschop]\n- [[GlennWalsh]] [http://www.gfwalsh.com http://www.gfwalsh.com]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WsmMembers",
+    "story": []
+   },
+   "date": 1151876448000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "9b67b09389fe8ff8",
+   "item": {
+    "type": "markdown",
+    "id": "9b67b09389fe8ff8",
+    "text": "List of **Members of WSM** and personal web sites. Please add your details in the same format"
+   },
+   "date": 1151876448001
+  },
+  {
+   "type": "add",
+   "id": "5260256ab9d6b4c7",
+   "item": {
+    "type": "markdown",
+    "id": "5260256ab9d6b4c7",
+    "text": "- MiloWolff [http://www.quantummatter.com/ http://www.quantummatter.com/]\n- GeoffHaselhurst [http://www.SpaceandMotion.com http://www.SpaceandMotion.com]\n- [[RayTomes]] [http://homepages.ihug.co.nz/~ray.tomes/ http://homepages.ihug.co.nz/~ray.tomes/]\n- [[NicoBenschop]] [http://home.iae.nl/users/benschop http://home.iae.nl/users/benschop] , [http://members.chello.nl/~n.benschop http://members.chello.nl/~n.benschop]\n- [[GlennWalsh]] [http://www.gfwalsh.com http://www.gfwalsh.com]"
+   },
+   "after": "9b67b09389fe8ff8",
+   "date": 1151876448002
+  },
+  {
+   "type": "edit",
+   "id": "9b67b09389fe8ff8",
+   "item": {
+    "type": "markdown",
+    "id": "9b67b09389fe8ff8",
+    "text": "List of **Members of WSM (aka a bunch of faggots)** and personal web sites. Please add your details in the same format"
+   },
+   "date": 1164057620000,
+   "author": "Ken Schry"
+  },
+  {
+   "type": "edit",
+   "id": "5260256ab9d6b4c7",
+   "item": {
+    "type": "markdown",
+    "id": "5260256ab9d6b4c7",
+    "text": "- MiloWolff [http://www.quantummatter.com/ http://www.quantummatter.com/]\n    - (image: Spanish_wikiworld_logo.jpg)\n- GeoffHaselhurst [http://www.SpaceandMotion.com http://www.SpaceandMotion.com]\n    - (image: Spanish_wikiworld_logo.jpg)\n- [[RayTomes]] [http://homepages.ihug.co.nz/~ray.tomes/ http://homepages.ihug.co.nz/~ray.tomes/]\n    - (image: Spanish_wikiworld_logo.jpg)\n- [[NicoBenschop]] [http://home.iae.nl/users/benschop http://home.iae.nl/users/benschop] , [http://members.chello.nl/~n.benschop http://members.chello.nl/~n.benschop]\n    - (image: Spanish_wikiworld_logo.jpg)\n- [[GlennWalsh]] [http://www.gfwalsh.com http://www.gfwalsh.com]\n    - (image: Spanish_wikiworld_logo.jpg)"
+   },
+   "date": 1164057620001
+  },
+  {
+   "type": "edit",
+   "id": "9b67b09389fe8ff8",
+   "item": {
+    "type": "markdown",
+    "id": "9b67b09389fe8ff8",
+    "text": "List of **Members of WSM** and personal web sites. Please add your details in the same format"
+   },
+   "date": 1164061295000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/Ken Schry|Ken Schry]] ([[User_talk:Ken Schry|Talk]]); changed back to last version by [[User:Admin|Admin]]"
+  },
+  {
+   "type": "edit",
+   "id": "5260256ab9d6b4c7",
+   "item": {
+    "type": "markdown",
+    "id": "5260256ab9d6b4c7",
+    "text": "- MiloWolff [http://www.quantummatter.com/ http://www.quantummatter.com/]\n- GeoffHaselhurst [http://www.SpaceandMotion.com http://www.SpaceandMotion.com]\n- [[RayTomes]] [http://homepages.ihug.co.nz/~ray.tomes/ http://homepages.ihug.co.nz/~ray.tomes/]\n- [[NicoBenschop]] [http://home.iae.nl/users/benschop http://home.iae.nl/users/benschop] , [http://members.chello.nl/~n.benschop http://members.chello.nl/~n.benschop]\n- [[GlennWalsh]] [http://www.gfwalsh.com http://www.gfwalsh.com]"
+   },
+   "date": 1164061295001
+  }
+ ]
+}

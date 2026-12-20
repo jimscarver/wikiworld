@@ -1,0 +1,930 @@
+{
+ "title": "ObjectWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f106a1640100ba96",
+   "text": "## [[ObjectWiki]] is Obsolete."
+  },
+  {
+   "type": "markdown",
+   "id": "6fe37d4d8613603d",
+   "text": "This was envisioned when [[WikiWorld]] was running off of [[PhpWiki]], though is interesting historically."
+  },
+  {
+   "type": "markdown",
+   "id": "59973dda0f726b9e",
+   "text": "[[ObjectWiki]] empowers [[WikiObjects]] to be [[CollaborativeWebObjects]]"
+  },
+  {
+   "type": "markdown",
+   "id": "77b61804059c9b20",
+   "text": "We need to look at the goals of Object Wiki before we can discuss intelligently the format of [[WikiObjects]]."
+  },
+  {
+   "type": "markdown",
+   "id": "67cf306860601bc0",
+   "text": "We seek to do [[CollaborativeHypermedia]] in the WikiWay.  Our design should be based on Wiki principles, making it better but not unnecesarily complex..  We want to improve it, not mess it up."
+  },
+  {
+   "type": "markdown",
+   "id": "e5d21e432cd024d0",
+   "text": "- It should be simple and self-organizing.   It will work cause it's WikiSimple."
+  },
+  {
+   "type": "markdown",
+   "id": "ff9924b48d92a5b8",
+   "text": "*'* In order to share program safely they must be readable by non-programmers.  Their function should be self evident.  Using simple semi-structured text [[WikiObjects]] syntax and simple interfaces can enable this. (Comments can help, did I say that?) * It should build on the existing [[WikiReference]] bracketed syntax. * Anyone should be able to do most anything by default. It should be WikiFree. * It should be unconstrained, i.e. WikiLoose. * It should be persistant and low entropy, WikiSafe"
+  },
+  {
+   "type": "markdown",
+   "id": "b70d603d3b8997ba",
+   "text": "See also: [http://c2.com/cgi/wiki?WikiDesignPrinciples http://c2.com/cgi/wiki?WikiDesignPrinciples]"
+  },
+  {
+   "type": "markdown",
+   "id": "4526ce1aeef3b03f",
+   "text": "The syntax is being developed in: [[ObjectWikiDesignLab]], [[WikiTalk]], [[WikiReference]], [[WikiObjects]], [[WikiObjectUses]]"
+  },
+  {
+   "type": "markdown",
+   "id": "fe20832d4dd6669f",
+   "text": "## What is [[CollaborativeHypermedia]] Wiki style?"
+  },
+  {
+   "type": "markdown",
+   "id": "bbdb1a55f564d7a2",
+   "text": "## What are objects?"
+  },
+  {
+   "type": "markdown",
+   "id": "ba2c172daa4e416c",
+   "text": "- Entities that answer questions about themselves.\n- Entities that change state in a predictable way via defined behavior.\n- Entities that inherit behavior such that only their unique attributes need be defined."
+  },
+  {
+   "type": "markdown",
+   "id": "3ee5c746285ec228",
+   "text": "## What are basic [[WikiObjects]]?"
+  },
+  {
+   "type": "markdown",
+   "id": "55f28f542667566a",
+   "text": "- Text Values"
+  },
+  {
+   "type": "markdown",
+   "id": "824799cf182f45a0",
+   "text": "***  Pages ***  Page Elements * References ***  Links ***  other operations/attribute accesses * Lists * Members * Roles (list of permissions) * Permissions (list of operations/attributes) * Built in operations * Activities * Rules (based on Notation3?, a quick notation for jotting down or reading RDF semantic web information, and experimenting with more advanced sematic web features. [http://www.w3.org/2000/10/swap/Primer http://www.w3.org/2000/10/swap/Primer] )"
+  },
+  {
+   "type": "markdown",
+   "id": "ae703bcccec5d5b1",
+   "text": "What are Wiki Object Service Objects?"
+  },
+  {
+   "type": "markdown",
+   "id": "04f17cbd6044643b",
+   "text": "- Interfaces: templates that encourage consistant object language within [[ObjectWiki]] and interface (via IDL in concept) to external services\n- Rule Engine\n- Name Server\n- Object Broker\n- Storage Broker"
+  },
+  {
+   "type": "markdown",
+   "id": "7c1ff8ab57eaea6c",
+   "text": "## What is the Object Wiki bootstrap environment?"
+  },
+  {
+   "type": "markdown",
+   "id": "18dae9513cccb2e8",
+   "text": "The idea is to add as little as possible to Wiki itself by gatewaying to external web services.  For performace reasons, some wikis may impliment common operation natively, but what we wish to standardize is the minimal capability needed to interface with http based services such as querystring gets and formdata posts as well as formal SOAP services, (see [http://WebServices.org http://WebServices.org] and [http://www.xmethods.com/ http://www.xmethods.com/])."
+  },
+  {
+   "type": "markdown",
+   "id": "786319b5e54074c4",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0a70195365e63a0d",
+   "text": "## SOAP expample:"
+  },
+  {
+   "type": "markdown",
+   "id": "16b4ab6618407158",
+   "text": "In practice we would hide the parameterized XML code from classes users would see and only use XML in the base SOAP language classes.  Here we access the primative directly for demonstration purposes.  Braces {} are used where brackets belong due to a phpWiki bug."
+  },
+  {
+   "type": "markdown",
+   "id": "f07d92ecdc15f1bb",
+   "text": "This uses the draft [[WikiObjects]] 0.5 format."
+  },
+  {
+   "type": "markdown",
+   "id": "4ebde0404f00b7fb",
+   "text": "## stockQuoteIBM:"
+  },
+  {
+   "type": "markdown",
+   "id": "fcc1d8a6eb3a8426",
+   "text": "%%%class: BasicSOAP %%%request:"
+  },
+  {
+   "type": "markdown",
+   "id": "ded3e76b0f712a5c",
+   "text": "<SOAP-ENV:Envelope xmlns:SOAP-ENV<code>\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi</code>\"http://www.w3.org/1999/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/1999/XMLSchema\"> <SOAP-ENV:Body> <ns1:getQuote xmlns:ns1<code>\"urn:xmethods-delayed-quotes\" SOAP-ENV:encodingStyle</code>\"http://schemas.xmlsoap.org/soap/encoding/\"> <symbol xsi:type=\"xsd:string\">IBM</symbol> </ns1:getQuote> </SOAP-ENV:Body> </SOAP-ENV:Envelope>"
+  },
+  {
+   "type": "markdown",
+   "id": "acca4d1a2096c2cf",
+   "text": "sample response:"
+  },
+  {
+   "type": "markdown",
+   "id": "248125d9ccb25d94",
+   "text": "<SOAP-ENV:Envelope xmlns:SOAP-ENV<code>\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi</code>\"http://www.w3.org/1999/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/1999/XMLSchema\"> <SOAP-ENV:Body> <ns1:getQuoteResponse xmlns:ns1<code>\"urn:xmethods-delayed-quotes\" SOAP-ENV:encodingStyle</code>\"http://schemas.xmlsoap.org/soap/encoding/\"> <return xsi:type=\"xsd:float\">133.625</return> </ns1:getQuoteResponse> </SOAP-ENV:Body> </SOAP-ENV:Envelope>"
+  },
+  {
+   "type": "markdown",
+   "id": "5a6350d3afca4515",
+   "text": "use example:"
+  },
+  {
+   "type": "markdown",
+   "id": "783e43c78e3d3217",
+   "text": "The current value of IBM stock is {{thisPage.stockQuoteIBM}.do}.return dollars per share."
+  },
+  {
+   "type": "markdown",
+   "id": "026d5709c8ce8b3e",
+   "text": "displayed sample result string:"
+  },
+  {
+   "type": "markdown",
+   "id": "d209ba10095e3ccd",
+   "text": "The current value of IBM stock is 133.625 dollars per share."
+  },
+  {
+   "type": "markdown",
+   "id": "3b67c8b82aaa6854",
+   "text": "use use and quoted attribute example: {thisPage.\"use example\"}.fetch"
+  },
+  {
+   "type": "markdown",
+   "id": "4012abe26f5457eb",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e5b59d2258de19a0",
+   "text": "What are the ideal Hypermedia Object protocols for Wiki?"
+  },
+  {
+   "type": "markdown",
+   "id": "c9b0778b512b9df2",
+   "text": "By providing the power and leverage of an object system many different competing object protocols can be used by various groups.  Over time, the best of breed will shine and become standardized.  At this point we are primarily concernced with the bootstrap capabilities.  Then we can add category classes for organization and page classes for discussions, problems, projects, alternatives etc. as required for group processes.  Many of the higher level protocols we use will most likely be borrowed from other hypermedia environments, just accessed from the less formal Wiki environment where you don't need a PHD to use them."
+  },
+  {
+   "type": "markdown",
+   "id": "f6f597823ed8e895",
+   "text": "Thus the primary application (use cases) initially will be the actual construction of collaborative hypermedia capabilities, or basic [[GroupWare]] of the system itself.  The wiki authoring environment will be harnessed to define and extend all our desired object classes."
+  },
+  {
+   "type": "markdown",
+   "id": "98bac9f93633f7e6",
+   "text": "I will do an example WikiObjectClass and a derived JimScarverWikiObjectClass Wiki pages with some basic functionality (other than SOAP) to demonstrate how this all might work.  Hopefully that will answer many questions."
+  },
+  {
+   "type": "markdown",
+   "id": "42ea9dddbed598c7",
+   "text": "See [[WikiObjectUses]]"
+  },
+  {
+   "type": "markdown",
+   "id": "39b0eb8f14a582f0",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8bcaa056d0143e76",
+   "text": "2003.1.8   DavidSiegel"
+  },
+  {
+   "type": "markdown",
+   "id": "83a2045259699109",
+   "text": "I must come back to this very soon.  Creating a system of collaboration that can be refined by the system itself has profound ramifications.  Somehow I want to be involved in making this happen.  How can I help?"
+  },
+  {
+   "type": "markdown",
+   "id": "9950441351ad103a",
+   "text": ">   **Indeed, I am sad progress here has been slow.  EIES| ([[EIES Legacy]]) was such a system and my destiny is to be part of building a next generation.  I think you know what is needed here and are capable of providing some organization, vision, obsession, other skills to be discovered.  Help me to help you help us.** -- [[JimScarver]] (strange I found your question as I very rarey list minor edits)."
+  },
+  {
+   "type": "markdown",
+   "id": "9ea093c2175340d6",
+   "text": "Categories: TourOfWikiWorld"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ObjectWiki",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "59973dda0f726b9e",
+   "item": {
+    "type": "markdown",
+    "id": "59973dda0f726b9e",
+    "text": "[[ObjectWiki]] empowers [[WikiObjects]] to be [[CollaborativeWebObjects]]"
+   },
+   "date": 1151876435001
+  },
+  {
+   "type": "add",
+   "id": "77b61804059c9b20",
+   "item": {
+    "type": "markdown",
+    "id": "77b61804059c9b20",
+    "text": "We need to look at the goals of Object Wiki before we can discuss intelligently the format of [[WikiObjects]]."
+   },
+   "after": "59973dda0f726b9e",
+   "date": 1151876435002
+  },
+  {
+   "type": "add",
+   "id": "67cf306860601bc0",
+   "item": {
+    "type": "markdown",
+    "id": "67cf306860601bc0",
+    "text": "We seek to do [[CollaborativeHypermedia]] in the WikiWay.  Our design should be based on Wiki principles, making it better but not unnecesarily complex..  We want to improve it, not mess it up."
+   },
+   "after": "77b61804059c9b20",
+   "date": 1151876435003
+  },
+  {
+   "type": "add",
+   "id": "e5d21e432cd024d0",
+   "item": {
+    "type": "markdown",
+    "id": "e5d21e432cd024d0",
+    "text": "- It should be simple and self-organizing.   It will work cause it's WikiSimple."
+   },
+   "after": "67cf306860601bc0",
+   "date": 1151876435004
+  },
+  {
+   "type": "add",
+   "id": "ff9924b48d92a5b8",
+   "item": {
+    "type": "markdown",
+    "id": "ff9924b48d92a5b8",
+    "text": "*'* In order to share program safely they must be readable by non-programmers.  Their function should be self evident.  Using simple semi-structured text [[WikiObjects]] syntax and simple interfaces can enable this. (Comments can help, did I say that?) * It should build on the existing [[WikiReference]] bracketed syntax. * Anyone should be able to do most anything by default. It should be WikiFree. * It should be unconstrained, i.e. WikiLoose. * It should be persistant and low entropy, WikiSafe"
+   },
+   "after": "e5d21e432cd024d0",
+   "date": 1151876435005
+  },
+  {
+   "type": "add",
+   "id": "b70d603d3b8997ba",
+   "item": {
+    "type": "markdown",
+    "id": "b70d603d3b8997ba",
+    "text": "See also: [http://c2.com/cgi/wiki?WikiDesignPrinciples http://c2.com/cgi/wiki?WikiDesignPrinciples]"
+   },
+   "after": "ff9924b48d92a5b8",
+   "date": 1151876435006
+  },
+  {
+   "type": "add",
+   "id": "4526ce1aeef3b03f",
+   "item": {
+    "type": "markdown",
+    "id": "4526ce1aeef3b03f",
+    "text": "The syntax is being developed in: [[ObjectWikiDesignLab]], [[WikiTalk]], [[WikiReference]], [[WikiObjects]], [[WikiObjectUses]] ===What is [[CollaborativeHypermedia]] Wiki style?"
+   },
+   "after": "b70d603d3b8997ba",
+   "date": 1151876435007
+  },
+  {
+   "type": "add",
+   "id": "fe20832d4dd6669f",
+   "item": {
+    "type": "markdown",
+    "id": "fe20832d4dd6669f",
+    "text": "## ="
+   },
+   "after": "4526ce1aeef3b03f",
+   "date": 1151876435008
+  },
+  {
+   "type": "add",
+   "id": "bbdb1a55f564d7a2",
+   "item": {
+    "type": "markdown",
+    "id": "bbdb1a55f564d7a2",
+    "text": "====What are objects?"
+   },
+   "after": "fe20832d4dd6669f",
+   "date": 1151876435009
+  },
+  {
+   "type": "add",
+   "id": "37eb54588b58b375",
+   "item": {
+    "type": "markdown",
+    "id": "37eb54588b58b375",
+    "text": "## =="
+   },
+   "after": "bbdb1a55f564d7a2",
+   "date": 1151876435010
+  },
+  {
+   "type": "add",
+   "id": "ba2c172daa4e416c",
+   "item": {
+    "type": "markdown",
+    "id": "ba2c172daa4e416c",
+    "text": "- Entities that answer questions about themselves.\n- Entities that change state in a predictable way via defined behavior.\n- Entities that inherit behavior such that only their unique attributes need be defined."
+   },
+   "after": "37eb54588b58b375",
+   "date": 1151876435011
+  },
+  {
+   "type": "add",
+   "id": "3ee5c746285ec228",
+   "item": {
+    "type": "markdown",
+    "id": "3ee5c746285ec228",
+    "text": "====What are basic [[WikiObjects]]?"
+   },
+   "after": "ba2c172daa4e416c",
+   "date": 1151876435012
+  },
+  {
+   "type": "add",
+   "id": "306ffe9bb1b59c7b",
+   "item": {
+    "type": "markdown",
+    "id": "306ffe9bb1b59c7b",
+    "text": "## =="
+   },
+   "after": "3ee5c746285ec228",
+   "date": 1151876435013
+  },
+  {
+   "type": "add",
+   "id": "55f28f542667566a",
+   "item": {
+    "type": "markdown",
+    "id": "55f28f542667566a",
+    "text": "- Text Values"
+   },
+   "after": "306ffe9bb1b59c7b",
+   "date": 1151876435014
+  },
+  {
+   "type": "add",
+   "id": "824799cf182f45a0",
+   "item": {
+    "type": "markdown",
+    "id": "824799cf182f45a0",
+    "text": "***  Pages ***  Page Elements * References ***  Links ***  other operations/attribute accesses * Lists * Members * Roles (list of permissions) * Permissions (list of operations/attributes) * Built in operations * Activities * Rules (based on Notation3?, a quick notation for jotting down or reading RDF semantic web information, and experimenting with more advanced sematic web features. [http://www.w3.org/2000/10/swap/Primer http://www.w3.org/2000/10/swap/Primer] )"
+   },
+   "after": "55f28f542667566a",
+   "date": 1151876435015
+  },
+  {
+   "type": "add",
+   "id": "ae703bcccec5d5b1",
+   "item": {
+    "type": "markdown",
+    "id": "ae703bcccec5d5b1",
+    "text": "What are Wiki Object Service Objects?"
+   },
+   "after": "824799cf182f45a0",
+   "date": 1151876435016
+  },
+  {
+   "type": "add",
+   "id": "04f17cbd6044643b",
+   "item": {
+    "type": "markdown",
+    "id": "04f17cbd6044643b",
+    "text": "- Interfaces: templates that encourage consistant object language within [[ObjectWiki]] and interface (via IDL in concept) to external services\n- Rule Engine\n- Name Server\n- Object Broker\n- Storage Broker"
+   },
+   "after": "ae703bcccec5d5b1",
+   "date": 1151876435017
+  },
+  {
+   "type": "add",
+   "id": "7c1ff8ab57eaea6c",
+   "item": {
+    "type": "markdown",
+    "id": "7c1ff8ab57eaea6c",
+    "text": "====What is the Object Wiki bootstrap environment?"
+   },
+   "after": "04f17cbd6044643b",
+   "date": 1151876435018
+  },
+  {
+   "type": "add",
+   "id": "a79967d722992cdb",
+   "item": {
+    "type": "markdown",
+    "id": "a79967d722992cdb",
+    "text": "## =="
+   },
+   "after": "7c1ff8ab57eaea6c",
+   "date": 1151876435019
+  },
+  {
+   "type": "add",
+   "id": "18dae9513cccb2e8",
+   "item": {
+    "type": "markdown",
+    "id": "18dae9513cccb2e8",
+    "text": "The idea is to add as little as possible to Wiki itself by gatewaying to external web services.  For performace reasons, some wikis may impliment common operation natively, but what we wish to standardize is the minimal capability needed to interface with http based services such as querystring gets and formdata posts as well as formal SOAP services, (see [http://WebServices.org http://WebServices.org] and [http://www.xmethods.com/ http://www.xmethods.com/])."
+   },
+   "after": "a79967d722992cdb",
+   "date": 1151876435020
+  },
+  {
+   "type": "add",
+   "id": "786319b5e54074c4",
+   "item": {
+    "type": "markdown",
+    "id": "786319b5e54074c4",
+    "text": "---"
+   },
+   "after": "18dae9513cccb2e8",
+   "date": 1151876435021
+  },
+  {
+   "type": "add",
+   "id": "0a70195365e63a0d",
+   "item": {
+    "type": "markdown",
+    "id": "0a70195365e63a0d",
+    "text": "====SOAP expample:"
+   },
+   "after": "786319b5e54074c4",
+   "date": 1151876435022
+  },
+  {
+   "type": "add",
+   "id": "e4d8b1ab080c0778",
+   "item": {
+    "type": "markdown",
+    "id": "e4d8b1ab080c0778",
+    "text": "## =="
+   },
+   "after": "0a70195365e63a0d",
+   "date": 1151876435023
+  },
+  {
+   "type": "add",
+   "id": "16b4ab6618407158",
+   "item": {
+    "type": "markdown",
+    "id": "16b4ab6618407158",
+    "text": "In practice we would hide the parameterized XML code from classes users would see and only use XML in the base SOAP language classes.  Here we access the primative directly for demonstration purposes.  Braces {} are used where brackets belong due to a phpWiki bug."
+   },
+   "after": "e4d8b1ab080c0778",
+   "date": 1151876435024
+  },
+  {
+   "type": "add",
+   "id": "f07d92ecdc15f1bb",
+   "item": {
+    "type": "markdown",
+    "id": "f07d92ecdc15f1bb",
+    "text": "This uses the draft [[WikiObjects]] 0.5 format."
+   },
+   "after": "16b4ab6618407158",
+   "date": 1151876435025
+  },
+  {
+   "type": "add",
+   "id": "4ebde0404f00b7fb",
+   "item": {
+    "type": "markdown",
+    "id": "4ebde0404f00b7fb",
+    "text": "====stockQuoteIBM:"
+   },
+   "after": "f07d92ecdc15f1bb",
+   "date": 1151876435026
+  },
+  {
+   "type": "add",
+   "id": "89d43fde1f90c8e1",
+   "item": {
+    "type": "markdown",
+    "id": "89d43fde1f90c8e1",
+    "text": "## =="
+   },
+   "after": "4ebde0404f00b7fb",
+   "date": 1151876435027
+  },
+  {
+   "type": "add",
+   "id": "fcc1d8a6eb3a8426",
+   "item": {
+    "type": "markdown",
+    "id": "fcc1d8a6eb3a8426",
+    "text": "%%%class: BasicSOAP %%%request:"
+   },
+   "after": "89d43fde1f90c8e1",
+   "date": 1151876435028
+  },
+  {
+   "type": "add",
+   "id": "ded3e76b0f712a5c",
+   "item": {
+    "type": "markdown",
+    "id": "ded3e76b0f712a5c",
+    "text": "<SOAP-ENV:Envelope xmlns:SOAP-ENV<code>\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi</code>\"http://www.w3.org/1999/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/1999/XMLSchema\"> <SOAP-ENV:Body> <ns1:getQuote xmlns:ns1<code>\"urn:xmethods-delayed-quotes\" SOAP-ENV:encodingStyle</code>\"http://schemas.xmlsoap.org/soap/encoding/\"> <symbol xsi:type=\"xsd:string\">IBM</symbol> </ns1:getQuote> </SOAP-ENV:Body> </SOAP-ENV:Envelope>"
+   },
+   "after": "fcc1d8a6eb3a8426",
+   "date": 1151876435029
+  },
+  {
+   "type": "add",
+   "id": "acca4d1a2096c2cf",
+   "item": {
+    "type": "markdown",
+    "id": "acca4d1a2096c2cf",
+    "text": "sample response:"
+   },
+   "after": "ded3e76b0f712a5c",
+   "date": 1151876435030
+  },
+  {
+   "type": "add",
+   "id": "248125d9ccb25d94",
+   "item": {
+    "type": "markdown",
+    "id": "248125d9ccb25d94",
+    "text": "<SOAP-ENV:Envelope xmlns:SOAP-ENV<code>\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi</code>\"http://www.w3.org/1999/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/1999/XMLSchema\"> <SOAP-ENV:Body> <ns1:getQuoteResponse xmlns:ns1<code>\"urn:xmethods-delayed-quotes\" SOAP-ENV:encodingStyle</code>\"http://schemas.xmlsoap.org/soap/encoding/\"> <return xsi:type=\"xsd:float\">133.625</return> </ns1:getQuoteResponse> </SOAP-ENV:Body> </SOAP-ENV:Envelope>"
+   },
+   "after": "acca4d1a2096c2cf",
+   "date": 1151876435031
+  },
+  {
+   "type": "add",
+   "id": "5a6350d3afca4515",
+   "item": {
+    "type": "markdown",
+    "id": "5a6350d3afca4515",
+    "text": "use example:"
+   },
+   "after": "248125d9ccb25d94",
+   "date": 1151876435032
+  },
+  {
+   "type": "add",
+   "id": "783e43c78e3d3217",
+   "item": {
+    "type": "markdown",
+    "id": "783e43c78e3d3217",
+    "text": "The current value of IBM stock is {{thisPage.stockQuoteIBM}.do}.return dollars per share."
+   },
+   "after": "5a6350d3afca4515",
+   "date": 1151876435033
+  },
+  {
+   "type": "add",
+   "id": "026d5709c8ce8b3e",
+   "item": {
+    "type": "markdown",
+    "id": "026d5709c8ce8b3e",
+    "text": "displayed sample result string:"
+   },
+   "after": "783e43c78e3d3217",
+   "date": 1151876435034
+  },
+  {
+   "type": "add",
+   "id": "d209ba10095e3ccd",
+   "item": {
+    "type": "markdown",
+    "id": "d209ba10095e3ccd",
+    "text": "The current value of IBM stock is 133.625 dollars per share."
+   },
+   "after": "026d5709c8ce8b3e",
+   "date": 1151876435035
+  },
+  {
+   "type": "add",
+   "id": "3b67c8b82aaa6854",
+   "item": {
+    "type": "markdown",
+    "id": "3b67c8b82aaa6854",
+    "text": "use use and quoted attribute example: {thisPage.\"use example\"}.fetch"
+   },
+   "after": "d209ba10095e3ccd",
+   "date": 1151876435036
+  },
+  {
+   "type": "add",
+   "id": "4012abe26f5457eb",
+   "item": {
+    "type": "markdown",
+    "id": "4012abe26f5457eb",
+    "text": "---"
+   },
+   "after": "3b67c8b82aaa6854",
+   "date": 1151876435037
+  },
+  {
+   "type": "add",
+   "id": "e5b59d2258de19a0",
+   "item": {
+    "type": "markdown",
+    "id": "e5b59d2258de19a0",
+    "text": "What are the ideal Hypermedia Object protocols for Wiki?"
+   },
+   "after": "4012abe26f5457eb",
+   "date": 1151876435038
+  },
+  {
+   "type": "add",
+   "id": "c9b0778b512b9df2",
+   "item": {
+    "type": "markdown",
+    "id": "c9b0778b512b9df2",
+    "text": "By providing the power and leverage of an object system many different competing object protocols can be used by various groups.  Over time, the best of breed will shine and become standardized.  At this point we are primarily concernced with the bootstrap capabilities.  Then we can add category classes for organization and page classes for discussions, problems, projects, alternatives etc. as required for group processes.  Many of the higher level protocols we use will most likely be borrowed from other hypermedia environments, just accessed from the less formal Wiki environment where you don't need a PHD to use them."
+   },
+   "after": "e5b59d2258de19a0",
+   "date": 1151876435039
+  },
+  {
+   "type": "add",
+   "id": "f6f597823ed8e895",
+   "item": {
+    "type": "markdown",
+    "id": "f6f597823ed8e895",
+    "text": "Thus the primary application (use cases) initially will be the actual construction of collaborative hypermedia capabilities, or basic [[GroupWare]] of the system itself.  The wiki authoring environment will be harnessed to define and extend all our desired object classes."
+   },
+   "after": "c9b0778b512b9df2",
+   "date": 1151876435040
+  },
+  {
+   "type": "add",
+   "id": "98bac9f93633f7e6",
+   "item": {
+    "type": "markdown",
+    "id": "98bac9f93633f7e6",
+    "text": "I will do an example WikiObjectClass and a derived JimScarverWikiObjectClass Wiki pages with some basic functionality (other than SOAP) to demonstrate how this all might work.  Hopefully that will answer many questions."
+   },
+   "after": "f6f597823ed8e895",
+   "date": 1151876435041
+  },
+  {
+   "type": "add",
+   "id": "42ea9dddbed598c7",
+   "item": {
+    "type": "markdown",
+    "id": "42ea9dddbed598c7",
+    "text": "See [[WikiObjectUses]]"
+   },
+   "after": "98bac9f93633f7e6",
+   "date": 1151876435042
+  },
+  {
+   "type": "add",
+   "id": "39b0eb8f14a582f0",
+   "item": {
+    "type": "markdown",
+    "id": "39b0eb8f14a582f0",
+    "text": "---"
+   },
+   "after": "42ea9dddbed598c7",
+   "date": 1151876435043
+  },
+  {
+   "type": "add",
+   "id": "8bcaa056d0143e76",
+   "item": {
+    "type": "markdown",
+    "id": "8bcaa056d0143e76",
+    "text": "2003.1.8   DavidSiegel"
+   },
+   "after": "39b0eb8f14a582f0",
+   "date": 1151876435044
+  },
+  {
+   "type": "add",
+   "id": "83a2045259699109",
+   "item": {
+    "type": "markdown",
+    "id": "83a2045259699109",
+    "text": "I must come back to this very soon.  Creating a system of collaboration that can be refined by the system itself has profound ramifications.  Somehow I want to be involved in making this happen.  How can I help?"
+   },
+   "after": "8bcaa056d0143e76",
+   "date": 1151876435045
+  },
+  {
+   "type": "add",
+   "id": "9950441351ad103a",
+   "item": {
+    "type": "markdown",
+    "id": "9950441351ad103a",
+    "text": ">   **Indeed, I am sad progress here has been slow.  EIES| ([[EIES Legacy]]) was such a system and my destiny is to be part of building a next generation.  I think you know what is needed here and are capable of providing some organization, vision, obsession, other skills to be discovered.  Help me to help you help us.** -- [[JimScarver]] (strange I found your question as I very rarey list minor edits)."
+   },
+   "after": "83a2045259699109",
+   "date": 1151876435046
+  },
+  {
+   "type": "add",
+   "id": "9ea093c2175340d6",
+   "item": {
+    "type": "markdown",
+    "id": "9ea093c2175340d6",
+    "text": "====Pages that refer to [[ObjectWiki]]"
+   },
+   "after": "9950441351ad103a",
+   "date": 1151876435047
+  },
+  {
+   "type": "add",
+   "id": "7aa75422ec331812",
+   "item": {
+    "type": "markdown",
+    "id": "7aa75422ec331812",
+    "text": "## =="
+   },
+   "after": "9ea093c2175340d6",
+   "date": 1151876435048
+  },
+  {
+   "type": "add",
+   "id": "b2417c7adfbe93fd",
+   "item": {
+    "type": "markdown",
+    "id": "b2417c7adfbe93fd",
+    "text": "<?plugin BackLinks noheader|||=1 ?>"
+   },
+   "after": "7aa75422ec331812",
+   "date": 1151876435049
+  },
+  {
+   "type": "add",
+   "id": "3d3eb30f625ec671",
+   "item": {
+    "type": "markdown",
+    "id": "3d3eb30f625ec671",
+    "text": "[[TourOfWikiWorld]]"
+   },
+   "after": "b2417c7adfbe93fd",
+   "date": 1151876435050
+  },
+  {
+   "type": "add",
+   "id": "f106a1640100ba96",
+   "item": {
+    "type": "markdown",
+    "id": "f106a1640100ba96",
+    "text": "## [[ObjectWiki]] is Obsolete."
+   },
+   "date": 1151976430000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "4526ce1aeef3b03f",
+   "item": {
+    "type": "markdown",
+    "id": "4526ce1aeef3b03f",
+    "text": "The syntax is being developed in: [[ObjectWikiDesignLab]], [[WikiTalk]], [[WikiReference]], [[WikiObjects]], [[WikiObjectUses]]"
+   },
+   "date": 1151976493000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "fe20832d4dd6669f",
+   "item": {
+    "type": "markdown",
+    "id": "fe20832d4dd6669f",
+    "text": "## What is [[CollaborativeHypermedia]] Wiki style?"
+   },
+   "date": 1151976493001
+  },
+  {
+   "type": "edit",
+   "id": "bbdb1a55f564d7a2",
+   "item": {
+    "type": "markdown",
+    "id": "bbdb1a55f564d7a2",
+    "text": "## What are objects?"
+   },
+   "date": 1151976493002
+  },
+  {
+   "type": "remove",
+   "id": "37eb54588b58b375",
+   "date": 1151976493003
+  },
+  {
+   "type": "edit",
+   "id": "3ee5c746285ec228",
+   "item": {
+    "type": "markdown",
+    "id": "3ee5c746285ec228",
+    "text": "## What are basic [[WikiObjects]]?"
+   },
+   "date": 1151976493004
+  },
+  {
+   "type": "remove",
+   "id": "306ffe9bb1b59c7b",
+   "date": 1151976493005
+  },
+  {
+   "type": "edit",
+   "id": "7c1ff8ab57eaea6c",
+   "item": {
+    "type": "markdown",
+    "id": "7c1ff8ab57eaea6c",
+    "text": "## What is the Object Wiki bootstrap environment?"
+   },
+   "date": 1151976493006
+  },
+  {
+   "type": "remove",
+   "id": "a79967d722992cdb",
+   "date": 1151976493007
+  },
+  {
+   "type": "edit",
+   "id": "0a70195365e63a0d",
+   "item": {
+    "type": "markdown",
+    "id": "0a70195365e63a0d",
+    "text": "## SOAP expample:"
+   },
+   "date": 1151976493008
+  },
+  {
+   "type": "remove",
+   "id": "e4d8b1ab080c0778",
+   "date": 1151976493009
+  },
+  {
+   "type": "edit",
+   "id": "4ebde0404f00b7fb",
+   "item": {
+    "type": "markdown",
+    "id": "4ebde0404f00b7fb",
+    "text": "## stockQuoteIBM:"
+   },
+   "date": 1151976493010
+  },
+  {
+   "type": "remove",
+   "id": "89d43fde1f90c8e1",
+   "date": 1151976493011
+  },
+  {
+   "type": "edit",
+   "id": "9ea093c2175340d6",
+   "item": {
+    "type": "markdown",
+    "id": "9ea093c2175340d6",
+    "text": "Categories: TourOfWikiWorld"
+   },
+   "date": 1151976493012
+  },
+  {
+   "type": "remove",
+   "id": "7aa75422ec331812",
+   "date": 1151976493013
+  },
+  {
+   "type": "remove",
+   "id": "b2417c7adfbe93fd",
+   "date": 1151976493014
+  },
+  {
+   "type": "remove",
+   "id": "3d3eb30f625ec671",
+   "date": 1151976493015
+  },
+  {
+   "type": "add",
+   "id": "6fe37d4d8613603d",
+   "item": {
+    "type": "markdown",
+    "id": "6fe37d4d8613603d",
+    "text": "This was envisioned when [[WikiWorld]] was running off of [[PhpWiki]], though is interesting historically."
+   },
+   "after": "f106a1640100ba96",
+   "date": 1151976552000,
+   "author": "KenSchry"
+  }
+ ]
+}

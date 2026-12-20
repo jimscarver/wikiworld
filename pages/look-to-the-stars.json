@@ -1,0 +1,286 @@
+{
+ "title": "Look To The Stars",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "601255b945740742",
+   "text": "## We need to [[Look To The Stars]]"
+  },
+  {
+   "type": "markdown",
+   "id": "0fab1b13966f39cc",
+   "text": "Earth, Terra, our Mother World, this Big Ball of Water/Mud... whatever you want to call it, is a wonderful place. But eventually, [[WE]] have to leave it, if we want to truly flourish as our Creator intends. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "040fc6cf940ba6a3",
+   "text": "Where did you find out what the Creator intends? -[[OutRadulous]]"
+  },
+  {
+   "type": "markdown",
+   "id": "c15ce135845e5087",
+   "text": "From looking into my mind and heart, which the Creator gave to me to puzzle through Life with. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "2fb4155baeb81047",
+   "text": "## Steps bringing us close to the stars"
+  },
+  {
+   "type": "markdown",
+   "id": "d3d95c905cb08e1d",
+   "text": "- 2004-10-04 [http://www.scaled.com/projects/tierone/041004_spaceshipone_x-prize_flight_2.html Space Ship One Captures X-Prize]\n- 2004-09-28 [http://www.space.com/missionlaunches/bigelow_spaceprize_040927.html New $50 Million Prize for first 7 person orbital craft]\n- 2004-09-27 Virgin Galactic Announced [http://news.bbc.co.uk/2/hi/science/nature/3693020.stm will take paying customers on sub-orbital flights.]\n- 2004-06-21 [http://www.scaled.com/projects/tierone/062104-2.htm First civilian space flight]"
+  },
+  {
+   "type": "markdown",
+   "id": "23cbf09800a2ccc3",
+   "text": "## Related historical links"
+  },
+  {
+   "type": "markdown",
+   "id": "139026fa071188b6",
+   "text": "- 2004-09-29 [[SpaceShipOne]] to make its first qualifying flight for the X-Prize. [http://www.space.com/missionlaunches/xprize_full_coverage.html Coverage will can be found here]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Look To The Stars",
+    "story": []
+   },
+   "date": 1151876434000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "601255b945740742",
+   "item": {
+    "type": "markdown",
+    "id": "601255b945740742",
+    "text": "===We need to [[Look To The Stars]]"
+   },
+   "date": 1151876434001
+  },
+  {
+   "type": "add",
+   "id": "59edc6820ad86687",
+   "item": {
+    "type": "markdown",
+    "id": "59edc6820ad86687",
+    "text": "## ="
+   },
+   "after": "601255b945740742",
+   "date": 1151876434002
+  },
+  {
+   "type": "add",
+   "id": "0fab1b13966f39cc",
+   "item": {
+    "type": "markdown",
+    "id": "0fab1b13966f39cc",
+    "text": "Earth, Terra, our Mother World, this Big Ball of Water/Mud... whatever you want to call it, is a wonderful place. But eventually, [[WE]] have to leave it, if we want to truly flourish as our Creator intends. ---StarPilot"
+   },
+   "after": "59edc6820ad86687",
+   "date": 1151876434003
+  },
+  {
+   "type": "add",
+   "id": "040fc6cf940ba6a3",
+   "item": {
+    "type": "markdown",
+    "id": "040fc6cf940ba6a3",
+    "text": "Where did you find out what the Creator intends? -OutRadulous"
+   },
+   "after": "0fab1b13966f39cc",
+   "date": 1151876434004
+  },
+  {
+   "type": "add",
+   "id": "c15ce135845e5087",
+   "item": {
+    "type": "markdown",
+    "id": "c15ce135845e5087",
+    "text": "From looking into my mind and heart, which the Creator gave to me to puzzle through Life with. ---StarPilot"
+   },
+   "after": "040fc6cf940ba6a3",
+   "date": 1151876434005
+  },
+  {
+   "type": "add",
+   "id": "2fb4155baeb81047",
+   "item": {
+    "type": "markdown",
+    "id": "2fb4155baeb81047",
+    "text": "---"
+   },
+   "after": "c15ce135845e5087",
+   "date": 1151876434006
+  },
+  {
+   "type": "add",
+   "id": "d3d95c905cb08e1d",
+   "item": {
+    "type": "markdown",
+    "id": "d3d95c905cb08e1d",
+    "text": "====Steps bringing us close to the stars:"
+   },
+   "after": "2fb4155baeb81047",
+   "date": 1151876434007
+  },
+  {
+   "type": "add",
+   "id": "23cbf09800a2ccc3",
+   "item": {
+    "type": "markdown",
+    "id": "23cbf09800a2ccc3",
+    "text": "## =="
+   },
+   "after": "d3d95c905cb08e1d",
+   "date": 1151876434008
+  },
+  {
+   "type": "add",
+   "id": "139026fa071188b6",
+   "item": {
+    "type": "markdown",
+    "id": "139026fa071188b6",
+    "text": "- 2004-10-04 Space Ship One Captures X-Prize |\n- 2004-09-28 New $50 Million Prize for first 7 person orbital craft |\n- 2004-09-27 Virgin Galactic Announced Will take paying customers on sub-orbital flights.|\n- 2004-06-21 [http://www.scaled.com/projects/tierone/062104-2.htm http://www.scaled.com/projects/tierone/062104-2.htm] First civilian space flight"
+   },
+   "after": "23cbf09800a2ccc3",
+   "date": 1151876434009
+  },
+  {
+   "type": "add",
+   "id": "a974f491971024af",
+   "item": {
+    "type": "markdown",
+    "id": "a974f491971024af",
+    "text": "---"
+   },
+   "after": "139026fa071188b6",
+   "date": 1151876434010
+  },
+  {
+   "type": "add",
+   "id": "4676804da9bb9a6f",
+   "item": {
+    "type": "markdown",
+    "id": "4676804da9bb9a6f",
+    "text": "====Related historical links:"
+   },
+   "after": "a974f491971024af",
+   "date": 1151876434011
+  },
+  {
+   "type": "add",
+   "id": "27d490fe80019f16",
+   "item": {
+    "type": "markdown",
+    "id": "27d490fe80019f16",
+    "text": "## =="
+   },
+   "after": "4676804da9bb9a6f",
+   "date": 1151876434012
+  },
+  {
+   "type": "add",
+   "id": "e1889bb663162143",
+   "item": {
+    "type": "markdown",
+    "id": "e1889bb663162143",
+    "text": "- 2004-09-29 [[SpaceShipOne]] to make its first qualifying flight for the X-Prize Coverage will can be found here|"
+   },
+   "after": "27d490fe80019f16",
+   "date": 1151876434013
+  },
+  {
+   "type": "edit",
+   "id": "601255b945740742",
+   "item": {
+    "type": "markdown",
+    "id": "601255b945740742",
+    "text": "## We need to [[Look To The Stars]]"
+   },
+   "date": 1153177100000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "59edc6820ad86687",
+   "date": 1153177100001
+  },
+  {
+   "type": "edit",
+   "id": "040fc6cf940ba6a3",
+   "item": {
+    "type": "markdown",
+    "id": "040fc6cf940ba6a3",
+    "text": "Where did you find out what the Creator intends? -[[OutRadulous]]"
+   },
+   "date": 1153177100002
+  },
+  {
+   "type": "edit",
+   "id": "2fb4155baeb81047",
+   "item": {
+    "type": "markdown",
+    "id": "2fb4155baeb81047",
+    "text": "## Steps bringing us close to the stars"
+   },
+   "date": 1153177100003
+  },
+  {
+   "type": "edit",
+   "id": "d3d95c905cb08e1d",
+   "item": {
+    "type": "markdown",
+    "id": "d3d95c905cb08e1d",
+    "text": "- 2004-10-04 [http://www.scaled.com/projects/tierone/041004_spaceshipone_x-prize_flight_2.html Space Ship One Captures X-Prize]\n- 2004-09-28 [http://www.space.com/missionlaunches/bigelow_spaceprize_040927.html New $50 Million Prize for first 7 person orbital craft]\n- 2004-09-27 Virgin Galactic Announced [http://news.bbc.co.uk/2/hi/science/nature/3693020.stm will take paying customers on sub-orbital flights.]\n- 2004-06-21 [http://www.scaled.com/projects/tierone/062104-2.htm First civilian space flight]"
+   },
+   "date": 1153177100004
+  },
+  {
+   "type": "edit",
+   "id": "23cbf09800a2ccc3",
+   "item": {
+    "type": "markdown",
+    "id": "23cbf09800a2ccc3",
+    "text": "## Related historical links"
+   },
+   "date": 1153177100005
+  },
+  {
+   "type": "edit",
+   "id": "139026fa071188b6",
+   "item": {
+    "type": "markdown",
+    "id": "139026fa071188b6",
+    "text": "- 2004-09-29 [[SpaceShipOne]] to make its first qualifying flight for the X-Prize. [http://www.space.com/missionlaunches/xprize_full_coverage.html Coverage will can be found here]"
+   },
+   "date": 1153177100006
+  },
+  {
+   "type": "remove",
+   "id": "a974f491971024af",
+   "date": 1153177100007
+  },
+  {
+   "type": "remove",
+   "id": "4676804da9bb9a6f",
+   "date": 1153177100008
+  },
+  {
+   "type": "remove",
+   "id": "27d490fe80019f16",
+   "date": 1153177100009
+  },
+  {
+   "type": "remove",
+   "id": "e1889bb663162143",
+   "date": 1153177100010
+  }
+ ]
+}

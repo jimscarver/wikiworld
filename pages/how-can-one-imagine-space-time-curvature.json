@@ -1,0 +1,618 @@
+{
+ "title": "How can one imagine space time curvature?",
+ "story": [
+  {
+   "type": "code",
+   "id": "572db2dc7a2e124c",
+   "text": "\"Jack Partridge\" <partridge@purple-pelmet.co.uk> wrote in message news:<kwCT9.14473$q67.3195@news-binary.blueyonder.co.uk>...\n> Hello there,\n>\n> New to this newsgroup. A bit surprised by all the animosity flying around in\n> all the posts. Hmm.\n>\n> Anyway, can anyone help me? I have been trying to work out whether\n> space-time curvature is absolute. It came up when reading the following in\n> Kip Thorne's book:\n>\n> \"... if we move reltive to each other ... the density of mass that you\n> measure will be different from the density I measure, and the pressure of\n> matter we measure will differ. Similarly, it turns out, the sum of the three\n> curvatures of space-time that you measure will be different from the sum\n> that I measure. However, you and I must each find that the sum of the\n> curvatures we measure is proportional to the density of mass we measure plus\n> three times the pressure we measure. In this sense, the Einstein field\n> equation is the same in every reference frame; it obeys Einstein's principle\n> of relativity.\"\n>\n> I know that space-time is a mathematical construct, a way to represent the\n> manifold of events: dimensions to measure co-ordinates with, to define\n> positions with to test theories with. But many people talk about curvature\n> of space-time as if it was reality, i.e. as if it was what space is actually\n> like.\n>\n> Can anyone help?"
+  },
+  {
+   "type": "markdown",
+   "id": "f08e6094a29a2930",
+   "text": "Roughly speaking, if you assume that force of gravity is mediated by virtual gravitons, in a similar way the force of electromagnestism is carried."
+  },
+  {
+   "type": "markdown",
+   "id": "706ce387a99c0373",
+   "text": "In electromagnetism, the instensity of the field, at a given location, roughly correspondences to the number of the virtual particles that land at the location. More interestingly, the direction of electromagnetic force, correspondence to the direction in which the virtual particles will interact and deflect a charged particle."
+  },
+  {
+   "type": "markdown",
+   "id": "6e6f2581d9dc2679",
+   "text": "Similarly, if you want to visualize curvature, you can start by looking at it, as roughly how the gravitons interact and tell bodies to move."
+  },
+  {
+   "type": "markdown",
+   "id": "f795199c8b05c272",
+   "text": "The curvature of space is an interesting concept. In SR, the space time continum"
+  },
+  {
+   "type": "markdown",
+   "id": "568fb7ae90cbf18f",
+   "text": "dr^2 = c^dt^2 - (dx^2 + dy^2 + dz^2)"
+  },
+  {
+   "type": "markdown",
+   "id": "8c249908e0fb9c37",
+   "text": "is frame indepedent. The curvature of space roughly couples to this concept of space-time continum remaining constant in any frame."
+  },
+  {
+   "type": "markdown",
+   "id": "89c85c0c1a4b13db",
+   "text": "Roughly, you can try to convince yourself as follow. Suppose, i gave u mallebale wire of fixed length.  Now, you can twist and reshape the wire as much as you like. I can say that a fixed length of wire adjustes to the conditions, you subject it to, without losing its integrity."
+  },
+  {
+   "type": "markdown",
+   "id": "e2bfb03b831a4bfb",
+   "text": "You can imagine gravitional forces, as twisting and reshaping the above dr^2 containst in any frame."
+  },
+  {
+   "type": "markdown",
+   "id": "5cfe4576c0e8f350",
+   "text": "-suresh > > Cheers, > > Jack."
+  },
+  {
+   "type": "markdown",
+   "id": "d8730da9d13f3c73",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "2a3dcf434148427c",
+   "text": "To which the response is"
+  },
+  {
+   "type": "markdown",
+   "id": "93e3e5d63f3b21ce",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "ed9c7060da590cd5",
+   "text": "</pre> Hi Jack Partridge again - I started this thread. Thanks to everyone who > responded. > > Suresh Kumar: I like the idea of looking at the 'density of gravitons', but > gravitons are still hypothetical, and - correct me if I am wrong - are > force-mediators in quantum theory, which is at odds with GR. I think.</pre> True that gavitation has not been successfully quantized and that when one tries to quantize gravity, the peturbations are not renomalizable and the process introduces meaningless infinities that are really hard to get rid of. However, in fact, QED for EM waves is not mathematically correct, even though, it does produce observable results."
+  },
+  {
+   "type": "code",
+   "id": "be9ffe4f14e56b19",
+   "text": "> I really like the idea of a malleable wire of fixed length representing the\n> invariant space-time vector, being twisted in curved space-time. But it\n> still leaves me wondering: 'if curvature is measured differently in\n> different frames, then space-time does not exist. It is merely a\n> mathematical way of representing the set of events in the Universe.\n>"
+  },
+  {
+   "type": "markdown",
+   "id": "d9d6b5897e56c25e",
+   "text": "curvature is different from space time interval."
+  },
+  {
+   "type": "markdown",
+   "id": "f61143ef864633c3",
+   "text": "For example  ds^2 = g_uv dx^a dx^b"
+  },
+  {
+   "type": "markdown",
+   "id": "979c9f3442166788",
+   "text": "the space time interval ds^2 stays same in any frame. However, curvature g_uv can be different."
+  },
+  {
+   "type": "markdown",
+   "id": "285c9050c49c3199",
+   "text": "Space-time is 'more real' of a concept than curvature. Almost any event in your life, has the space-time interval in any frame."
+  },
+  {
+   "type": "markdown",
+   "id": "11ee4a4cdf7a9923",
+   "text": "Btw, most of this, is beyond me. Dr. Steven Calip can explain even better than i can."
+  },
+  {
+   "type": "markdown",
+   "id": "db470874742c8777",
+   "text": "-suresh"
+  },
+  {
+   "type": "markdown",
+   "id": "bd63437f79cc68e0",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a9bcbc0114940fef",
+   "text": "Many people say that visualizing 4 dimensions is impossible.  I disagree."
+  },
+  {
+   "type": "markdown",
+   "id": "0e9e63f1742c5988",
+   "text": "One simple way to vistualize the hypersphere of the univese is to realize that if you look far enough in any direction you are looking at the single point of the big bang.  Thus the entires surface of the furthest sphere of space is a single point.  If you contemplate this, you may be able to visualize a four dimentional hypersphere."
+  },
+  {
+   "type": "markdown",
+   "id": "2aaa64e66ccac292",
+   "text": "In QuantumEventTime the curvature is easily understandable.  Space is much life a fluid composed of ZPE which is energy from the early universe now being received (annilated) by mass, and propogated into the distant future."
+  },
+  {
+   "type": "markdown",
+   "id": "f67a508dbdf2b50c",
+   "text": "To understand space curvature this way is simple, the earth. at the surface is annilating 32 feet of time and space every second.  Objects accelerate downward due to spacetime beneath them being lost to the distant future."
+  },
+  {
+   "type": "markdown",
+   "id": "3f0d2ba74bf68006",
+   "text": "It is clear that gravity works like this and is not a force mediated by gravatrons or anything else.  When you accelerate in a car you feel the acceleration.  In a free fall (in a vacuum) you are weigthless and feel no forse of accelleration at all.  It is as though you are staying still while the space beneath you is annhilated to nothingness."
+  },
+  {
+   "type": "markdown",
+   "id": "f220a401c5aed57b",
+   "text": "This annilation of space is equivalent to the gravitational space curvature Einstein predicted.  The resurection of the space in the distant future is responsible for the expanding universe."
+  },
+  {
+   "type": "markdown",
+   "id": "03f0f77286f9bbd9",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "538105d2b683c893",
+   "text": "Er... Pardon? You feel acceleration because of the resistance. In a car, you feel the acceleration of the car, as your body is resisting the acceleration of the car, as imparted to you via the car seat."
+  },
+  {
+   "type": "markdown",
+   "id": "a1400785c68a80cb",
+   "text": "In free fall, you feel nothing because there is no resistance to your travel."
+  },
+  {
+   "type": "markdown",
+   "id": "d967db44cb60f60d",
+   "text": "We feel gravity while standing on the surface of the earth as we are resisting travelling towards the 'gravitational center' of the earth at the speed of 32 feet per second."
+  },
+  {
+   "type": "markdown",
+   "id": "4132bc1cdd6d644e",
+   "text": "It is an event that would happen regardless of HOW. It takes resistance to the movement to provide that feeling."
+  },
+  {
+   "type": "markdown",
+   "id": "1b0d7c5fa9bbe459",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "78afbdcd0f66b69b",
+   "text": "That is correct, sort of.  Another point those who believe in strange forces at a distance can make is the all the atoms of your body are being accelerated together, so you don't feel it.  I guess saying it is not a force because you don'r feel it is a little silly except that it may help some understand Einsteins interpretation of gravity as the shape of space it a world where gravitational acceleration is equivalent to inertial acceleration.  The floor is accelerating you relentlessly upward toward the stars futiley, as though space flowing into the planet earth, which in effect is exactly the case."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "How can one imagine space time curvature?",
+    "story": []
+   },
+   "date": 1151876429000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "572db2dc7a2e124c",
+   "item": {
+    "type": "markdown",
+    "id": "572db2dc7a2e124c",
+    "text": "\"Jack Partridge\" <partridge@purple-pelmet.co.uk> wrote in message news:<kwCT9.14473$q67.3195@news-binary.blueyonder.co.uk>... > Hello there, > > New to this newsgroup. A bit surprised by all the animosity flying around in > all the posts. Hmm. > > Anyway, can anyone help me? I have been trying to work out whether > space-time curvature is absolute. It came up when reading the following in > Kip Thorne's book: > > \"... if we move reltive to each other ... the density of mass that you > measure will be different from the density I measure, and the pressure of > matter we measure will differ. Similarly, it turns out, the sum of the three > curvatures of space-time that you measure will be different from the sum > that I measure. However, you and I must each find that the sum of the > curvatures we measure is proportional to the density of mass we measure plus > three times the pressure we measure. In this sense, the Einstein field > equation is the same in every reference frame; it obeys Einstein's principle > of relativity.\" > > I know that space-time is a mathematical construct, a way to represent the > manifold of events: dimensions to measure co-ordinates with, to define > positions with to test theories with. But many people talk about curvature > of space-time as if it was reality, i.e. as if it was what space is actually > like. > > Can anyone help?"
+   },
+   "date": 1151876429001
+  },
+  {
+   "type": "add",
+   "id": "f08e6094a29a2930",
+   "item": {
+    "type": "markdown",
+    "id": "f08e6094a29a2930",
+    "text": "Roughly speaking, if you assume that force of gravity is mediated by virtual gravitons, in a similar way the force of electromagnestism is carried."
+   },
+   "after": "572db2dc7a2e124c",
+   "date": 1151876429002
+  },
+  {
+   "type": "add",
+   "id": "706ce387a99c0373",
+   "item": {
+    "type": "markdown",
+    "id": "706ce387a99c0373",
+    "text": "In electromagnetism, the instensity of the field, at a given location, roughly correspondences to the number of the virtual particles that land at the location. More interestingly, the direction of electromagnetic force, correspondence to the direction in which the virtual particles will interact and deflect a charged particle."
+   },
+   "after": "f08e6094a29a2930",
+   "date": 1151876429003
+  },
+  {
+   "type": "add",
+   "id": "6e6f2581d9dc2679",
+   "item": {
+    "type": "markdown",
+    "id": "6e6f2581d9dc2679",
+    "text": "Similarly, if you want to visualize curvature, you can start by looking at it, as roughly how the gravitons interact and tell bodies to move."
+   },
+   "after": "706ce387a99c0373",
+   "date": 1151876429004
+  },
+  {
+   "type": "add",
+   "id": "f795199c8b05c272",
+   "item": {
+    "type": "markdown",
+    "id": "f795199c8b05c272",
+    "text": "The curvature of space is an interesting concept. In SR, the space time continum"
+   },
+   "after": "6e6f2581d9dc2679",
+   "date": 1151876429005
+  },
+  {
+   "type": "add",
+   "id": "568fb7ae90cbf18f",
+   "item": {
+    "type": "markdown",
+    "id": "568fb7ae90cbf18f",
+    "text": "dr^2 = c^dt^2 - (dx^2 + dy^2 + dz^2)"
+   },
+   "after": "f795199c8b05c272",
+   "date": 1151876429006
+  },
+  {
+   "type": "add",
+   "id": "8c249908e0fb9c37",
+   "item": {
+    "type": "markdown",
+    "id": "8c249908e0fb9c37",
+    "text": "is frame indepedent. The curvature of space roughly couples to this concept of space-time continum remaining constant in any frame."
+   },
+   "after": "568fb7ae90cbf18f",
+   "date": 1151876429007
+  },
+  {
+   "type": "add",
+   "id": "89c85c0c1a4b13db",
+   "item": {
+    "type": "markdown",
+    "id": "89c85c0c1a4b13db",
+    "text": "Roughly, you can try to convince yourself as follow. Suppose, i gave u mallebale wire of fixed length.  Now, you can twist and reshape the wire as much as you like. I can say that a fixed length of wire adjustes to the conditions, you subject it to, without losing its integrity."
+   },
+   "after": "8c249908e0fb9c37",
+   "date": 1151876429008
+  },
+  {
+   "type": "add",
+   "id": "e2bfb03b831a4bfb",
+   "item": {
+    "type": "markdown",
+    "id": "e2bfb03b831a4bfb",
+    "text": "You can imagine gravitional forces, as twisting and reshaping the above dr^2 containst in any frame."
+   },
+   "after": "89c85c0c1a4b13db",
+   "date": 1151876429009
+  },
+  {
+   "type": "add",
+   "id": "5cfe4576c0e8f350",
+   "item": {
+    "type": "markdown",
+    "id": "5cfe4576c0e8f350",
+    "text": "-suresh > > Cheers, > > Jack."
+   },
+   "after": "e2bfb03b831a4bfb",
+   "date": 1151876429010
+  },
+  {
+   "type": "add",
+   "id": "d8730da9d13f3c73",
+   "item": {
+    "type": "markdown",
+    "id": "d8730da9d13f3c73",
+    "text": "---"
+   },
+   "after": "5cfe4576c0e8f350",
+   "date": 1151876429011
+  },
+  {
+   "type": "add",
+   "id": "2a3dcf434148427c",
+   "item": {
+    "type": "markdown",
+    "id": "2a3dcf434148427c",
+    "text": "To which the response is"
+   },
+   "after": "d8730da9d13f3c73",
+   "date": 1151876429012
+  },
+  {
+   "type": "add",
+   "id": "93e3e5d63f3b21ce",
+   "item": {
+    "type": "markdown",
+    "id": "93e3e5d63f3b21ce",
+    "text": "---"
+   },
+   "after": "2a3dcf434148427c",
+   "date": 1151876429013
+  },
+  {
+   "type": "add",
+   "id": "ed9c7060da590cd5",
+   "item": {
+    "type": "markdown",
+    "id": "ed9c7060da590cd5",
+    "text": "> Hi Jack Partridge again - I started this thread. Thanks to everyone who  "
+   },
+   "after": "93e3e5d63f3b21ce",
+   "date": 1151876429014
+  },
+  {
+   "type": "add",
+   "id": "be9ffe4f14e56b19",
+   "item": {
+    "type": "markdown",
+    "id": "be9ffe4f14e56b19",
+    "text": "> responded. > > Suresh Kumar: I like the idea of looking at the 'density of gravitons', but > gravitons are still hypothetical, and - correct me if I am wrong - are > force-mediators in quantum theory, which is at odds with GR. I think. True that gavitation has not been successfully quantized and that when one tries to quantize gravity, the peturbations are not renomalizable and the process introduces meaningless infinities that are really hard to get rid of. However, in fact, QED for EM waves is not mathematically correct, even though, it does produce observable results."
+   },
+   "after": "ed9c7060da590cd5",
+   "date": 1151876429015
+  },
+  {
+   "type": "add",
+   "id": "d9d6b5897e56c25e",
+   "item": {
+    "type": "markdown",
+    "id": "d9d6b5897e56c25e",
+    "text": "> I really like the idea of a malleable wire of fixed length representing the > invariant space-time vector, being twisted in curved space-time. But it > still leaves me wondering: 'if curvature is measured differently in > different frames, then space-time does not exist. It is merely a > mathematical way of representing the set of events in the Universe. > curvature is different from space time interval."
+   },
+   "after": "be9ffe4f14e56b19",
+   "date": 1151876429016
+  },
+  {
+   "type": "add",
+   "id": "f61143ef864633c3",
+   "item": {
+    "type": "markdown",
+    "id": "f61143ef864633c3",
+    "text": "For example  ds^2 = g_uv dx^a dx^b"
+   },
+   "after": "d9d6b5897e56c25e",
+   "date": 1151876429017
+  },
+  {
+   "type": "add",
+   "id": "979c9f3442166788",
+   "item": {
+    "type": "markdown",
+    "id": "979c9f3442166788",
+    "text": "the space time interval ds^2 stays same in any frame. However, curvature g_uv can be different."
+   },
+   "after": "f61143ef864633c3",
+   "date": 1151876429018
+  },
+  {
+   "type": "add",
+   "id": "285c9050c49c3199",
+   "item": {
+    "type": "markdown",
+    "id": "285c9050c49c3199",
+    "text": "Space-time is 'more real' of a concept than curvature. Almost any event in your life, has the space-time interval in any frame."
+   },
+   "after": "979c9f3442166788",
+   "date": 1151876429019
+  },
+  {
+   "type": "add",
+   "id": "11ee4a4cdf7a9923",
+   "item": {
+    "type": "markdown",
+    "id": "11ee4a4cdf7a9923",
+    "text": "Btw, most of this, is beyond me. Dr. Steven Calip can explain even better than i can."
+   },
+   "after": "285c9050c49c3199",
+   "date": 1151876429020
+  },
+  {
+   "type": "add",
+   "id": "db470874742c8777",
+   "item": {
+    "type": "markdown",
+    "id": "db470874742c8777",
+    "text": "-suresh"
+   },
+   "after": "11ee4a4cdf7a9923",
+   "date": 1151876429021
+  },
+  {
+   "type": "add",
+   "id": "bd63437f79cc68e0",
+   "item": {
+    "type": "markdown",
+    "id": "bd63437f79cc68e0",
+    "text": "---"
+   },
+   "after": "db470874742c8777",
+   "date": 1151876429022
+  },
+  {
+   "type": "add",
+   "id": "a9bcbc0114940fef",
+   "item": {
+    "type": "markdown",
+    "id": "a9bcbc0114940fef",
+    "text": "Many people say that visualizing 4 dimensions is impossible.  I disagree."
+   },
+   "after": "bd63437f79cc68e0",
+   "date": 1151876429023
+  },
+  {
+   "type": "add",
+   "id": "0e9e63f1742c5988",
+   "item": {
+    "type": "markdown",
+    "id": "0e9e63f1742c5988",
+    "text": "One simple way to vistualize the hypersphere of the univese is to realize that if you look far enough in any direction you are looking at the single point of the big bang.  Thus the entires surface of the furthest sphere of space is a single point.  If you contemplate this, you may be able to visualize a four dimentional hypersphere."
+   },
+   "after": "a9bcbc0114940fef",
+   "date": 1151876429024
+  },
+  {
+   "type": "add",
+   "id": "2aaa64e66ccac292",
+   "item": {
+    "type": "markdown",
+    "id": "2aaa64e66ccac292",
+    "text": "In QuantumEventTime the curvature is easily understandable.  Space is much life a fluid composed of ZPE which is energy from the early universe now being received (annilated) by mass, and propogated into the distant future."
+   },
+   "after": "0e9e63f1742c5988",
+   "date": 1151876429025
+  },
+  {
+   "type": "add",
+   "id": "f67a508dbdf2b50c",
+   "item": {
+    "type": "markdown",
+    "id": "f67a508dbdf2b50c",
+    "text": "To understand space curvature this way is simple, the earth. at the surface is annilating 32 feet of time and space every second.  Objects accelerate downward due to spacetime beneath them being lost to the distant future."
+   },
+   "after": "2aaa64e66ccac292",
+   "date": 1151876429026
+  },
+  {
+   "type": "add",
+   "id": "3f0d2ba74bf68006",
+   "item": {
+    "type": "markdown",
+    "id": "3f0d2ba74bf68006",
+    "text": "It is clear that gravity works like this and is not a force mediated by gravatrons or anything else.  When you accelerate in a car you feel the acceleration.  In a free fall (in a vacuum) you are weigthless and feel no forse of accelleration at all.  It is as though you are staying still while the space beneath you is annhilated to nothingness."
+   },
+   "after": "f67a508dbdf2b50c",
+   "date": 1151876429027
+  },
+  {
+   "type": "add",
+   "id": "f220a401c5aed57b",
+   "item": {
+    "type": "markdown",
+    "id": "f220a401c5aed57b",
+    "text": "This annilation of space is equivalent to the gravitational space curvature Einstein predicted.  The resurection of the space in the distant future is responsible for the expanding universe."
+   },
+   "after": "3f0d2ba74bf68006",
+   "date": 1151876429028
+  },
+  {
+   "type": "add",
+   "id": "03f0f77286f9bbd9",
+   "item": {
+    "type": "markdown",
+    "id": "03f0f77286f9bbd9",
+    "text": "---"
+   },
+   "after": "f220a401c5aed57b",
+   "date": 1151876429029
+  },
+  {
+   "type": "add",
+   "id": "538105d2b683c893",
+   "item": {
+    "type": "markdown",
+    "id": "538105d2b683c893",
+    "text": "Er... Pardon? You feel acceleration because of the resistance. In a car, you feel the acceleration of the car, as your body is resisting the acceleration of the car, as imparted to you via the car seat."
+   },
+   "after": "03f0f77286f9bbd9",
+   "date": 1151876429030
+  },
+  {
+   "type": "add",
+   "id": "a1400785c68a80cb",
+   "item": {
+    "type": "markdown",
+    "id": "a1400785c68a80cb",
+    "text": "In free fall, you feel nothing because there is no resistance to your travel."
+   },
+   "after": "538105d2b683c893",
+   "date": 1151876429031
+  },
+  {
+   "type": "add",
+   "id": "d967db44cb60f60d",
+   "item": {
+    "type": "markdown",
+    "id": "d967db44cb60f60d",
+    "text": "We feel gravity while standing on the surface of the earth as we are resisting travelling towards the 'gravitational center' of the earth at the speed of 32 feet per second."
+   },
+   "after": "a1400785c68a80cb",
+   "date": 1151876429032
+  },
+  {
+   "type": "add",
+   "id": "4132bc1cdd6d644e",
+   "item": {
+    "type": "markdown",
+    "id": "4132bc1cdd6d644e",
+    "text": "It is an event that would happen regardless of HOW. It takes resistance to the movement to provide that feeling."
+   },
+   "after": "d967db44cb60f60d",
+   "date": 1151876429033
+  },
+  {
+   "type": "add",
+   "id": "1b0d7c5fa9bbe459",
+   "item": {
+    "type": "markdown",
+    "id": "1b0d7c5fa9bbe459",
+    "text": "---"
+   },
+   "after": "4132bc1cdd6d644e",
+   "date": 1151876429034
+  },
+  {
+   "type": "add",
+   "id": "78afbdcd0f66b69b",
+   "item": {
+    "type": "markdown",
+    "id": "78afbdcd0f66b69b",
+    "text": "That is correct, sort of.  Another point those who believe in strange forces at a distance can make is the all the atoms of your body are being accelerated together, so you don't feel it.  I guess saying it is not a force because you don'r feel it is a little silly except that it may help some understand Einsteins interpretation of gravity as the shape of space it a world where gravitational acceleration is equivalent to inertial acceleration.  The floor is accelerating you relentlessly upward toward the stars futiley, as though space flowing into the planet earth, which in effect is exactly the case."
+   },
+   "after": "1b0d7c5fa9bbe459",
+   "date": 1151876429035
+  },
+  {
+   "type": "edit",
+   "id": "572db2dc7a2e124c",
+   "item": {
+    "type": "code",
+    "id": "572db2dc7a2e124c",
+    "text": "\"Jack Partridge\" <partridge@purple-pelmet.co.uk> wrote in message news:<kwCT9.14473$q67.3195@news-binary.blueyonder.co.uk>...\n> Hello there,\n>\n> New to this newsgroup. A bit surprised by all the animosity flying around in\n> all the posts. Hmm.\n>\n> Anyway, can anyone help me? I have been trying to work out whether\n> space-time curvature is absolute. It came up when reading the following in\n> Kip Thorne's book:\n>\n> \"... if we move reltive to each other ... the density of mass that you\n> measure will be different from the density I measure, and the pressure of\n> matter we measure will differ. Similarly, it turns out, the sum of the three\n> curvatures of space-time that you measure will be different from the sum\n> that I measure. However, you and I must each find that the sum of the\n> curvatures we measure is proportional to the density of mass we measure plus\n> three times the pressure we measure. In this sense, the Einstein field\n> equation is the same in every reference frame; it obeys Einstein's principle\n> of relativity.\"\n>\n> I know that space-time is a mathematical construct, a way to represent the\n> manifold of events: dimensions to measure co-ordinates with, to define\n> positions with to test theories with. But many people talk about curvature\n> of space-time as if it was reality, i.e. as if it was what space is actually\n> like.\n>\n> Can anyone help?"
+   },
+   "date": 1157378041000,
+   "author": "KenSchry",
+   "summary": "restoring page not converted in original port"
+  },
+  {
+   "type": "edit",
+   "id": "ed9c7060da590cd5",
+   "item": {
+    "type": "markdown",
+    "id": "ed9c7060da590cd5",
+    "text": "</pre> Hi Jack Partridge again - I started this thread. Thanks to everyone who > responded. > > Suresh Kumar: I like the idea of looking at the 'density of gravitons', but > gravitons are still hypothetical, and - correct me if I am wrong - are > force-mediators in quantum theory, which is at odds with GR. I think.</pre> True that gavitation has not been successfully quantized and that when one tries to quantize gravity, the peturbations are not renomalizable and the process introduces meaningless infinities that are really hard to get rid of. However, in fact, QED for EM waves is not mathematically correct, even though, it does produce observable results."
+   },
+   "date": 1157378041001
+  },
+  {
+   "type": "edit",
+   "id": "be9ffe4f14e56b19",
+   "item": {
+    "type": "code",
+    "id": "be9ffe4f14e56b19",
+    "text": "> I really like the idea of a malleable wire of fixed length representing the\n> invariant space-time vector, being twisted in curved space-time. But it\n> still leaves me wondering: 'if curvature is measured differently in\n> different frames, then space-time does not exist. It is merely a\n> mathematical way of representing the set of events in the Universe.\n>"
+   },
+   "date": 1157378041002
+  },
+  {
+   "type": "edit",
+   "id": "d9d6b5897e56c25e",
+   "item": {
+    "type": "markdown",
+    "id": "d9d6b5897e56c25e",
+    "text": "curvature is different from space time interval."
+   },
+   "date": 1157378041003
+  }
+ ]
+}

@@ -1,0 +1,2001 @@
+{
+ "title": "ConsensusByDefault",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "be3649d914705bdd",
+   "text": "## Definition"
+  },
+  {
+   "type": "markdown",
+   "id": "10a678bbaec5b0e3",
+   "text": "What is written is agreed upon until someone changes it."
+  },
+  {
+   "type": "markdown",
+   "id": "b711080bb2b0e971",
+   "text": "## Examples"
+  },
+  {
+   "type": "markdown",
+   "id": "c3ffdc96bd9846ff",
+   "text": "[[WikiCourtroom]] is an example."
+  },
+  {
+   "type": "markdown",
+   "id": "4c5a320b0285515e",
+   "text": "[[AnewGo]]'s [[NewLaw]] was an excellent version."
+  },
+  {
+   "type": "markdown",
+   "id": "cf147ccc421667e7",
+   "text": "## See Also"
+  },
+  {
+   "type": "markdown",
+   "id": "f447530357d547f6",
+   "text": "See: [[ConcensusByDefaultOnTrial]], [[ConsensusByDefaultProcedure]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ConsensusByDefault",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "10a678bbaec5b0e3",
+   "item": {
+    "type": "markdown",
+    "id": "10a678bbaec5b0e3",
+    "text": "Wiki seems to imply this idea, but the definition is: What is written is agreed upon until as such point in time you discuss it (which can become a declaration of disagreement), or change it to reflect a new agreement."
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "3dfed80ddaa49901",
+   "item": {
+    "type": "markdown",
+    "id": "3dfed80ddaa49901",
+    "text": "---"
+   },
+   "after": "10a678bbaec5b0e3",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "c3ffdc96bd9846ff",
+   "item": {
+    "type": "markdown",
+    "id": "c3ffdc96bd9846ff",
+    "text": "[[WikiCourtroom]] is an example."
+   },
+   "after": "3dfed80ddaa49901",
+   "date": 1151876422003
+  },
+  {
+   "type": "add",
+   "id": "f74e13b449ee77b3",
+   "item": {
+    "type": "markdown",
+    "id": "f74e13b449ee77b3",
+    "text": "---"
+   },
+   "after": "c3ffdc96bd9846ff",
+   "date": 1151876422004
+  },
+  {
+   "type": "add",
+   "id": "d89e6e6ff1a62d61",
+   "item": {
+    "type": "markdown",
+    "id": "d89e6e6ff1a62d61",
+    "text": "As long as there is no [[WikiWorldFlaming]], it's all good...... ok, I jest. It was pretty funny."
+   },
+   "after": "f74e13b449ee77b3",
+   "date": 1151876422005
+  },
+  {
+   "type": "add",
+   "id": "d292e55f92894c2b",
+   "item": {
+    "type": "markdown",
+    "id": "d292e55f92894c2b",
+    "text": "---"
+   },
+   "after": "d89e6e6ff1a62d61",
+   "date": 1151876422006
+  },
+  {
+   "type": "add",
+   "id": "ee91026cb04ecf6c",
+   "item": {
+    "type": "markdown",
+    "id": "ee91026cb04ecf6c",
+    "text": "=== Discussion"
+   },
+   "after": "d292e55f92894c2b",
+   "date": 1151876422007
+  },
+  {
+   "type": "add",
+   "id": "f612395903d73ad2",
+   "item": {
+    "type": "markdown",
+    "id": "f612395903d73ad2",
+    "text": "## ="
+   },
+   "after": "ee91026cb04ecf6c",
+   "date": 1151876422008
+  },
+  {
+   "type": "add",
+   "id": "5bde59adccefeb33",
+   "item": {
+    "type": "markdown",
+    "id": "5bde59adccefeb33",
+    "text": "Copied from [[NewMainMotions]]:"
+   },
+   "after": "f612395903d73ad2",
+   "date": 1151876422009
+  },
+  {
+   "type": "add",
+   "id": "bee0b35a1ffe49a4",
+   "item": {
+    "type": "markdown",
+    "id": "bee0b35a1ffe49a4",
+    "text": "I don't see this as workable in the vision I have built of [[AnewGo]]. If [[AnewGo]] is [[ConsensusByDefault]], then just ONE person proposing something makes it Law, until someone else decides to Protest. That is in essence [[ConsensusByDefault]]. However, since people have to agree with the Proposal for it to be enforced, this yields two effective checks on the [[ConsensusByDefault]]."
+   },
+   "after": "5bde59adccefeb33",
+   "date": 1151876422010
+  },
+  {
+   "type": "add",
+   "id": "10b0c432c483ecbb",
+   "item": {
+    "type": "markdown",
+    "id": "10b0c432c483ecbb",
+    "text": "For example, take a look at the [[AnewGoAct]]? Date Standardization (found on [[AnewGoCongress]], I think). People that agree with it, will use that format. Those that don't, won't."
+   },
+   "after": "bee0b35a1ffe49a4",
+   "date": 1151876422011
+  },
+  {
+   "type": "add",
+   "id": "a5d47b7f1d882b25",
+   "item": {
+    "type": "markdown",
+    "id": "a5d47b7f1d882b25",
+    "text": "People can enforce the Act (which has a simple majority of those that have bothered with it at this time) by editing all [[AnewGo]] pages with dates to the format. Those that don't want their dates in such a format can always edit the dates back."
+   },
+   "after": "10b0c432c483ecbb",
+   "date": 1151876422012
+  },
+  {
+   "type": "add",
+   "id": "4c5c9e059d71a664",
+   "item": {
+    "type": "markdown",
+    "id": "4c5c9e059d71a664",
+    "text": "[[ConsensusByDefault]], by those concerned."
+   },
+   "after": "a5d47b7f1d882b25",
+   "date": 1151876422013
+  },
+  {
+   "type": "add",
+   "id": "9bca748d9aafdb19",
+   "item": {
+    "type": "markdown",
+    "id": "9bca748d9aafdb19",
+    "text": "This will be the model that prevails until such a time that [[AnewGo]] formalizes an AnewGoPoliceForce? to enforce AnewGoActs? that are 'in force'. (For more on the concept of [[PoliceForce]], see [[PoliceForce]]. :-D)"
+   },
+   "after": "4c5c9e059d71a664",
+   "date": 1151876422014
+  },
+  {
+   "type": "add",
+   "id": "98765150127bbdad",
+   "item": {
+    "type": "markdown",
+    "id": "98765150127bbdad",
+    "text": "Now, if this isn't the understanding or personal visions other have, I now relinquish this page to them to present their comments. ;-)"
+   },
+   "after": "9bca748d9aafdb19",
+   "date": 1151876422015
+  },
+  {
+   "type": "add",
+   "id": "8ad8d337e41a8d75",
+   "item": {
+    "type": "markdown",
+    "id": "8ad8d337e41a8d75",
+    "text": "---StarPilot"
+   },
+   "after": "98765150127bbdad",
+   "date": 1151876422016
+  },
+  {
+   "type": "add",
+   "id": "67072eec604e97e1",
+   "item": {
+    "type": "markdown",
+    "id": "67072eec604e97e1",
+    "text": "Yes, I agree that if that is the meaning of [[ConsensusByDefault]] (anyone may declare something, and it becomes official policy unless undeclared), then [[NewMainMotions]] doesn't fit. One of the main points of the [[CongressionalProcedure]] that I was thinking of would be to make sure that nothing is considered official until AFTER it has been considered by the Congress. Another one was to limit the rate of introduction of new Resolutions, to ensure that everyone has time to keep track of everything. Both of these would be impossible if the meaning of [[ConsensusByDefault]] is what I put at the beginning of this paragraph."
+   },
+   "after": "8ad8d337e41a8d75",
+   "date": 1151876422017
+  },
+  {
+   "type": "add",
+   "id": "04b319c9cd4f8523",
+   "item": {
+    "type": "markdown",
+    "id": "04b319c9cd4f8523",
+    "text": "However, I think that if this is the case, a different system would be preferable to [[ConsensusByDefault]]. [[ConsensusByDefault]] would work for a small enough group, but if there were, say, 10,000 semi-active citizens, I bet no one would be able to keep up with the \"official\" policy of [[AnewGo]] (and hence the policy itself would become self-contradictory). For instance, imagine if 10% of the pages of the PortlandPatternRepository were \"official policy\". In this case, official policy would be contradictory."
+   },
+   "after": "67072eec604e97e1",
+   "date": 1151876422018
+  },
+  {
+   "type": "add",
+   "id": "73fd956502ee422b",
+   "item": {
+    "type": "markdown",
+    "id": "73fd956502ee422b",
+    "text": "Furthermore, I feel that making what any one person says immediately be \"official policy\" makes \"official policy\" much less weighty. I mean, if we issue an official proclamation, others would assume it is the work of two or three people, not of [[AnewGo]]. I feel that this would castrate the government."
+   },
+   "after": "04b319c9cd4f8523",
+   "date": 1151876422019
+  },
+  {
+   "type": "add",
+   "id": "dae5b2376d2cb8ce",
+   "item": {
+    "type": "markdown",
+    "id": "dae5b2376d2cb8ce",
+    "text": "Perhaps my views on this matter are extreme enough that I should not be a citizen. We'll see."
+   },
+   "after": "73fd956502ee422b",
+   "date": 1151876422020
+  },
+  {
+   "type": "add",
+   "id": "b069da58bbe2fbe6",
+   "item": {
+    "type": "markdown",
+    "id": "b069da58bbe2fbe6",
+    "text": "-- [[BayleShanks]]"
+   },
+   "after": "dae5b2376d2cb8ce",
+   "date": 1151876422021
+  },
+  {
+   "type": "add",
+   "id": "376e346b457168b6",
+   "item": {
+    "type": "markdown",
+    "id": "376e346b457168b6",
+    "text": "I think these are good points. Obviously as the population of [[AnewGo]] grows these rules of [[CollectiveIntelligence]] apply. The objective is now to make the transition into a more structured environment, learning by some of the spirit contained in the [[ConsensusByDefault]] experiment and phase of [[AnewGo]] history"
+   },
+   "after": "b069da58bbe2fbe6",
+   "date": 1151876422022
+  },
+  {
+   "type": "add",
+   "id": "f5c46ce620ed93cd",
+   "item": {
+    "type": "markdown",
+    "id": "f5c46ce620ed93cd",
+    "text": "-- [[PhillipBannigan]]"
+   },
+   "after": "376e346b457168b6",
+   "date": 1151876422023
+  },
+  {
+   "type": "add",
+   "id": "111ef5cda2c7ea6f",
+   "item": {
+    "type": "markdown",
+    "id": "111ef5cda2c7ea6f",
+    "text": "---"
+   },
+   "after": "f5c46ce620ed93cd",
+   "date": 1151876422024
+  },
+  {
+   "type": "add",
+   "id": "3536291a5aef6442",
+   "item": {
+    "type": "markdown",
+    "id": "3536291a5aef6442",
+    "text": "Roll eyes. So, Phillip employs [[ConsensusByDefault]] to remove the [[ConsensusByDefault]] clause from [[AnewGo]]? I reject that, file a protest, and put back [[ConsensusByDefault]]. :-D"
+   },
+   "after": "111ef5cda2c7ea6f",
+   "date": 1151876422025
+  },
+  {
+   "type": "add",
+   "id": "c58990442dc9007a",
+   "item": {
+    "type": "markdown",
+    "id": "c58990442dc9007a",
+    "text": "There is at best 10 people participating in [[AnewGo]]. Until [[AnewGo]] reaches a size where [[ConsensusByDefault]] doesn't work, you shouldn't worry about replacing it with something else."
+   },
+   "after": "3536291a5aef6442",
+   "date": 1151876422026
+  },
+  {
+   "type": "add",
+   "id": "2528d6d7cdbf51d0",
+   "item": {
+    "type": "markdown",
+    "id": "2528d6d7cdbf51d0",
+    "text": "Second, the main point that it takes the community PARTICIPATION to enforce ANYTHING means that [[AnewGo]] is still, and will always be, [[ConsensusByDefault]]. Unless we make an AnewGoPoliceForce which are the only ones allowed and responsible for enforcing AnewGoActs? Without that, the community is the only force there is, and the consensus of the community is what will be done, regardless of what [[PhillipBannigan]] or StarPilot or anyone else may say or declare."
+   },
+   "after": "c58990442dc9007a",
+   "date": 1151876422027
+  },
+  {
+   "type": "add",
+   "id": "3509f3bbf46602f3",
+   "item": {
+    "type": "markdown",
+    "id": "3509f3bbf46602f3",
+    "text": "If [[AnewGo]] truly grows and grows, then there will certainly be a day where a more formalized system will be beneficial when it is time to propose an Act to the general community for a general Agree/Disagree, or for protesting an existing Act. But until such a time passes, we shouldn't throw out the tools and procedures that have worked and continue to work at this time."
+   },
+   "after": "2528d6d7cdbf51d0",
+   "date": 1151876422028
+  },
+  {
+   "type": "add",
+   "id": "068d773d33b44fb8",
+   "item": {
+    "type": "markdown",
+    "id": "068d773d33b44fb8",
+    "text": "Right now, the only thing that works in [[AnewGo]] is [[ConsensusByDefault]]. And I suspect that in a virtual nation like this, it is the only thing that will ever work. There are no other forms of enforcement possible, after all, as the state of [[AnewGo]] cannot throw you in a jail, torture you, or garnish your wages, for instance. At best, the community can ignore a rogue, but wherein this is a digital medium, the rogue can acquire a new digital identity easily, and go back to participating and acting however they choose."
+   },
+   "after": "3509f3bbf46602f3",
+   "date": 1151876422029
+  },
+  {
+   "type": "add",
+   "id": "edf27561122d83ae",
+   "item": {
+    "type": "markdown",
+    "id": "edf27561122d83ae",
+    "text": "Formalizing the discussions, debates, and whatever else, and you will turn off people from participating."
+   },
+   "after": "068d773d33b44fb8",
+   "date": 1151876422030
+  },
+  {
+   "type": "add",
+   "id": "00cfe259b9006c59",
+   "item": {
+    "type": "markdown",
+    "id": "00cfe259b9006c59",
+    "text": "Items for you to consider. ;-)"
+   },
+   "after": "edf27561122d83ae",
+   "date": 1151876422031
+  },
+  {
+   "type": "add",
+   "id": "3e47dbcb3f78adaa",
+   "item": {
+    "type": "markdown",
+    "id": "3e47dbcb3f78adaa",
+    "text": "---StarPilot"
+   },
+   "after": "00cfe259b9006c59",
+   "date": 1151876422032
+  },
+  {
+   "type": "add",
+   "id": "53cdca8d9d377ebc",
+   "item": {
+    "type": "markdown",
+    "id": "53cdca8d9d377ebc",
+    "text": "I am in agreement with StarPilot. What I was doing may have been an over reaction to the importing of Robert's Rules into [[AnewGo]]. How much we adopt these procedures is up to us."
+   },
+   "after": "3e47dbcb3f78adaa",
+   "date": 1151876422033
+  },
+  {
+   "type": "add",
+   "id": "aeb787602f5155b9",
+   "item": {
+    "type": "markdown",
+    "id": "aeb787602f5155b9",
+    "text": "---PhillipBannigan"
+   },
+   "after": "53cdca8d9d377ebc",
+   "date": 1151876422034
+  },
+  {
+   "type": "add",
+   "id": "8ff80cc973a179f9",
+   "item": {
+    "type": "markdown",
+    "id": "8ff80cc973a179f9",
+    "text": "Just to note, I wasn't proposing that formal mechanisms be adopted for all discussion (I think wikis do that best). Just for actually passing Laws (although some discussion might take place as part of that process, I expect that for the most part the merits of the Resolutions being discussed would be debated outside of and perhaps prior to the formal process, in wiki style)."
+   },
+   "after": "aeb787602f5155b9",
+   "date": 1151876422035
+  },
+  {
+   "type": "add",
+   "id": "467227ecc358cc0c",
+   "item": {
+    "type": "markdown",
+    "id": "467227ecc358cc0c",
+    "text": "I feel that the community will reach the point where this is needed quite soon, or perhaps it has already done so -- I am uncomfortable with the idea that a new Law may go into effect at any time in an organization that I belong to without prior warning."
+   },
+   "after": "8ff80cc973a179f9",
+   "date": 1151876422036
+  },
+  {
+   "type": "add",
+   "id": "c29b63edbaf781f7",
+   "item": {
+    "type": "markdown",
+    "id": "c29b63edbaf781f7",
+    "text": "I think it's very possible that the [[RobertsRules]] based structures I was thinking about are not the best way to run a very small group. I was just thinking aloud about scalable methods of legislation. Certainly, starting with [[RobertsRules]] and working backwards (as I was), you have a long way to go before you reach simplicity."
+   },
+   "after": "467227ecc358cc0c",
+   "date": 1151876422037
+  },
+  {
+   "type": "add",
+   "id": "e9625a9088fa8d07",
+   "item": {
+    "type": "markdown",
+    "id": "e9625a9088fa8d07",
+    "text": "Abstracting from what I liked about that structure, I believe that we need:"
+   },
+   "after": "c29b63edbaf781f7",
+   "date": 1151876422038
+  },
+  {
+   "type": "add",
+   "id": "25d3d06132cafd8b",
+   "item": {
+    "type": "markdown",
+    "id": "25d3d06132cafd8b",
+    "text": "- a central clearinghouse where any citizen can see the current state of the Law (I believe [[AnewGoLaw]] already does this)."
+   },
+   "after": "e9625a9088fa8d07",
+   "date": 1151876422039
+  },
+  {
+   "type": "add",
+   "id": "3e9d1822375041d2",
+   "item": {
+    "type": "markdown",
+    "id": "3e9d1822375041d2",
+    "text": "*** Isn't that what [[AnewGoCongress]] is for? :-) We do need a better way to simply FIND where the act originated. There seems to be two places such things are listed. So, this leads me to believe we need to formalize the matter slightly more then as currently done. Looking at our history of functionality so far, it seems that giving serious Acts their own page, is best. * some sort of [[CommentPeriod]] to give warning and a chance for debate before changes in the Law. *** The problem is always the period you have to give. A day? A week? A month? A year? No matter however long you give, if your group is big enough, it will not have been as long as was needed for everyone to have a chance to view it, think about it, reply and or vote. * a central clearinghouse where all changes in the midst of the [[CommentPeriod]] are listed. I've started the page [[ProposedLaw]] for this. ***Comments on new Acts (or existing Acts), belong with the Act itself. Such as what happened with [[NewLaw]] itself. * (later on) a way of throttling the [[ProposedLaw]] so that as the community grows, everyone still has time to consider all the relevant [[ProposedLaw]]. * (later on, maybe) discourse management/meta-discourse rules for modifying the status of proposals in [[ProposedLaw]] ***This is already addressed in [[AnewGo]]. Anyone can discuss any Act, before, during, or after. If they feel that the Act is incorrect, they can file a protest against the Act with [[AnewGoCourt]], bringing the matter to the attention of a (hopefully) larger group of [[AnewGo]] members."
+   },
+   "after": "25d3d06132cafd8b",
+   "date": 1151876422040
+  },
+  {
+   "type": "add",
+   "id": "d4664890a9186bbe",
+   "item": {
+    "type": "markdown",
+    "id": "d4664890a9186bbe",
+    "text": "This way everyone knows what the law is, and it does not change so suddenly. Furthermore, the Law gains additional legitimacy because you know if something is Law, people actually like it (and know it====)."
+   },
+   "after": "3e9d1822375041d2",
+   "date": 1151876422041
+  },
+  {
+   "type": "add",
+   "id": "17d20971b82e76b6",
+   "item": {
+    "type": "markdown",
+    "id": "17d20971b82e76b6",
+    "text": "## =="
+   },
+   "after": "d4664890a9186bbe",
+   "date": 1151876422042
+  },
+  {
+   "type": "add",
+   "id": "3128aaae20809058",
+   "item": {
+    "type": "markdown",
+    "id": "3128aaae20809058",
+    "text": "- If people don't know they law, they won't follow it. If they don't agree with it, they won't follow it. Simple enough, and a reflection of how things work generally in the real world."
+   },
+   "after": "17d20971b82e76b6",
+   "date": 1151876422043
+  },
+  {
+   "type": "add",
+   "id": "7244d5271acb8377",
+   "item": {
+    "type": "markdown",
+    "id": "7244d5271acb8377",
+    "text": "Such a structure (or even the [[RobertsRules]] based one) can be run with [[ConsensusByDefault]] or with another voting procedure. Of course some structures are more amenable to some voting procedures than others, but I think you can arbitrarily mix and match in principal."
+   },
+   "after": "3128aaae20809058",
+   "date": 1151876422044
+  },
+  {
+   "type": "add",
+   "id": "b1dfb39e8a8c1c6a",
+   "item": {
+    "type": "markdown",
+    "id": "b1dfb39e8a8c1c6a",
+    "text": "As for whether [[ConsensusByDefault]] being the only possible way to run a virtual nation: non-profit lobbying organizations and most large multinationals cannot throw people in jail, torture them, or garnish their wages (except those of their own workers). Yet they can have a large impact, and do not have problems with individual untracable rouges messing with their policy. And they do not run by [[ConsensusByDefault]]. I think there is no reason to believe that [[ConsensusByDefault]] is our only option."
+   },
+   "after": "7244d5271acb8377",
+   "date": 1151876422045
+  },
+  {
+   "type": "add",
+   "id": "e584b935da42df4c",
+   "item": {
+    "type": "markdown",
+    "id": "e584b935da42df4c",
+    "text": "-- [[BayleShanks]]"
+   },
+   "after": "b1dfb39e8a8c1c6a",
+   "date": 1151876422046
+  },
+  {
+   "type": "add",
+   "id": "f71c932cb91eb6f7",
+   "item": {
+    "type": "markdown",
+    "id": "f71c932cb91eb6f7",
+    "text": "What you are overlooking, Bayle, is the fact that large multinationals and non-profit organizations are not open to all members. They are stratified oligraphies. The common member cannot initiate any policy or practice they want to, and have it immediately gain the force of the community behind it. I cannot, for instance, fire Steve Jobs or enforce a call for a vote of confidence in having him as CEO for Apple, even if I work for Apple. Can you, as a member of the Salvation Army, get their top cat out? Or make policy for them? No. You have to be one of the elite to do so. Here, every member has the same powers to propose, refine, protest, enforce, or ignore. If you can use a computer and access [[AnewGo]], you are equal to anyone else that can."
+   },
+   "after": "e584b935da42df4c",
+   "date": 1151876422047
+  },
+  {
+   "type": "add",
+   "id": "1819e914aae7c88c",
+   "item": {
+    "type": "markdown",
+    "id": "1819e914aae7c88c",
+    "text": "That is the difference."
+   },
+   "after": "f71c932cb91eb6f7",
+   "date": 1151876422048
+  },
+  {
+   "type": "add",
+   "id": "06e2465f51866f55",
+   "item": {
+    "type": "markdown",
+    "id": "06e2465f51866f55",
+    "text": "As I've said, in time, if/when [[AnewGo]] grows larger so that we need to better formalize the processes for proposing new AnewGoActs, then we shall do so. It does not hurt to compare and discuss it now. Just don't expect anyone but you, at this time, to follow it. Remember, the whole thing is truly an good example of [[ConsensusByDefault]]."
+   },
+   "after": "1819e914aae7c88c",
+   "date": 1151876422049
+  },
+  {
+   "type": "add",
+   "id": "7767e6ed428da9e3",
+   "item": {
+    "type": "markdown",
+    "id": "7767e6ed428da9e3",
+    "text": "---StarPilot"
+   },
+   "after": "06e2465f51866f55",
+   "date": 1151876422050
+  },
+  {
+   "type": "add",
+   "id": "00b6d28867f87258",
+   "item": {
+    "type": "markdown",
+    "id": "00b6d28867f87258",
+    "text": "1) *What you are overlooking, Bayle, is the fact that large multinationals and non-profit organizations are not open to all members.*"
+   },
+   "after": "7767e6ed428da9e3",
+   "date": 1151876422051
+  },
+  {
+   "type": "add",
+   "id": "5a2f1d31a1073caa",
+   "item": {
+    "type": "markdown",
+    "id": "5a2f1d31a1073caa",
+    "text": "2) *Can you, as a member of the Salvation Army, get their top cat out? Or make policy for them? No. You have to be one of the elite to do so.*"
+   },
+   "after": "00b6d28867f87258",
+   "date": 1151876422052
+  },
+  {
+   "type": "add",
+   "id": "2b481af337d13af2",
+   "item": {
+    "type": "markdown",
+    "id": "2b481af337d13af2",
+    "text": "3) *The common member cannot initiate any policy or practice they want to, and have it immediately gain the force of the community behind it.*"
+   },
+   "after": "5a2f1d31a1073caa",
+   "date": 1151876422053
+  },
+  {
+   "type": "add",
+   "id": "e289b0f74f01b063",
+   "item": {
+    "type": "markdown",
+    "id": "e289b0f74f01b063",
+    "text": "These are all separate things. I hold that only #3 is a crippling restriction on [[AnewGo]]. I think #1 is totally achievable. #2 might be achievable, or at least a close approximation of it. I don't think it is possible for each member to have equal power in fact (because some members will be more trusted by the others). In most democracies, they already have the same power under the law. So I think #2 is an ideal or continuum, and I think we can do better than existing organizations."
+   },
+   "after": "2b481af337d13af2",
+   "date": 1151876422054
+  },
+  {
+   "type": "add",
+   "id": "a9bac08277c1d811",
+   "item": {
+    "type": "markdown",
+    "id": "a9bac08277c1d811",
+    "text": "*It does not hurt to compare and discuss it now. Just don't expect anyone but you, at this time, to follow it.*"
+   },
+   "after": "e289b0f74f01b063",
+   "date": 1151876422055
+  },
+  {
+   "type": "add",
+   "id": "103e056cd26cd70b",
+   "item": {
+    "type": "markdown",
+    "id": "103e056cd26cd70b",
+    "text": "We'll see if I can convince the community, then==== I'm about to change me proposal on [[CommentPeriod]]."
+   },
+   "after": "a9bac08277c1d811",
+   "date": 1151876422056
+  },
+  {
+   "type": "add",
+   "id": "a1813ea2ff96df8d",
+   "item": {
+    "type": "markdown",
+    "id": "a1813ea2ff96df8d",
+    "text": "## =="
+   },
+   "after": "103e056cd26cd70b",
+   "date": 1151876422057
+  },
+  {
+   "type": "add",
+   "id": "f7e2b0a2beaf8c32",
+   "item": {
+    "type": "markdown",
+    "id": "f7e2b0a2beaf8c32",
+    "text": "-- [[BayleShanks]]"
+   },
+   "after": "a1813ea2ff96df8d",
+   "date": 1151876422058
+  },
+  {
+   "type": "add",
+   "id": "fca4dc34d3798dff",
+   "item": {
+    "type": "markdown",
+    "id": "fca4dc34d3798dff",
+    "text": "---"
+   },
+   "after": "f7e2b0a2beaf8c32",
+   "date": 1151876422059
+  },
+  {
+   "type": "add",
+   "id": "d686315ae90056e1",
+   "item": {
+    "type": "markdown",
+    "id": "d686315ae90056e1",
+    "text": "Organizations are generally ineffective.  Consensus by default is intended to promote action rather than inaction in groups of any size.  Norms are needed in any real decision process where consensus by default fails."
+   },
+   "after": "fca4dc34d3798dff",
+   "date": 1151876422060
+  },
+  {
+   "type": "add",
+   "id": "bf317e6d96fcabd5",
+   "item": {
+    "type": "markdown",
+    "id": "bf317e6d96fcabd5",
+    "text": "For example, if you question someones decision, with respect to our rights and responsibilities, you can request a second opinion to see it anyone agrees or disagrees.  If no one replies, say within some [[CommentPeriod]] perhaps that may depend on the context (local group norm), the decision is unsupported.  It is not vetoed, but no shared resources should be applied to it until it is accepted or rejected."
+   },
+   "after": "d686315ae90056e1",
+   "date": 1151876422061
+  },
+  {
+   "type": "add",
+   "id": "ad6f5f9128cffcc0",
+   "item": {
+    "type": "markdown",
+    "id": "ad6f5f9128cffcc0",
+    "text": "What we need for group decision processes should be based of best practices in group decision support systems.  We cannot just make something up off the top of our head and expect it will work well.  30 years of group systems research had proven to me that collaboration is hard, and if you expect it to work, you much meet all the requirements of [[CollectiveIntelligence]]."
+   },
+   "after": "bf317e6d96fcabd5",
+   "date": 1151876422062
+  },
+  {
+   "type": "add",
+   "id": "4b1d96762203679e",
+   "item": {
+    "type": "markdown",
+    "id": "4b1d96762203679e",
+    "text": "At this point we are better off letting each court set its own norms and NOT try to enforce any specific norms.  At the same time we should research the best pracices in group decision support and perhaps do trials of our own.  Roberts rules of order have never worked well on line, but some ideas used do come from there."
+   },
+   "after": "ad6f5f9128cffcc0",
+   "date": 1151876422063
+  },
+  {
+   "type": "add",
+   "id": "be7d8d2007b4470c",
+   "item": {
+    "type": "markdown",
+    "id": "be7d8d2007b4470c",
+    "text": "Our first need is to identify DecisionObjects by some naming conventions.  So far we have CourtRooms and are struggling to define a congress with [[ProposedLaw]] and [[CategoryAnewGoProposedAct]].  We don't want to make it complicated.  It should be okay for someone to speak at the wrong place at the wrong time and easy for someone to fix it to comply with group norms.  Inflexibility is the main detrement of most decision methodologies.  Large groups must be broken down into smaller \"committies\" and employ one on one relsolution within those groups.  Objective criteria must be established.  There must be clear assignment of responsibilities in a timeline of deliverables.  If all that is accomplished, only then, is there a reasonable expectation for group success."
+   },
+   "after": "4b1d96762203679e",
+   "date": 1151876422064
+  },
+  {
+   "type": "add",
+   "id": "9b7fba069c16f898",
+   "item": {
+    "type": "markdown",
+    "id": "9b7fba069c16f898",
+    "text": "The basic process is identifying, organizing and resolving issues.  Suppose we declare an issue by using a [[WikiWord]] defining the issue, such as DeclaringIssueIssue?"
+   },
+   "after": "be7d8d2007b4470c",
+   "date": 1151876422065
+  },
+  {
+   "type": "add",
+   "id": "a5e8f72a6a29c848",
+   "item": {
+    "type": "markdown",
+    "id": "a5e8f72a6a29c848",
+    "text": "-- [[JimScarver]]"
+   },
+   "after": "9b7fba069c16f898",
+   "date": 1151876422066
+  },
+  {
+   "type": "add",
+   "id": "cf147ccc421667e7",
+   "item": {
+    "type": "markdown",
+    "id": "cf147ccc421667e7",
+    "text": "See [[ConcensusByDefaultOnTrial]]"
+   },
+   "after": "a5e8f72a6a29c848",
+   "date": 1151876422067
+  },
+  {
+   "type": "add",
+   "id": "be3649d914705bdd",
+   "item": {
+    "type": "markdown",
+    "id": "be3649d914705bdd",
+    "text": "## Definition"
+   },
+   "date": 1152915690000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "d292e55f92894c2b",
+   "item": {
+    "type": "markdown",
+    "id": "d292e55f92894c2b",
+    "text": "## Discussion"
+   },
+   "date": 1152915690001
+  },
+  {
+   "type": "edit",
+   "id": "ee91026cb04ecf6c",
+   "item": {
+    "type": "markdown",
+    "id": "ee91026cb04ecf6c",
+    "text": "### Can this work?"
+   },
+   "date": 1152915690002
+  },
+  {
+   "type": "remove",
+   "id": "f612395903d73ad2",
+   "date": 1152915690003
+  },
+  {
+   "type": "edit",
+   "id": "10b0c432c483ecbb",
+   "item": {
+    "type": "markdown",
+    "id": "10b0c432c483ecbb",
+    "text": "For example, take a look at the [[AnewGoAct]] Date Standardization (found on [[AnewGoCongress]], I think). People that agree with it, will use that format. Those that don't, won't."
+   },
+   "date": 1152915690004
+  },
+  {
+   "type": "edit",
+   "id": "9bca748d9aafdb19",
+   "item": {
+    "type": "markdown",
+    "id": "9bca748d9aafdb19",
+    "text": "This will be the model that prevails until such a time that [[AnewGo]] formalizes an AnewGoPoliceForce to enforce AnewGoActs that are 'in force'. (For more on the concept of [[PoliceForce]], see [[PoliceForce]]. :-D)"
+   },
+   "date": 1152915690005
+  },
+  {
+   "type": "edit",
+   "id": "111ef5cda2c7ea6f",
+   "item": {
+    "type": "markdown",
+    "id": "111ef5cda2c7ea6f",
+    "text": "### [[ConsensusByDefault]] in action"
+   },
+   "date": 1152915690006
+  },
+  {
+   "type": "edit",
+   "id": "aeb787602f5155b9",
+   "item": {
+    "type": "markdown",
+    "id": "aeb787602f5155b9",
+    "text": "---[[PhillipBannigan]]"
+   },
+   "date": 1152915690007
+  },
+  {
+   "type": "add",
+   "id": "5784896f6f34e34a",
+   "item": {
+    "type": "markdown",
+    "id": "5784896f6f34e34a",
+    "text": "### Future Needs"
+   },
+   "after": "aeb787602f5155b9",
+   "date": 1152915690008
+  },
+  {
+   "type": "edit",
+   "id": "3e9d1822375041d2",
+   "item": {
+    "type": "markdown",
+    "id": "3e9d1822375041d2",
+    "text": "> *'*Isn't that what [[AnewGoCongress]] is for? :-) We do need a better way to simply FIND where the act originated. There seems to be two places such things are listed. So, this leads me to believe we need to formalize the matter slightly more then as currently done. Looking at our history of functionality so far, it seems that giving serious Acts their own page, is best.\n- some sort of [[CommentPeriod]] to give warning and a chance for debate before changes in the Law."
+   },
+   "date": 1152915690009
+  },
+  {
+   "type": "edit",
+   "id": "d4664890a9186bbe",
+   "item": {
+    "type": "markdown",
+    "id": "d4664890a9186bbe",
+    "text": "> *'*The problem is always the period you have to give. A day? A week? A month? A year? No matter however long you give, if your group is big enough, it will not have been as long as was needed for everyone to have a chance to view it, think about it, reply and or vote."
+   },
+   "date": 1152915690010
+  },
+  {
+   "type": "edit",
+   "id": "17d20971b82e76b6",
+   "item": {
+    "type": "markdown",
+    "id": "17d20971b82e76b6",
+    "text": "- a central clearinghouse where all changes in the midst of the [[CommentPeriod]] are listed. I've started the page [[ProposedLaw]] for this."
+   },
+   "date": 1152915690011
+  },
+  {
+   "type": "add",
+   "id": "4b78bdcce559f4ae",
+   "item": {
+    "type": "markdown",
+    "id": "4b78bdcce559f4ae",
+    "text": "> *'*Comments on new Acts (or existing Acts), belong with the Act itself. Such as what happened with [[NewLaw]] itself."
+   },
+   "after": "17d20971b82e76b6",
+   "date": 1152915690012
+  },
+  {
+   "type": "add",
+   "id": "b9f71ba1c89d4ecf",
+   "item": {
+    "type": "markdown",
+    "id": "b9f71ba1c89d4ecf",
+    "text": "- (later on) a way of throttling the [[ProposedLaw]] so that as the community grows, everyone still has time to consider all the relevant [[ProposedLaw]]."
+   },
+   "after": "4b78bdcce559f4ae",
+   "date": 1152915690013
+  },
+  {
+   "type": "add",
+   "id": "2eb6082b6fb9680a",
+   "item": {
+    "type": "markdown",
+    "id": "2eb6082b6fb9680a",
+    "text": "- (later on, maybe) discourse management/meta-discourse rules for modifying the status of proposals in [[ProposedLaw]]"
+   },
+   "after": "b9f71ba1c89d4ecf",
+   "date": 1152915690014
+  },
+  {
+   "type": "add",
+   "id": "a8b1fcf375d2916c",
+   "item": {
+    "type": "markdown",
+    "id": "a8b1fcf375d2916c",
+    "text": "> *'*This is already addressed in [[AnewGo]]. Anyone can discuss any Act, before, during, or after. If they feel that the Act is incorrect, they can file a protest against the Act with [[AnewGoCourt]], bringing the matter to the attention of a (hopefully) larger group of [[AnewGo]] members."
+   },
+   "after": "2eb6082b6fb9680a",
+   "date": 1152915690015
+  },
+  {
+   "type": "add",
+   "id": "6cde0dd59e7f19ed",
+   "item": {
+    "type": "markdown",
+    "id": "6cde0dd59e7f19ed",
+    "text": "This way everyone knows what the law is, and it does not change so suddenly. Furthermore, the Law gains additional legitimacy because you know if something is Law, people actually like it (and know it)."
+   },
+   "after": "a8b1fcf375d2916c",
+   "date": 1152915690016
+  },
+  {
+   "type": "add",
+   "id": "e4d0def2d8a72951",
+   "item": {
+    "type": "markdown",
+    "id": "e4d0def2d8a72951",
+    "text": "### But they aren't all access"
+   },
+   "after": "e584b935da42df4c",
+   "date": 1152915690017
+  },
+  {
+   "type": "add",
+   "id": "da50f7aa984b28f2",
+   "item": {
+    "type": "markdown",
+    "id": "da50f7aa984b28f2",
+    "text": "### Addressing the points"
+   },
+   "after": "7767e6ed428da9e3",
+   "date": 1152915690018
+  },
+  {
+   "type": "edit",
+   "id": "a9bac08277c1d811",
+   "item": {
+    "type": "markdown",
+    "id": "a9bac08277c1d811",
+    "text": "4) *It does not hurt to compare and discuss it now. Just don't expect anyone but you, at this time, to follow it.*"
+   },
+   "date": 1152915690019
+  },
+  {
+   "type": "edit",
+   "id": "103e056cd26cd70b",
+   "item": {
+    "type": "markdown",
+    "id": "103e056cd26cd70b",
+    "text": "We'll see if I can convince the community, then. I'm about to change me proposal on [[CommentPeriod]]."
+   },
+   "date": 1152915690020
+  },
+  {
+   "type": "remove",
+   "id": "a1813ea2ff96df8d",
+   "date": 1152915690021
+  },
+  {
+   "type": "edit",
+   "id": "fca4dc34d3798dff",
+   "item": {
+    "type": "markdown",
+    "id": "fca4dc34d3798dff",
+    "text": "### [[ConsensusByDefault]] promotes action"
+   },
+   "date": 1152915690022
+  },
+  {
+   "type": "edit",
+   "id": "be7d8d2007b4470c",
+   "item": {
+    "type": "markdown",
+    "id": "be7d8d2007b4470c",
+    "text": "Our first need is to identify DecisionObjects by some naming conventions.  So far we have CourtRooms and are struggling to define a congress with [[ProposedLaw]] and [[CategoryAnewGoProposedAct]].  We don't want to make it complicated.  It should be okay for someone to speak at the wrong place at the wrong time and easy for someone to fix it to comply with group norms.  Inflexibility is the main detrement of most decision methodologies.  Large groups must be broken down into smaller \"committies\" and employ one on one resolution within those groups.  Objective criteria must be established.  There must be clear assignment of responsibilities in a timeline of deliverables.  If all that is accomplished, only then, is there a reasonable expectation for group success."
+   },
+   "date": 1152915690023
+  },
+  {
+   "type": "edit",
+   "id": "cf147ccc421667e7",
+   "item": {
+    "type": "markdown",
+    "id": "cf147ccc421667e7",
+    "text": "## See Also"
+   },
+   "date": 1152915690024
+  },
+  {
+   "type": "add",
+   "id": "f447530357d547f6",
+   "item": {
+    "type": "markdown",
+    "id": "f447530357d547f6",
+    "text": "See: [[ConcensusByDefaultOnTrial]]"
+   },
+   "after": "cf147ccc421667e7",
+   "date": 1152915690025
+  },
+  {
+   "type": "remove",
+   "id": "f74e13b449ee77b3",
+   "date": 1154164148000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "remove",
+   "id": "d89e6e6ff1a62d61",
+   "date": 1154164148001
+  },
+  {
+   "type": "remove",
+   "id": "d292e55f92894c2b",
+   "date": 1154164148002
+  },
+  {
+   "type": "remove",
+   "id": "ee91026cb04ecf6c",
+   "date": 1154164148003
+  },
+  {
+   "type": "remove",
+   "id": "5bde59adccefeb33",
+   "date": 1154164148004
+  },
+  {
+   "type": "remove",
+   "id": "bee0b35a1ffe49a4",
+   "date": 1154164148005
+  },
+  {
+   "type": "remove",
+   "id": "10b0c432c483ecbb",
+   "date": 1154164148006
+  },
+  {
+   "type": "remove",
+   "id": "a5d47b7f1d882b25",
+   "date": 1154164148007
+  },
+  {
+   "type": "remove",
+   "id": "4c5c9e059d71a664",
+   "date": 1154164148008
+  },
+  {
+   "type": "remove",
+   "id": "9bca748d9aafdb19",
+   "date": 1154164148009
+  },
+  {
+   "type": "remove",
+   "id": "98765150127bbdad",
+   "date": 1154164148010
+  },
+  {
+   "type": "remove",
+   "id": "8ad8d337e41a8d75",
+   "date": 1154164148011
+  },
+  {
+   "type": "remove",
+   "id": "67072eec604e97e1",
+   "date": 1154164148012
+  },
+  {
+   "type": "remove",
+   "id": "04b319c9cd4f8523",
+   "date": 1154164148013
+  },
+  {
+   "type": "remove",
+   "id": "73fd956502ee422b",
+   "date": 1154164148014
+  },
+  {
+   "type": "remove",
+   "id": "dae5b2376d2cb8ce",
+   "date": 1154164148015
+  },
+  {
+   "type": "remove",
+   "id": "b069da58bbe2fbe6",
+   "date": 1154164148016
+  },
+  {
+   "type": "remove",
+   "id": "376e346b457168b6",
+   "date": 1154164148017
+  },
+  {
+   "type": "remove",
+   "id": "f5c46ce620ed93cd",
+   "date": 1154164148018
+  },
+  {
+   "type": "remove",
+   "id": "111ef5cda2c7ea6f",
+   "date": 1154164148019
+  },
+  {
+   "type": "remove",
+   "id": "3536291a5aef6442",
+   "date": 1154164148020
+  },
+  {
+   "type": "remove",
+   "id": "c58990442dc9007a",
+   "date": 1154164148021
+  },
+  {
+   "type": "remove",
+   "id": "2528d6d7cdbf51d0",
+   "date": 1154164148022
+  },
+  {
+   "type": "remove",
+   "id": "3509f3bbf46602f3",
+   "date": 1154164148023
+  },
+  {
+   "type": "remove",
+   "id": "068d773d33b44fb8",
+   "date": 1154164148024
+  },
+  {
+   "type": "remove",
+   "id": "edf27561122d83ae",
+   "date": 1154164148025
+  },
+  {
+   "type": "remove",
+   "id": "00cfe259b9006c59",
+   "date": 1154164148026
+  },
+  {
+   "type": "remove",
+   "id": "3e47dbcb3f78adaa",
+   "date": 1154164148027
+  },
+  {
+   "type": "remove",
+   "id": "53cdca8d9d377ebc",
+   "date": 1154164148028
+  },
+  {
+   "type": "remove",
+   "id": "aeb787602f5155b9",
+   "date": 1154164148029
+  },
+  {
+   "type": "remove",
+   "id": "5784896f6f34e34a",
+   "date": 1154164148030
+  },
+  {
+   "type": "remove",
+   "id": "8ff80cc973a179f9",
+   "date": 1154164148031
+  },
+  {
+   "type": "remove",
+   "id": "467227ecc358cc0c",
+   "date": 1154164148032
+  },
+  {
+   "type": "remove",
+   "id": "c29b63edbaf781f7",
+   "date": 1154164148033
+  },
+  {
+   "type": "remove",
+   "id": "e9625a9088fa8d07",
+   "date": 1154164148034
+  },
+  {
+   "type": "remove",
+   "id": "25d3d06132cafd8b",
+   "date": 1154164148035
+  },
+  {
+   "type": "remove",
+   "id": "3e9d1822375041d2",
+   "date": 1154164148036
+  },
+  {
+   "type": "remove",
+   "id": "d4664890a9186bbe",
+   "date": 1154164148037
+  },
+  {
+   "type": "remove",
+   "id": "17d20971b82e76b6",
+   "date": 1154164148038
+  },
+  {
+   "type": "remove",
+   "id": "4b78bdcce559f4ae",
+   "date": 1154164148039
+  },
+  {
+   "type": "remove",
+   "id": "b9f71ba1c89d4ecf",
+   "date": 1154164148040
+  },
+  {
+   "type": "remove",
+   "id": "2eb6082b6fb9680a",
+   "date": 1154164148041
+  },
+  {
+   "type": "remove",
+   "id": "a8b1fcf375d2916c",
+   "date": 1154164148042
+  },
+  {
+   "type": "remove",
+   "id": "6cde0dd59e7f19ed",
+   "date": 1154164148043
+  },
+  {
+   "type": "remove",
+   "id": "3128aaae20809058",
+   "date": 1154164148044
+  },
+  {
+   "type": "remove",
+   "id": "7244d5271acb8377",
+   "date": 1154164148045
+  },
+  {
+   "type": "remove",
+   "id": "b1dfb39e8a8c1c6a",
+   "date": 1154164148046
+  },
+  {
+   "type": "remove",
+   "id": "e584b935da42df4c",
+   "date": 1154164148047
+  },
+  {
+   "type": "remove",
+   "id": "e4d0def2d8a72951",
+   "date": 1154164148048
+  },
+  {
+   "type": "remove",
+   "id": "f71c932cb91eb6f7",
+   "date": 1154164148049
+  },
+  {
+   "type": "remove",
+   "id": "1819e914aae7c88c",
+   "date": 1154164148050
+  },
+  {
+   "type": "remove",
+   "id": "06e2465f51866f55",
+   "date": 1154164148051
+  },
+  {
+   "type": "remove",
+   "id": "7767e6ed428da9e3",
+   "date": 1154164148052
+  },
+  {
+   "type": "remove",
+   "id": "da50f7aa984b28f2",
+   "date": 1154164148053
+  },
+  {
+   "type": "remove",
+   "id": "00b6d28867f87258",
+   "date": 1154164148054
+  },
+  {
+   "type": "remove",
+   "id": "5a2f1d31a1073caa",
+   "date": 1154164148055
+  },
+  {
+   "type": "remove",
+   "id": "2b481af337d13af2",
+   "date": 1154164148056
+  },
+  {
+   "type": "remove",
+   "id": "e289b0f74f01b063",
+   "date": 1154164148057
+  },
+  {
+   "type": "remove",
+   "id": "a9bac08277c1d811",
+   "date": 1154164148058
+  },
+  {
+   "type": "remove",
+   "id": "103e056cd26cd70b",
+   "date": 1154164148059
+  },
+  {
+   "type": "remove",
+   "id": "f7e2b0a2beaf8c32",
+   "date": 1154164148060
+  },
+  {
+   "type": "remove",
+   "id": "fca4dc34d3798dff",
+   "date": 1154164148061
+  },
+  {
+   "type": "remove",
+   "id": "d686315ae90056e1",
+   "date": 1154164148062
+  },
+  {
+   "type": "remove",
+   "id": "bf317e6d96fcabd5",
+   "date": 1154164148063
+  },
+  {
+   "type": "remove",
+   "id": "ad6f5f9128cffcc0",
+   "date": 1154164148064
+  },
+  {
+   "type": "remove",
+   "id": "4b1d96762203679e",
+   "date": 1154164148065
+  },
+  {
+   "type": "remove",
+   "id": "be7d8d2007b4470c",
+   "date": 1154164148066
+  },
+  {
+   "type": "remove",
+   "id": "9b7fba069c16f898",
+   "date": 1154164148067
+  },
+  {
+   "type": "remove",
+   "id": "a5e8f72a6a29c848",
+   "date": 1154164148068
+  },
+  {
+   "type": "edit",
+   "id": "10a678bbaec5b0e3",
+   "item": {
+    "type": "markdown",
+    "id": "10a678bbaec5b0e3",
+    "text": "What is written is agreed upon until someone discusses it.  ."
+   },
+   "date": 1154170712000,
+   "author": "Alle van Meeteren",
+   "summary": "/* Definition */"
+  },
+  {
+   "type": "add",
+   "id": "b711080bb2b0e971",
+   "item": {
+    "type": "markdown",
+    "id": "b711080bb2b0e971",
+    "text": "## The borders of the consensus"
+   },
+   "after": "10a678bbaec5b0e3",
+   "date": 1154170712001
+  },
+  {
+   "type": "add",
+   "id": "34f71e03c198a568",
+   "item": {
+    "type": "markdown",
+    "id": "34f71e03c198a568",
+    "text": "[[ConsensusByDefault]] is restricted to the article-pages."
+   },
+   "after": "b711080bb2b0e971",
+   "date": 1154170712002
+  },
+  {
+   "type": "add",
+   "id": "2b621e3417a77142",
+   "item": {
+    "type": "markdown",
+    "id": "2b621e3417a77142",
+    "text": "Of course, it does not appeal to the discussion-pages. By definition a discussion starts where there is no consensus."
+   },
+   "after": "34f71e03c198a568",
+   "date": 1154170712003
+  },
+  {
+   "type": "add",
+   "id": "9789a5525383fca6",
+   "item": {
+    "type": "markdown",
+    "id": "9789a5525383fca6",
+    "text": "[[ConsensusByDefault]] is restricted to the text that is written. If the text claims an objective truth, it is true till someone discusses it. If the text claims to be the voice of our collective, it is that voice, till someone protests."
+   },
+   "after": "2b621e3417a77142",
+   "date": 1154170712004
+  },
+  {
+   "type": "add",
+   "id": "99c026e3ec780738",
+   "item": {
+    "type": "markdown",
+    "id": "99c026e3ec780738",
+    "text": "There is no [[ConsensusByDefault]] if the text tries to set a norm, or acts about the behaviour of other persons."
+   },
+   "after": "9789a5525383fca6",
+   "date": 1154170712005
+  },
+  {
+   "type": "add",
+   "id": "a7f2a39e3f013442",
+   "item": {
+    "type": "markdown",
+    "id": "a7f2a39e3f013442",
+    "text": "## The [[ConsensusByDefault]] combatted"
+   },
+   "after": "99c026e3ec780738",
+   "date": 1154170712006
+  },
+  {
+   "type": "add",
+   "id": "ce94bfec14d28635",
+   "item": {
+    "type": "markdown",
+    "id": "ce94bfec14d28635",
+    "text": "One (A) starts a discussion about a text by simple changing the text to the desired text. It is possible to declare the reason for that particular change on the talkpage, but that is not necessary in the beginning."
+   },
+   "after": "a7f2a39e3f013442",
+   "date": 1154170712007
+  },
+  {
+   "type": "add",
+   "id": "453d8a66e535a783",
+   "item": {
+    "type": "markdown",
+    "id": "453d8a66e535a783",
+    "text": "If another person (B) can not agree with the chance, he (B) changes the text on his term, but that never will be a simple resetting to the former text."
+   },
+   "after": "ce94bfec14d28635",
+   "date": 1154170712008
+  },
+  {
+   "type": "add",
+   "id": "bf2142957c1d8fc6",
+   "item": {
+    "type": "markdown",
+    "id": "bf2142957c1d8fc6",
+    "text": "If B want that resetting he starts a discussion about the edit of A on the talk-page, if A himself did not give a declaration already . A declares why he changed the text, B tells why he thinks that is not a good idea, both trying to find a compromise, C and others given their opinion. A good discussion will find a compromise, but the text can also be constructed to ventilate both opinions, if necessary."
+   },
+   "after": "453d8a66e535a783",
+   "date": 1154170712009
+  },
+  {
+   "type": "add",
+   "id": "90187663d1e7170a",
+   "item": {
+    "type": "markdown",
+    "id": "90187663d1e7170a",
+    "text": "If B has reasons to believe his editing of the texts conflicts with the purpose of A for his chance, he gives a declaration of his edit on the talk-page."
+   },
+   "after": "bf2142957c1d8fc6",
+   "date": 1154170712010
+  },
+  {
+   "type": "add",
+   "id": "b917e0992fe02c2e",
+   "item": {
+    "type": "markdown",
+    "id": "b917e0992fe02c2e",
+    "text": "## The voice of the we"
+   },
+   "after": "90187663d1e7170a",
+   "date": 1154170712011
+  },
+  {
+   "type": "add",
+   "id": "4af1b5b28e382948",
+   "item": {
+    "type": "markdown",
+    "id": "4af1b5b28e382948",
+    "text": "Everyone of us can lent his voice to the collective. He (A) can speak directly as 'we'. If he speaks of himself, it is a proposal for a collective text. The next of us (B) has to do something with that proposal."
+   },
+   "after": "b917e0992fe02c2e",
+   "date": 1154170712012
+  },
+  {
+   "type": "add",
+   "id": "25ffb189fe4783e7",
+   "item": {
+    "type": "markdown",
+    "id": "25ffb189fe4783e7",
+    "text": "If B wants to back A, he changes the I in We. If he has another opinion, he changes the I in 'some of us', and gives his own opinion as a proposal for a we-sentence (I)."
+   },
+   "after": "4af1b5b28e382948",
+   "date": 1154170712013
+  },
+  {
+   "type": "add",
+   "id": "102fac40352880c6",
+   "item": {
+    "type": "markdown",
+    "id": "102fac40352880c6",
+    "text": "## [[ToDo]]"
+   },
+   "after": "f447530357d547f6",
+   "date": 1154241576000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "50451c7b29b43502",
+   "item": {
+    "type": "markdown",
+    "id": "50451c7b29b43502",
+    "text": "<tasks> [1] Find consensus about the procedure [[ConsensusByDefault]] (Alle van Meeteren)"
+   },
+   "after": "102fac40352880c6",
+   "date": 1154241576001
+  },
+  {
+   "type": "edit",
+   "id": "10a678bbaec5b0e3",
+   "item": {
+    "type": "markdown",
+    "id": "10a678bbaec5b0e3",
+    "text": "What is written is agreed upon until someone changes it."
+   },
+   "date": 1154387458000,
+   "author": "StarPilot",
+   "summary": "Refactored"
+  },
+  {
+   "type": "edit",
+   "id": "b711080bb2b0e971",
+   "item": {
+    "type": "markdown",
+    "id": "b711080bb2b0e971",
+    "text": "## Examples"
+   },
+   "date": 1154387458001
+  },
+  {
+   "type": "remove",
+   "id": "34f71e03c198a568",
+   "date": 1154387458002
+  },
+  {
+   "type": "remove",
+   "id": "2b621e3417a77142",
+   "date": 1154387458003
+  },
+  {
+   "type": "remove",
+   "id": "9789a5525383fca6",
+   "date": 1154387458004
+  },
+  {
+   "type": "remove",
+   "id": "99c026e3ec780738",
+   "date": 1154387458005
+  },
+  {
+   "type": "remove",
+   "id": "a7f2a39e3f013442",
+   "date": 1154387458006
+  },
+  {
+   "type": "remove",
+   "id": "ce94bfec14d28635",
+   "date": 1154387458007
+  },
+  {
+   "type": "remove",
+   "id": "453d8a66e535a783",
+   "date": 1154387458008
+  },
+  {
+   "type": "remove",
+   "id": "bf2142957c1d8fc6",
+   "date": 1154387458009
+  },
+  {
+   "type": "remove",
+   "id": "90187663d1e7170a",
+   "date": 1154387458010
+  },
+  {
+   "type": "remove",
+   "id": "b917e0992fe02c2e",
+   "date": 1154387458011
+  },
+  {
+   "type": "remove",
+   "id": "4af1b5b28e382948",
+   "date": 1154387458012
+  },
+  {
+   "type": "remove",
+   "id": "25ffb189fe4783e7",
+   "date": 1154387458013
+  },
+  {
+   "type": "remove",
+   "id": "3dfed80ddaa49901",
+   "date": 1154387458014
+  },
+  {
+   "type": "add",
+   "id": "7b613743b87156be",
+   "item": {
+    "type": "markdown",
+    "id": "7b613743b87156be",
+    "text": "[[AnewGo]]'s [[NewLaw]] was an excellent version."
+   },
+   "after": "c3ffdc96bd9846ff",
+   "date": 1154387458015
+  },
+  {
+   "type": "remove",
+   "id": "102fac40352880c6",
+   "date": 1154387458016
+  },
+  {
+   "type": "remove",
+   "id": "50451c7b29b43502",
+   "date": 1154387458017
+  },
+  {
+   "type": "edit",
+   "id": "10a678bbaec5b0e3",
+   "item": {
+    "type": "markdown",
+    "id": "10a678bbaec5b0e3",
+    "text": "What is written is agreed upon until someone discusses it.  ."
+   },
+   "date": 1154392483000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "b711080bb2b0e971",
+   "item": {
+    "type": "markdown",
+    "id": "b711080bb2b0e971",
+    "text": "## The borders of the consensus"
+   },
+   "date": 1154392483001
+  },
+  {
+   "type": "add",
+   "id": "31566101a561c1a7",
+   "item": {
+    "type": "markdown",
+    "id": "31566101a561c1a7",
+    "text": "[[ConsensusByDefault]] is restricted to the article-pages."
+   },
+   "after": "b711080bb2b0e971",
+   "date": 1154392483002
+  },
+  {
+   "type": "add",
+   "id": "dbfde6d0fab229ca",
+   "item": {
+    "type": "markdown",
+    "id": "dbfde6d0fab229ca",
+    "text": "Of course, it does not appeal to the discussion-pages. By definition a discussion starts where there is no consensus."
+   },
+   "after": "31566101a561c1a7",
+   "date": 1154392483003
+  },
+  {
+   "type": "add",
+   "id": "a7d15cd5106acae6",
+   "item": {
+    "type": "markdown",
+    "id": "a7d15cd5106acae6",
+    "text": "[[ConsensusByDefault]] is restricted to the text that is written. If the text claims an objective truth, it is true till someone discusses it. If the text claims to be the voice of our collective, it is that voice, till someone protests."
+   },
+   "after": "dbfde6d0fab229ca",
+   "date": 1154392483004
+  },
+  {
+   "type": "add",
+   "id": "d4d17a78c86ee6b8",
+   "item": {
+    "type": "markdown",
+    "id": "d4d17a78c86ee6b8",
+    "text": "There is no [[ConsensusByDefault]] if the text tries to set a norm, or acts about the behaviour of other persons."
+   },
+   "after": "a7d15cd5106acae6",
+   "date": 1154392483005
+  },
+  {
+   "type": "add",
+   "id": "42f3732699cf92b3",
+   "item": {
+    "type": "markdown",
+    "id": "42f3732699cf92b3",
+    "text": "## The [[ConsensusByDefault]] combatted"
+   },
+   "after": "d4d17a78c86ee6b8",
+   "date": 1154392483006
+  },
+  {
+   "type": "add",
+   "id": "b04524a14fb1606b",
+   "item": {
+    "type": "markdown",
+    "id": "b04524a14fb1606b",
+    "text": "One (A) starts a discussion about a text by simple changing the text to the desired text. It is possible to declare the reason for that particular change on the talkpage, but that is not necessary in the beginning."
+   },
+   "after": "42f3732699cf92b3",
+   "date": 1154392483007
+  },
+  {
+   "type": "add",
+   "id": "686aa788511813fd",
+   "item": {
+    "type": "markdown",
+    "id": "686aa788511813fd",
+    "text": "If another person (B) can not agree with the chance, he (B) changes the text on his term, but that never will be a simple resetting to the former text."
+   },
+   "after": "b04524a14fb1606b",
+   "date": 1154392483008
+  },
+  {
+   "type": "add",
+   "id": "e8f17f150043df34",
+   "item": {
+    "type": "markdown",
+    "id": "e8f17f150043df34",
+    "text": "If B want that resetting he starts a discussion about the edit of A on the talk-page, if A himself did not give a declaration already . A declares why he changed the text, B tells why he thinks that is not a good idea, both trying to find a compromise, C and others given their opinion. A good discussion will find a compromise, but the text can also be constructed to ventilate both opinions, if necessary."
+   },
+   "after": "686aa788511813fd",
+   "date": 1154392483009
+  },
+  {
+   "type": "add",
+   "id": "14166197cfc6d73e",
+   "item": {
+    "type": "markdown",
+    "id": "14166197cfc6d73e",
+    "text": "If B has reasons to believe his editing of the texts conflicts with the purpose of A for his chance, he gives a declaration of his edit on the talk-page."
+   },
+   "after": "e8f17f150043df34",
+   "date": 1154392483010
+  },
+  {
+   "type": "add",
+   "id": "0d9975c6d4c9b56b",
+   "item": {
+    "type": "markdown",
+    "id": "0d9975c6d4c9b56b",
+    "text": "## The voice of the we"
+   },
+   "after": "14166197cfc6d73e",
+   "date": 1154392483011
+  },
+  {
+   "type": "add",
+   "id": "d3f4bca2dc522edc",
+   "item": {
+    "type": "markdown",
+    "id": "d3f4bca2dc522edc",
+    "text": "Everyone of us can lent his voice to the collective. He (A) can speak directly as 'we'. If he speaks of himself, it is a proposal for a collective text. The next of us (B) has to do something with that proposal."
+   },
+   "after": "0d9975c6d4c9b56b",
+   "date": 1154392483012
+  },
+  {
+   "type": "add",
+   "id": "18040f80590b094f",
+   "item": {
+    "type": "markdown",
+    "id": "18040f80590b094f",
+    "text": "If B wants to back A, he changes the I in We. If he has another opinion, he changes the I in 'some of us', and gives his own opinion as a proposal for a we-sentence (I)."
+   },
+   "after": "d3f4bca2dc522edc",
+   "date": 1154392483013
+  },
+  {
+   "type": "add",
+   "id": "f0522d26824d1d53",
+   "item": {
+    "type": "markdown",
+    "id": "f0522d26824d1d53",
+    "text": "---"
+   },
+   "after": "18040f80590b094f",
+   "date": 1154392483014
+  },
+  {
+   "type": "remove",
+   "id": "7b613743b87156be",
+   "date": 1154392483015
+  },
+  {
+   "type": "add",
+   "id": "74c0b412f267b7c2",
+   "item": {
+    "type": "markdown",
+    "id": "74c0b412f267b7c2",
+    "text": "## [[ToDo]]"
+   },
+   "after": "f447530357d547f6",
+   "date": 1154392483016
+  },
+  {
+   "type": "add",
+   "id": "1c72ab03bbf721e4",
+   "item": {
+    "type": "markdown",
+    "id": "1c72ab03bbf721e4",
+    "text": "<tasks> [1] Find consensus about the procedure [[ConsensusByDefault]] (Alle van Meeteren)"
+   },
+   "after": "74c0b412f267b7c2",
+   "date": 1154392483017
+  },
+  {
+   "type": "edit",
+   "id": "10a678bbaec5b0e3",
+   "item": {
+    "type": "markdown",
+    "id": "10a678bbaec5b0e3",
+    "text": "What is written is agreed upon until someone changes it."
+   },
+   "date": 1154392886000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "edit",
+   "id": "b711080bb2b0e971",
+   "item": {
+    "type": "markdown",
+    "id": "b711080bb2b0e971",
+    "text": "## Examples"
+   },
+   "date": 1154392886001
+  },
+  {
+   "type": "remove",
+   "id": "31566101a561c1a7",
+   "date": 1154392886002
+  },
+  {
+   "type": "remove",
+   "id": "dbfde6d0fab229ca",
+   "date": 1154392886003
+  },
+  {
+   "type": "remove",
+   "id": "a7d15cd5106acae6",
+   "date": 1154392886004
+  },
+  {
+   "type": "remove",
+   "id": "d4d17a78c86ee6b8",
+   "date": 1154392886005
+  },
+  {
+   "type": "remove",
+   "id": "42f3732699cf92b3",
+   "date": 1154392886006
+  },
+  {
+   "type": "remove",
+   "id": "b04524a14fb1606b",
+   "date": 1154392886007
+  },
+  {
+   "type": "remove",
+   "id": "686aa788511813fd",
+   "date": 1154392886008
+  },
+  {
+   "type": "remove",
+   "id": "e8f17f150043df34",
+   "date": 1154392886009
+  },
+  {
+   "type": "remove",
+   "id": "14166197cfc6d73e",
+   "date": 1154392886010
+  },
+  {
+   "type": "remove",
+   "id": "0d9975c6d4c9b56b",
+   "date": 1154392886011
+  },
+  {
+   "type": "remove",
+   "id": "d3f4bca2dc522edc",
+   "date": 1154392886012
+  },
+  {
+   "type": "remove",
+   "id": "18040f80590b094f",
+   "date": 1154392886013
+  },
+  {
+   "type": "remove",
+   "id": "f0522d26824d1d53",
+   "date": 1154392886014
+  },
+  {
+   "type": "add",
+   "id": "4c5a320b0285515e",
+   "item": {
+    "type": "markdown",
+    "id": "4c5a320b0285515e",
+    "text": "[[AnewGo]]'s [[NewLaw]] was an excellent version."
+   },
+   "after": "c3ffdc96bd9846ff",
+   "date": 1154392886015
+  },
+  {
+   "type": "edit",
+   "id": "f447530357d547f6",
+   "item": {
+    "type": "markdown",
+    "id": "f447530357d547f6",
+    "text": "See: [[ConcensusByDefaultOnTrial]], [[ConsensusByDefault]] Procedure"
+   },
+   "date": 1154392886016
+  },
+  {
+   "type": "remove",
+   "id": "74c0b412f267b7c2",
+   "date": 1154392886017
+  },
+  {
+   "type": "remove",
+   "id": "1c72ab03bbf721e4",
+   "date": 1154392886018
+  },
+  {
+   "type": "edit",
+   "id": "f447530357d547f6",
+   "item": {
+    "type": "markdown",
+    "id": "f447530357d547f6",
+    "text": "See: [[ConcensusByDefaultOnTrial]], [[ConsensusByDefaultProcedure]]"
+   },
+   "date": 1154392904000,
+   "author": "Alle van Meeteren",
+   "summary": "/* See Also */"
+  }
+ ]
+}

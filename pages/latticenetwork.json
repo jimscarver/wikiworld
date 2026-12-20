@@ -1,0 +1,128 @@
+{
+ "title": "LatticeNetwork",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2b423eadf70231c9",
+   "text": "[[NetworkTheory]] relationships to lattice geometry, [http://serendipity.magnet.ch/hermetic/compsci/lattgeom.htm http://serendipity.magnet.ch/hermetic/compsci/lattgeom.htm]"
+  },
+  {
+   "type": "markdown",
+   "id": "eca052105e236656",
+   "text": "A Cosmic Lattice as the Substratum of Quantum Fields [http://arxiv.org/abs/hep-th/0307117 http://arxiv.org/abs/hep-th/0307117]"
+  },
+  {
+   "type": "markdown",
+   "id": "ccb89c9dcd7c1885",
+   "text": "Fagundes' lattice is too complete in comparison to the [[QuantumEventTimeSpace]] [[WhitescarverModel]], as it is quantized only by the Planck length (maximum energy) apparently rather than just making a lattice of the space time actually manifest by events."
+  },
+  {
+   "type": "markdown",
+   "id": "7317f39d0c279950",
+   "text": "The work is impressive, seems substantiated by recent analysis of Lorenz invarience The Motion of the Solar System and the Michelson-Morley Experiment [http://arXiv.org/abs/astro-ph/0311576 http://arXiv.org/abs/astro-ph/0311576]"
+  },
+  {
+   "type": "markdown",
+   "id": "8d6de1353060f67d",
+   "text": "This is the first major challange I have seen to GeneralRelativity."
+  },
+  {
+   "type": "markdown",
+   "id": "5de4aeab8fec3a20",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "38ede3c8ded420f3",
+   "text": "See Also: [[InformationPhysics]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "LatticeNetwork",
+    "story": []
+   },
+   "date": 1151876433000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2b423eadf70231c9",
+   "item": {
+    "type": "markdown",
+    "id": "2b423eadf70231c9",
+    "text": "[[NetworkTheory]] relationships to lattice geometry, [http://serendipity.magnet.ch/hermetic/compsci/lattgeom.htm http://serendipity.magnet.ch/hermetic/compsci/lattgeom.htm]"
+   },
+   "date": 1151876433001
+  },
+  {
+   "type": "add",
+   "id": "eca052105e236656",
+   "item": {
+    "type": "markdown",
+    "id": "eca052105e236656",
+    "text": "A Cosmic Lattice as the Substratum of Quantum Fields [http://arxiv.org/abs/hep-th/0307117 http://arxiv.org/abs/hep-th/0307117]"
+   },
+   "after": "2b423eadf70231c9",
+   "date": 1151876433002
+  },
+  {
+   "type": "add",
+   "id": "ccb89c9dcd7c1885",
+   "item": {
+    "type": "markdown",
+    "id": "ccb89c9dcd7c1885",
+    "text": "Fagundes' lattice is too complete in comparison to the [[QuantumEventTimeSpace]] [[WhitescarverModel]], as it is quantized only by the Planck length (maximum energy) apparently rather than just making a lattice of the space time actually manifest by events."
+   },
+   "after": "eca052105e236656",
+   "date": 1151876433003
+  },
+  {
+   "type": "add",
+   "id": "7317f39d0c279950",
+   "item": {
+    "type": "markdown",
+    "id": "7317f39d0c279950",
+    "text": "The work is impressive, seems substantiated by recent analysis of Lorenz invarience The Motion of the Solar System and the Michelson-Morley Experiment [http://arXiv.org/abs/astro-ph/0311576 http://arXiv.org/abs/astro-ph/0311576]"
+   },
+   "after": "ccb89c9dcd7c1885",
+   "date": 1151876433004
+  },
+  {
+   "type": "add",
+   "id": "8d6de1353060f67d",
+   "item": {
+    "type": "markdown",
+    "id": "8d6de1353060f67d",
+    "text": "This is the first major challange I have seen to GeneralRelativity."
+   },
+   "after": "7317f39d0c279950",
+   "date": 1151876433005
+  },
+  {
+   "type": "add",
+   "id": "5de4aeab8fec3a20",
+   "item": {
+    "type": "markdown",
+    "id": "5de4aeab8fec3a20",
+    "text": "---"
+   },
+   "after": "8d6de1353060f67d",
+   "date": 1151876433006
+  },
+  {
+   "type": "add",
+   "id": "38ede3c8ded420f3",
+   "item": {
+    "type": "markdown",
+    "id": "38ede3c8ded420f3",
+    "text": "See Also: [[InformationPhysics]]"
+   },
+   "after": "5de4aeab8fec3a20",
+   "date": 1151876433007
+  }
+ ]
+}

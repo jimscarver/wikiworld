@@ -1,0 +1,236 @@
+{
+ "title": "JokeOfTheDay.2004-01-15",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f901f4b3386dfa7d",
+   "text": "Several centuries ago, the Pope decreed that all the Jews had to convert or leave Italy. There was a huge outcry from the Jewish community, so the Pope offered a deal. He would have a religious debate with the leader of the Jewish community. If the Jews won, they could stay in Italy, if the Pope won, they would have to leave."
+  },
+  {
+   "type": "markdown",
+   "id": "56dd3a0977dc5a87",
+   "text": "The Jewish people met and picked an aged but wise Rabbi, Moishe, to represent them in the debate. However, as Moishe spoke no Italian and the Pope spoke no Yiddish, they all agreed that it would be a \"silent\" debate."
+  },
+  {
+   "type": "markdown",
+   "id": "b989cca9f176f46b",
+   "text": "On the chosen day, the Pope and Rabbi Moishe sat opposite each other for a full minute before the Pope raised his hand and showed three fingers. Rabbi Moishe looked back and raised one finger."
+  },
+  {
+   "type": "markdown",
+   "id": "74f520120e93aa7a",
+   "text": "Next the Pope waved his finger around his head. Rabbi Moishe pointed to the ground where he sat."
+  },
+  {
+   "type": "markdown",
+   "id": "2579d28a8d1c6383",
+   "text": "The Pope then brought out a communion wafer and a chalice of wine. Rabbi Moishe pulled out an apple."
+  },
+  {
+   "type": "markdown",
+   "id": "29588fc82db3a16b",
+   "text": "With that, the Pope stood up and declared that he was beaten, that Rabbi Moishe was too clever and that the Jews could stay."
+  },
+  {
+   "type": "markdown",
+   "id": "2f7f5932034fc9a2",
+   "text": "Later, the Cardinals met with the Pope, asking what had happened. The Pope said, \"First I held up three fingers to represent the Trinity. He responded by holding up one finger to remind me that there is still only one God common to both our beliefs. Then, I waved my finger to show him that God was all around us. He responded by pointing to the ground to show that God was also right here with us. I pulled out the wine and wafer to show that God absolves us of all our sins. He pulled out an apple to remind me of the original sin. He had me beaten, and I could not continue.\""
+  },
+  {
+   "type": "markdown",
+   "id": "c6e304191cd8fdf2",
+   "text": "Meanwhile the Jewish community was gathered around Rabbi Moishe. \"What happened?\" they asked."
+  },
+  {
+   "type": "markdown",
+   "id": "5a87792c0a0c1724",
+   "text": "\"Well,\" said Moishe, \"first he said to me that we had three days to get out of Italy, so I said to him, Up yours!\""
+  },
+  {
+   "type": "markdown",
+   "id": "78dd336eb23ac418",
+   "text": "\"Then,\" said Moishe, \"he tells me that the whole country would be cleared of Jews and I said to him, Mr. Pope, we're staying right here.\""
+  },
+  {
+   "type": "markdown",
+   "id": "232853880dd83667",
+   "text": "\"And then what,\" asked a woman."
+  },
+  {
+   "type": "markdown",
+   "id": "be9eae897fa1ac93",
+   "text": "\"Who knows?\" said Moishe, \"he took out his lunch, so I took out mine.\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2004-01-15",
+    "story": []
+   },
+   "date": 1151876432000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f901f4b3386dfa7d",
+   "item": {
+    "type": "markdown",
+    "id": "f901f4b3386dfa7d",
+    "text": "Several centuries ago, the Pope decreed that all the Jews had to convert or leave Italy. There was a huge outcry from the Jewish community, so the Pope offered a deal. He would have a religious debate with the leader of the Jewish community. If the Jews won, they could stay in Italy, if the Pope won, they would have to leave."
+   },
+   "date": 1151876432001
+  },
+  {
+   "type": "add",
+   "id": "56dd3a0977dc5a87",
+   "item": {
+    "type": "markdown",
+    "id": "56dd3a0977dc5a87",
+    "text": "The Jewish people met and picked an aged but wise Rabbi, Moishe, to represent them in the debate. However, as Moishe spoke no Italian and the Pope spoke no Yiddish, they all agreed that it would be a \"silent\" debate."
+   },
+   "after": "f901f4b3386dfa7d",
+   "date": 1151876432002
+  },
+  {
+   "type": "add",
+   "id": "b989cca9f176f46b",
+   "item": {
+    "type": "markdown",
+    "id": "b989cca9f176f46b",
+    "text": "On the chosen day, the Pope and Rabbi Moishe sat opposite each other for a full minute before the Pope raised his hand and showed three fingers. Rabbi Moishe looked back and raised one finger."
+   },
+   "after": "56dd3a0977dc5a87",
+   "date": 1151876432003
+  },
+  {
+   "type": "add",
+   "id": "74f520120e93aa7a",
+   "item": {
+    "type": "markdown",
+    "id": "74f520120e93aa7a",
+    "text": "Next the Pope waved his finger around his head. Rabbi Moishe pointed to the ground where he sat."
+   },
+   "after": "b989cca9f176f46b",
+   "date": 1151876432004
+  },
+  {
+   "type": "add",
+   "id": "2579d28a8d1c6383",
+   "item": {
+    "type": "markdown",
+    "id": "2579d28a8d1c6383",
+    "text": "The Pope then brought out a communion wafer and a chalice of wine. Rabbi Moishe pulled out an apple."
+   },
+   "after": "74f520120e93aa7a",
+   "date": 1151876432005
+  },
+  {
+   "type": "add",
+   "id": "29588fc82db3a16b",
+   "item": {
+    "type": "markdown",
+    "id": "29588fc82db3a16b",
+    "text": "With that, the Pope stood up and declared that he was beaten, that Rabbi Moishe was too clever and that the Jews could stay."
+   },
+   "after": "2579d28a8d1c6383",
+   "date": 1151876432006
+  },
+  {
+   "type": "add",
+   "id": "2f7f5932034fc9a2",
+   "item": {
+    "type": "markdown",
+    "id": "2f7f5932034fc9a2",
+    "text": "Later, the Cardinals met with the Pope, asking what had happened. The Pope said, \"First I held up three fingers to represent the Trinity. He responded by holding up one finger to remind me that there is still only one God common to both our beliefs. Then, I waved my finger to show him that God was all around us. He responded by pointing to the ground to show that God was also right here with us. I pulled out the wine and wafer to show that God absolves us of all our sins. He pulled out an apple to remind me of the original sin. He had me beaten, and I could not continue.\""
+   },
+   "after": "29588fc82db3a16b",
+   "date": 1151876432007
+  },
+  {
+   "type": "add",
+   "id": "c6e304191cd8fdf2",
+   "item": {
+    "type": "markdown",
+    "id": "c6e304191cd8fdf2",
+    "text": "Meanwhile the Jewish community was gathered around Rabbi Moishe. \"What happened?\" they asked."
+   },
+   "after": "2f7f5932034fc9a2",
+   "date": 1151876432008
+  },
+  {
+   "type": "add",
+   "id": "5a87792c0a0c1724",
+   "item": {
+    "type": "markdown",
+    "id": "5a87792c0a0c1724",
+    "text": "\"Well,\" said Moishe, \"first he said to me that we had three days to get out of Italy, so I said to him, Up yours==== \""
+   },
+   "after": "c6e304191cd8fdf2",
+   "date": 1151876432009
+  },
+  {
+   "type": "add",
+   "id": "a54699eda1acce9c",
+   "item": {
+    "type": "markdown",
+    "id": "a54699eda1acce9c",
+    "text": "## =="
+   },
+   "after": "5a87792c0a0c1724",
+   "date": 1151876432010
+  },
+  {
+   "type": "add",
+   "id": "78dd336eb23ac418",
+   "item": {
+    "type": "markdown",
+    "id": "78dd336eb23ac418",
+    "text": "\"Then,\" said Moishe, \"he tells me that the whole country would be cleared of Jews and I said to him, Mr. Pope, we're staying right here.\""
+   },
+   "after": "a54699eda1acce9c",
+   "date": 1151876432011
+  },
+  {
+   "type": "add",
+   "id": "232853880dd83667",
+   "item": {
+    "type": "markdown",
+    "id": "232853880dd83667",
+    "text": "\"And then what,\" asked a woman."
+   },
+   "after": "78dd336eb23ac418",
+   "date": 1151876432012
+  },
+  {
+   "type": "add",
+   "id": "be9eae897fa1ac93",
+   "item": {
+    "type": "markdown",
+    "id": "be9eae897fa1ac93",
+    "text": "\"Who knows?\" said Moishe, \"he took out his lunch, so I took out mine.\""
+   },
+   "after": "232853880dd83667",
+   "date": 1151876432013
+  },
+  {
+   "type": "edit",
+   "id": "5a87792c0a0c1724",
+   "item": {
+    "type": "markdown",
+    "id": "5a87792c0a0c1724",
+    "text": "\"Well,\" said Moishe, \"first he said to me that we had three days to get out of Italy, so I said to him, Up yours!\""
+   },
+   "date": 1153512062000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "a54699eda1acce9c",
+   "date": 1153512062001
+  }
+ ]
+}

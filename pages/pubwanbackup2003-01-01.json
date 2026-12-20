@@ -1,0 +1,416 @@
+{
+ "title": "PubWanBackup.2003-01-01",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "7db14bef2dc5e520",
+   "text": "<pre> # phpMyAdmin MySQL-Dump # version 2.2.0 # [http://phpwizard.net/phpMyAdmin/ http://phpwizard.net/phpMyAdmin/] # [http://phpmyadmin.sourceforge.net/ http://phpmyadmin.sourceforge.net/] (download page) # # Host: localhost # Generation Time: January 2, 2003, 7:43 am # Server version: 3.23.40 # PHP Version: 4.1.2 # Database : `PubWan` # --------------------------------------------------------"
+  },
+  {
+   "type": "markdown",
+   "id": "cb6a04a26a974c97",
+   "text": "1. \n1. Table structure for table `SandBox`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "126b7b76903de6b0",
+   "text": "CREATE TABLE [[SandBox]] ( who varchar(80) default NULL, what text, when timestamp(14) NOT NULL, where text, why text, how text, quantity int(11) NOT NULL default '1' ) TYPE<code>MyISAM COMMENT</code>'This is for playing with SQL';"
+  },
+  {
+   "type": "markdown",
+   "id": "3007e6b24c83f46f",
+   "text": "1. \n1. Dumping data for table `SandBox`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "b08a238f606d00e2",
+   "text": "INSERT INTO [[SandBox]] VALUES ('[[JimScarver]]','Created [[SandBox]] table in [[PubWan]]',20021227074559,'Newark','Big fun.','myPhpAdmin',1); INSERT INTO [[SandBox]] VALUES ('[[JimScarver]]','invites you to add rows (data), fields and do queries',20021227080050,'here in the [[PubWan]] database','to play and learn SQL','trial and error and reading the documentation available and maybe the SqlClassroom',1); # --------------------------------------------------------"
+  },
+  {
+   "type": "markdown",
+   "id": "38dfab25dc85e62d",
+   "text": "1. \n1. Table structure for table `adjective`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "8c85b200058471ba",
+   "text": "CREATE TABLE adjective ( key bigint(20) default NULL, adjective text ) TYPE=MyISAM;"
+  },
+  {
+   "type": "markdown",
+   "id": "a14db0304c6eb6e7",
+   "text": "1. \n1. Dumping data for table `adjective`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "0e014f1dcf6b8d62",
+   "text": "INSERT INTO adjective VALUES (1,'clover '); INSERT INTO adjective VALUES (2,'crunchy '); INSERT INTO adjective VALUES (3,'dark '); INSERT INTO adjective VALUES (4,'hot '); INSERT INTO adjective VALUES (5,'natural '); INSERT INTO adjective VALUES (6,'onion '); INSERT INTO adjective VALUES (7,'pure '); INSERT INTO adjective VALUES (8,'sage '); INSERT INTO adjective VALUES (9,'toasted '); INSERT INTO adjective VALUES (10,'wheat '); # --------------------------------------------------------"
+  },
+  {
+   "type": "markdown",
+   "id": "520b904318e8fc80",
+   "text": "1. \n1. Table structure for table `brand`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "2ea3c7eda714c731",
+   "text": "CREATE TABLE brand ( key bigint(20) default NULL, brand text ) TYPE=MyISAM;"
+  },
+  {
+   "type": "markdown",
+   "id": "28b66cfbbc6dcd88",
+   "text": "1. \n1. Dumping data for table `brand`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "6b663c0bde2c4f75",
+   "text": "INSERT INTO brand VALUES (1,'Brownberry® '); INSERT INTO brand VALUES (2,'Karo® '); INSERT INTO brand VALUES (3,'Krema® '); INSERT INTO brand VALUES (4,'Meijer® '); INSERT INTO brand VALUES (5,'Quaker® Kretschmer® '); INSERT INTO brand VALUES (6,'Ralston® '); # --------------------------------------------------------"
+  },
+  {
+   "type": "markdown",
+   "id": "971e39b57413f6af",
+   "text": "1. \n1. Table structure for table `noun`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "a75db2a8ad862277",
+   "text": "CREATE TABLE noun ( key bigint(20) default NULL, noun text ) TYPE=MyISAM;"
+  },
+  {
+   "type": "markdown",
+   "id": "e0d449a8f6be90ba",
+   "text": "1. \n1. Dumping data for table `noun`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "ba8bf7f5a1fc078d",
+   "text": "INSERT INTO noun VALUES (1,'honey '); INSERT INTO noun VALUES (2,'crouton '); INSERT INTO noun VALUES (3,'cereal '); INSERT INTO noun VALUES (4,'peanut butter '); INSERT INTO noun VALUES (5,'wheat germ '); INSERT INTO noun VALUES (6,'corn syrup '); # --------------------------------------------------------"
+  },
+  {
+   "type": "markdown",
+   "id": "b5556627abf42801",
+   "text": "1. \n1. Table structure for table `package`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "b2d106e30db7a6aa",
+   "text": "CREATE TABLE package ( key bigint(20) default NULL, system tinyint(4) default NULL, upc1 bigint(20) default NULL, upc2 bigint(20) default NULL, check tinyint(4) default NULL, brand bigint(20) default NULL, noun bigint(20) default NULL, net_mass float default NULL ) TYPE=MyISAM;"
+  },
+  {
+   "type": "markdown",
+   "id": "21ab75d21a32dbdc",
+   "text": "1. \n1. Dumping data for table `package`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "a6cca0f225f4951a",
+   "text": "INSERT INTO package VALUES (1,*,41250,96481,*,4,1,'2.27'); INSERT INTO package VALUES (2,*,73410,1671,8,1,2,'0.397'); INSERT INTO package VALUES (3,*,91669,10045,2,6,3,'0.567'); INSERT INTO package VALUES (4,*,79311,99,3,3,4,'0.453'); INSERT INTO package VALUES (5,*,30000,2270,2,5,5,'0.567'); INSERT INTO package VALUES (6,*,48001,5010,5,2,6,*); # --------------------------------------------------------"
+  },
+  {
+   "type": "markdown",
+   "id": "226ec698d98bf4f5",
+   "text": "1. \n1. Table structure for table `package_adjective`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "3d954ef75db65e9e",
+   "text": "CREATE TABLE package_adjective ( key bigint(20) default NULL, package bigint(20) default NULL, adjective bigint(20) default NULL ) TYPE=MyISAM;"
+  },
+  {
+   "type": "markdown",
+   "id": "b8a47ccba24629da",
+   "text": "1. \n1. Dumping data for table `package_adjective`\n1. "
+  },
+  {
+   "type": "markdown",
+   "id": "4328b5bd5523784b",
+   "text": "INSERT INTO package_adjective VALUES (1,1,7); INSERT INTO package_adjective VALUES (2,1,1); INSERT INTO package_adjective VALUES (3,2,8); INSERT INTO package_adjective VALUES (4,2,6); INSERT INTO package_adjective VALUES (5,3,10); INSERT INTO package_adjective VALUES (6,3,4); INSERT INTO package_adjective VALUES (7,4,5); INSERT INTO package_adjective VALUES (8,4,2); INSERT INTO package_adjective VALUES (9,5,9); INSERT INTO package_adjective VALUES (10,6,3); </verbatim>"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PubWanBackup.2003-01-01",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "7db14bef2dc5e520",
+   "item": {
+    "type": "markdown",
+    "id": "7db14bef2dc5e520",
+    "text": "<pre> # phpMyAdmin MySQL-Dump # version 2.2.0 # [http://phpwizard.net/phpMyAdmin/ http://phpwizard.net/phpMyAdmin/] # [http://phpmyadmin.sourceforge.net/ http://phpmyadmin.sourceforge.net/] (download page) # # Host: localhost # Generation Time: January 2, 2003, 7:43 am # Server version: 3.23.40 # PHP Version: 4.1.2 # Database : `PubWan` # --------------------------------------------------------"
+   },
+   "date": 1151876437001
+  },
+  {
+   "type": "add",
+   "id": "cb6a04a26a974c97",
+   "item": {
+    "type": "markdown",
+    "id": "cb6a04a26a974c97",
+    "text": "1. \n1. Table structure for table `SandBox`\n1. "
+   },
+   "after": "7db14bef2dc5e520",
+   "date": 1151876437002
+  },
+  {
+   "type": "add",
+   "id": "126b7b76903de6b0",
+   "item": {
+    "type": "markdown",
+    "id": "126b7b76903de6b0",
+    "text": "CREATE TABLE [[SandBox]] ( who varchar(80) default NULL, what text, when timestamp(14) NOT NULL, where text, why text, how text, quantity int(11) NOT NULL default '1' ) TYPE<code>MyISAM COMMENT</code>'This is for playing with SQL';"
+   },
+   "after": "cb6a04a26a974c97",
+   "date": 1151876437003
+  },
+  {
+   "type": "add",
+   "id": "3007e6b24c83f46f",
+   "item": {
+    "type": "markdown",
+    "id": "3007e6b24c83f46f",
+    "text": "1. \n1. Dumping data for table `SandBox`\n1. "
+   },
+   "after": "126b7b76903de6b0",
+   "date": 1151876437004
+  },
+  {
+   "type": "add",
+   "id": "b08a238f606d00e2",
+   "item": {
+    "type": "markdown",
+    "id": "b08a238f606d00e2",
+    "text": "INSERT INTO [[SandBox]] VALUES ('[[JimScarver]]','Created [[SandBox]] table in [[PubWan]]',20021227074559,'Newark','Big fun.','myPhpAdmin',1); INSERT INTO [[SandBox]] VALUES ('[[JimScarver]]','invites you to add rows (data), fields and do queries',20021227080050,'here in the [[PubWan]] database','to play and learn SQL','trial and error and reading the documentation available and maybe the SqlClassroom',1); # --------------------------------------------------------"
+   },
+   "after": "3007e6b24c83f46f",
+   "date": 1151876437005
+  },
+  {
+   "type": "add",
+   "id": "38dfab25dc85e62d",
+   "item": {
+    "type": "markdown",
+    "id": "38dfab25dc85e62d",
+    "text": "1. \n1. Table structure for table `adjective`\n1. "
+   },
+   "after": "b08a238f606d00e2",
+   "date": 1151876437006
+  },
+  {
+   "type": "add",
+   "id": "8c85b200058471ba",
+   "item": {
+    "type": "markdown",
+    "id": "8c85b200058471ba",
+    "text": "CREATE TABLE adjective ( key bigint(20) default NULL, adjective text ) TYPE=MyISAM;"
+   },
+   "after": "38dfab25dc85e62d",
+   "date": 1151876437007
+  },
+  {
+   "type": "add",
+   "id": "a14db0304c6eb6e7",
+   "item": {
+    "type": "markdown",
+    "id": "a14db0304c6eb6e7",
+    "text": "1. \n1. Dumping data for table `adjective`\n1. "
+   },
+   "after": "8c85b200058471ba",
+   "date": 1151876437008
+  },
+  {
+   "type": "add",
+   "id": "0e014f1dcf6b8d62",
+   "item": {
+    "type": "markdown",
+    "id": "0e014f1dcf6b8d62",
+    "text": "INSERT INTO adjective VALUES (1,'clover '); INSERT INTO adjective VALUES (2,'crunchy '); INSERT INTO adjective VALUES (3,'dark '); INSERT INTO adjective VALUES (4,'hot '); INSERT INTO adjective VALUES (5,'natural '); INSERT INTO adjective VALUES (6,'onion '); INSERT INTO adjective VALUES (7,'pure '); INSERT INTO adjective VALUES (8,'sage '); INSERT INTO adjective VALUES (9,'toasted '); INSERT INTO adjective VALUES (10,'wheat '); # --------------------------------------------------------"
+   },
+   "after": "a14db0304c6eb6e7",
+   "date": 1151876437009
+  },
+  {
+   "type": "add",
+   "id": "520b904318e8fc80",
+   "item": {
+    "type": "markdown",
+    "id": "520b904318e8fc80",
+    "text": "1. \n1. Table structure for table `brand`\n1. "
+   },
+   "after": "0e014f1dcf6b8d62",
+   "date": 1151876437010
+  },
+  {
+   "type": "add",
+   "id": "2ea3c7eda714c731",
+   "item": {
+    "type": "markdown",
+    "id": "2ea3c7eda714c731",
+    "text": "CREATE TABLE brand ( key bigint(20) default NULL, brand text ) TYPE=MyISAM;"
+   },
+   "after": "520b904318e8fc80",
+   "date": 1151876437011
+  },
+  {
+   "type": "add",
+   "id": "28b66cfbbc6dcd88",
+   "item": {
+    "type": "markdown",
+    "id": "28b66cfbbc6dcd88",
+    "text": "1. \n1. Dumping data for table `brand`\n1. "
+   },
+   "after": "2ea3c7eda714c731",
+   "date": 1151876437012
+  },
+  {
+   "type": "add",
+   "id": "6b663c0bde2c4f75",
+   "item": {
+    "type": "markdown",
+    "id": "6b663c0bde2c4f75",
+    "text": "INSERT INTO brand VALUES (1,'Brownberry® '); INSERT INTO brand VALUES (2,'Karo® '); INSERT INTO brand VALUES (3,'Krema® '); INSERT INTO brand VALUES (4,'Meijer® '); INSERT INTO brand VALUES (5,'Quaker® Kretschmer® '); INSERT INTO brand VALUES (6,'Ralston® '); # --------------------------------------------------------"
+   },
+   "after": "28b66cfbbc6dcd88",
+   "date": 1151876437013
+  },
+  {
+   "type": "add",
+   "id": "971e39b57413f6af",
+   "item": {
+    "type": "markdown",
+    "id": "971e39b57413f6af",
+    "text": "1. \n1. Table structure for table `noun`\n1. "
+   },
+   "after": "6b663c0bde2c4f75",
+   "date": 1151876437014
+  },
+  {
+   "type": "add",
+   "id": "a75db2a8ad862277",
+   "item": {
+    "type": "markdown",
+    "id": "a75db2a8ad862277",
+    "text": "CREATE TABLE noun ( key bigint(20) default NULL, noun text ) TYPE=MyISAM;"
+   },
+   "after": "971e39b57413f6af",
+   "date": 1151876437015
+  },
+  {
+   "type": "add",
+   "id": "e0d449a8f6be90ba",
+   "item": {
+    "type": "markdown",
+    "id": "e0d449a8f6be90ba",
+    "text": "1. \n1. Dumping data for table `noun`\n1. "
+   },
+   "after": "a75db2a8ad862277",
+   "date": 1151876437016
+  },
+  {
+   "type": "add",
+   "id": "ba8bf7f5a1fc078d",
+   "item": {
+    "type": "markdown",
+    "id": "ba8bf7f5a1fc078d",
+    "text": "INSERT INTO noun VALUES (1,'honey '); INSERT INTO noun VALUES (2,'crouton '); INSERT INTO noun VALUES (3,'cereal '); INSERT INTO noun VALUES (4,'peanut butter '); INSERT INTO noun VALUES (5,'wheat germ '); INSERT INTO noun VALUES (6,'corn syrup '); # --------------------------------------------------------"
+   },
+   "after": "e0d449a8f6be90ba",
+   "date": 1151876437017
+  },
+  {
+   "type": "add",
+   "id": "b5556627abf42801",
+   "item": {
+    "type": "markdown",
+    "id": "b5556627abf42801",
+    "text": "1. \n1. Table structure for table `package`\n1. "
+   },
+   "after": "ba8bf7f5a1fc078d",
+   "date": 1151876437018
+  },
+  {
+   "type": "add",
+   "id": "b2d106e30db7a6aa",
+   "item": {
+    "type": "markdown",
+    "id": "b2d106e30db7a6aa",
+    "text": "CREATE TABLE package ( key bigint(20) default NULL, system tinyint(4) default NULL, upc1 bigint(20) default NULL, upc2 bigint(20) default NULL, check tinyint(4) default NULL, brand bigint(20) default NULL, noun bigint(20) default NULL, net_mass float default NULL ) TYPE=MyISAM;"
+   },
+   "after": "b5556627abf42801",
+   "date": 1151876437019
+  },
+  {
+   "type": "add",
+   "id": "21ab75d21a32dbdc",
+   "item": {
+    "type": "markdown",
+    "id": "21ab75d21a32dbdc",
+    "text": "1. \n1. Dumping data for table `package`\n1. "
+   },
+   "after": "b2d106e30db7a6aa",
+   "date": 1151876437020
+  },
+  {
+   "type": "add",
+   "id": "a6cca0f225f4951a",
+   "item": {
+    "type": "markdown",
+    "id": "a6cca0f225f4951a",
+    "text": "INSERT INTO package VALUES (1,*,41250,96481,*,4,1,'2.27'); INSERT INTO package VALUES (2,*,73410,1671,8,1,2,'0.397'); INSERT INTO package VALUES (3,*,91669,10045,2,6,3,'0.567'); INSERT INTO package VALUES (4,*,79311,99,3,3,4,'0.453'); INSERT INTO package VALUES (5,*,30000,2270,2,5,5,'0.567'); INSERT INTO package VALUES (6,*,48001,5010,5,2,6,*); # --------------------------------------------------------"
+   },
+   "after": "21ab75d21a32dbdc",
+   "date": 1151876437021
+  },
+  {
+   "type": "add",
+   "id": "226ec698d98bf4f5",
+   "item": {
+    "type": "markdown",
+    "id": "226ec698d98bf4f5",
+    "text": "1. \n1. Table structure for table `package_adjective`\n1. "
+   },
+   "after": "a6cca0f225f4951a",
+   "date": 1151876437022
+  },
+  {
+   "type": "add",
+   "id": "3d954ef75db65e9e",
+   "item": {
+    "type": "markdown",
+    "id": "3d954ef75db65e9e",
+    "text": "CREATE TABLE package_adjective ( key bigint(20) default NULL, package bigint(20) default NULL, adjective bigint(20) default NULL ) TYPE=MyISAM;"
+   },
+   "after": "226ec698d98bf4f5",
+   "date": 1151876437023
+  },
+  {
+   "type": "add",
+   "id": "b8a47ccba24629da",
+   "item": {
+    "type": "markdown",
+    "id": "b8a47ccba24629da",
+    "text": "1. \n1. Dumping data for table `package_adjective`\n1. "
+   },
+   "after": "3d954ef75db65e9e",
+   "date": 1151876437024
+  },
+  {
+   "type": "add",
+   "id": "4328b5bd5523784b",
+   "item": {
+    "type": "markdown",
+    "id": "4328b5bd5523784b",
+    "text": "INSERT INTO package_adjective VALUES (1,1,7); INSERT INTO package_adjective VALUES (2,1,1); INSERT INTO package_adjective VALUES (3,2,8); INSERT INTO package_adjective VALUES (4,2,6); INSERT INTO package_adjective VALUES (5,3,10); INSERT INTO package_adjective VALUES (6,3,4); INSERT INTO package_adjective VALUES (7,4,5); INSERT INTO package_adjective VALUES (8,4,2); INSERT INTO package_adjective VALUES (9,5,9); INSERT INTO package_adjective VALUES (10,6,3); </verbatim>"
+   },
+   "after": "b8a47ccba24629da",
+   "date": 1151876437025
+  }
+ ]
+}

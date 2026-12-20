@@ -1,0 +1,144 @@
+{
+ "title": "HumanBrain",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "988224f24162c882",
+   "text": "We know a fair amount about how the brain work dispite the fact we are just beginning to decode the thousands of chemical messages conveyed by a targeted zip code like system throughout our organism."
+  },
+  {
+   "type": "markdown",
+   "id": "7ecf664aa8d6fd74",
+   "text": "Neurons may have thousands of synaptic connections to other neurons and parts of the body. In addition to constant chemical communication neurons are \"programmed\" to recognize patterns of feedback that reenforsed or dampen the neurons trigger to \"fire\" an electical jolt over its entire extent signaling all listening connections which control some part of the body or reenforsed or dampen some other neurons."
+  },
+  {
+   "type": "markdown",
+   "id": "0c4eec9059036cd1",
+   "text": "This process makes the brain a powerful problem solver which can handel non-linear problems."
+  },
+  {
+   "type": "markdown",
+   "id": "09b4386c15b5f968",
+   "text": "The part responsible for fear, for example, is tiny, but it connects to the entire brain, when a pattern similar to one that preceded mental or physical pain in the past, it fires signaling thousands of neurons including those that cause the production of adrenelin, which notifies the entire body initiating the fight or flight reaction until the watcher of fullfulment triggers the release of endorphins."
+  },
+  {
+   "type": "markdown",
+   "id": "26b7016b282c97ca",
+   "text": "Recognising a pattern fires one neuron, that may trigger others, and so on creating an avalanch of firings cooresponding to a flash of inspiration."
+  },
+  {
+   "type": "markdown",
+   "id": "05f5abfaca75fe85",
+   "text": "See [[Consciousness]], [[HumanNature]]"
+  },
+  {
+   "type": "markdown",
+   "id": "bc72c3b704d7c730",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "cd8f5a3628b4c38f",
+   "text": "Learned information is not intelligence.  But I contend, intelligence is learned.  Genetics is a powerful way this learning is propogated.  Innate and LearnedIntelligence are possible because intelligences are programs not data, but program can also be communicated.  Intelligence is ultimately software, not hardware, with genes serving to make them instinctive.  -- [[JimScarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "HumanBrain",
+    "story": []
+   },
+   "date": 1151876429000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "988224f24162c882",
+   "item": {
+    "type": "markdown",
+    "id": "988224f24162c882",
+    "text": "We know a fair amount about how the brain work dispite the fact we are just beginning to decode the thousands of chemical messages conveyed by a targeted zip code like system throughout our organism."
+   },
+   "date": 1151876429001
+  },
+  {
+   "type": "add",
+   "id": "7ecf664aa8d6fd74",
+   "item": {
+    "type": "markdown",
+    "id": "7ecf664aa8d6fd74",
+    "text": "Neurons may have thousands of synaptic connections to other neurons and parts of the body. In addition to constant chemical communication neurons are \"programmed\" to recognize patterns of feedback that reenforsed or dampen the neurons trigger to \"fire\" an electical jolt over its entire extent signaling all listening connections which control some part of the body or reenforsed or dampen some other neurons."
+   },
+   "after": "988224f24162c882",
+   "date": 1151876429002
+  },
+  {
+   "type": "add",
+   "id": "0c4eec9059036cd1",
+   "item": {
+    "type": "markdown",
+    "id": "0c4eec9059036cd1",
+    "text": "This process makes the brain a powerful problem solver which can handel non-linear problems."
+   },
+   "after": "7ecf664aa8d6fd74",
+   "date": 1151876429003
+  },
+  {
+   "type": "add",
+   "id": "09b4386c15b5f968",
+   "item": {
+    "type": "markdown",
+    "id": "09b4386c15b5f968",
+    "text": "The part responsible for fear, for example, is tiny, but it connects to the entire brain, when a pattern similar to one that preceded mental or physical pain in the past, it fires signaling thousands of neurons including those that cause the production of adrenelin, which notifies the entire body initiating the fight or flight reaction until the watcher of fullfulment triggers the release of endorphins."
+   },
+   "after": "0c4eec9059036cd1",
+   "date": 1151876429004
+  },
+  {
+   "type": "add",
+   "id": "26b7016b282c97ca",
+   "item": {
+    "type": "markdown",
+    "id": "26b7016b282c97ca",
+    "text": "Recognising a pattern fires one neuron, that may trigger others, and so on creating an avalanch of firings cooresponding to a flash of inspiration."
+   },
+   "after": "09b4386c15b5f968",
+   "date": 1151876429005
+  },
+  {
+   "type": "add",
+   "id": "05f5abfaca75fe85",
+   "item": {
+    "type": "markdown",
+    "id": "05f5abfaca75fe85",
+    "text": "See [[Consciousness]], [[HumanNature]]"
+   },
+   "after": "26b7016b282c97ca",
+   "date": 1151876429006
+  },
+  {
+   "type": "add",
+   "id": "bc72c3b704d7c730",
+   "item": {
+    "type": "markdown",
+    "id": "bc72c3b704d7c730",
+    "text": "---"
+   },
+   "after": "05f5abfaca75fe85",
+   "date": 1151876429007
+  },
+  {
+   "type": "add",
+   "id": "cd8f5a3628b4c38f",
+   "item": {
+    "type": "markdown",
+    "id": "cd8f5a3628b4c38f",
+    "text": "Learned information is not intelligence.  But I contend, intelligence is learned.  Genetics is a powerful way this learning is propogated.  Innate and LearnedIntelligence are possible because intelligences are programs not data, but program can also be communicated.  Intelligence is ultimately software, not hardware, with genes serving to make them instinctive.  -- [[JimScarver]]"
+   },
+   "after": "bc72c3b704d7c730",
+   "date": 1151876429008
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "title": "DogEatDogCapitalism",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "bd59fcf65cccaf17",
+   "text": "There is a really fine line between [[DogEatDogCapitalism]] and [[VultureCapitalism]]. [[VultureCapitalism]] you use to get more money, sort of [[HumanGreed]] (See [[VultureCapitalism]]). In [[DogEatDogCapitalism]], it is different. More of a SurvivalOfTheFittest idea, the \"strong\" companies survive and flourish, and the \"weak\" companies go out of business."
+  },
+  {
+   "type": "markdown",
+   "id": "eb9ad6b79dc0695b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "dca147b2a6e7df87",
+   "text": "Entering a healthy competitive market with the aim of taking over the market without adding value is the heart of [[DogEatDogCapitalism]].  The companies with the deepest pockets for advertising and giving away product for below cost or free to put the competition our of business are the winners in this [[ZeroSumGame]]."
+  },
+  {
+   "type": "markdown",
+   "id": "eb4d7fdc7ca4408a",
+   "text": "The losers are the public that then pay premium prices to the emergent monopoly as well as all the good companies and their employees who are put out of business."
+  },
+  {
+   "type": "markdown",
+   "id": "dd3088e0fa5699c8",
+   "text": "Given the opportunity to great new value or simply destroy a healthy market is is always better to choose the creation of value."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DogEatDogCapitalism",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "bd59fcf65cccaf17",
+   "item": {
+    "type": "markdown",
+    "id": "bd59fcf65cccaf17",
+    "text": "There is a really fine line between [[DogEatDogCapitalism]] and [[VultureCapitalism]]. [[VultureCapitalism]] you use to get more money, sort of [[HumanGreed]] (See [[VultureCapitalism]]). In [[DogEatDogCapitalism]], it is different. More of a SurvivalOfTheFittest idea, the \"strong\" companies survive and flourish, and the \"weak\" companies go out of business."
+   },
+   "date": 1151876426001
+  },
+  {
+   "type": "add",
+   "id": "eb9ad6b79dc0695b",
+   "item": {
+    "type": "markdown",
+    "id": "eb9ad6b79dc0695b",
+    "text": "---"
+   },
+   "after": "bd59fcf65cccaf17",
+   "date": 1151876426002
+  },
+  {
+   "type": "add",
+   "id": "dca147b2a6e7df87",
+   "item": {
+    "type": "markdown",
+    "id": "dca147b2a6e7df87",
+    "text": "Entering a healthy competitive market with the aim of taking over the market without adding value is the heart of [[DogEatDogCapitalism]].  The companies with the deepest pockets for advertising and giving away product for below cost or free to put the competition our of business are the winners in this [[ZeroSumGame]]."
+   },
+   "after": "eb9ad6b79dc0695b",
+   "date": 1151876426003
+  },
+  {
+   "type": "add",
+   "id": "eb4d7fdc7ca4408a",
+   "item": {
+    "type": "markdown",
+    "id": "eb4d7fdc7ca4408a",
+    "text": "The losers are the public that then pay premium prices to the emergent monopoly as well as all the good companies and their employees who are put out of business."
+   },
+   "after": "dca147b2a6e7df87",
+   "date": 1151876426004
+  },
+  {
+   "type": "add",
+   "id": "dd3088e0fa5699c8",
+   "item": {
+    "type": "markdown",
+    "id": "dd3088e0fa5699c8",
+    "text": "Given the opportunity to great new value or simply destroy a healthy market is is always better to choose the creation of value."
+   },
+   "after": "eb4d7fdc7ca4408a",
+   "date": 1151876426005
+  }
+ ]
+}

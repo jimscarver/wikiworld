@@ -1,0 +1,336 @@
+{
+ "title": "JokeOfTheDay.2004-01-10",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "799af835798426e0",
+   "text": "Great idea Jim, will bring some livelyness."
+  },
+  {
+   "type": "markdown",
+   "id": "110f7df79d2c6dc2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "cf099489c0e9aa22",
+   "text": "A programmer was walking along the beach when he found a lamp. Upon rubbing the lamp a genie appeared who stated \"I am the most powerful genie in the world. I can grant you any wish you want, but only one wish.\""
+  },
+  {
+   "type": "markdown",
+   "id": "67e6ea604b6c76b5",
+   "text": "The programmer pulled out a map of the Mediterranean area and said \"I'd like there to be a just and lasting peace among the people in the middle east.\""
+  },
+  {
+   "type": "markdown",
+   "id": "af1ff1b61ba55a63",
+   "text": "Genie: \"Gee, I don't know. Those people have been fighting since the beginning of time. I can do just about anything, but this is beyond my limits.\""
+  },
+  {
+   "type": "markdown",
+   "id": "e264424cd1535550",
+   "text": "Programmer: \"Well, I am a programmer and my programs have a lot of users. Please make all the users satisfied with my programs and let them ask sensible changes.\""
+  },
+  {
+   "type": "markdown",
+   "id": "dda35983e6baa3f7",
+   "text": "Genie: \"Uh, let me see that map again.\""
+  },
+  {
+   "type": "markdown",
+   "id": "c8ab924fcd091f6d",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "6db1b05ca0e39ca1",
+   "text": "When Beethoven passed away, he was buried in a churchyard. A couple days later, the town drunk was walking through the cemetery and heard some strange noise coming from the area where Beethoven was buried. Terrified, the drunk ran and got the priest to come and listen to it."
+  },
+  {
+   "type": "markdown",
+   "id": "92f101955110c1b8",
+   "text": "The priest bent close to the grave and heard some faint, unrecognizable music coming from the grave."
+  },
+  {
+   "type": "markdown",
+   "id": "e5cb085362fb62c2",
+   "text": "Frightened, the priest ran and got the town magistrate."
+  },
+  {
+   "type": "markdown",
+   "id": "da021dfb7fb00aab",
+   "text": "When the magistrate arrived, he bent his ear to the grave, listened for a moment, and said, \"Ah, yes, that's Beethoven's Ninth Symphony, being played backwards.\""
+  },
+  {
+   "type": "markdown",
+   "id": "81370342154d5856",
+   "text": "He listened a while longer, and said, \"There's the Eighth Symphony, and it's backwards, too. Most puzzling.\" So the magistrate kept listening, \"There's the Seventh... the Sixth... the Fifth...\""
+  },
+  {
+   "type": "markdown",
+   "id": "02ea332ae69425ab",
+   "text": "Suddenly the realization of what was happening dawned on the magistrate. He stood up and announced to the crowd that had gathered in the cemetery,"
+  },
+  {
+   "type": "markdown",
+   "id": "9ef5c1a76a1e979d",
+   "text": "\"My fellow citizens, there's nothing to worry about. It's just Beethoven decomposing.\""
+  },
+  {
+   "type": "markdown",
+   "id": "7ee29eb14d80d024",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a3cfed8bec40e955",
+   "text": "A boy is watching television and hears the name Jesus Christ. Wondering who Jesus Christ is, he asks his mother. She tells him that she is busy, and to ask his father. His father is also busy so he asks his brother. His brother kicks him out of the room because he doesn't have time to answer his stupid questions."
+  },
+  {
+   "type": "markdown",
+   "id": "a0ca9b83d1bb62fa",
+   "text": "So he goes downtown and sees a bum in an alley. He asks the bum, \"Who's Jesus Christ?\" The bum replies, \"Well, I am.\""
+  },
+  {
+   "type": "markdown",
+   "id": "e59dfcbd081f9de3",
+   "text": "The boy, not believing the bum, asks for proof. So the bum takes the boy into the bar down the street and takes him inside. They walk up to the bar and the bartender exclaims, \"Jesus Christ, are you in here again====?\""
+  },
+  {
+   "type": "markdown",
+   "id": "a6e4cdbac8bb76cd",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2004-01-10",
+    "story": []
+   },
+   "date": 1151876432000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "799af835798426e0",
+   "item": {
+    "type": "markdown",
+    "id": "799af835798426e0",
+    "text": "Great idea Jim, will bring some livelyness."
+   },
+   "date": 1151876432001
+  },
+  {
+   "type": "add",
+   "id": "110f7df79d2c6dc2",
+   "item": {
+    "type": "markdown",
+    "id": "110f7df79d2c6dc2",
+    "text": "---"
+   },
+   "after": "799af835798426e0",
+   "date": 1151876432002
+  },
+  {
+   "type": "add",
+   "id": "cf099489c0e9aa22",
+   "item": {
+    "type": "markdown",
+    "id": "cf099489c0e9aa22",
+    "text": "A programmer was walking along the beach when he found a lamp. Upon rubbing the lamp a genie appeared who stated \"I am the most powerful genie in the world. I can grant you any wish you want, but only one wish.\""
+   },
+   "after": "110f7df79d2c6dc2",
+   "date": 1151876432003
+  },
+  {
+   "type": "add",
+   "id": "67e6ea604b6c76b5",
+   "item": {
+    "type": "markdown",
+    "id": "67e6ea604b6c76b5",
+    "text": "The programmer pulled out a map of the Mediterranean area and said \"I'd like there to be a just and lasting peace among the people in the middle east.\""
+   },
+   "after": "cf099489c0e9aa22",
+   "date": 1151876432004
+  },
+  {
+   "type": "add",
+   "id": "af1ff1b61ba55a63",
+   "item": {
+    "type": "markdown",
+    "id": "af1ff1b61ba55a63",
+    "text": "Genie: \"Gee, I don't know. Those people have been fighting since the beginning of time. I can do just about anything, but this is beyond my limits.\""
+   },
+   "after": "67e6ea604b6c76b5",
+   "date": 1151876432005
+  },
+  {
+   "type": "add",
+   "id": "e264424cd1535550",
+   "item": {
+    "type": "markdown",
+    "id": "e264424cd1535550",
+    "text": "Programmer: \"Well, I am a programmer and my programs have a lot of users. Please make all the users satisfied with my programs and let them ask sensible changes.\""
+   },
+   "after": "af1ff1b61ba55a63",
+   "date": 1151876432006
+  },
+  {
+   "type": "add",
+   "id": "dda35983e6baa3f7",
+   "item": {
+    "type": "markdown",
+    "id": "dda35983e6baa3f7",
+    "text": "Genie: \"Uh, let me see that map again.\""
+   },
+   "after": "e264424cd1535550",
+   "date": 1151876432007
+  },
+  {
+   "type": "add",
+   "id": "c8ab924fcd091f6d",
+   "item": {
+    "type": "markdown",
+    "id": "c8ab924fcd091f6d",
+    "text": "---"
+   },
+   "after": "dda35983e6baa3f7",
+   "date": 1151876432008
+  },
+  {
+   "type": "add",
+   "id": "6db1b05ca0e39ca1",
+   "item": {
+    "type": "markdown",
+    "id": "6db1b05ca0e39ca1",
+    "text": "When Beethoven passed away, he was buried in a churchyard. A couple days later, the town drunk was walking through the cemetery and heard some strange noise coming from the area where Beethoven was buried. Terrified, the drunk ran and got the priest to come and listen to it."
+   },
+   "after": "c8ab924fcd091f6d",
+   "date": 1151876432009
+  },
+  {
+   "type": "add",
+   "id": "92f101955110c1b8",
+   "item": {
+    "type": "markdown",
+    "id": "92f101955110c1b8",
+    "text": "The priest bent close to the grave and heard some faint, unrecognizable music coming from the grave."
+   },
+   "after": "6db1b05ca0e39ca1",
+   "date": 1151876432010
+  },
+  {
+   "type": "add",
+   "id": "e5cb085362fb62c2",
+   "item": {
+    "type": "markdown",
+    "id": "e5cb085362fb62c2",
+    "text": "Frightened, the priest ran and got the town magistrate."
+   },
+   "after": "92f101955110c1b8",
+   "date": 1151876432011
+  },
+  {
+   "type": "add",
+   "id": "da021dfb7fb00aab",
+   "item": {
+    "type": "markdown",
+    "id": "da021dfb7fb00aab",
+    "text": "When the magistrate arrived, he bent his ear to the grave, listened for a moment, and said, \"Ah, yes, that's Beethoven's Ninth Symphony, being played backwards.\""
+   },
+   "after": "e5cb085362fb62c2",
+   "date": 1151876432012
+  },
+  {
+   "type": "add",
+   "id": "81370342154d5856",
+   "item": {
+    "type": "markdown",
+    "id": "81370342154d5856",
+    "text": "He listened a while longer, and said, \"There's the Eighth Symphony, and it's backwards, too. Most puzzling.\" So the magistrate kept listening, \"There's the Seventh... the Sixth... the Fifth...\""
+   },
+   "after": "da021dfb7fb00aab",
+   "date": 1151876432013
+  },
+  {
+   "type": "add",
+   "id": "02ea332ae69425ab",
+   "item": {
+    "type": "markdown",
+    "id": "02ea332ae69425ab",
+    "text": "Suddenly the realization of what was happening dawned on the magistrate. He stood up and announced to the crowd that had gathered in the cemetery,"
+   },
+   "after": "81370342154d5856",
+   "date": 1151876432014
+  },
+  {
+   "type": "add",
+   "id": "9ef5c1a76a1e979d",
+   "item": {
+    "type": "markdown",
+    "id": "9ef5c1a76a1e979d",
+    "text": "\"My fellow citizens, there's nothing to worry about. It's just Beethoven decomposing.\""
+   },
+   "after": "02ea332ae69425ab",
+   "date": 1151876432015
+  },
+  {
+   "type": "add",
+   "id": "7ee29eb14d80d024",
+   "item": {
+    "type": "markdown",
+    "id": "7ee29eb14d80d024",
+    "text": "---"
+   },
+   "after": "9ef5c1a76a1e979d",
+   "date": 1151876432016
+  },
+  {
+   "type": "add",
+   "id": "a3cfed8bec40e955",
+   "item": {
+    "type": "markdown",
+    "id": "a3cfed8bec40e955",
+    "text": "A boy is watching television and hears the name Jesus Christ. Wondering who Jesus Christ is, he asks his mother. She tells him that she is busy, and to ask his father. His father is also busy so he asks his brother. His brother kicks him out of the room because he doesn't have time to answer his stupid questions."
+   },
+   "after": "7ee29eb14d80d024",
+   "date": 1151876432017
+  },
+  {
+   "type": "add",
+   "id": "a0ca9b83d1bb62fa",
+   "item": {
+    "type": "markdown",
+    "id": "a0ca9b83d1bb62fa",
+    "text": "So he goes downtown and sees a bum in an alley. He asks the bum, \"Who's Jesus Christ?\" The bum replies, \"Well, I am.\""
+   },
+   "after": "a3cfed8bec40e955",
+   "date": 1151876432018
+  },
+  {
+   "type": "add",
+   "id": "e59dfcbd081f9de3",
+   "item": {
+    "type": "markdown",
+    "id": "e59dfcbd081f9de3",
+    "text": "The boy, not believing the bum, asks for proof. So the bum takes the boy into the bar down the street and takes him inside. They walk up to the bar and the bartender exclaims, \"Jesus Christ, are you in here again====?\""
+   },
+   "after": "a0ca9b83d1bb62fa",
+   "date": 1151876432019
+  },
+  {
+   "type": "add",
+   "id": "a6e4cdbac8bb76cd",
+   "item": {
+    "type": "markdown",
+    "id": "a6e4cdbac8bb76cd",
+    "text": "## =="
+   },
+   "after": "e59dfcbd081f9de3",
+   "date": 1151876432020
+  }
+ ]
+}

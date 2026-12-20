@@ -1,0 +1,80 @@
+{
+ "title": "PubWanBackup",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "541ea72243adaa91",
+   "text": "==== [[PubWan]] backup calendar"
+  },
+  {
+   "type": "markdown",
+   "id": "a6a891b793e40442",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ed1cf1a66d4ce663",
+   "text": "We are manually backing up [[PubWan]].  Morning backup can be under the day before if available.  Dates with backups are in *italics*.  Be sure to dump both structure and data when making backups.  Backing it up is the only way you can be sure you wont lose it."
+  },
+  {
+   "type": "markdown",
+   "id": "d40f35116326825a",
+   "text": "<?plugin Calendar?>"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PubWanBackup",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "541ea72243adaa91",
+   "item": {
+    "type": "markdown",
+    "id": "541ea72243adaa91",
+    "text": "==== [[PubWan]] backup calendar"
+   },
+   "date": 1151876437001
+  },
+  {
+   "type": "add",
+   "id": "a6a891b793e40442",
+   "item": {
+    "type": "markdown",
+    "id": "a6a891b793e40442",
+    "text": "## =="
+   },
+   "after": "541ea72243adaa91",
+   "date": 1151876437002
+  },
+  {
+   "type": "add",
+   "id": "ed1cf1a66d4ce663",
+   "item": {
+    "type": "markdown",
+    "id": "ed1cf1a66d4ce663",
+    "text": "We are manually backing up [[PubWan]].  Morning backup can be under the day before if available.  Dates with backups are in *italics*.  Be sure to dump both structure and data when making backups.  Backing it up is the only way you can be sure you wont lose it."
+   },
+   "after": "a6a891b793e40442",
+   "date": 1151876437003
+  },
+  {
+   "type": "add",
+   "id": "d40f35116326825a",
+   "item": {
+    "type": "markdown",
+    "id": "d40f35116326825a",
+    "text": "<?plugin Calendar?>"
+   },
+   "after": "ed1cf1a66d4ce663",
+   "date": 1151876437004
+  }
+ ]
+}

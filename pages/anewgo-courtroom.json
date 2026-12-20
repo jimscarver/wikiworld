@@ -1,0 +1,176 @@
+{
+ "title": "Anewgo Courtroom",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1bacaaf9b504b9f1",
+   "text": "State you case here consistent with the principles of our [[SocialContract]]."
+  },
+  {
+   "type": "markdown",
+   "id": "8acfdc57c46f11b1",
+   "text": "## Issue:"
+  },
+  {
+   "type": "markdown",
+   "id": "9265fc3d0df30732",
+   "text": "## Goal:"
+  },
+  {
+   "type": "markdown",
+   "id": "4bf87e642dc1cbc8",
+   "text": "## Goal:"
+  },
+  {
+   "type": "markdown",
+   "id": "1ae3b5474d9bb7e5",
+   "text": "## Alternative:"
+  },
+  {
+   "type": "markdown",
+   "id": "a7395e04279708fd",
+   "text": "### Pro:"
+  },
+  {
+   "type": "markdown",
+   "id": "c11c72a6467b52ae",
+   "text": "### Con:"
+  },
+  {
+   "type": "markdown",
+   "id": "4c2d063a0088090e",
+   "text": "## = Alternative:"
+  },
+  {
+   "type": "markdown",
+   "id": "ebfaa519d9172af2",
+   "text": "### Pro:"
+  },
+  {
+   "type": "markdown",
+   "id": "dc0cb64bbfe84840",
+   "text": "### Con:"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Anewgo Courtroom",
+    "story": []
+   },
+   "date": 1229228124000,
+   "author": "JimScarver",
+   "summary": "template"
+  },
+  {
+   "type": "add",
+   "id": "1bacaaf9b504b9f1",
+   "item": {
+    "type": "markdown",
+    "id": "1bacaaf9b504b9f1",
+    "text": "State you case here consistent with the principles of our [[SocialContract]]."
+   },
+   "date": 1229228124001
+  },
+  {
+   "type": "add",
+   "id": "8acfdc57c46f11b1",
+   "item": {
+    "type": "markdown",
+    "id": "8acfdc57c46f11b1",
+    "text": "## Issue:"
+   },
+   "after": "1bacaaf9b504b9f1",
+   "date": 1229228124002
+  },
+  {
+   "type": "add",
+   "id": "9265fc3d0df30732",
+   "item": {
+    "type": "markdown",
+    "id": "9265fc3d0df30732",
+    "text": "## Goal:"
+   },
+   "after": "8acfdc57c46f11b1",
+   "date": 1229228124003
+  },
+  {
+   "type": "add",
+   "id": "4bf87e642dc1cbc8",
+   "item": {
+    "type": "markdown",
+    "id": "4bf87e642dc1cbc8",
+    "text": "## Goal:"
+   },
+   "after": "9265fc3d0df30732",
+   "date": 1229228124004
+  },
+  {
+   "type": "add",
+   "id": "1ae3b5474d9bb7e5",
+   "item": {
+    "type": "markdown",
+    "id": "1ae3b5474d9bb7e5",
+    "text": "## Alternative:"
+   },
+   "after": "4bf87e642dc1cbc8",
+   "date": 1229228124005
+  },
+  {
+   "type": "add",
+   "id": "a7395e04279708fd",
+   "item": {
+    "type": "markdown",
+    "id": "a7395e04279708fd",
+    "text": "### Pro:"
+   },
+   "after": "1ae3b5474d9bb7e5",
+   "date": 1229228124006
+  },
+  {
+   "type": "add",
+   "id": "c11c72a6467b52ae",
+   "item": {
+    "type": "markdown",
+    "id": "c11c72a6467b52ae",
+    "text": "### Con:"
+   },
+   "after": "a7395e04279708fd",
+   "date": 1229228124007
+  },
+  {
+   "type": "add",
+   "id": "4c2d063a0088090e",
+   "item": {
+    "type": "markdown",
+    "id": "4c2d063a0088090e",
+    "text": "## = Alternative:"
+   },
+   "after": "c11c72a6467b52ae",
+   "date": 1229228124008
+  },
+  {
+   "type": "add",
+   "id": "ebfaa519d9172af2",
+   "item": {
+    "type": "markdown",
+    "id": "ebfaa519d9172af2",
+    "text": "### Pro:"
+   },
+   "after": "4c2d063a0088090e",
+   "date": 1229228124009
+  },
+  {
+   "type": "add",
+   "id": "dc0cb64bbfe84840",
+   "item": {
+    "type": "markdown",
+    "id": "dc0cb64bbfe84840",
+    "text": "### Con:"
+   },
+   "after": "ebfaa519d9172af2",
+   "date": 1229228124010
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "title": "AnewGoAndPubwan",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "e4fcb74fbe210b16",
+   "text": "**Basic nature of [[PubWan]]:**"
+  },
+  {
+   "type": "markdown",
+   "id": "9c4d48bb615d6700",
+   "text": "The basic nature of pubwan is not understood.  Can anyone tell us what is the basic nature of [[AnewGo]]?"
+  },
+  {
+   "type": "markdown",
+   "id": "b26b4649e5000368",
+   "text": "**Goals of pubwan**"
+  },
+  {
+   "type": "markdown",
+   "id": "ea5c4f80265f27f0",
+   "text": "Pubwan has not yet aspired to any goals.  Tentative pubwan goals can be anything anyone would like pubwan to have as a goal.  SO far, they include the following:"
+  },
+  {
+   "type": "markdown",
+   "id": "8e45e4ac259d06f3",
+   "text": "<====---insert tentative pubwan goals here--->"
+  },
+  {
+   "type": "markdown",
+   "id": "94ed8f4a8a299fd8",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ad3353badd76adb0",
+   "text": "Can anyone tell us what are [[AnewGo]]'s goals?"
+  },
+  {
+   "type": "markdown",
+   "id": "b74a720eec38b174",
+   "text": "**Some differences(?)**"
+  },
+  {
+   "type": "markdown",
+   "id": "26f97d39b8513ae8",
+   "text": "Pubwan does not claim an existence. Pubwan does not seek a prophet. Pubwan does not seek the trappings of sovereignity."
+  },
+  {
+   "type": "markdown",
+   "id": "6ccd45348b18afab",
+   "text": "**Some similarities(?)**"
+  },
+  {
+   "type": "markdown",
+   "id": "e546168f84cab121",
+   "text": "**Applications of pubwan methodologies to [[AnewGo]] projects(?)**"
+  },
+  {
+   "type": "markdown",
+   "id": "390e08b0672d662b",
+   "text": "None that I| ([[LorraineLee]]) know of.  Hopefully the projects are compatible enough to allow for some, if for no reason other than the fun that could possibly be had."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoAndPubwan",
+    "story": []
+   },
+   "date": 1151876417000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "e4fcb74fbe210b16",
+   "item": {
+    "type": "markdown",
+    "id": "e4fcb74fbe210b16",
+    "text": "**Basic nature of [[PubWan]]:**"
+   },
+   "date": 1151876417001
+  },
+  {
+   "type": "add",
+   "id": "9c4d48bb615d6700",
+   "item": {
+    "type": "markdown",
+    "id": "9c4d48bb615d6700",
+    "text": "The basic nature of pubwan is not understood.  Can anyone tell us what is the basic nature of [[AnewGo]]?"
+   },
+   "after": "e4fcb74fbe210b16",
+   "date": 1151876417002
+  },
+  {
+   "type": "add",
+   "id": "b26b4649e5000368",
+   "item": {
+    "type": "markdown",
+    "id": "b26b4649e5000368",
+    "text": "**Goals of pubwan**"
+   },
+   "after": "9c4d48bb615d6700",
+   "date": 1151876417003
+  },
+  {
+   "type": "add",
+   "id": "ea5c4f80265f27f0",
+   "item": {
+    "type": "markdown",
+    "id": "ea5c4f80265f27f0",
+    "text": "Pubwan has not yet aspired to any goals.  Tentative pubwan goals can be anything anyone would like pubwan to have as a goal.  SO far, they include the following:"
+   },
+   "after": "b26b4649e5000368",
+   "date": 1151876417004
+  },
+  {
+   "type": "add",
+   "id": "8e45e4ac259d06f3",
+   "item": {
+    "type": "markdown",
+    "id": "8e45e4ac259d06f3",
+    "text": "<====---insert tentative pubwan goals here--->"
+   },
+   "after": "ea5c4f80265f27f0",
+   "date": 1151876417005
+  },
+  {
+   "type": "add",
+   "id": "94ed8f4a8a299fd8",
+   "item": {
+    "type": "markdown",
+    "id": "94ed8f4a8a299fd8",
+    "text": "## =="
+   },
+   "after": "8e45e4ac259d06f3",
+   "date": 1151876417006
+  },
+  {
+   "type": "add",
+   "id": "ad3353badd76adb0",
+   "item": {
+    "type": "markdown",
+    "id": "ad3353badd76adb0",
+    "text": "Can anyone tell us what are [[AnewGo]]'s goals?"
+   },
+   "after": "94ed8f4a8a299fd8",
+   "date": 1151876417007
+  },
+  {
+   "type": "add",
+   "id": "b74a720eec38b174",
+   "item": {
+    "type": "markdown",
+    "id": "b74a720eec38b174",
+    "text": "**Some differences(?)**"
+   },
+   "after": "ad3353badd76adb0",
+   "date": 1151876417008
+  },
+  {
+   "type": "add",
+   "id": "26f97d39b8513ae8",
+   "item": {
+    "type": "markdown",
+    "id": "26f97d39b8513ae8",
+    "text": "Pubwan does not claim an existence. Pubwan does not seek a prophet. Pubwan does not seek the trappings of sovereignity."
+   },
+   "after": "b74a720eec38b174",
+   "date": 1151876417009
+  },
+  {
+   "type": "add",
+   "id": "6ccd45348b18afab",
+   "item": {
+    "type": "markdown",
+    "id": "6ccd45348b18afab",
+    "text": "**Some similarities(?)**"
+   },
+   "after": "26f97d39b8513ae8",
+   "date": 1151876417010
+  },
+  {
+   "type": "add",
+   "id": "e546168f84cab121",
+   "item": {
+    "type": "markdown",
+    "id": "e546168f84cab121",
+    "text": "**Applications of pubwan methodologies to [[AnewGo]] projects(?)**"
+   },
+   "after": "6ccd45348b18afab",
+   "date": 1151876417011
+  },
+  {
+   "type": "add",
+   "id": "390e08b0672d662b",
+   "item": {
+    "type": "markdown",
+    "id": "390e08b0672d662b",
+    "text": "None that I| ([[LorraineLee]]) know of.  Hopefully the projects are compatible enough to allow for some, if for no reason other than the fun that could possibly be had."
+   },
+   "after": "e546168f84cab121",
+   "date": 1151876417012
+  }
+ ]
+}

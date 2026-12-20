@@ -1,0 +1,176 @@
+{
+ "title": "WikiWorldFlaming",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b36e8b72602a2ed4",
+   "text": "Need to blow off a little steam?  You are at the right place.  Hit Edit. %%%v. flamed, flam·ing, flames %%%v. intr. # To burn brightly; blaze. # To color or flash suddenly: cheeks that flamed with embarrassment. # Informal. To make insulting criticisms or remarks  as on a computer network, to incite anger."
+  },
+  {
+   "type": "markdown",
+   "id": "154a27d9c33aaae1",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e3cb721ec1eeb501",
+   "text": "your flame here....."
+  },
+  {
+   "type": "markdown",
+   "id": "12954c30feb8fe35",
+   "text": "**FLAME ON** Where are the F***ing Use Cases for Wiki Objects?  There's a so called [[WikiObjectUses]] page but it rapidly degenerates into a list of properties of the Wiki Objects.  Jim are you constitutionally incapable of putting together coherent Use Cases for your pet project?  There have been requests aplenty for such from different visitors.  Some of us would actually like to know how [[WikiObjects]] might be used - and what difference they make to the end user as compared say to just improving php wiki.  Do you even know the B******'y difference between a use case and an object property? **FLAME OFF*'"
+  },
+  {
+   "type": "markdown",
+   "id": "2f5304cfb2d50e44",
+   "text": "(That was a bunsen burner, the blow torch is hotter :-) )."
+  },
+  {
+   "type": "markdown",
+   "id": "84b6e7ea7031697f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c7e3bd45ca385fec",
+   "text": "I get pretty stupid at times. * When I think of user stories my mind gets plugged with the thousands of commands and dozens of group and experimental infterfaces we did on EIES. * On the one hand it seems arbirary which use cases I demonstrate on the other hand it should show a relavant applications that are not too complicated. * I am a Wiki newbie still learning my way around. [[PhpWiki]] has a lot of cool features...  I am still learning just what the WikiWay is and am uncommitted to the current [[WikiObjects]] syntax and have failed to specify some key aspects of rule support pending further evaluation. * I've got a few examples in mind and will try to expidite getting them in... *** Defining and using simple semi-structured text objects *** Defining and using an object wrapper for an existing plugin. *'* Defining and using a unix plugin to define some external object * This project makes no money and I'll be fired from my own company if I don't spend more time on business and less time here. * I'm excited about this and appreciate for patience and guidance."
+  },
+  {
+   "type": "markdown",
+   "id": "1c193468d80e1b31",
+   "text": "-- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "2a1fa7122b809f52",
+   "text": "p.s. I have to admit, your flame was so cool and reasonable I had to laugh, if your really trying to anger me you'll have to try harder :) tnx. -- jimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "4f8908919b38151b",
+   "text": "Hmm.  Maybe we need that page CoolFlames to accompany [[BlackLight]]...  There are now some use cases at [[WikiObjectUseCases]].  --JamesCrook"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiWorldFlaming",
+    "story": []
+   },
+   "date": 1151876447000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "b36e8b72602a2ed4",
+   "item": {
+    "type": "markdown",
+    "id": "b36e8b72602a2ed4",
+    "text": "Need to blow off a little steam?  You are at the right place.  Hit Edit. %%%v. flamed, flam·ing, flames %%%v. intr. # To burn brightly; blaze. # To color or flash suddenly: cheeks that flamed with embarrassment. # Informal. To make insulting criticisms or remarks  as on a computer network, to incite anger."
+   },
+   "date": 1151876447001
+  },
+  {
+   "type": "add",
+   "id": "154a27d9c33aaae1",
+   "item": {
+    "type": "markdown",
+    "id": "154a27d9c33aaae1",
+    "text": "---"
+   },
+   "after": "b36e8b72602a2ed4",
+   "date": 1151876447002
+  },
+  {
+   "type": "add",
+   "id": "e3cb721ec1eeb501",
+   "item": {
+    "type": "markdown",
+    "id": "e3cb721ec1eeb501",
+    "text": "your flame here....."
+   },
+   "after": "154a27d9c33aaae1",
+   "date": 1151876447003
+  },
+  {
+   "type": "add",
+   "id": "12954c30feb8fe35",
+   "item": {
+    "type": "markdown",
+    "id": "12954c30feb8fe35",
+    "text": "**FLAME ON** Where are the F***ing Use Cases for Wiki Objects?  There's a so called [[WikiObjectUses]] page but it rapidly degenerates into a list of properties of the Wiki Objects.  Jim are you constitutionally incapable of putting together coherent Use Cases for your pet project?  There have been requests aplenty for such from different visitors.  Some of us would actually like to know how [[WikiObjects]] might be used - and what difference they make to the end user as compared say to just improving php wiki.  Do you even know the B******'y difference between a use case and an object property? **FLAME OFF*'"
+   },
+   "after": "e3cb721ec1eeb501",
+   "date": 1151876447004
+  },
+  {
+   "type": "add",
+   "id": "2f5304cfb2d50e44",
+   "item": {
+    "type": "markdown",
+    "id": "2f5304cfb2d50e44",
+    "text": "(That was a bunsen burner, the blow torch is hotter :-) )."
+   },
+   "after": "12954c30feb8fe35",
+   "date": 1151876447005
+  },
+  {
+   "type": "add",
+   "id": "84b6e7ea7031697f",
+   "item": {
+    "type": "markdown",
+    "id": "84b6e7ea7031697f",
+    "text": "---"
+   },
+   "after": "2f5304cfb2d50e44",
+   "date": 1151876447006
+  },
+  {
+   "type": "add",
+   "id": "c7e3bd45ca385fec",
+   "item": {
+    "type": "markdown",
+    "id": "c7e3bd45ca385fec",
+    "text": "I get pretty stupid at times. * When I think of user stories my mind gets plugged with the thousands of commands and dozens of group and experimental infterfaces we did on EIES. * On the one hand it seems arbirary which use cases I demonstrate on the other hand it should show a relavant applications that are not too complicated. * I am a Wiki newbie still learning my way around. [[PhpWiki]] has a lot of cool features...  I am still learning just what the WikiWay is and am uncommitted to the current [[WikiObjects]] syntax and have failed to specify some key aspects of rule support pending further evaluation. * I've got a few examples in mind and will try to expidite getting them in... *** Defining and using simple semi-structured text objects *** Defining and using an object wrapper for an existing plugin. *'* Defining and using a unix plugin to define some external object * This project makes no money and I'll be fired from my own company if I don't spend more time on business and less time here. * I'm excited about this and appreciate for patience and guidance."
+   },
+   "after": "84b6e7ea7031697f",
+   "date": 1151876447007
+  },
+  {
+   "type": "add",
+   "id": "1c193468d80e1b31",
+   "item": {
+    "type": "markdown",
+    "id": "1c193468d80e1b31",
+    "text": "-- [[JimScarver]]"
+   },
+   "after": "c7e3bd45ca385fec",
+   "date": 1151876447008
+  },
+  {
+   "type": "add",
+   "id": "2a1fa7122b809f52",
+   "item": {
+    "type": "markdown",
+    "id": "2a1fa7122b809f52",
+    "text": "p.s. I have to admit, your flame was so cool and reasonable I had to laugh, if your really trying to anger me you'll have to try harder :) tnx. -- jimScarver"
+   },
+   "after": "1c193468d80e1b31",
+   "date": 1151876447009
+  },
+  {
+   "type": "add",
+   "id": "4f8908919b38151b",
+   "item": {
+    "type": "markdown",
+    "id": "4f8908919b38151b",
+    "text": "Hmm.  Maybe we need that page CoolFlames to accompany [[BlackLight]]...  There are now some use cases at [[WikiObjectUseCases]].  --JamesCrook"
+   },
+   "after": "2a1fa7122b809f52",
+   "date": 1151876447010
+  }
+ ]
+}

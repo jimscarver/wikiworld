@@ -1,0 +1,159 @@
+{
+ "title": "ControlledSpam",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "59fc29e2ba5abf5d",
+   "text": "We are all subject to spamming people in one way or another.  We have a right to spam in pursuit of our interests.  But this right must be limited.  Some people like spam.  My wife won't let me filter out all of her spam.  But individuals need to be protected from spam overload that prevents them from communicating effectively.  Because spam can significantly reduce the quality of life."
+  },
+  {
+   "type": "markdown",
+   "id": "79ed1eb1ab2faada",
+   "text": "Taxing spam would be cool.  A a penny an email and nobody else would need to pay any taxes, the added surplus would enable us to populate the [[MarsFrontier]] and beyond."
+  },
+  {
+   "type": "markdown",
+   "id": "0cfccb94e1a26090",
+   "text": "But spams nature is that it is uncontrolled and beyond control because the internet is by nature the chaortic union of all networks.  Only busted spammers would pay tax."
+  },
+  {
+   "type": "markdown",
+   "id": "aed3f35ab80aedc9",
+   "text": "We can authenticate users and block those who break the rules.   Yet spammers can and do get past most controls on all community site large or small."
+  },
+  {
+   "type": "markdown",
+   "id": "82fbf07af226d06a",
+   "text": "The only control we really have is indirect facilitation in how we allow spam.  Spammers don't like trouble, and if you allow certain spam and block and bust (report) spammers who get past your rules, the spammer is likely to take the easy path and spam in the allowed manner and not fight your controls such as [[TuringTest]]s."
+  },
+  {
+   "type": "markdown",
+   "id": "b7defd7527136afe",
+   "text": "There must be limits on spam."
+  },
+  {
+   "type": "markdown",
+   "id": "7c67bf38bb8a54f4",
+   "text": "1. It must not be overtly offensive or exhibit porn on this site.  Linking to porn should be reasonably in good taste, e.g. no rape or child sex on this site.\n1. Spam is allowed on a users own user page or page linked from there with appropriate relevant page name.\n1. Spam page updates should be updated no more than one a week.\n1. Too much spam is not allowed.\n1. Should spam become excessive registration of new spammers may be susspended and/or the most offending spammers blocked."
+  },
+  {
+   "type": "markdown",
+   "id": "b166886a95a13a80",
+   "text": "This is not a complete set of rules since it does not stipulate what is too much.  further restriction will be imposed as deemed necessary."
+  },
+  {
+   "type": "markdown",
+   "id": "4653c2a57f167225",
+   "text": "I must be losing my mind?  I am allowing spam!  Most of our reader are the spammers these days so why not be hospitable."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ControlledSpam",
+    "story": []
+   },
+   "date": 1176651024000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "59fc29e2ba5abf5d",
+   "item": {
+    "type": "markdown",
+    "id": "59fc29e2ba5abf5d",
+    "text": "We are all subject to spamming people in one way or another.  We have a right to spam in pursuit of our interests.  But this right must be limited.  Some people like spam.  My wife won't let me filter out all of her spam.  But individuals need to be protected from spam overload that prevents them from communicating effectively.  Because spam can significantly reduce the quality of life."
+   },
+   "date": 1176651024001
+  },
+  {
+   "type": "add",
+   "id": "79ed1eb1ab2faada",
+   "item": {
+    "type": "markdown",
+    "id": "79ed1eb1ab2faada",
+    "text": "Taxing spam would be cool.  A a penny an email and nobody else would need to pay any taxes, the added surplus would enable us to populate the [[MarsFrontier]] and beyond."
+   },
+   "after": "59fc29e2ba5abf5d",
+   "date": 1176651024002
+  },
+  {
+   "type": "add",
+   "id": "0cfccb94e1a26090",
+   "item": {
+    "type": "markdown",
+    "id": "0cfccb94e1a26090",
+    "text": "But spams nature is that it is uncontrolled and beyond control because the internet is by nature the chaortic union of all networks.  Only busted spammers would pay tax."
+   },
+   "after": "79ed1eb1ab2faada",
+   "date": 1176651024003
+  },
+  {
+   "type": "add",
+   "id": "aed3f35ab80aedc9",
+   "item": {
+    "type": "markdown",
+    "id": "aed3f35ab80aedc9",
+    "text": "We can authenticate users and block those who break the rules.   Yet spammers can and do get past most controls on all community site large or small."
+   },
+   "after": "0cfccb94e1a26090",
+   "date": 1176651024004
+  },
+  {
+   "type": "add",
+   "id": "82fbf07af226d06a",
+   "item": {
+    "type": "markdown",
+    "id": "82fbf07af226d06a",
+    "text": "The only control we really have is indirect facilitation in how we allow spam.  Spammers don't like trouble, and if you allow certain spam and block and bust (report) spammers who get past your rules, the spammer is likely to take the easy path and spam in the allowed manner and not fight your controls such as [[TuringTest]]s."
+   },
+   "after": "aed3f35ab80aedc9",
+   "date": 1176651024005
+  },
+  {
+   "type": "add",
+   "id": "b7defd7527136afe",
+   "item": {
+    "type": "markdown",
+    "id": "b7defd7527136afe",
+    "text": "There must be limits on spam."
+   },
+   "after": "82fbf07af226d06a",
+   "date": 1176651024006
+  },
+  {
+   "type": "add",
+   "id": "7c67bf38bb8a54f4",
+   "item": {
+    "type": "markdown",
+    "id": "7c67bf38bb8a54f4",
+    "text": "1. It must not be overtly offensive or exhibit porn on this site.  Linking to porn should be reasonably in good taste, e.g. no rape or child sex on this site.\n1. Spam is allowed on a users own user page or page linked from there with appropriate relevant page name.\n1. Spam page updates should be updated no more than one a week.\n1. Too much spam is not allowed.\n1. Should spam become excessive registration of new spammers may be susspended and/or the most offending spammers blocked."
+   },
+   "after": "b7defd7527136afe",
+   "date": 1176651024007
+  },
+  {
+   "type": "add",
+   "id": "b166886a95a13a80",
+   "item": {
+    "type": "markdown",
+    "id": "b166886a95a13a80",
+    "text": "This is not a complete set of rules since it does not stipulate what is too much.  further restriction will be imposed as deemed necessary."
+   },
+   "after": "7c67bf38bb8a54f4",
+   "date": 1176651024008
+  },
+  {
+   "type": "add",
+   "id": "4653c2a57f167225",
+   "item": {
+    "type": "markdown",
+    "id": "4653c2a57f167225",
+    "text": "I must be losing my mind?  I am allowing spam!  Most of our reader are the spammers these days so why not be hospitable."
+   },
+   "after": "b166886a95a13a80",
+   "date": 1176651024009
+  }
+ ]
+}

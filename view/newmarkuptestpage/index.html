@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NewMarkupTestPage — WikiWorld</title>
+    <meta name="description" content="New lists: asterisks, hash marks, and &quot;;text:def&quot; (wrong...) bullet l1 l2 l2 l3 one two three Term1: definition1.1" />
+    <link rel="canonical" href="https://wikiworld.com/view/newmarkuptestpage/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/newmarkuptestpage.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>NewMarkupTestPage</h1>
+      <article class="article"><p>New lists: asterisks, hash marks, and ";text:def" (wrong...) * bullet * l1 * l2 * l2 * l3 # one #two #three Term1: definition1.1</p>
+<pre><code> defintion1.2</code></pre>
+<p>Term2 : defintion2</p>
+<pre><code>   Term3:
+     defintion3
+     Term4:
+         definition4</code></pre>
+<pre><code>         defintion4.2
+     Term5 :
+       defintion5</code></pre>
+<p>Mixed - * ul1 # ul1-ol1 # ul1-ol2 * ul1-ol2-ul1 * ul1-ol2-ul2 * ul1-ol2-ul2-ul1 * ul1-ol2-ul2-ul2</p>
+<ul>
+<li>l1</li>
+</ul>
+<pre><code>      preformatted text
+   </code></pre>
+<pre><code>  * l2</code></pre>
+<hr />
+<pre><code>old lists, oddly enough, work fine</code></pre>
+<ul>
+<li>level 1 * l1 *l2 *l2 *l3 *l3 *l4 *l3 *l5 *l3 #one #two #one #two *l1 #three #four *l1 *l2 # one # two</li>
+</ul>
+<pre><code> preformatted text
+ some more text</code></pre>
+<p>*l1 *l2 # number # number this is a plain paragraph * bullet this is a plain paragraph again # number</p>
+<hr />
+<p><strong>Link tests</strong> # normal: <a class="internal" href="/view/homepage/" data-slug="homepage">HomePage</a> # in brackets: <a class="internal" href="/view/homepage/" data-slug="homepage">HomePage</a> -- named: The front page # Link in brackets: <a href="http://phpwiki.sourceforge.net/" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/</a> # Link outside brackets: <a href="http://phpwiki.sourceforge.net/" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/</a> # Link with Wiki word: <a href="http://phpwiki.sourceforge.net/phpwiki/index.php?HomePage" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/phpwiki/index.php?HomePage</a> # Two consecutive links: <a href="http://phpwiki.sourceforge.net/" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/</a> <a href="http://phpwiki.sourceforge.net/phpwiki/" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/phpwiki/</a> # <a class="internal" href="/view/phpwiki/" data-slug="phpwiki">PhpWiki</a> on Sourceforge | # <span class="missing">http://phpwiki.sourceforge.net/phpwiki/index.php?RecentChanges|URL with a [[WikiWord</span> |]] # Javascript: boo==== |  (is now: named internal link)</p>
+<h2>==</h2>
+<ol>
+<li>A [Link produces a Link</li>
+<li>A Link looks like this: [Link</li>
+<li>This is a %%% line break link</li>
+<li>Also this page is [Not linked to, and this one is ====NotLinkedTo and this one neither !<a href="http://not.linked.to/" target="_blank" rel="noopener nofollow">http://not.linked.to/</a>.</li>
+</ol>
+<h2>==</h2>
+<blockquote>
+<ul>
+<li><a class="internal" href="/view/wikiname/" data-slug="wikiname">WikiName</a> - WikiNameSameStem -- ===WikiName - ====!WikiNameSameStem  </li>
+</ul>
+</blockquote>
+<h3>=</h3>
+<blockquote>
+<ul>
+<li>===WikiName - ====!WikiNameSameStem -- <a class="internal" href="/view/wikiname/" data-slug="wikiname">WikiName</a> - WikiNameSameStem  </li>
+</ul>
+</blockquote>
+<h3>=</h3>
+<blockquote>
+<ul>
+<li>WikiNameSameStem - <a class="internal" href="/view/wikiname/" data-slug="wikiname">WikiName</a> -- ===WikiNameSameStem - ====!<a class="internal" href="/view/wikiname/" data-slug="wikiname">WikiName</a>  </li>
+</ul>
+</blockquote>
+<h3>=</h3>
+<blockquote>
+<ul>
+<li>===WikiNameSameStem - ====!<a class="internal" href="/view/wikiname/" data-slug="wikiname">WikiName</a> -- WikiNameSameStem - <a class="internal" href="/view/wikiname/" data-slug="wikiname">WikiName</a>  </li>
+</ul>
+</blockquote>
+<h3>=</h3>
+<hr />
+<p>Markup tests:</p>
+<p><strong>underscores for bold</strong></p>
+<p><strong>quotes for bold</strong></p>
+<p><em>quotes for italic</em></p>
+<p><strong><em>underscores bold italic</em></strong></p>
+<p><strong>'five quotes bold italic</strong>'</p>
+<p><strong><em>six quotes</em></strong></p>
+<p><strong>'Bold italic</strong> and italic (buggy)</p>
+<p><strong>Bold and bold-italic</strong>' (also buggy)</p>
+<p>== h1 ==</p>
+<p>=== h2</p>
+<h2>=</h2>
+<p>==== h3</p>
+<h2>==</h2>
+<p>this is plain text with <br>%%% a line break</p>
+<p>you cannot use &amp;, &lt; or &gt;</p>
+<hr />
+<p>Usage in preformatted text:</p></article><footer class="page-foot"><p>1 revision, 2006, by Admin.</p><p class="meta"><a href="/newmarkuptestpage.json">Page JSON</a> · <a href="/#/newmarkuptestpage">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20NewMarkupTestPage">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+{
+ "title": "AnewGoCitizens",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "37dfd15f616626e1",
+   "text": "see [[AnewGoCitizenship]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoCitizens",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "37dfd15f616626e1",
+   "item": {
+    "type": "markdown",
+    "id": "37dfd15f616626e1",
+    "text": "see [[AnewGoCitizenship]]"
+   },
+   "date": 1151876418001
+  }
+ ]
+}

@@ -1,0 +1,637 @@
+{
+ "title": "Talk:ActionsAgainstWikiAbusers",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "91737015b72ed2b8",
+   "text": "<u>The discussion here under is dated before july 2006</u>"
+  },
+  {
+   "type": "markdown",
+   "id": "6ab9f487b50e311b",
+   "text": "I believe it is time we at [[WikiWorld]] lay down some anti-abuse processes. I know that [[WikiPedia]] uses some method of blocking IP addresses, I'll try to find out how."
+  },
+  {
+   "type": "markdown",
+   "id": "115f6be90d709d39",
+   "text": "If you look in the history of the [[HomePage]], you would notice an Inappropriate picture and a line calling us \"wiki-terrorists\". Every time someone has done this, we change the page back and go about our business. Does anyone have any proposals as to courses of action? --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "0a8664a169c80c52",
+   "text": "--Actually, I don't know if they were calling themselves the Wiki-terrorists, or us......."
+  },
+  {
+   "type": "markdown",
+   "id": "3dc150534d325fb6",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "2e0e253dafcfdd55",
+   "text": "Good idea blocking that IP, that pic is the grossest ever."
+  },
+  {
+   "type": "markdown",
+   "id": "b5ea27cade681869",
+   "text": "I've been FightingHackers for 35 years.  The first rule of security is to keep your measures secret."
+  },
+  {
+   "type": "markdown",
+   "id": "b47689f01d9eea21",
+   "text": "Wiki terrorists are just hacker wannabees seeking attention by annoying you for no reason except their personal humor.  Hackers often have purpose, the build pirate networks.  But once they get in, whole communities of them are in, not all of them nice, you got to rebuild all your systems from scratch, no fun.  Here the damage is easier to fix, no harm done really."
+  },
+  {
+   "type": "markdown",
+   "id": "b3957527e8a95c80",
+   "text": "As [[HumanBeing]]s we should offer attention to the lost soul and see if we can heal each other.  Antisocial action often has a reason that can resolved.  People, all of us, become antisocial when we feel helpless about our control of our life situation.  We are greater as a whole than individuals cherishing one troubled soul at a time."
+  },
+  {
+   "type": "markdown",
+   "id": "cc372f7dfc2c7e47",
+   "text": "Our [[EIES Legacy]] policy was to reward hackers who exposed a hole in our security with free accounts etc. in exchange for their security services."
+  },
+  {
+   "type": "markdown",
+   "id": "92ba1891e1f7bbaa",
+   "text": "My suggestion is we promise Wiki terrorists anything they want to leave us alone and sincerely facilitate they getting what they want so long as it is a reasonable thing for a human being to want, and let them be [[WE]].  -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "bde0c20f178d31de",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "6a1da3cd12f96b78",
+   "text": "But this isn't a secure network. I understand the idea of rewarding people for exposing Network flaws for you to fix, but [[PhpWiki]] and [[WikiWorld]] is an Open post program. There is no need to reward these assholes (pun intended for all who saw the picture), and them doing this in no way helps us. They may be [[HumanBeing]]s, but these people made the choice to be [[HumanAnimal]]s. Their being lost souls does not justify action of \"wiki-terrorists\", and I stick firmly by the course of action I suggested before. We DO need some sort of a way to block repeated abusers. We just need to know how."
+  },
+  {
+   "type": "markdown",
+   "id": "b54c3a2631c1fa26",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "77ed1bc9712ee136",
+   "text": "Rather than figuring out a way to block, thus increase the irritants efforts to \"get in,\"  I suggest what we have been doing, which is talked about at meatball as MeatBall:SoftSecurity -- Best, [[MarkDilley]]"
+  },
+  {
+   "type": "markdown",
+   "id": "e4b7d0678ce3bd90",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e54ab29527299710",
+   "text": "See [http://www.wikipedia.org/wiki/Wikipedia:Dealing_with_vandalism http://www.wikipedia.org/wiki/Wikipedia:Dealing_with_vandalism], and [http://www.wikipedia.org/wiki/Wikipedia:Vandalism_in_progress http://www.wikipedia.org/wiki/Wikipedia:Vandalism_in_progress]."
+  },
+  {
+   "type": "markdown",
+   "id": "ab7d7df0fbac5c04",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4b9df8119583f906",
+   "text": "I started a discussion on what seems to be to be related issues under [[WikiWorldCourt]]. I now see part of that could be refactored to here. Please feel free to do so... I don't mind. ;)"
+  },
+  {
+   "type": "markdown",
+   "id": "b8e4eee392748de1",
+   "text": "As far the the wiki-terrorists, I believe they were calling themselves the WT."
+  },
+  {
+   "type": "markdown",
+   "id": "d1e29ff0200714b2",
+   "text": "And that is not the most disgusting picture I've ever seen on an open community. Heck, it's so over-used now, it just makes me roll my eyes."
+  },
+  {
+   "type": "markdown",
+   "id": "edfe5485df6710d3",
+   "text": "I find it funny that Jim says to use secret security on an Open site. Something about that just tickles my funny bone... Mind you, I understand why he says that. But I still find it a funny."
+  },
+  {
+   "type": "markdown",
+   "id": "a37a9eebc660c255",
+   "text": "I think that Home page should have simply been rolled back to the point it was prior to the Goat Sex pic linkage. That seems to me to be the best answer, and it would have not preserved the incident whatsoever in the history of [[HomePage]] (and [[WikiWorld]]). However, I feel this idea of simple rollback to its 'pristine' state should be discussed, as if that is what had happened, I would not have known precisely what had happened, only that someone had vandalized our home page (not the details). Of course, I (and others) do not need to know the precise details in this case. So opinions? ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "26698c21d5c278ed",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c183733da0ac966a",
+   "text": "Well, that's always what we do (Roll it back to the state before). I brought up the subject about [[WikiWorld]] having no security about this, and it sort of went from there ;). Originally a couple of days ago I came to the home page to find it vandalized, I changed it back and brought up this page. After talking to Jim extensively on the subject of security, and several times having to argue with him that these people are not the \"lost children\", he agreed that a person should be given 3 strikes and then is blocked (IP Blocked). Of course, this is open to debate. I sort of agree with some of the things in [[MarkDilley]]'s proposal, but not all of it. --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "ca8860a4c55e1b17",
+   "text": "Well, there is a real problem with IP blocks... you block all who use that particular IP. Now, in my case, and IP block wouldn't work. I'm on DHCP at both work and home providers, so you would have to block all of my local government network branch and my commercial ISP (for their Rocketcity branch). So, just to keep a bad me out, you have to effectively block out about 100,000 other potential users. And then, of course, I could just pop in a free AOL dial up disk, or my free MSN dial up disk, or my free earthlink dial up, and have a whole new set of IPs to use to go back to whatever silly games I wanted to play here. Something to keep in mind."
+  },
+  {
+   "type": "markdown",
+   "id": "19034a96ef2a6f33",
+   "text": "Personally, I think the best answer is to just log their IPs, and notify their ISPs that they are causing problems (and the kind of problems they are causing, like vandalizing the site with pornographic material, destruction of content, etc). Most ISPs do not want to keep a customer that will cause them trouble, and this will cause them, on average, to get dropped by their provider, forcing them to find another."
+  },
+  {
+   "type": "markdown",
+   "id": "22aec6df06322238",
+   "text": "Well, just my thoughts and experiences... ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "41de1c02b1316043",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "1b0056033e47bde1",
+   "text": "You have some good points. AOL and others are hard to block but a majority of people I think use IE, Netscape, Mozilla and Opera, which broadcast your IP (Harder if this is an experienced vandalizer and uses a masked IP). But one of the things I brought up in the beginning is the lack of security for [[WikiWorld]]. Why not do both? Even if we don't block IP's, we should keep a list of strikes against an alias or IP with Aliases, as well as your suggestion. --KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "39e3b76bf64a7fab",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a100fa87cc71c13d",
+   "text": "Just a note that someone has recently decided to use our little Wiki to advertise a long range of spam links. I've been zapping it whenever I notice it, but I'll be happy when they get tired of trying to raise their Google ranking and stop spamming us."
+  },
+  {
+   "type": "markdown",
+   "id": "569fb99f25ef1377",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "2f151724bad87496",
+   "text": "## Don't forget TOR"
+  },
+  {
+   "type": "markdown",
+   "id": "901b72c36608e336",
+   "text": "Looking over this article and its talk, I notice that the old discussion on IPs didn't even touch things like TOR (The Onion Router), and other anonymizers. There is just so many ways to hide your actual access point, from a wiki website. Of course, if we wanted secure, we'd be invitation only, with lots of security measures and such. But that runs counter to [[WikiWorld]]."
+  },
+  {
+   "type": "markdown",
+   "id": "6185a7c41dada92c",
+   "text": "--StarPilot 14:10, 11 July 2006 (EDT)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:ActionsAgainstWikiAbusers",
+    "story": []
+   },
+   "date": 1152554842000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "91737015b72ed2b8",
+   "item": {
+    "type": "markdown",
+    "id": "91737015b72ed2b8",
+    "text": "<u>The discussion here under is dated before july 2006</u>"
+   },
+   "date": 1152554842001
+  },
+  {
+   "type": "add",
+   "id": "6ab9f487b50e311b",
+   "item": {
+    "type": "markdown",
+    "id": "6ab9f487b50e311b",
+    "text": "I believe it is time we at [[WikiWorld]] lay down some anti-abuse processes. I know that [[WikiPedia]] uses some method of blocking IP addresses, I'll try to find out how."
+   },
+   "after": "91737015b72ed2b8",
+   "date": 1152554842002
+  },
+  {
+   "type": "add",
+   "id": "115f6be90d709d39",
+   "item": {
+    "type": "markdown",
+    "id": "115f6be90d709d39",
+    "text": "If you look in the history of the [[HomePage]], you would notice an Inappropriate picture and a line calling us \"wiki-terrorists\". Every time someone has done this, we change the page back and go about our business. Does anyone have any proposals as to courses of action? --KenSchry"
+   },
+   "after": "6ab9f487b50e311b",
+   "date": 1152554842003
+  },
+  {
+   "type": "add",
+   "id": "0a8664a169c80c52",
+   "item": {
+    "type": "markdown",
+    "id": "0a8664a169c80c52",
+    "text": "--Actually, I don't know if they were calling themselves the Wiki-terrorists, or us......."
+   },
+   "after": "115f6be90d709d39",
+   "date": 1152554842004
+  },
+  {
+   "type": "add",
+   "id": "3dc150534d325fb6",
+   "item": {
+    "type": "markdown",
+    "id": "3dc150534d325fb6",
+    "text": "---"
+   },
+   "after": "0a8664a169c80c52",
+   "date": 1152554842005
+  },
+  {
+   "type": "add",
+   "id": "2e0e253dafcfdd55",
+   "item": {
+    "type": "markdown",
+    "id": "2e0e253dafcfdd55",
+    "text": "Good idea blocking that IP, that pic is the grossest ever."
+   },
+   "after": "3dc150534d325fb6",
+   "date": 1152554842006
+  },
+  {
+   "type": "add",
+   "id": "b5ea27cade681869",
+   "item": {
+    "type": "markdown",
+    "id": "b5ea27cade681869",
+    "text": "I've been FightingHackers for 35 years.  The first rule of security is to keep your measures secret."
+   },
+   "after": "2e0e253dafcfdd55",
+   "date": 1152554842007
+  },
+  {
+   "type": "add",
+   "id": "b47689f01d9eea21",
+   "item": {
+    "type": "markdown",
+    "id": "b47689f01d9eea21",
+    "text": "Wiki terrorists are just hacker wannabees seeking attention by annoying you for no reason except their personal humor.  Hackers often have purpose, the build pirate networks.  But once they get in, whole communities of them are in, not all of them nice, you got to rebuild all your systems from scratch, no fun.  Here the damage is easier to fix, no harm done really."
+   },
+   "after": "b5ea27cade681869",
+   "date": 1152554842008
+  },
+  {
+   "type": "add",
+   "id": "b3957527e8a95c80",
+   "item": {
+    "type": "markdown",
+    "id": "b3957527e8a95c80",
+    "text": "As [[HumanBeing]]s we should offer attention to the lost soul and see if we can heal each other.  Antisocial action often has a reason that can resolved.  People, all of us, become antisocial when we feel helpless about our control of our life situation.  We are greater as a whole than individuals cherishing one troubled soul at a time."
+   },
+   "after": "b47689f01d9eea21",
+   "date": 1152554842009
+  },
+  {
+   "type": "add",
+   "id": "cc372f7dfc2c7e47",
+   "item": {
+    "type": "markdown",
+    "id": "cc372f7dfc2c7e47",
+    "text": "Our [[EIES Legacy]] policy was to reward hackers who exposed a hole in our security with free accounts etc. in exchange for their security services."
+   },
+   "after": "b3957527e8a95c80",
+   "date": 1152554842010
+  },
+  {
+   "type": "add",
+   "id": "92ba1891e1f7bbaa",
+   "item": {
+    "type": "markdown",
+    "id": "92ba1891e1f7bbaa",
+    "text": "My suggestion is we promise Wiki terrorists anything they want to leave us alone and sincerely facilitate they getting what they want so long as it is a reasonable thing for a human being to want, and let them be [[WE]].  -- [[JimScarver]]"
+   },
+   "after": "cc372f7dfc2c7e47",
+   "date": 1152554842011
+  },
+  {
+   "type": "add",
+   "id": "bde0c20f178d31de",
+   "item": {
+    "type": "markdown",
+    "id": "bde0c20f178d31de",
+    "text": "---"
+   },
+   "after": "92ba1891e1f7bbaa",
+   "date": 1152554842012
+  },
+  {
+   "type": "add",
+   "id": "6a1da3cd12f96b78",
+   "item": {
+    "type": "markdown",
+    "id": "6a1da3cd12f96b78",
+    "text": "But this isn't a secure network. I understand the idea of rewarding people for exposing Network flaws for you to fix, but [[PhpWiki]] and [[WikiWorld]] is an Open post program. There is no need to reward these assholes (pun intended for all who saw the picture), and them doing this in no way helps us. They may be [[HumanBeing]]s, but these people made the choice to be [[HumanAnimal]]s. Their being lost souls does not justify action of \"wiki-terrorists\", and I stick firmly by the course of action I suggested before. We DO need some sort of a way to block repeated abusers. We just need to know how."
+   },
+   "after": "bde0c20f178d31de",
+   "date": 1152554842013
+  },
+  {
+   "type": "add",
+   "id": "b54c3a2631c1fa26",
+   "item": {
+    "type": "markdown",
+    "id": "b54c3a2631c1fa26",
+    "text": "---"
+   },
+   "after": "6a1da3cd12f96b78",
+   "date": 1152554842014
+  },
+  {
+   "type": "add",
+   "id": "77ed1bc9712ee136",
+   "item": {
+    "type": "markdown",
+    "id": "77ed1bc9712ee136",
+    "text": "Rather than figuring out a way to block, thus increase the irritants efforts to \"get in,\"  I suggest what we have been doing, which is talked about at meatball as MeatBall:SoftSecurity -- Best, [[MarkDilley]]"
+   },
+   "after": "b54c3a2631c1fa26",
+   "date": 1152554842015
+  },
+  {
+   "type": "add",
+   "id": "e4b7d0678ce3bd90",
+   "item": {
+    "type": "markdown",
+    "id": "e4b7d0678ce3bd90",
+    "text": "---"
+   },
+   "after": "77ed1bc9712ee136",
+   "date": 1152554842016
+  },
+  {
+   "type": "add",
+   "id": "e54ab29527299710",
+   "item": {
+    "type": "markdown",
+    "id": "e54ab29527299710",
+    "text": "See [http://www.wikipedia.org/wiki/Wikipedia:Dealing*with*vandalism http://www.wikipedia.org/wiki/Wikipedia:Dealing*with*vandalism]], [[http://www.wikipedia.org/wiki/Wikipedia:Vandalism*in*progress http://www.wikipedia.org/wiki/Wikipedia:Vandalism*in*progress]."
+   },
+   "after": "e4b7d0678ce3bd90",
+   "date": 1152554842017
+  },
+  {
+   "type": "add",
+   "id": "ab7d7df0fbac5c04",
+   "item": {
+    "type": "markdown",
+    "id": "ab7d7df0fbac5c04",
+    "text": "---"
+   },
+   "after": "e54ab29527299710",
+   "date": 1152554842018
+  },
+  {
+   "type": "add",
+   "id": "4b9df8119583f906",
+   "item": {
+    "type": "markdown",
+    "id": "4b9df8119583f906",
+    "text": "I started a discussion on what seems to be to be related issues under [[WikiWorldCourt]]. I now see part of that could be refactored to here. Please feel free to do so... I don't mind. ;)"
+   },
+   "after": "ab7d7df0fbac5c04",
+   "date": 1152554842019
+  },
+  {
+   "type": "add",
+   "id": "b8e4eee392748de1",
+   "item": {
+    "type": "markdown",
+    "id": "b8e4eee392748de1",
+    "text": "As far the the wiki-terrorists, I believe they were calling themselves the WT."
+   },
+   "after": "4b9df8119583f906",
+   "date": 1152554842020
+  },
+  {
+   "type": "add",
+   "id": "d1e29ff0200714b2",
+   "item": {
+    "type": "markdown",
+    "id": "d1e29ff0200714b2",
+    "text": "And that is not the most disgusting picture I've ever seen on an open community. Heck, it's so over-used now, it just makes me roll my eyes."
+   },
+   "after": "b8e4eee392748de1",
+   "date": 1152554842021
+  },
+  {
+   "type": "add",
+   "id": "edfe5485df6710d3",
+   "item": {
+    "type": "markdown",
+    "id": "edfe5485df6710d3",
+    "text": "I find it funny that Jim says to use secret security on an Open site. Something about that just tickles my funny bone... Mind you, I understand why he says that. But I still find it a funny."
+   },
+   "after": "d1e29ff0200714b2",
+   "date": 1152554842022
+  },
+  {
+   "type": "add",
+   "id": "a37a9eebc660c255",
+   "item": {
+    "type": "markdown",
+    "id": "a37a9eebc660c255",
+    "text": "I think that Home page should have simply been rolled back to the point it was prior to the Goat Sex pic linkage. That seems to me to be the best answer, and it would have not preserved the incident whatsoever in the history of [[HomePage]] (and [[WikiWorld]]). However, I feel this idea of simple rollback to its 'pristine' state should be discussed, as if that is what had happened, I would not have known precisely what had happened, only that someone had vandalized our home page (not the details). Of course, I (and others) do not need to know the precise details in this case. So opinions? ---StarPilot"
+   },
+   "after": "edfe5485df6710d3",
+   "date": 1152554842023
+  },
+  {
+   "type": "add",
+   "id": "26698c21d5c278ed",
+   "item": {
+    "type": "markdown",
+    "id": "26698c21d5c278ed",
+    "text": "---"
+   },
+   "after": "a37a9eebc660c255",
+   "date": 1152554842024
+  },
+  {
+   "type": "add",
+   "id": "c183733da0ac966a",
+   "item": {
+    "type": "markdown",
+    "id": "c183733da0ac966a",
+    "text": "Well, that's always what we do (Roll it back to the state before). I brought up the subject about [[WikiWorld]] having no security about this, and it sort of went from there ;). Originally a couple of days ago I came to the home page to find it vandalized, I changed it back and brought up this page. After talking to Jim extensively on the subject of security, and several times having to argue with him that these people are not the \"lost children\", he agreed that a person should be given 3 strikes and then is blocked (IP Blocked). Of course, this is open to debate. I sort of agree with some of the things in [[MarkDilley]]'s proposal, but not all of it. --KenSchry"
+   },
+   "after": "26698c21d5c278ed",
+   "date": 1152554842025
+  },
+  {
+   "type": "add",
+   "id": "ca8860a4c55e1b17",
+   "item": {
+    "type": "markdown",
+    "id": "ca8860a4c55e1b17",
+    "text": "Well, there is a real problem with IP blocks... you block all who use that particular IP. Now, in my case, and IP block wouldn't work. I'm on DHCP at both work and home providers, so you would have to block all of my local government network branch and my commercial ISP (for their Rocketcity branch). So, just to keep a bad me out, you have to effectively block out about 100,000 other potential users. And then, of course, I could just pop in a free AOL dial up disk, or my free MSN dial up disk, or my free earthlink dial up, and have a whole new set of IPs to use to go back to whatever silly games I wanted to play here. Something to keep in mind."
+   },
+   "after": "c183733da0ac966a",
+   "date": 1152554842026
+  },
+  {
+   "type": "add",
+   "id": "19034a96ef2a6f33",
+   "item": {
+    "type": "markdown",
+    "id": "19034a96ef2a6f33",
+    "text": "Personally, I think the best answer is to just log their IPs, and notify their ISPs that they are causing problems (and the kind of problems they are causing, like vandalizing the site with pornographic material, destruction of content, etc). Most ISPs do not want to keep a customer that will cause them trouble, and this will cause them, on average, to get dropped by their provider, forcing them to find another."
+   },
+   "after": "ca8860a4c55e1b17",
+   "date": 1152554842027
+  },
+  {
+   "type": "add",
+   "id": "22aec6df06322238",
+   "item": {
+    "type": "markdown",
+    "id": "22aec6df06322238",
+    "text": "Well, just my thoughts and experiences... ---StarPilot"
+   },
+   "after": "19034a96ef2a6f33",
+   "date": 1152554842028
+  },
+  {
+   "type": "add",
+   "id": "41de1c02b1316043",
+   "item": {
+    "type": "markdown",
+    "id": "41de1c02b1316043",
+    "text": "---"
+   },
+   "after": "22aec6df06322238",
+   "date": 1152554842029
+  },
+  {
+   "type": "add",
+   "id": "1b0056033e47bde1",
+   "item": {
+    "type": "markdown",
+    "id": "1b0056033e47bde1",
+    "text": "You have some good points. AOL and others are hard to block but a majority of people I think use IE, Netscape, Mozilla and Opera, which broadcast your IP (Harder if this is an experienced vandalizer and uses a masked IP). But one of the things I brought up in the beginning is the lack of security for [[WikiWorld]]. Why not do both? Even if we don't block IP's, we should keep a list of strikes against an alias or IP with Aliases, as well as your suggestion. --KenSchry"
+   },
+   "after": "41de1c02b1316043",
+   "date": 1152554842030
+  },
+  {
+   "type": "add",
+   "id": "39e3b76bf64a7fab",
+   "item": {
+    "type": "markdown",
+    "id": "39e3b76bf64a7fab",
+    "text": "---"
+   },
+   "after": "1b0056033e47bde1",
+   "date": 1152554842031
+  },
+  {
+   "type": "add",
+   "id": "a100fa87cc71c13d",
+   "item": {
+    "type": "markdown",
+    "id": "a100fa87cc71c13d",
+    "text": "Just a note that someone has recently decided to use our little Wiki to advertise a long range of spam links. I've been zapping it whenever I notice it, but I'll be happy when they get tired of trying to raise their Google ranking and stop spamming us."
+   },
+   "after": "39e3b76bf64a7fab",
+   "date": 1152554842032
+  },
+  {
+   "type": "add",
+   "id": "569fb99f25ef1377",
+   "item": {
+    "type": "markdown",
+    "id": "569fb99f25ef1377",
+    "text": "---StarPilot"
+   },
+   "after": "a100fa87cc71c13d",
+   "date": 1152554842033
+  },
+  {
+   "type": "edit",
+   "id": "e54ab29527299710",
+   "item": {
+    "type": "markdown",
+    "id": "e54ab29527299710",
+    "text": "See [http://www.wikipedia.org/wiki/Wikipedia:Dealing_with_vandalism http://www.wikipedia.org/wiki/Wikipedia:Dealing_with_vandalism], [http://www.wikipedia.org/wiki/Wikipedia:Vandalism_in_progress http://www.wikipedia.org/wiki/Wikipedia:Vandalism_in_progress]."
+   },
+   "date": 1152641128000,
+   "author": "StarPilot",
+   "summary": "Link fix"
+  },
+  {
+   "type": "edit",
+   "id": "e54ab29527299710",
+   "item": {
+    "type": "markdown",
+    "id": "e54ab29527299710",
+    "text": "See [http://www.wikipedia.org/wiki/Wikipedia:Dealing_with_vandalism http://www.wikipedia.org/wiki/Wikipedia:Dealing_with_vandalism], and [http://www.wikipedia.org/wiki/Wikipedia:Vandalism_in_progress http://www.wikipedia.org/wiki/Wikipedia:Vandalism_in_progress]."
+   },
+   "date": 1152641198000,
+   "author": "StarPilot",
+   "summary": "Making links show they go to Wikipedia"
+  },
+  {
+   "type": "add",
+   "id": "2f151724bad87496",
+   "item": {
+    "type": "markdown",
+    "id": "2f151724bad87496",
+    "text": "## Don't forget TOR"
+   },
+   "after": "569fb99f25ef1377",
+   "date": 1152641438000,
+   "author": "StarPilot",
+   "summary": "Don't forget TOR"
+  },
+  {
+   "type": "add",
+   "id": "901b72c36608e336",
+   "item": {
+    "type": "markdown",
+    "id": "901b72c36608e336",
+    "text": "Looking over this article and its talk, I notice that the old discussion on IPs didn't even touch things like TOR (The Onion Router), and other anonymizers. There is just so many ways to hide your actual access point, from a wiki website. Of course, if we wanted secure, we'd be invitation only, with lots of security measures and such. But that runs counter to [[WikiWorld]]."
+   },
+   "after": "2f151724bad87496",
+   "date": 1152641438001
+  },
+  {
+   "type": "add",
+   "id": "6185a7c41dada92c",
+   "item": {
+    "type": "markdown",
+    "id": "6185a7c41dada92c",
+    "text": "--StarPilot 14:10, 11 July 2006 (EDT)"
+   },
+   "after": "901b72c36608e336",
+   "date": 1152641438002
+  },
+  {
+   "type": "add",
+   "id": "2dd38b1881d8c074",
+   "item": {
+    "type": "markdown",
+    "id": "2dd38b1881d8c074",
+    "text": "## Here and New Year"
+   },
+   "after": "6185a7c41dada92c",
+   "date": 1168558697000,
+   "author": "200.41.39.123",
+   "summary": "Here and New Year"
+  },
+  {
+   "type": "remove",
+   "id": "2dd38b1881d8c074",
+   "date": 1168605010000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/200.41.39.123|200.41.39.123]] ([[User_talk:200.41.39.123|Talk]]); changed back to last version by [[User:StarPilot|StarPilot]]"
+  }
+ ]
+}

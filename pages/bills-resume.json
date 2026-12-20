@@ -1,0 +1,1890 @@
+{
+ "title": "Bill's Resume",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "88bdf08ea4a6b179",
+   "text": "1. REDIRECT [https://docs.google.com/leaf?id=1r2c9H9sg1WfcDygK-sr92Ss1MMUk68MWXU3F05CkO7Y&sort=name&layout=list&num=50 googleRes]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Bill's Resume",
+    "story": []
+   },
+   "date": 1241328291000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "88bdf08ea4a6b179",
+   "item": {
+    "type": "markdown",
+    "id": "88bdf08ea4a6b179",
+    "text": "Organizational Management Specialist"
+   },
+   "date": 1241328291001
+  },
+  {
+   "type": "add",
+   "id": "0f9f4eade4ef5407",
+   "item": {
+    "type": "markdown",
+    "id": "0f9f4eade4ef5407",
+    "text": "I recently relocated to Northern Virginia and now have an opportunity to consider a career transition from the Transportation Industry into areas of greater interest to me. As a specialist in management and organizational development, I bring knowledge and experience in Information Technology, logistics, general business systems, finance, Human Resources and labor relations with me to my new residence in the Washington D.C. area."
+   },
+   "after": "88bdf08ea4a6b179",
+   "date": 1241328291002
+  },
+  {
+   "type": "add",
+   "id": "9ac7671b2d75180e",
+   "item": {
+    "type": "markdown",
+    "id": "9ac7671b2d75180e",
+    "text": "Attached is a copy of my personal resume. I am confident about the depth of proficiency I can bring to any team. I have left no component of the commercial logistics, warehousing/distribution, general transportation, and motor carrier segment untouched over the last thirty years. Systems integration through information technology is my specialty. Team motivation is what I enjoy. Customer-relations comes naturally. The Federal Register has been my guidebook. This is particularly notable at a time when Homeland Security issues and projects require expertise from the private and commercial industry segment. I have an active permanent FBI access clearance."
+   },
+   "after": "0f9f4eade4ef5407",
+   "date": 1241328291003
+  },
+  {
+   "type": "add",
+   "id": "2d7c9ed81e8d469a",
+   "item": {
+    "type": "markdown",
+    "id": "2d7c9ed81e8d469a",
+    "text": "In order to keep skill sets sharp and meet all the requirements of prospective employers, I have applied for and been accepted into the MetroTech program. As a participant of this program, I am eligible for employer-customized Information Technology training funded 100% by MetroTech. In addition to this, I am an active candidate in SmartForce Institute training."
+   },
+   "after": "9ac7671b2d75180e",
+   "date": 1241328291004
+  },
+  {
+   "type": "add",
+   "id": "f1e235972709b38b",
+   "item": {
+    "type": "markdown",
+    "id": "f1e235972709b38b",
+    "text": "Thank you for your interest and valuable time. I remain open to any reasonable offer of compensation and able to commence in any reasonable time frame. I look forward to the opportunity of further discussions."
+   },
+   "after": "2d7c9ed81e8d469a",
+   "date": 1241328291005
+  },
+  {
+   "type": "add",
+   "id": "fead6952ddde2477",
+   "item": {
+    "type": "markdown",
+    "id": "fead6952ddde2477",
+    "text": "Organizational Management Specialist"
+   },
+   "after": "f1e235972709b38b",
+   "date": 1241328291006
+  },
+  {
+   "type": "add",
+   "id": "4b7aee8914e13782",
+   "item": {
+    "type": "markdown",
+    "id": "4b7aee8914e13782",
+    "text": "[Objective]"
+   },
+   "after": "fead6952ddde2477",
+   "date": 1241328291007
+  },
+  {
+   "type": "add",
+   "id": "e90cb0286664f035",
+   "item": {
+    "type": "markdown",
+    "id": "e90cb0286664f035",
+    "text": "Something new, different and exciting that harnesses my skills, experience and creativity to change the tide, maximize resource utility, and increase profits."
+   },
+   "after": "4b7aee8914e13782",
+   "date": 1241328291008
+  },
+  {
+   "type": "add",
+   "id": "c26c15627340a332",
+   "item": {
+    "type": "markdown",
+    "id": "c26c15627340a332",
+    "text": "[Summary of Relevant Experience and Skills]"
+   },
+   "after": "e90cb0286664f035",
+   "date": 1241328291009
+  },
+  {
+   "type": "add",
+   "id": "20f42235b7208bdd",
+   "item": {
+    "type": "markdown",
+    "id": "20f42235b7208bdd",
+    "text": "INFORMATION TECHNOLOGY * Managed process analysis and systems design. * Managed programs - eCommerce * Developed databases - Modeling to implementation. * Administered teaming contracts and outsourcing. * Managed projects and developed applications. * Managed hardware and software configuration. * Designed, developed and administered networks. * Facilitated migration projects."
+   },
+   "after": "c26c15627340a332",
+   "date": 1241328291010
+  },
+  {
+   "type": "add",
+   "id": "8c717b6c65963d7c",
+   "item": {
+    "type": "markdown",
+    "id": "8c717b6c65963d7c",
+    "text": "BUSINESS DEVELOPMENT * Developed strategic business plans. * Facilitated commercial and governmental customer interface. * Analyzed quality assurance benchmarks to facilitate healthy relations and promote products expansion/diversification. * Developed proposals (commercial and gov't. bidding)."
+   },
+   "after": "20f42235b7208bdd",
+   "date": 1241328291011
+  },
+  {
+   "type": "add",
+   "id": "9bd8bd49a825a82f",
+   "item": {
+    "type": "markdown",
+    "id": "9bd8bd49a825a82f",
+    "text": "CONTRACT ADMINISTRATION * Monitored deliverables performance to maintain contracts compliance and for conflict prevention. * Developed incident occurrence databases. * Managed help desk (customer service)."
+   },
+   "after": "8c717b6c65963d7c",
+   "date": 1241328291012
+  },
+  {
+   "type": "add",
+   "id": "d47bfce76bbbaa7a",
+   "item": {
+    "type": "markdown",
+    "id": "d47bfce76bbbaa7a",
+    "text": "FINANCIAL * Assumed P & L responsibilities. * Performed asset management analysis resulting in cost efficiencies. * Integrated financial software and databases. * Managed payroll and taxes and A/P administration. * Administered invoicing and collections systems. * Generated financial reports"
+   },
+   "after": "9bd8bd49a825a82f",
+   "date": 1241328291013
+  },
+  {
+   "type": "add",
+   "id": "625bf4e8e27eb267",
+   "item": {
+    "type": "markdown",
+    "id": "625bf4e8e27eb267",
+    "text": "HUMAN RESOURCES, OPERATIONS AND ORGANIZATINAL DEVELOPMENT * Developed policies and procedures, strategic planning, and performance analysis. * Facilitated business process reengineering, process improvement, organizational redesign, and change management. * Promoted compliance for Operations, HR and Loss Prevention issues specific to DOT, OSHA, EPA, DOL, EEOC, and other Federal and State agency specifications. * Administered benefit and compensation design. * Developed and administered loss prevention programs. * Managed employee recruiting and evaluation. * Developed and administered Training programs. * Facilitated union negotiations, relations and arbitration proceedings. * Programmed scheduling and work assignments. * Developed and managed equipment and fleet maintenance programs. * Managed consulting projects."
+   },
+   "after": "d47bfce76bbbaa7a",
+   "date": 1241328291014
+  },
+  {
+   "type": "add",
+   "id": "c9f8a21aad083dc3",
+   "item": {
+    "type": "markdown",
+    "id": "c9f8a21aad083dc3",
+    "text": "[Work History]"
+   },
+   "after": "625bf4e8e27eb267",
+   "date": 1241328291015
+  },
+  {
+   "type": "add",
+   "id": "17d429c5de6c3412",
+   "item": {
+    "type": "markdown",
+    "id": "17d429c5de6c3412",
+    "text": "- 1997-Present - 4HimNet Internet Solutions. - Program Manager \n- 1995-2002 - DAC Benevolent Fund - Financial Officer \n- 1986-2002 - Consolidated Freightways. - Associate \n- 1984-1986 - WTNS, Inc. - Director \n- 1979-1984 - P. H. Doremus Chemical Company. - Operations Mgr \n- 1976-1979 - Transpo Inc. and Food Haulers Inc. - LP Supervisor \n- 1970-1976 - Whitescarver Transportation Corp. - Director "
+   },
+   "after": "c9f8a21aad083dc3",
+   "date": 1241328291016
+  },
+  {
+   "type": "add",
+   "id": "8f717ef1826bbd56",
+   "item": {
+    "type": "markdown",
+    "id": "8f717ef1826bbd56",
+    "text": "[Education]"
+   },
+   "after": "17d429c5de6c3412",
+   "date": 1241328291017
+  },
+  {
+   "type": "add",
+   "id": "21f5116ef8848e34",
+   "item": {
+    "type": "markdown",
+    "id": "21f5116ef8848e34",
+    "text": "1967 - 1972 Monmouth University New Jersey BACHELOR OF SCIENCE IN BUSINESS ADMINISTRATION * Concentration in Management * Minor course studies in Data Processing Concepts and various programming languages, * Captain cross-country and track teams. * Phi Kappa Psi"
+   },
+   "after": "8f717ef1826bbd56",
+   "date": 1241328291018
+  },
+  {
+   "type": "add",
+   "id": "523cbe11ff2ef21a",
+   "item": {
+    "type": "markdown",
+    "id": "523cbe11ff2ef21a",
+    "text": "1972 - 1973 IBM Educational Inst. New York City, New York CERTIFICATION RPG and Assembly for the System 1130 Computer."
+   },
+   "after": "21f5116ef8848e34",
+   "date": 1241328291019
+  },
+  {
+   "type": "add",
+   "id": "67c33d2572d14cff",
+   "item": {
+    "type": "markdown",
+    "id": "67c33d2572d14cff",
+    "text": "2002 - Present SmartForce Institute Virtual CERTIFICATION CANDIDATE Candidate for A+, NET+, MCP, CCNA, UNIX."
+   },
+   "after": "523cbe11ff2ef21a",
+   "date": 1241328291020
+  },
+  {
+   "type": "add",
+   "id": "d0895118b413cd37",
+   "item": {
+    "type": "markdown",
+    "id": "d0895118b413cd37",
+    "text": "MetroTech Participant: 100% funding for training/certification required by any prospective employer in ANY Information Technology discipline for the Washington DC Metropolitan Area."
+   },
+   "after": "67c33d2572d14cff",
+   "date": 1241328291021
+  },
+  {
+   "type": "add",
+   "id": "d853143b246ebeff",
+   "item": {
+    "type": "markdown",
+    "id": "d853143b246ebeff",
+    "text": "[Military] 1969 - 1976 Department of Defense ARMY NG New Jersey E-6 STAFF SARGENT 250th Supply and Transportation Battalion"
+   },
+   "after": "d0895118b413cd37",
+   "date": 1241328291022
+  },
+  {
+   "type": "add",
+   "id": "6385493648eba8b1",
+   "item": {
+    "type": "markdown",
+    "id": "6385493648eba8b1",
+    "text": "[CLEARANCE] FBI Academy Access"
+   },
+   "after": "d853143b246ebeff",
+   "date": 1241328291023
+  },
+  {
+   "type": "add",
+   "id": "b0702f436c6876d0",
+   "item": {
+    "type": "markdown",
+    "id": "b0702f436c6876d0",
+    "text": "[Familliar System Applications] Windows9x. NT, 2000, XP, DOS, UNIX, CP/M Operating Systems Microsoft Access, Excel, Project, Word and Outlook 2000. SQL. Microsoft PowerPoint, Publish, FrontPage and IE. DreamWeaverIV. Intel Create and Share images suite. Volp and WAP clients. DBaseV. Visioneer PaperPort document management program, NetMeeting. CD Writer and Sound suite and Palm PDA applications. VidEdit. Money Counts, TurboTax and Netscape Communicator, OCR. Instant Messenger and Voice Express voice recognition application."
+   },
+   "after": "6385493648eba8b1",
+   "date": 1241328291024
+  },
+  {
+   "type": "add",
+   "id": "114ac2ec0fa0601d",
+   "item": {
+    "type": "markdown",
+    "id": "114ac2ec0fa0601d",
+    "text": "[Professional memberships] * Chairman, New Jersey Motor Truck Association Council of Safety Supervisors. * Chairman, 1977 Mid-Atlantic States Truck Driver Championships. * Chairman, Fayson Lakes Property Owners Association. * Treasurer, Deltona Alliance Church Board of Deacons."
+   },
+   "after": "b0702f436c6876d0",
+   "date": 1241328291025
+  },
+  {
+   "type": "add",
+   "id": "ffa370a4faf96303",
+   "item": {
+    "type": "markdown",
+    "id": "ffa370a4faf96303",
+    "text": "Back to [[BillScarver]]"
+   },
+   "after": "114ac2ec0fa0601d",
+   "date": 1241328291026
+  },
+  {
+   "type": "edit",
+   "id": "88bdf08ea4a6b179",
+   "item": {
+    "type": "markdown",
+    "id": "88bdf08ea4a6b179",
+    "text": "## [[Cover Letter William Whitescarver]]"
+   },
+   "date": 1250402493000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "0f9f4eade4ef5407",
+   "item": {
+    "type": "markdown",
+    "id": "0f9f4eade4ef5407",
+    "text": "---"
+   },
+   "date": 1250402493001
+  },
+  {
+   "type": "remove",
+   "id": "9ac7671b2d75180e",
+   "date": 1250402493002
+  },
+  {
+   "type": "remove",
+   "id": "2d7c9ed81e8d469a",
+   "date": 1250402493003
+  },
+  {
+   "type": "remove",
+   "id": "f1e235972709b38b",
+   "date": 1250402493004
+  },
+  {
+   "type": "edit",
+   "id": "88bdf08ea4a6b179",
+   "item": {
+    "type": "markdown",
+    "id": "88bdf08ea4a6b179",
+    "text": "### [[Cover Letter William Whitescarver]]"
+   },
+   "date": 1250404031000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "fead6952ddde2477",
+   "item": {
+    "type": "markdown",
+    "id": "fead6952ddde2477",
+    "text": "## Organizational Management Specialist"
+   },
+   "date": 1250404031001
+  },
+  {
+   "type": "edit",
+   "id": "4b7aee8914e13782",
+   "item": {
+    "type": "markdown",
+    "id": "4b7aee8914e13782",
+    "text": "### Objective"
+   },
+   "date": 1250404031002
+  },
+  {
+   "type": "edit",
+   "id": "e90cb0286664f035",
+   "item": {
+    "type": "markdown",
+    "id": "e90cb0286664f035",
+    "text": "Time has come to take an extraordinary career to the next level."
+   },
+   "date": 1250404031003
+  },
+  {
+   "type": "edit",
+   "id": "c26c15627340a332",
+   "item": {
+    "type": "markdown",
+    "id": "c26c15627340a332",
+    "text": "### Summary of Relevant Experience and Skills"
+   },
+   "date": 1250404031004
+  },
+  {
+   "type": "edit",
+   "id": "c9f8a21aad083dc3",
+   "item": {
+    "type": "markdown",
+    "id": "c9f8a21aad083dc3",
+    "text": "### Work History"
+   },
+   "date": 1250404031005
+  },
+  {
+   "type": "edit",
+   "id": "8f717ef1826bbd56",
+   "item": {
+    "type": "markdown",
+    "id": "8f717ef1826bbd56",
+    "text": "### Education"
+   },
+   "date": 1250404031006
+  },
+  {
+   "type": "edit",
+   "id": "67c33d2572d14cff",
+   "item": {
+    "type": "markdown",
+    "id": "67c33d2572d14cff",
+    "text": "### Military"
+   },
+   "date": 1250404031007
+  },
+  {
+   "type": "edit",
+   "id": "d0895118b413cd37",
+   "item": {
+    "type": "markdown",
+    "id": "d0895118b413cd37",
+    "text": "1969 - 1976 Department of Defense ARMY NG New Jersey E-6 STAFF SARGENT 250th Supply and Transportation Battalion"
+   },
+   "date": 1250404031008
+  },
+  {
+   "type": "edit",
+   "id": "d853143b246ebeff",
+   "item": {
+    "type": "markdown",
+    "id": "d853143b246ebeff",
+    "text": "### Familliar System Applications"
+   },
+   "date": 1250404031009
+  },
+  {
+   "type": "edit",
+   "id": "6385493648eba8b1",
+   "item": {
+    "type": "markdown",
+    "id": "6385493648eba8b1",
+    "text": "Windows9x. NT, 2000, XP, DOS, UNIX, CP/M Operating Systems Microsoft Access, Excel, Project, Word and Outlook 2000. SQL. Microsoft PowerPoint, Publish, FrontPage and IE. DreamWeaverIV. Intel Create and Share images suite. Volp and WAP clients. DBaseV. Visioneer PaperPort document management program, NetMeeting. CD Writer and Sound suite and Palm PDA applications. VidEdit. Money Counts, TurboTax and Netscape Communicator, OCR. Instant Messenger and Voice Express voice recognition application."
+   },
+   "date": 1250404031010
+  },
+  {
+   "type": "edit",
+   "id": "b0702f436c6876d0",
+   "item": {
+    "type": "markdown",
+    "id": "b0702f436c6876d0",
+    "text": "### Professional memberships"
+   },
+   "date": 1250404031011
+  },
+  {
+   "type": "edit",
+   "id": "114ac2ec0fa0601d",
+   "item": {
+    "type": "markdown",
+    "id": "114ac2ec0fa0601d",
+    "text": "- Chairman, New Jersey Motor Truck Association Council of Safety Supervisors. \n- Chairman, 1977 Mid-Atlantic States Truck Driver Championships. \n- Chairman, Fayson Lakes Property Owners Association. \n- Treasurer, Deltona Alliance Church Board of Deacons."
+   },
+   "date": 1250404031012
+  },
+  {
+   "type": "edit",
+   "id": "625bf4e8e27eb267",
+   "item": {
+    "type": "markdown",
+    "id": "625bf4e8e27eb267",
+    "text": "HUMAN RESOURCES, OPERATIONS AND ORGANIZATINAL DEVELOPMENT * Developed policies and procedures, strategic planning, and performance analysis. * Facilitated business process reengineering, process improvement, organizational redesign, and change management. * Promoted compliance for Operations, HR and Loss Prevention issues specific to DOT, OSHA, EPA, DOL, EEOC, HIPPA, and other Federal and State agency specifications. * Administered benefit and compensation design. * Developed and administered loss prevention programs. * Managed employee recruiting and evaluation. * Developed and administered training programs. * Facilitated union negotiations, relations and arbitration proceedings. * Programmed scheduling and work assignments. * Developed and managed equipment and fleet maintenance programs. * Managed consulting projects."
+   },
+   "date": 1250440862000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "17d429c5de6c3412",
+   "item": {
+    "type": "markdown",
+    "id": "17d429c5de6c3412",
+    "text": "- 2002-Present – YRC Worlwide – Freight Operations Associate\n- 1997-Present - 4HimNet Internet Solutions. - Program Manager \n- 1995-2002 - DAC Benevolent Fund - Financial Officer \n- 1986-2002 - Consolidated Freightways. - Freight Operations Associate \n- 1984-1986 - WTNS, Inc. - Director \n- 1979-1984 - P. H. Doremus Chemical Company. - Operations Mgr \n- 1976-1979 - Transpo Inc. and Food Haulers Inc. - Transportation Loss Prevntion Mgr\n- 1970-1976 - The Grand Union Supermarket Co. - Transportation Director "
+   },
+   "date": 1250440862001
+  },
+  {
+   "type": "edit",
+   "id": "21f5116ef8848e34",
+   "item": {
+    "type": "markdown",
+    "id": "21f5116ef8848e34",
+    "text": "1967 - 1972 Monmouth University New Jersey BACHELOR OF SCIENCE IN BUSINESS ADMINISTRATION * Concentration in Management * Minor course studies in Data Processing Concepts and various programming languages, * Captain cross-country and track teams. * Phi Kappa Psi Fraternity"
+   },
+   "date": 1250440862002
+  },
+  {
+   "type": "remove",
+   "id": "d853143b246ebeff",
+   "date": 1250440862003
+  },
+  {
+   "type": "remove",
+   "id": "6385493648eba8b1",
+   "date": 1250440862004
+  },
+  {
+   "type": "add",
+   "id": "1ce230175825989f",
+   "item": {
+    "type": "markdown",
+    "id": "1ce230175825989f",
+    "text": "### Familliar IT Software Systems and Applications"
+   },
+   "after": "114ac2ec0fa0601d",
+   "date": 1250440862005
+  },
+  {
+   "type": "add",
+   "id": "8ce8a93befbf75da",
+   "item": {
+    "type": "markdown",
+    "id": "8ce8a93befbf75da",
+    "text": "Windows9x NT W2K XP VISTA DOS UNIX LUNIX CP/M Operating Systems."
+   },
+   "after": "1ce230175825989f",
+   "date": 1250440862006
+  },
+  {
+   "type": "add",
+   "id": "117d32ec4afb8ed2",
+   "item": {
+    "type": "markdown",
+    "id": "117d32ec4afb8ed2",
+    "text": "Microsoft IE, Excel, PowerPoint, Publish, Project, Word and Outlook 2000."
+   },
+   "after": "8ce8a93befbf75da",
+   "date": 1250440862007
+  },
+  {
+   "type": "add",
+   "id": "5e60365925f7c5de",
+   "item": {
+    "type": "markdown",
+    "id": "5e60365925f7c5de",
+    "text": "Access, SQL and DBaseV data base applications."
+   },
+   "after": "117d32ec4afb8ed2",
+   "date": 1250440862008
+  },
+  {
+   "type": "add",
+   "id": "b8ddf78746be706f",
+   "item": {
+    "type": "markdown",
+    "id": "b8ddf78746be706f",
+    "text": "FrontPage and DreamWeaverIV and other web publishing applications."
+   },
+   "after": "5e60365925f7c5de",
+   "date": 1250440862009
+  },
+  {
+   "type": "add",
+   "id": "66a3a6ad44b01bca",
+   "item": {
+    "type": "markdown",
+    "id": "66a3a6ad44b01bca",
+    "text": "Open Source environment applications availability."
+   },
+   "after": "b8ddf78746be706f",
+   "date": 1250440862010
+  },
+  {
+   "type": "add",
+   "id": "dfdb42f077f20d78",
+   "item": {
+    "type": "markdown",
+    "id": "dfdb42f077f20d78",
+    "text": "VolP and WAP clients and Palm PDA/PIM applications."
+   },
+   "after": "66a3a6ad44b01bca",
+   "date": 1250440862011
+  },
+  {
+   "type": "add",
+   "id": "ed1797e1ec61e2d5",
+   "item": {
+    "type": "markdown",
+    "id": "ed1797e1ec61e2d5",
+    "text": "Intel Create and Share images suite and .pdf file applications."
+   },
+   "after": "dfdb42f077f20d78",
+   "date": 1250440862012
+  },
+  {
+   "type": "add",
+   "id": "c26c56fc81a0a7b8",
+   "item": {
+    "type": "markdown",
+    "id": "c26c56fc81a0a7b8",
+    "text": "Visioneer PaperPort document management suite including OCR."
+   },
+   "after": "ed1797e1ec61e2d5",
+   "date": 1250440862013
+  },
+  {
+   "type": "add",
+   "id": "2895d509348a928b",
+   "item": {
+    "type": "markdown",
+    "id": "2895d509348a928b",
+    "text": "CD/DVD Writer and Sound and Video editing suites."
+   },
+   "after": "c26c56fc81a0a7b8",
+   "date": 1250440862014
+  },
+  {
+   "type": "add",
+   "id": "3e889078c985c813",
+   "item": {
+    "type": "markdown",
+    "id": "3e889078c985c813",
+    "text": "Money Counts, TurboTax, QuickBooks and Netscape Communicator,"
+   },
+   "after": "2895d509348a928b",
+   "date": 1250440862015
+  },
+  {
+   "type": "add",
+   "id": "7df2a1a8e5d582e8",
+   "item": {
+    "type": "markdown",
+    "id": "7df2a1a8e5d582e8",
+    "text": "Instant Messaging and Voice Express voice recognition application."
+   },
+   "after": "3e889078c985c813",
+   "date": 1250440862016
+  },
+  {
+   "type": "add",
+   "id": "b11cab8ff2587e4e",
+   "item": {
+    "type": "markdown",
+    "id": "b11cab8ff2587e4e",
+    "text": "Network monitoring and administration applications for wired and wireless."
+   },
+   "after": "7df2a1a8e5d582e8",
+   "date": 1250440862017
+  },
+  {
+   "type": "add",
+   "id": "36edb20af7dbfd29",
+   "item": {
+    "type": "markdown",
+    "id": "36edb20af7dbfd29",
+    "text": "Various backup senerios and best practices, file conversions and ISO file usage."
+   },
+   "after": "b11cab8ff2587e4e",
+   "date": 1250440862018
+  },
+  {
+   "type": "add",
+   "id": "461f6e5d7a406624",
+   "item": {
+    "type": "markdown",
+    "id": "461f6e5d7a406624",
+    "text": "Computer and network security applications and best prctices."
+   },
+   "after": "36edb20af7dbfd29",
+   "date": 1250440862019
+  },
+  {
+   "type": "add",
+   "id": "20d1860c273720a7",
+   "item": {
+    "type": "markdown",
+    "id": "20d1860c273720a7",
+    "text": "Cloud Computing ennvironments and recent video conferencing applications."
+   },
+   "after": "461f6e5d7a406624",
+   "date": 1250440862020
+  },
+  {
+   "type": "edit",
+   "id": "20f42235b7208bdd",
+   "item": {
+    "type": "markdown",
+    "id": "20f42235b7208bdd",
+    "text": "INFORMATION TECHNOLOGY * Managed process analysis and systems design.(DFM) * Managed programs - eCommerce * Developed databases - Modeling to implementation. * Administered teaming contracts and outsourcing. * Managed projects and developed applications. * Managed hardware and software configuration. * Designed, developed and administered networks. * Facilitated migration projects."
+   },
+   "date": 1254600140000,
+   "author": "BillScarver",
+   "summary": "/* Summary of Relevant Experience and Skills */"
+  },
+  {
+   "type": "edit",
+   "id": "625bf4e8e27eb267",
+   "item": {
+    "type": "markdown",
+    "id": "625bf4e8e27eb267",
+    "text": "HUMAN RESOURCES, OPERATIONS AND ORGANIZATINAL DEVELOPMENT * Developed policies and procedures, strategic planning, and performance analysis. * Facilitated business process reengineering, process improvement, organizational redesign, and change management.(BPMN) * Promoted compliance for Operations, HR and Loss Prevention issues specific to DOT, OSHA, EPA, DOL, EEOC, HIPPA, and other Federal and State agency specifications. * Administered benefit and compensation design. * Developed and administered loss prevention programs. * Managed employee recruiting and evaluation. * Developed and administered training programs. * Facilitated union negotiations, relations and arbitration proceedings. * Programmed scheduling and work assignments. * Developed and managed equipment and fleet maintenance programs. * Managed consulting projects."
+   },
+   "date": 1254600140001
+  },
+  {
+   "type": "add",
+   "id": "6232ac52a91c07a2",
+   "item": {
+    "type": "markdown",
+    "id": "6232ac52a91c07a2",
+    "text": "### Contact Information"
+   },
+   "after": "20d1860c273720a7",
+   "date": 1254601195000,
+   "author": "BillScarver",
+   "summary": "/* Familliar IT Software Systems and Applications */"
+  },
+  {
+   "type": "add",
+   "id": "b7586453b5a07c4d",
+   "item": {
+    "type": "markdown",
+    "id": "b7586453b5a07c4d",
+    "text": "Contact information can be located at the following link: [http://www.linkedin.com/in/billwhitescarver http://www.linkedin.com/in/billwhitescarver]"
+   },
+   "after": "6232ac52a91c07a2",
+   "date": 1254601195001
+  },
+  {
+   "type": "edit",
+   "id": "b7586453b5a07c4d",
+   "item": {
+    "type": "markdown",
+    "id": "b7586453b5a07c4d",
+    "text": "Contact information can be located at: [[SECUREINFO]] ([http://wikiworld.com/wiki/index.php/SECUREINFO http://wikiworld.com/wiki/index.php/SECUREINFO])"
+   },
+   "date": 1257746271000,
+   "author": "BillScarver",
+   "summary": "/* Contact Information */"
+  },
+  {
+   "type": "add",
+   "id": "dfe28ffc1917dccc",
+   "item": {
+    "type": "markdown",
+    "id": "dfe28ffc1917dccc",
+    "text": "[http://www.linkedin.com/in/billwhitescarver LINKEDIN] ([http://www.linkedin.com/in/billwhitescarver http://www.linkedin.com/in/billwhitescarver])"
+   },
+   "after": "b7586453b5a07c4d",
+   "date": 1257746271001
+  },
+  {
+   "type": "add",
+   "id": "098ab450b94fcd7a",
+   "item": {
+    "type": "markdown",
+    "id": "098ab450b94fcd7a",
+    "text": "---"
+   },
+   "after": "dfe28ffc1917dccc",
+   "date": 1257748751000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "e5060fb82642b55e",
+   "item": {
+    "type": "markdown",
+    "id": "e5060fb82642b55e",
+    "text": "[http://scarvnet.com/RESUME/WWres1109.doc WWres] in doc format(can be downloaded)"
+   },
+   "after": "098ab450b94fcd7a",
+   "date": 1257748751001
+  },
+  {
+   "type": "edit",
+   "id": "e5060fb82642b55e",
+   "item": {
+    "type": "markdown",
+    "id": "e5060fb82642b55e",
+    "text": "[http://scarvnet.com/RESUME/WWres1109.doc WWres] .doc format version(can be downloaded)"
+   },
+   "date": 1257774612000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "36edb20af7dbfd29",
+   "item": {
+    "type": "markdown",
+    "id": "36edb20af7dbfd29",
+    "text": "Various backup scenarios and best practices, file conversions and ISO file usage."
+   },
+   "date": 1258240576000,
+   "author": "BillScarver",
+   "summary": "/* Familliar IT Software Systems and Applications */"
+  },
+  {
+   "type": "edit",
+   "id": "461f6e5d7a406624",
+   "item": {
+    "type": "markdown",
+    "id": "461f6e5d7a406624",
+    "text": "Computer and network security applications and best practices."
+   },
+   "date": 1258240576001
+  },
+  {
+   "type": "edit",
+   "id": "20d1860c273720a7",
+   "item": {
+    "type": "markdown",
+    "id": "20d1860c273720a7",
+    "text": "Cloud Computing environments and recent video conferencing applications."
+   },
+   "date": 1258240576002
+  },
+  {
+   "type": "edit",
+   "id": "17d429c5de6c3412",
+   "item": {
+    "type": "markdown",
+    "id": "17d429c5de6c3412",
+    "text": "- 2009-Present - Conexus Mutual - Organizational Specialist\n- 2002-2009 – YRC Worlwide – Freight Operations Associate\n- 1997-Present - 4HimNet Internet Solutions. - Program Manager \n- 1995-2002 - DAC Benevolent Fund - Financial Officer \n- 1986-2002 - Consolidated Freightways. - Freight Operations Associate \n- 1984-1986 - WTNS, Inc. - Director \n- 1979-1984 - P. H. Doremus Chemical Company. - Operations Mgr \n- 1976-1979 - Transpo Inc. and Food Haulers Inc. - Transportation Loss Prevntion Mgr\n- 1970-1976 - The Grand Union Supermarket Co. - Transportation Director"
+   },
+   "date": 1258246388000,
+   "author": "BillScarver",
+   "summary": "/* Work History */"
+  },
+  {
+   "type": "remove",
+   "id": "4b7aee8914e13782",
+   "date": 1283111111000,
+   "author": "BillScarver",
+   "summary": "/* Objective */"
+  },
+  {
+   "type": "remove",
+   "id": "e90cb0286664f035",
+   "date": 1283111111001
+  },
+  {
+   "type": "edit",
+   "id": "8c717b6c65963d7c",
+   "item": {
+    "type": "markdown",
+    "id": "8c717b6c65963d7c",
+    "text": "BUSINESS DEVELOPMENT * Developed strategic business plans. * Facilitated commercial and governmental customer interface. * Analyzed quality assurance benchmarks to facilitate healthy relations and promote products expansion/diversification. * Developed proposals (commercial and gov't. bidding). * Managed application process for Stimulus Grants and Loans. * Implemented organizational requisites for Federal Acquisitions."
+   },
+   "date": 1283111563000,
+   "author": "BillScarver",
+   "summary": "/* Summary of Relevant Experience and Skills */"
+  },
+  {
+   "type": "edit",
+   "id": "9bd8bd49a825a82f",
+   "item": {
+    "type": "markdown",
+    "id": "9bd8bd49a825a82f",
+    "text": "CONTRACT ADMINISTRATION * Monitored deliverables performance to maintain contracts compliance and for conflict prevention. * Developed incident occurrence databases. * Managed help desk (customer service). * Created and developed legal business entities for contracting purposes"
+   },
+   "date": 1283111563001
+  },
+  {
+   "type": "edit",
+   "id": "17d429c5de6c3412",
+   "item": {
+    "type": "markdown",
+    "id": "17d429c5de6c3412",
+    "text": "- 2009–Present – [[ScarvNet]] Systems, LLC – Director\n- 2002-2009 – YRC Worlwide – Freight Operations Associate\n- 1997-Present - 4HimNet Internet Solutions. - Program Manager \n- 1995-2002 - DAC Benevolent Fund - Financial Officer \n- 1986-2002 - Consolidated Freightways. - Freight Operations Associate \n- 1984-1986 - WTNS, Inc. - Director \n- 1979-1984 - P. H. Doremus Chemical Company. - Operations Mgr \n- 1976-1979 - Transpo Inc. and Food Haulers Inc. - Transportation Loss Prevntion Mgr\n- 1970-1976 - The Grand Union Supermarket Co. - Transportation Director"
+   },
+   "date": 1283111992000,
+   "author": "BillScarver",
+   "summary": "/* Work History */"
+  },
+  {
+   "type": "edit",
+   "id": "8ce8a93befbf75da",
+   "item": {
+    "type": "markdown",
+    "id": "8ce8a93befbf75da",
+    "text": "Familliar IT Software Systems and Applications"
+   },
+   "date": 1283112251000,
+   "author": "BillScarver",
+   "summary": "/* Familliar IT Software Systems and Applications */"
+  },
+  {
+   "type": "edit",
+   "id": "117d32ec4afb8ed2",
+   "item": {
+    "type": "markdown",
+    "id": "117d32ec4afb8ed2",
+    "text": "Windows9x NT W2K XP VISTA WIN7 DOS UNIX LUNIX CP/M Operating Systems."
+   },
+   "date": 1283112251001
+  },
+  {
+   "type": "add",
+   "id": "3b6610c5d6e2e838",
+   "item": {
+    "type": "markdown",
+    "id": "3b6610c5d6e2e838",
+    "text": "Microsoft IE, Excel, PowerPoint, Publish, Project, Word and Outlook 2010, Notes"
+   },
+   "after": "117d32ec4afb8ed2",
+   "date": 1283112251002
+  },
+  {
+   "type": "add",
+   "id": "73058fefaead10c6",
+   "item": {
+    "type": "markdown",
+    "id": "73058fefaead10c6",
+    "text": "Teamviewer, VNC, and other remote client/server applications."
+   },
+   "after": "66a3a6ad44b01bca",
+   "date": 1283112251003
+  },
+  {
+   "type": "edit",
+   "id": "ed1797e1ec61e2d5",
+   "item": {
+    "type": "markdown",
+    "id": "ed1797e1ec61e2d5",
+    "text": "Intel Create and Share images suite and .pdf  file applications."
+   },
+   "date": 1283112251004
+  },
+  {
+   "type": "edit",
+   "id": "20f42235b7208bdd",
+   "item": {
+    "type": "markdown",
+    "id": "20f42235b7208bdd",
+    "text": "INFORMATION TECHNOLOGY * Managed process analysis and systems design.(BPML/DFM) * Managed programs - eCommerce * Developed databases - Modeling to implementation. * Administered teaming contracts and outsourcing. * Managed projects and developed applications. * Managed hardware and software configuration. * Designed, developed and administered networks. * Facilitated migration projects."
+   },
+   "date": 1284174893000,
+   "author": "BillScarver",
+   "summary": "/* Summary of Relevant Experience and Skills */"
+  },
+  {
+   "type": "edit",
+   "id": "c26c15627340a332",
+   "item": {
+    "type": "markdown",
+    "id": "c26c15627340a332",
+    "text": "## Summary of Relevant Experience and Skills"
+   },
+   "date": 1284255587000,
+   "author": "BillScarver",
+   "summary": "/* Summary of Relevant Experience and Skills */"
+  },
+  {
+   "type": "edit",
+   "id": "20f42235b7208bdd",
+   "item": {
+    "type": "markdown",
+    "id": "20f42235b7208bdd",
+    "text": "INFORMATION TECHNOLOGY"
+   },
+   "date": 1284255587001
+  },
+  {
+   "type": "edit",
+   "id": "8c717b6c65963d7c",
+   "item": {
+    "type": "markdown",
+    "id": "8c717b6c65963d7c",
+    "text": "•\tManaged process analysis and systems design (BPML/DFM)."
+   },
+   "date": 1284255587002
+  },
+  {
+   "type": "edit",
+   "id": "9bd8bd49a825a82f",
+   "item": {
+    "type": "markdown",
+    "id": "9bd8bd49a825a82f",
+    "text": "•\tManaged programs - eCommerce"
+   },
+   "date": 1284255587003
+  },
+  {
+   "type": "edit",
+   "id": "d47bfce76bbbaa7a",
+   "item": {
+    "type": "markdown",
+    "id": "d47bfce76bbbaa7a",
+    "text": "•\tDeveloped databases - Modeling to implementation."
+   },
+   "date": 1284255587004
+  },
+  {
+   "type": "edit",
+   "id": "625bf4e8e27eb267",
+   "item": {
+    "type": "markdown",
+    "id": "625bf4e8e27eb267",
+    "text": "•\tAdministered teaming contracts and outsourcing."
+   },
+   "date": 1284255587005
+  },
+  {
+   "type": "add",
+   "id": "f322cd7fef30bfea",
+   "item": {
+    "type": "markdown",
+    "id": "f322cd7fef30bfea",
+    "text": "•\tManaged projects and developed applications."
+   },
+   "after": "625bf4e8e27eb267",
+   "date": 1284255587006
+  },
+  {
+   "type": "add",
+   "id": "33179664c561b716",
+   "item": {
+    "type": "markdown",
+    "id": "33179664c561b716",
+    "text": "•\tManaged hardware and software configuration."
+   },
+   "after": "f322cd7fef30bfea",
+   "date": 1284255587007
+  },
+  {
+   "type": "add",
+   "id": "16224b911b596ce9",
+   "item": {
+    "type": "markdown",
+    "id": "16224b911b596ce9",
+    "text": "•\tDesigned, developed and administered networks."
+   },
+   "after": "33179664c561b716",
+   "date": 1284255587008
+  },
+  {
+   "type": "add",
+   "id": "70917260b29bb8c3",
+   "item": {
+    "type": "markdown",
+    "id": "70917260b29bb8c3",
+    "text": "•\tFacilitated migration projects."
+   },
+   "after": "16224b911b596ce9",
+   "date": 1284255587009
+  },
+  {
+   "type": "add",
+   "id": "6e840aeb5c37c070",
+   "item": {
+    "type": "markdown",
+    "id": "6e840aeb5c37c070",
+    "text": "BUSINESS DEVELOPMENT"
+   },
+   "after": "70917260b29bb8c3",
+   "date": 1284255587010
+  },
+  {
+   "type": "add",
+   "id": "fce61a57c127aeeb",
+   "item": {
+    "type": "markdown",
+    "id": "fce61a57c127aeeb",
+    "text": "•\tDeveloped strategic business plans."
+   },
+   "after": "6e840aeb5c37c070",
+   "date": 1284255587011
+  },
+  {
+   "type": "add",
+   "id": "a79c3f11da63c19a",
+   "item": {
+    "type": "markdown",
+    "id": "a79c3f11da63c19a",
+    "text": "•\tFacilitated commercial and governmental customer interface."
+   },
+   "after": "fce61a57c127aeeb",
+   "date": 1284255587012
+  },
+  {
+   "type": "add",
+   "id": "24e68c1db3e9de03",
+   "item": {
+    "type": "markdown",
+    "id": "24e68c1db3e9de03",
+    "text": "•\tAnalyzed quality assurance benchmarks to facilitate healthy relations and promote products expansion/diversification."
+   },
+   "after": "a79c3f11da63c19a",
+   "date": 1284255587013
+  },
+  {
+   "type": "add",
+   "id": "b5a8c362d490fa00",
+   "item": {
+    "type": "markdown",
+    "id": "b5a8c362d490fa00",
+    "text": "•\tDeveloped proposals (commercial and gov't. bidding)."
+   },
+   "after": "24e68c1db3e9de03",
+   "date": 1284255587014
+  },
+  {
+   "type": "add",
+   "id": "30661237ddb177ca",
+   "item": {
+    "type": "markdown",
+    "id": "30661237ddb177ca",
+    "text": "•\tManaged application process for Stimulus Grants and Loans."
+   },
+   "after": "b5a8c362d490fa00",
+   "date": 1284255587015
+  },
+  {
+   "type": "add",
+   "id": "bcc36db267cc5159",
+   "item": {
+    "type": "markdown",
+    "id": "bcc36db267cc5159",
+    "text": "•\tImplemented requisites for Federal Business in accordance with the FAR."
+   },
+   "after": "30661237ddb177ca",
+   "date": 1284255587016
+  },
+  {
+   "type": "add",
+   "id": "cdb333d581ed1330",
+   "item": {
+    "type": "markdown",
+    "id": "cdb333d581ed1330",
+    "text": "CONTRACT ADMINISTRATION •\tMonitored deliverables performance to maintain contracts compliance and for conflict prevention. •\tDeveloped incident occurrence databases. •\tManaged help desk (customer service). •\tCreated and developed legal corporate entities as qualified gov’t. contractors. FINANCIAL"
+   },
+   "after": "bcc36db267cc5159",
+   "date": 1284255587017
+  },
+  {
+   "type": "add",
+   "id": "b215fa35db01a8fb",
+   "item": {
+    "type": "markdown",
+    "id": "b215fa35db01a8fb",
+    "text": "•\tAssumed P & L responsibilities."
+   },
+   "after": "cdb333d581ed1330",
+   "date": 1284255587018
+  },
+  {
+   "type": "add",
+   "id": "8cc118926678fd9e",
+   "item": {
+    "type": "markdown",
+    "id": "8cc118926678fd9e",
+    "text": "•\tPerformed asset management analysis resulting in cost efficiencies."
+   },
+   "after": "b215fa35db01a8fb",
+   "date": 1284255587019
+  },
+  {
+   "type": "add",
+   "id": "0462c7044ea6c63c",
+   "item": {
+    "type": "markdown",
+    "id": "0462c7044ea6c63c",
+    "text": "•\tIntegrated financial software and databases."
+   },
+   "after": "8cc118926678fd9e",
+   "date": 1284255587020
+  },
+  {
+   "type": "add",
+   "id": "8201280caa31db4d",
+   "item": {
+    "type": "markdown",
+    "id": "8201280caa31db4d",
+    "text": "•\tManaged payroll and taxes and A/P administration."
+   },
+   "after": "0462c7044ea6c63c",
+   "date": 1284255587021
+  },
+  {
+   "type": "add",
+   "id": "a103bcc31e2c1878",
+   "item": {
+    "type": "markdown",
+    "id": "a103bcc31e2c1878",
+    "text": "•\tAdministered invoicing and collections systems."
+   },
+   "after": "8201280caa31db4d",
+   "date": 1284255587022
+  },
+  {
+   "type": "add",
+   "id": "1c6678c0b7b0dcba",
+   "item": {
+    "type": "markdown",
+    "id": "1c6678c0b7b0dcba",
+    "text": "•\tGenerated financial reports"
+   },
+   "after": "a103bcc31e2c1878",
+   "date": 1284255587023
+  },
+  {
+   "type": "add",
+   "id": "828b8c527eb70cc3",
+   "item": {
+    "type": "markdown",
+    "id": "828b8c527eb70cc3",
+    "text": "HUMAN RESOURCES / OPERATIONS / ORGANIZATINAL INFRASTRUCTURE"
+   },
+   "after": "1c6678c0b7b0dcba",
+   "date": 1284255587024
+  },
+  {
+   "type": "add",
+   "id": "b79379c09c4afe03",
+   "item": {
+    "type": "markdown",
+    "id": "b79379c09c4afe03",
+    "text": "•\tDeveloped policies and procedures, strategic planning, and performance analysis."
+   },
+   "after": "828b8c527eb70cc3",
+   "date": 1284255587025
+  },
+  {
+   "type": "add",
+   "id": "adbf1a08c6a9f8ad",
+   "item": {
+    "type": "markdown",
+    "id": "adbf1a08c6a9f8ad",
+    "text": "•\tFacilitated business process reengineering, process improvement, organizational redesign, and change management.  (BPMN)"
+   },
+   "after": "b79379c09c4afe03",
+   "date": 1284255587026
+  },
+  {
+   "type": "add",
+   "id": "e8f6e8a62b2d4a62",
+   "item": {
+    "type": "markdown",
+    "id": "e8f6e8a62b2d4a62",
+    "text": "•\tPromoted compliance for Operations, HR and Loss Prevention issues specific to DOT, OSHA, EPA, DOL, EEOC, HIPPA, and other Federal and State agency specifications."
+   },
+   "after": "adbf1a08c6a9f8ad",
+   "date": 1284255587027
+  },
+  {
+   "type": "add",
+   "id": "a77c40e0df2f2bf5",
+   "item": {
+    "type": "markdown",
+    "id": "a77c40e0df2f2bf5",
+    "text": "•\tAdministered benefit and compensation design."
+   },
+   "after": "e8f6e8a62b2d4a62",
+   "date": 1284255587028
+  },
+  {
+   "type": "add",
+   "id": "f9701161b3993745",
+   "item": {
+    "type": "markdown",
+    "id": "f9701161b3993745",
+    "text": "•\tDeveloped and administered loss prevention programs."
+   },
+   "after": "a77c40e0df2f2bf5",
+   "date": 1284255587029
+  },
+  {
+   "type": "add",
+   "id": "71fe09a09ff6cca2",
+   "item": {
+    "type": "markdown",
+    "id": "71fe09a09ff6cca2",
+    "text": "•\tManaged employee recruiting and evaluation."
+   },
+   "after": "f9701161b3993745",
+   "date": 1284255587030
+  },
+  {
+   "type": "add",
+   "id": "74eb83f2c4190058",
+   "item": {
+    "type": "markdown",
+    "id": "74eb83f2c4190058",
+    "text": "•\tDeveloped and administered training programs."
+   },
+   "after": "71fe09a09ff6cca2",
+   "date": 1284255587031
+  },
+  {
+   "type": "add",
+   "id": "563a46b4ae38ebd0",
+   "item": {
+    "type": "markdown",
+    "id": "563a46b4ae38ebd0",
+    "text": "•\tFacilitated union negotiations, relations and arbitration proceedings."
+   },
+   "after": "74eb83f2c4190058",
+   "date": 1284255587032
+  },
+  {
+   "type": "add",
+   "id": "d33fce1ee0dffba2",
+   "item": {
+    "type": "markdown",
+    "id": "d33fce1ee0dffba2",
+    "text": "•\tProgrammed scheduling and work assignments."
+   },
+   "after": "563a46b4ae38ebd0",
+   "date": 1284255587033
+  },
+  {
+   "type": "add",
+   "id": "ae0179e2ad57b080",
+   "item": {
+    "type": "markdown",
+    "id": "ae0179e2ad57b080",
+    "text": "•\tDeveloped and managed equipment and fleet maintenance programs."
+   },
+   "after": "d33fce1ee0dffba2",
+   "date": 1284255587034
+  },
+  {
+   "type": "add",
+   "id": "7a799b16e23f5129",
+   "item": {
+    "type": "markdown",
+    "id": "7a799b16e23f5129",
+    "text": "•\tManaged consulting projects."
+   },
+   "after": "ae0179e2ad57b080",
+   "date": 1284255587035
+  },
+  {
+   "type": "edit",
+   "id": "c26c15627340a332",
+   "item": {
+    "type": "markdown",
+    "id": "c26c15627340a332",
+    "text": "### Summary of Relevant Experience and Skills"
+   },
+   "date": 1284257527000,
+   "author": "BillScarver",
+   "summary": "/* Summary of Relevant Experience and Skills */"
+  },
+  {
+   "type": "edit",
+   "id": "20f42235b7208bdd",
+   "item": {
+    "type": "markdown",
+    "id": "20f42235b7208bdd",
+    "text": "INFORMATION TECHNOLOGY * Managed process analysis and systems design (BPML/DFM). * Managed programs - eCommerce * Developed databases - Modeling to implementation. * Administered teaming contracts and outsourcing. * Managed projects and developed applications. * Managed hardware and software configuration. * Designed, developed and administered networks. * Facilitated migration projects."
+   },
+   "date": 1284257527001
+  },
+  {
+   "type": "edit",
+   "id": "8c717b6c65963d7c",
+   "item": {
+    "type": "markdown",
+    "id": "8c717b6c65963d7c",
+    "text": "BUSINESS DEVELOPMENT * Developed strategic business plans. * Facilitated commercial and governmental customer interface. * Analyzed quality assurance benchmarks to facilitate healthy relations and promote products expansion/diversification. * Developed proposals (commercial and gov't. bidding). * Managed application process for Stimulus Grants and Loans. * Implemented requisites for Federal Business in accordance with the FAR."
+   },
+   "date": 1284257527002
+  },
+  {
+   "type": "edit",
+   "id": "9bd8bd49a825a82f",
+   "item": {
+    "type": "markdown",
+    "id": "9bd8bd49a825a82f",
+    "text": "CONTRACT ADMINISTRATION * Monitored deliverables performance to maintain contracts compliance and for conflict prevention. * Developed incident occurrence databases. * Managed help desk (customer service). * Created and developed legal corporate entities as qualified gov’t. contractors."
+   },
+   "date": 1284257527003
+  },
+  {
+   "type": "edit",
+   "id": "d47bfce76bbbaa7a",
+   "item": {
+    "type": "markdown",
+    "id": "d47bfce76bbbaa7a",
+    "text": "FINANCIAL * Assumed P & L responsibilities. * Performed asset management analysis resulting in cost efficiencies. * Integrated financial software and databases. * Managed payroll and taxes and A/P administration. * Administered invoicing and collections systems. * Generated financial reports"
+   },
+   "date": 1284257527004
+  },
+  {
+   "type": "edit",
+   "id": "625bf4e8e27eb267",
+   "item": {
+    "type": "markdown",
+    "id": "625bf4e8e27eb267",
+    "text": "HUMAN RESOURCES / OPERATIONS / ORGANIZATINAL INFRASTRUCTURE * Developed policies and procedures, strategic planning, and performance analysis. * Facilitated business process reengineering, process improvement, organizational redesign, and change management.  (BPMN) * Promoted compliance for Operations, HR and Loss Prevention issues specific to DOT, OSHA, EPA, DOL, EEOC, HIPPA, and other Federal and State agency specifications. * Administered benefit and compensation design. * Developed and administered loss prevention programs. * Managed employee recruiting and evaluation. * Developed and administered training programs. * Facilitated union negotiations, relations and arbitration proceedings. * Programmed scheduling and work assignments. * Developed and managed equipment and fleet maintenance programs. * Managed consulting projects."
+   },
+   "date": 1284257527005
+  },
+  {
+   "type": "remove",
+   "id": "f322cd7fef30bfea",
+   "date": 1284257527006
+  },
+  {
+   "type": "remove",
+   "id": "33179664c561b716",
+   "date": 1284257527007
+  },
+  {
+   "type": "remove",
+   "id": "16224b911b596ce9",
+   "date": 1284257527008
+  },
+  {
+   "type": "remove",
+   "id": "70917260b29bb8c3",
+   "date": 1284257527009
+  },
+  {
+   "type": "remove",
+   "id": "6e840aeb5c37c070",
+   "date": 1284257527010
+  },
+  {
+   "type": "remove",
+   "id": "fce61a57c127aeeb",
+   "date": 1284257527011
+  },
+  {
+   "type": "remove",
+   "id": "a79c3f11da63c19a",
+   "date": 1284257527012
+  },
+  {
+   "type": "remove",
+   "id": "24e68c1db3e9de03",
+   "date": 1284257527013
+  },
+  {
+   "type": "remove",
+   "id": "b5a8c362d490fa00",
+   "date": 1284257527014
+  },
+  {
+   "type": "remove",
+   "id": "30661237ddb177ca",
+   "date": 1284257527015
+  },
+  {
+   "type": "remove",
+   "id": "bcc36db267cc5159",
+   "date": 1284257527016
+  },
+  {
+   "type": "remove",
+   "id": "cdb333d581ed1330",
+   "date": 1284257527017
+  },
+  {
+   "type": "remove",
+   "id": "b215fa35db01a8fb",
+   "date": 1284257527018
+  },
+  {
+   "type": "remove",
+   "id": "8cc118926678fd9e",
+   "date": 1284257527019
+  },
+  {
+   "type": "remove",
+   "id": "0462c7044ea6c63c",
+   "date": 1284257527020
+  },
+  {
+   "type": "remove",
+   "id": "8201280caa31db4d",
+   "date": 1284257527021
+  },
+  {
+   "type": "remove",
+   "id": "a103bcc31e2c1878",
+   "date": 1284257527022
+  },
+  {
+   "type": "remove",
+   "id": "1c6678c0b7b0dcba",
+   "date": 1284257527023
+  },
+  {
+   "type": "remove",
+   "id": "828b8c527eb70cc3",
+   "date": 1284257527024
+  },
+  {
+   "type": "remove",
+   "id": "b79379c09c4afe03",
+   "date": 1284257527025
+  },
+  {
+   "type": "remove",
+   "id": "adbf1a08c6a9f8ad",
+   "date": 1284257527026
+  },
+  {
+   "type": "remove",
+   "id": "e8f6e8a62b2d4a62",
+   "date": 1284257527027
+  },
+  {
+   "type": "remove",
+   "id": "a77c40e0df2f2bf5",
+   "date": 1284257527028
+  },
+  {
+   "type": "remove",
+   "id": "f9701161b3993745",
+   "date": 1284257527029
+  },
+  {
+   "type": "remove",
+   "id": "71fe09a09ff6cca2",
+   "date": 1284257527030
+  },
+  {
+   "type": "remove",
+   "id": "74eb83f2c4190058",
+   "date": 1284257527031
+  },
+  {
+   "type": "remove",
+   "id": "563a46b4ae38ebd0",
+   "date": 1284257527032
+  },
+  {
+   "type": "remove",
+   "id": "d33fce1ee0dffba2",
+   "date": 1284257527033
+  },
+  {
+   "type": "remove",
+   "id": "ae0179e2ad57b080",
+   "date": 1284257527034
+  },
+  {
+   "type": "remove",
+   "id": "7a799b16e23f5129",
+   "date": 1284257527035
+  },
+  {
+   "type": "add",
+   "id": "1efd1391f5e2cc34",
+   "item": {
+    "type": "markdown",
+    "id": "1efd1391f5e2cc34",
+    "text": "SmartDraw visual processor / BizAgi Process Modeler (BPML/BPMN)"
+   },
+   "after": "73058fefaead10c6",
+   "date": 1284257527036
+  },
+  {
+   "type": "edit",
+   "id": "20f42235b7208bdd",
+   "item": {
+    "type": "markdown",
+    "id": "20f42235b7208bdd",
+    "text": "INFORMATION TECHNOLOGY * Managed programs (more...) * Managed projects and developed applications.(more...) * Managed process analysis and systems design (BPM/ERP).(more...) * Administered teaming contracts and outsourcing. * Managed hardware and software configuration. * Designed, developed and administered networks. * Developed databases - Modeling to implementation. * Facilitated migration projects."
+   },
+   "date": 1285117562000,
+   "author": "BillScarver",
+   "summary": "/* Summary of Relevant Experience and Skills */"
+  },
+  {
+   "type": "edit",
+   "id": "20f42235b7208bdd",
+   "item": {
+    "type": "markdown",
+    "id": "20f42235b7208bdd",
+    "text": "INFORMATION TECHNOLOGY * Managed programs (more... ([[IT Programs]])) * Managed projects and developed applications.(more...) * Managed process analysis and systems design (BPM/ERP).(more...) * Administered teaming contracts and outsourcing. * Managed hardware and software configuration. * Designed, developed and administered networks. * Developed databases - Modeling to implementation. * Facilitated migration projects."
+   },
+   "date": 1285127691000,
+   "author": "BillScarver",
+   "summary": "/* Summary of Relevant Experience and Skills */"
+  },
+  {
+   "type": "edit",
+   "id": "20f42235b7208bdd",
+   "item": {
+    "type": "markdown",
+    "id": "20f42235b7208bdd",
+    "text": "INFORMATION TECHNOLOGY * Managed programs (more... ([[IT Programs]])) * Managed projects and developed applications.(more... ([[IT Projects]])) * Managed process analysis and systems design (BPM/ERP).(more...) * Administered teaming contracts and outsourcing. * Managed hardware and software configuration. * Designed, developed and administered networks. * Developed databases - Modeling to implementation. * Facilitated migration projects."
+   },
+   "date": 1285128519000,
+   "author": "BillScarver",
+   "summary": "/* Summary of Relevant Experience and Skills */"
+  },
+  {
+   "type": "edit",
+   "id": "20f42235b7208bdd",
+   "item": {
+    "type": "markdown",
+    "id": "20f42235b7208bdd",
+    "text": "INFORMATION TECHNOLOGY * Managed programs (more... ([[IT Programs]])) * Managed projects and developed applications.(more... ([[IT Projects]])) * Managed process analysis and systems design (BPM/ERP).(more... ([[BPM/ERP]])) * Administered teaming contracts and outsourcing. * Managed hardware and software configuration. * Designed, developed and administered networks. * Developed databases - Modeling to implementation. * Facilitated migration projects."
+   },
+   "date": 1285128928000,
+   "author": "BillScarver",
+   "summary": "/* Summary of Relevant Experience and Skills */"
+  },
+  {
+   "type": "edit",
+   "id": "fead6952ddde2477",
+   "item": {
+    "type": "markdown",
+    "id": "fead6952ddde2477",
+    "text": "## Enterprise Architect"
+   },
+   "date": 1285172767000,
+   "author": "BillScarver",
+   "summary": "/* Organizational Management Specialist */"
+  },
+  {
+   "type": "edit",
+   "id": "1ce230175825989f",
+   "item": {
+    "type": "markdown",
+    "id": "1ce230175825989f",
+    "text": "### Familiar IT Software Systems and Applications"
+   },
+   "date": 1285287007000,
+   "author": "BillScarver",
+   "summary": "/* Familliar IT Software Systems and Applications */"
+  },
+  {
+   "type": "remove",
+   "id": "8ce8a93befbf75da",
+   "date": 1285287007001
+  },
+  {
+   "type": "edit",
+   "id": "88bdf08ea4a6b179",
+   "item": {
+    "type": "markdown",
+    "id": "88bdf08ea4a6b179",
+    "text": "1. REDIRECT [https://docs.google.com/leaf?id=1r2c9H9sg1WfcDygK-sr92Ss1MMUk68MWXU3F05CkO7Y&sort=name&layout=list&num=50 GoogleRes]"
+   },
+   "date": 1285381996000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "remove",
+   "id": "0f9f4eade4ef5407",
+   "date": 1285381996001
+  },
+  {
+   "type": "remove",
+   "id": "fead6952ddde2477",
+   "date": 1285381996002
+  },
+  {
+   "type": "remove",
+   "id": "c26c15627340a332",
+   "date": 1285381996003
+  },
+  {
+   "type": "remove",
+   "id": "20f42235b7208bdd",
+   "date": 1285381996004
+  },
+  {
+   "type": "remove",
+   "id": "8c717b6c65963d7c",
+   "date": 1285381996005
+  },
+  {
+   "type": "remove",
+   "id": "9bd8bd49a825a82f",
+   "date": 1285381996006
+  },
+  {
+   "type": "remove",
+   "id": "d47bfce76bbbaa7a",
+   "date": 1285381996007
+  },
+  {
+   "type": "remove",
+   "id": "625bf4e8e27eb267",
+   "date": 1285381996008
+  },
+  {
+   "type": "remove",
+   "id": "c9f8a21aad083dc3",
+   "date": 1285381996009
+  },
+  {
+   "type": "remove",
+   "id": "17d429c5de6c3412",
+   "date": 1285381996010
+  },
+  {
+   "type": "remove",
+   "id": "8f717ef1826bbd56",
+   "date": 1285381996011
+  },
+  {
+   "type": "remove",
+   "id": "21f5116ef8848e34",
+   "date": 1285381996012
+  },
+  {
+   "type": "remove",
+   "id": "523cbe11ff2ef21a",
+   "date": 1285381996013
+  },
+  {
+   "type": "remove",
+   "id": "67c33d2572d14cff",
+   "date": 1285381996014
+  },
+  {
+   "type": "remove",
+   "id": "d0895118b413cd37",
+   "date": 1285381996015
+  },
+  {
+   "type": "remove",
+   "id": "b0702f436c6876d0",
+   "date": 1285381996016
+  },
+  {
+   "type": "remove",
+   "id": "114ac2ec0fa0601d",
+   "date": 1285381996017
+  },
+  {
+   "type": "remove",
+   "id": "1ce230175825989f",
+   "date": 1285381996018
+  },
+  {
+   "type": "remove",
+   "id": "117d32ec4afb8ed2",
+   "date": 1285381996019
+  },
+  {
+   "type": "remove",
+   "id": "3b6610c5d6e2e838",
+   "date": 1285381996020
+  },
+  {
+   "type": "remove",
+   "id": "5e60365925f7c5de",
+   "date": 1285381996021
+  },
+  {
+   "type": "remove",
+   "id": "b8ddf78746be706f",
+   "date": 1285381996022
+  },
+  {
+   "type": "remove",
+   "id": "66a3a6ad44b01bca",
+   "date": 1285381996023
+  },
+  {
+   "type": "remove",
+   "id": "73058fefaead10c6",
+   "date": 1285381996024
+  },
+  {
+   "type": "remove",
+   "id": "1efd1391f5e2cc34",
+   "date": 1285381996025
+  },
+  {
+   "type": "remove",
+   "id": "dfdb42f077f20d78",
+   "date": 1285381996026
+  },
+  {
+   "type": "remove",
+   "id": "ed1797e1ec61e2d5",
+   "date": 1285381996027
+  },
+  {
+   "type": "remove",
+   "id": "c26c56fc81a0a7b8",
+   "date": 1285381996028
+  },
+  {
+   "type": "remove",
+   "id": "2895d509348a928b",
+   "date": 1285381996029
+  },
+  {
+   "type": "remove",
+   "id": "3e889078c985c813",
+   "date": 1285381996030
+  },
+  {
+   "type": "remove",
+   "id": "7df2a1a8e5d582e8",
+   "date": 1285381996031
+  },
+  {
+   "type": "remove",
+   "id": "b11cab8ff2587e4e",
+   "date": 1285381996032
+  },
+  {
+   "type": "remove",
+   "id": "36edb20af7dbfd29",
+   "date": 1285381996033
+  },
+  {
+   "type": "remove",
+   "id": "461f6e5d7a406624",
+   "date": 1285381996034
+  },
+  {
+   "type": "remove",
+   "id": "20d1860c273720a7",
+   "date": 1285381996035
+  },
+  {
+   "type": "remove",
+   "id": "6232ac52a91c07a2",
+   "date": 1285381996036
+  },
+  {
+   "type": "remove",
+   "id": "b7586453b5a07c4d",
+   "date": 1285381996037
+  },
+  {
+   "type": "remove",
+   "id": "dfe28ffc1917dccc",
+   "date": 1285381996038
+  },
+  {
+   "type": "remove",
+   "id": "098ab450b94fcd7a",
+   "date": 1285381996039
+  },
+  {
+   "type": "remove",
+   "id": "e5060fb82642b55e",
+   "date": 1285381996040
+  },
+  {
+   "type": "remove",
+   "id": "ffa370a4faf96303",
+   "date": 1285381996041
+  },
+  {
+   "type": "edit",
+   "id": "88bdf08ea4a6b179",
+   "item": {
+    "type": "markdown",
+    "id": "88bdf08ea4a6b179",
+    "text": "1. REDIRECT Https://docs.google.com/leaf?id=1r2c9H9sg1WfcDygK-sr92Ss1MMUk68MWXU3F05CkO7Y&sort=name&layout=list&num=50"
+   },
+   "date": 1285382425000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "88bdf08ea4a6b179",
+   "item": {
+    "type": "markdown",
+    "id": "88bdf08ea4a6b179",
+    "text": "1. REDIRECT Https://docs.google.com/leaf?id=1r2c9H9sg1WfcDygK-sr92Ss1MMUk68MWXU3F05CkO7Y&sort=name&layout=list&num=50 googleRes"
+   },
+   "date": 1285382582000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "88bdf08ea4a6b179",
+   "item": {
+    "type": "markdown",
+    "id": "88bdf08ea4a6b179",
+    "text": "1. REDIRECT [https://docs.google.com/leaf?id=1r2c9H9sg1WfcDygK-sr92Ss1MMUk68MWXU3F05CkO7Y&sort=name&layout=list&num=50 googleRes]"
+   },
+   "date": 1285382974000,
+   "author": "BillScarver"
+  }
+ ]
+}

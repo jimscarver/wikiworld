@@ -1,0 +1,64 @@
+{
+ "title": "Paul Whitescarver",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "05750fbbb0e742a2",
+   "text": "Paul Whitescarver b. July 26, 1892 Virginia d. August 1973"
+  },
+  {
+   "type": "markdown",
+   "id": "cd057b2ce7165a7e",
+   "text": "- Father: [[Frank Whitescarver]]\n- Mother: Alice Sublett"
+  },
+  {
+   "type": "markdown",
+   "id": "8fc133910c53d347",
+   "text": "- Child: Franklin Whitescarver| ([[OldWhitescarvers]])"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Paul Whitescarver",
+    "story": []
+   },
+   "date": 1151876436000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "05750fbbb0e742a2",
+   "item": {
+    "type": "markdown",
+    "id": "05750fbbb0e742a2",
+    "text": "Paul Whitescarver b. July 26, 1892 Virginia d. August 1973"
+   },
+   "date": 1151876436001
+  },
+  {
+   "type": "add",
+   "id": "cd057b2ce7165a7e",
+   "item": {
+    "type": "markdown",
+    "id": "cd057b2ce7165a7e",
+    "text": "- Father: [[Frank Whitescarver]]\n- Mother: Alice Sublett"
+   },
+   "after": "05750fbbb0e742a2",
+   "date": 1151876436002
+  },
+  {
+   "type": "add",
+   "id": "8fc133910c53d347",
+   "item": {
+    "type": "markdown",
+    "id": "8fc133910c53d347",
+    "text": "- Child: Franklin Whitescarver| ([[OldWhitescarvers]])"
+   },
+   "after": "cd057b2ce7165a7e",
+   "date": 1151876436003
+  }
+ ]
+}

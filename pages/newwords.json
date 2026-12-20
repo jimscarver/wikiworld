@@ -1,0 +1,368 @@
+{
+ "title": "NewWords",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ead72378c43b3f78",
+   "text": "===NEW WORDS FOR 2003"
+  },
+  {
+   "type": "markdown",
+   "id": "1997e1ebe2163120",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "0a1c6658182fadf0",
+   "text": "Essential New Words for 2003 editions for the workplace vocabulary"
+  },
+  {
+   "type": "markdown",
+   "id": "b38c5da2f65c31d7",
+   "text": "**BLAMESTORMING** -- Sitting around in a group, discussing why a deadline was missed or a project failed, and who was responsible."
+  },
+  {
+   "type": "markdown",
+   "id": "712812e94a758eab",
+   "text": "**SEAGULL MANAGER** -- A manager who flies in, makes a lot of noise, craps on everything and then leaves."
+  },
+  {
+   "type": "markdown",
+   "id": "2fbda880fc54a71b",
+   "text": "**ASSMOSIS** -- The process by which some people seem to absorb success and advancement by kissing up to the boss rather than working hard."
+  },
+  {
+   "type": "markdown",
+   "id": "36fff343c39c7a17",
+   "text": "**SALMON DAY** -- The experience of spending an entire day swimming upstream only to get screwed and die in the end."
+  },
+  {
+   "type": "markdown",
+   "id": "b3ce5b2ae189e074",
+   "text": "**CUBE FARM** -- An office filled with cubicles. (Such as [[XanthusInc]] :-D)"
+  },
+  {
+   "type": "markdown",
+   "id": "9fc10eb85749357f",
+   "text": "**PRAIRIE DOGGING** -- When someone yells or drops something loudly in a cube farm and people's heads pop up over the walls to see what's going on."
+  },
+  {
+   "type": "markdown",
+   "id": "504b80e8d52b81e9",
+   "text": "**MOUSE POTATO** -- The on-line, wired generation's answer to the couch potato."
+  },
+  {
+   "type": "markdown",
+   "id": "75d5bd164eb54dd9",
+   "text": "**SITCOMs** -- Single Income, Two Children, Oppressive Mortgage. What yuppies turn into when they have children and one of them stops working to stay home with the kids."
+  },
+  {
+   "type": "markdown",
+   "id": "72b04d6432389e1e",
+   "text": "**STRESS PUPPY** -- A person who seems to thrive on being stressed out and whiney."
+  },
+  {
+   "type": "markdown",
+   "id": "85800f814d7dae35",
+   "text": "**PERCUSSIVE MAINTENANCE** -- The fine art of whacking the crap out of an electronic device to get it to work again."
+  },
+  {
+   "type": "markdown",
+   "id": "0bfc84b31e6d6ec8",
+   "text": "**ADMINISPHERE** -- The rarefied organizational layers beginning just above the rank and file. Decisions that fall from the adminisphere are often profoundly inappropriate or irrelevant to the problems they were designed to solve."
+  },
+  {
+   "type": "markdown",
+   "id": "b696b85b62419403",
+   "text": "**404** -- Someone who's clueless. (From the World Wide Web error message \"404 Not Found\", meaning that the requested document could not be located.)"
+  },
+  {
+   "type": "markdown",
+   "id": "b8b767fd4981c145",
+   "text": "**OHNOSECOND** -- That minuscule fraction of time in which you realize that you've just made a BIG mistake."
+  },
+  {
+   "type": "markdown",
+   "id": "af18bcef1d4ea45e",
+   "text": "**WOOFies** -- Well Off Older Folks"
+  },
+  {
+   "type": "markdown",
+   "id": "8b58bc48f1a016d2",
+   "text": "**CROP DUSTING** -- Surreptitiously farting while passing through a cube farm, then enjoying the sounds of dismay and disgust -- leads to PRAIRIE DOGGING"
+  },
+  {
+   "type": "markdown",
+   "id": "aff0676beb130f94",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "deade769e13ea595",
+   "text": "To keep up to date visit [http://www.wordspy.com/ http://www.wordspy.com/]"
+  },
+  {
+   "type": "markdown",
+   "id": "de83b967f2ca2761",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "bffa686ad6392527",
+   "text": "See [[TribalInstinct]]   :)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "NewWords",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ead72378c43b3f78",
+   "item": {
+    "type": "markdown",
+    "id": "ead72378c43b3f78",
+    "text": "===NEW WORDS FOR 2003"
+   },
+   "date": 1151876435001
+  },
+  {
+   "type": "add",
+   "id": "1997e1ebe2163120",
+   "item": {
+    "type": "markdown",
+    "id": "1997e1ebe2163120",
+    "text": "## ="
+   },
+   "after": "ead72378c43b3f78",
+   "date": 1151876435002
+  },
+  {
+   "type": "add",
+   "id": "0a1c6658182fadf0",
+   "item": {
+    "type": "markdown",
+    "id": "0a1c6658182fadf0",
+    "text": "Essential New Words for 2003 editions for the workplace vocabulary"
+   },
+   "after": "1997e1ebe2163120",
+   "date": 1151876435003
+  },
+  {
+   "type": "add",
+   "id": "b38c5da2f65c31d7",
+   "item": {
+    "type": "markdown",
+    "id": "b38c5da2f65c31d7",
+    "text": "**BLAMESTORMING** -- Sitting around in a group, discussing why a deadline was missed or a project failed, and who was responsible."
+   },
+   "after": "0a1c6658182fadf0",
+   "date": 1151876435004
+  },
+  {
+   "type": "add",
+   "id": "712812e94a758eab",
+   "item": {
+    "type": "markdown",
+    "id": "712812e94a758eab",
+    "text": "**SEAGULL MANAGER** -- A manager who flies in, makes a lot of noise, craps on everything and then leaves."
+   },
+   "after": "b38c5da2f65c31d7",
+   "date": 1151876435005
+  },
+  {
+   "type": "add",
+   "id": "2fbda880fc54a71b",
+   "item": {
+    "type": "markdown",
+    "id": "2fbda880fc54a71b",
+    "text": "**ASSMOSIS** -- The process by which some people seem to absorb success and advancement by kissing up to the boss rather than working hard."
+   },
+   "after": "712812e94a758eab",
+   "date": 1151876435006
+  },
+  {
+   "type": "add",
+   "id": "36fff343c39c7a17",
+   "item": {
+    "type": "markdown",
+    "id": "36fff343c39c7a17",
+    "text": "**SALMON DAY** -- The experience of spending an entire day swimming upstream only to get screwed and die in the end."
+   },
+   "after": "2fbda880fc54a71b",
+   "date": 1151876435007
+  },
+  {
+   "type": "add",
+   "id": "b3ce5b2ae189e074",
+   "item": {
+    "type": "markdown",
+    "id": "b3ce5b2ae189e074",
+    "text": "**CUBE FARM** -- An office filled with cubicles. (Such as [[XanthusInc]] :-D)"
+   },
+   "after": "36fff343c39c7a17",
+   "date": 1151876435008
+  },
+  {
+   "type": "add",
+   "id": "9fc10eb85749357f",
+   "item": {
+    "type": "markdown",
+    "id": "9fc10eb85749357f",
+    "text": "**PRAIRIE DOGGING** -- When someone yells or drops something loudly in a cube farm and people's heads pop up over the walls to see what's going on."
+   },
+   "after": "b3ce5b2ae189e074",
+   "date": 1151876435009
+  },
+  {
+   "type": "add",
+   "id": "504b80e8d52b81e9",
+   "item": {
+    "type": "markdown",
+    "id": "504b80e8d52b81e9",
+    "text": "**MOUSE POTATO** -- The on-line, wired generation's answer to the couch potato."
+   },
+   "after": "9fc10eb85749357f",
+   "date": 1151876435010
+  },
+  {
+   "type": "add",
+   "id": "75d5bd164eb54dd9",
+   "item": {
+    "type": "markdown",
+    "id": "75d5bd164eb54dd9",
+    "text": "**SITCOMs** -- Single Income, Two Children, Oppressive Mortgage. What yuppies turn into when they have children and one of them stops working to stay home with the kids."
+   },
+   "after": "504b80e8d52b81e9",
+   "date": 1151876435011
+  },
+  {
+   "type": "add",
+   "id": "72b04d6432389e1e",
+   "item": {
+    "type": "markdown",
+    "id": "72b04d6432389e1e",
+    "text": "**STRESS PUPPY** -- A person who seems to thrive on being stressed out and whiney."
+   },
+   "after": "75d5bd164eb54dd9",
+   "date": 1151876435012
+  },
+  {
+   "type": "add",
+   "id": "85800f814d7dae35",
+   "item": {
+    "type": "markdown",
+    "id": "85800f814d7dae35",
+    "text": "**PERCUSSIVE MAINTENANCE** -- The fine art of whacking the crap out of an electronic device to get it to work again."
+   },
+   "after": "72b04d6432389e1e",
+   "date": 1151876435013
+  },
+  {
+   "type": "add",
+   "id": "0bfc84b31e6d6ec8",
+   "item": {
+    "type": "markdown",
+    "id": "0bfc84b31e6d6ec8",
+    "text": "**ADMINISPHERE** -- The rarefied organizational layers beginning just above the rank and file. Decisions that fall from the adminisphere are often profoundly inappropriate or irrelevant to the problems they were designed to solve."
+   },
+   "after": "85800f814d7dae35",
+   "date": 1151876435014
+  },
+  {
+   "type": "add",
+   "id": "b696b85b62419403",
+   "item": {
+    "type": "markdown",
+    "id": "b696b85b62419403",
+    "text": "**404** -- Someone who's clueless. (From the World Wide Web error message \"404 Not Found\", meaning that the requested document could not be located.)"
+   },
+   "after": "0bfc84b31e6d6ec8",
+   "date": 1151876435015
+  },
+  {
+   "type": "add",
+   "id": "b8b767fd4981c145",
+   "item": {
+    "type": "markdown",
+    "id": "b8b767fd4981c145",
+    "text": "**OHNOSECOND** -- That minuscule fraction of time in which you realize that you've just made a BIG mistake."
+   },
+   "after": "b696b85b62419403",
+   "date": 1151876435016
+  },
+  {
+   "type": "add",
+   "id": "af18bcef1d4ea45e",
+   "item": {
+    "type": "markdown",
+    "id": "af18bcef1d4ea45e",
+    "text": "**WOOFies** -- Well Off Older Folks"
+   },
+   "after": "b8b767fd4981c145",
+   "date": 1151876435017
+  },
+  {
+   "type": "add",
+   "id": "8b58bc48f1a016d2",
+   "item": {
+    "type": "markdown",
+    "id": "8b58bc48f1a016d2",
+    "text": "**CROP DUSTING** -- Surreptitiously farting while passing through a cube farm, then enjoying the sounds of dismay and disgust -- leads to PRAIRIE DOGGING"
+   },
+   "after": "af18bcef1d4ea45e",
+   "date": 1151876435018
+  },
+  {
+   "type": "add",
+   "id": "aff0676beb130f94",
+   "item": {
+    "type": "markdown",
+    "id": "aff0676beb130f94",
+    "text": "---"
+   },
+   "after": "8b58bc48f1a016d2",
+   "date": 1151876435019
+  },
+  {
+   "type": "add",
+   "id": "deade769e13ea595",
+   "item": {
+    "type": "markdown",
+    "id": "deade769e13ea595",
+    "text": "To keep up to date visit [http://www.wordspy.com/ http://www.wordspy.com/]"
+   },
+   "after": "aff0676beb130f94",
+   "date": 1151876435020
+  },
+  {
+   "type": "add",
+   "id": "de83b967f2ca2761",
+   "item": {
+    "type": "markdown",
+    "id": "de83b967f2ca2761",
+    "text": "---"
+   },
+   "after": "deade769e13ea595",
+   "date": 1151876435021
+  },
+  {
+   "type": "add",
+   "id": "bffa686ad6392527",
+   "item": {
+    "type": "markdown",
+    "id": "bffa686ad6392527",
+    "text": "See [[TribalInstinct]]   :)"
+   },
+   "after": "de83b967f2ca2761",
+   "date": 1151876435022
+  }
+ ]
+}

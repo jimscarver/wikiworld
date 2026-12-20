@@ -1,0 +1,176 @@
+{
+ "title": "WikiObjectUseCases",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "72d3db4588822665",
+   "text": "This page is for Use Cases for [[WikiObjects]]."
+  },
+  {
+   "type": "markdown",
+   "id": "c16e92fdc3af6698",
+   "text": "These descriptions should follow the [[ExtremeProgramming]] style, i.e. they should be from the point of view of a 'customer' - what tangible benefit would a 'customer' get."
+  },
+  {
+   "type": "markdown",
+   "id": "645ca1f71a35b03a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "e18f49f3a68e1c4d",
+   "text": "The simplest use cases consist of [[WikiExtensionUseCases]]"
+  },
+  {
+   "type": "markdown",
+   "id": "e1b78e7c874f7f9a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "195c8432ef26b85f",
+   "text": "==Use Cases That collect information off multiple Wikis. =="
+  },
+  {
+   "type": "markdown",
+   "id": "866e0870453bcad7",
+   "text": "The main use would be for add on services to wiki - especially experimental add on services providing navigation across multiple wikis. As a starting point a [[WikiWikiObject]] is needed which gives information about Wikis.  This could be used as follows:"
+  },
+  {
+   "type": "markdown",
+   "id": "20f031b35e7413f3",
+   "text": "> **Example:** Many wikis have information about books and films.  A WikiObject could gather the recent changes pages from a dozen wikis, scan for new or modified pages about books and then present a recent-book-pages-changes page.  "
+  },
+  {
+   "type": "markdown",
+   "id": "50e40117ccf44ead",
+   "text": "> **Example:** A WikiObject is written which implements synonyms.  Another WikiObject merges the page name lists across twenty odd wikis, once per day.  Now I can write a service which does a smart find across page name titles using these two [[WikiObjects]].  "
+  },
+  {
+   "type": "markdown",
+   "id": "501ea53815b41ab4",
+   "text": "---"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiObjectUseCases",
+    "story": []
+   },
+   "date": 1151876446000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "72d3db4588822665",
+   "item": {
+    "type": "markdown",
+    "id": "72d3db4588822665",
+    "text": "This page is for Use Cases for [[WikiObjects]]."
+   },
+   "date": 1151876446001
+  },
+  {
+   "type": "add",
+   "id": "c16e92fdc3af6698",
+   "item": {
+    "type": "markdown",
+    "id": "c16e92fdc3af6698",
+    "text": "These descriptions should follow the [[ExtremeProgramming]] style, i.e. they should be from the point of view of a 'customer' - what tangible benefit would a 'customer' get."
+   },
+   "after": "72d3db4588822665",
+   "date": 1151876446002
+  },
+  {
+   "type": "add",
+   "id": "645ca1f71a35b03a",
+   "item": {
+    "type": "markdown",
+    "id": "645ca1f71a35b03a",
+    "text": "---"
+   },
+   "after": "c16e92fdc3af6698",
+   "date": 1151876446003
+  },
+  {
+   "type": "add",
+   "id": "e18f49f3a68e1c4d",
+   "item": {
+    "type": "markdown",
+    "id": "e18f49f3a68e1c4d",
+    "text": "The simplest use cases consist of [[WikiExtensionUseCases]]"
+   },
+   "after": "645ca1f71a35b03a",
+   "date": 1151876446004
+  },
+  {
+   "type": "add",
+   "id": "e1b78e7c874f7f9a",
+   "item": {
+    "type": "markdown",
+    "id": "e1b78e7c874f7f9a",
+    "text": "---"
+   },
+   "after": "e18f49f3a68e1c4d",
+   "date": 1151876446005
+  },
+  {
+   "type": "add",
+   "id": "195c8432ef26b85f",
+   "item": {
+    "type": "markdown",
+    "id": "195c8432ef26b85f",
+    "text": "==Use Cases That collect information off multiple Wikis. =="
+   },
+   "after": "e1b78e7c874f7f9a",
+   "date": 1151876446006
+  },
+  {
+   "type": "add",
+   "id": "866e0870453bcad7",
+   "item": {
+    "type": "markdown",
+    "id": "866e0870453bcad7",
+    "text": "The main use would be for add on services to wiki - especially experimental add on services providing navigation across multiple wikis. As a starting point a [[WikiWikiObject]] is needed which gives information about Wikis.  This could be used as follows:"
+   },
+   "after": "195c8432ef26b85f",
+   "date": 1151876446007
+  },
+  {
+   "type": "add",
+   "id": "20f031b35e7413f3",
+   "item": {
+    "type": "markdown",
+    "id": "20f031b35e7413f3",
+    "text": "> **Example:** Many wikis have information about books and films.  A WikiObject could gather the recent changes pages from a dozen wikis, scan for new or modified pages about books and then present a recent-book-pages-changes page.  "
+   },
+   "after": "866e0870453bcad7",
+   "date": 1151876446008
+  },
+  {
+   "type": "add",
+   "id": "50e40117ccf44ead",
+   "item": {
+    "type": "markdown",
+    "id": "50e40117ccf44ead",
+    "text": "> **Example:** A WikiObject is written which implements synonyms.  Another WikiObject merges the page name lists across twenty odd wikis, once per day.  Now I can write a service which does a smart find across page name titles using these two [[WikiObjects]].  "
+   },
+   "after": "20f031b35e7413f3",
+   "date": 1151876446009
+  },
+  {
+   "type": "add",
+   "id": "501ea53815b41ab4",
+   "item": {
+    "type": "markdown",
+    "id": "501ea53815b41ab4",
+    "text": "---"
+   },
+   "after": "50e40117ccf44ead",
+   "date": 1151876446010
+  }
+ ]
+}

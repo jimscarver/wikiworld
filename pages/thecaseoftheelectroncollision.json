@@ -1,0 +1,282 @@
+{
+ "title": "TheCaseOfTheElectronCollision",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2434bd53ba7216a6",
+   "text": "## The Case of the Electron Collision"
+  },
+  {
+   "type": "markdown",
+   "id": "841ac34243e7f79b",
+   "text": "You and I are traveling separately through space, each at rest with respect to an electron. You can think of the electron as cold and dark, because it has no kinetic energy."
+  },
+  {
+   "type": "markdown",
+   "id": "0ad765751164786e",
+   "text": "You see me coming at you at high speed, my electron is hot with kinetic energy and shoots a photon at your electron and blows it off into oblivion."
+  },
+  {
+   "type": "markdown",
+   "id": "db675449be236635",
+   "text": "Then I sue you for coming at me like a bat out of hell and your hot electron blowing my electron off into oblivion."
+  },
+  {
+   "type": "markdown",
+   "id": "c3cc7459920e956c",
+   "text": "The judge rules it to be a no fault collision. No photon went either way. The simple fact was that the two electrons simply excluded one another. Space was manifest between them imparting a velocity between them. All distant witnesses that saw us approaching one another agree. We are both judged liars and found guilty of perjury."
+  },
+  {
+   "type": "markdown",
+   "id": "b5ba0d7bfb595cf0",
+   "text": "## Which way did it go?"
+  },
+  {
+   "type": "markdown",
+   "id": "8d68ee922ecdb177",
+   "text": "Now wait a second. If the speed of light is constant, shouldn't we be able to say which way it went?"
+  },
+  {
+   "type": "markdown",
+   "id": "2363b828f0f7d13e",
+   "text": "No, it is constant for you and constant for me, but it has no absolute direction at all. It depends on your window of observation. All observers that we can conceive of in our epoch of the universe agree on the direction most higher energy photons on ordinary and larger scales. Usually we can say definitely with way it was and anyone who disagrees is not in our observable universe."
+  },
+  {
+   "type": "markdown",
+   "id": "82f2f485eb4f8a61",
+   "text": "Doesn't that imply that you can go back in time following the reverse photon? No, the time separation of things in space is always positive and proportional to distance, d/c."
+  },
+  {
+   "type": "markdown",
+   "id": "6fb93ae8406dab64",
+   "text": "This thought experiment is key to understanding how to model the emergence of the classical from the quantum.  To consider an unpreferred observer we are not concerned with the perspective of the microcosm participants, but instead with the composite effects manifest to the outside world."
+  },
+  {
+   "type": "markdown",
+   "id": "a17535515924d134",
+   "text": "The [[LightCones]] of you, me, and the distant observers disagree.  This disagreement manifests independent [[ReferenceFrame]]s."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "TheCaseOfTheElectronCollision",
+    "story": []
+   },
+   "date": 1151876442000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2434bd53ba7216a6",
+   "item": {
+    "type": "markdown",
+    "id": "2434bd53ba7216a6",
+    "text": "The case of the electron collision."
+   },
+   "date": 1151876442001
+  },
+  {
+   "type": "add",
+   "id": "841ac34243e7f79b",
+   "item": {
+    "type": "markdown",
+    "id": "841ac34243e7f79b",
+    "text": "You and I are traveling separately through space each at rest with respect to an electron. You can think of the electron as cold and dark because it has no kinetic energy."
+   },
+   "after": "2434bd53ba7216a6",
+   "date": 1151876442002
+  },
+  {
+   "type": "add",
+   "id": "0ad765751164786e",
+   "item": {
+    "type": "markdown",
+    "id": "0ad765751164786e",
+    "text": "You see me coming at you at high speed, my electron is hot with kinetic energy and shoots a photon at your electron and blows it off into oblivion."
+   },
+   "after": "841ac34243e7f79b",
+   "date": 1151876442003
+  },
+  {
+   "type": "add",
+   "id": "db675449be236635",
+   "item": {
+    "type": "markdown",
+    "id": "db675449be236635",
+    "text": "Then I sue you for coming at me like a bat out of hell and your hot electron blowing my electron off into oblivion."
+   },
+   "after": "0ad765751164786e",
+   "date": 1151876442004
+  },
+  {
+   "type": "add",
+   "id": "c3cc7459920e956c",
+   "item": {
+    "type": "markdown",
+    "id": "c3cc7459920e956c",
+    "text": "The judge rules it to be a no fault collision. No photon went either way. The simple fact was that the two electrons simply excluded one another. Space was manifest between them imparting a velocity between them. All distant witnesses that saw us approaching one another agree. We are both judged liars and found guilty of perjury."
+   },
+   "after": "db675449be236635",
+   "date": 1151876442005
+  },
+  {
+   "type": "add",
+   "id": "b5ba0d7bfb595cf0",
+   "item": {
+    "type": "markdown",
+    "id": "b5ba0d7bfb595cf0",
+    "text": "Now wait a second. If the speed of light is constant shouldn’t we be able to say which way it went? No==== It is constant for you and constant for me, but it has no absolute direction at all. It depends on your window of observation. All observers that we can conceive of in our epoch of the universe agree on the direction most higher energy photons on ordinary and larger scales. Usually we can say definitely with way it was and anyone who disagrees is not in our observable universe."
+   },
+   "after": "c3cc7459920e956c",
+   "date": 1151876442006
+  },
+  {
+   "type": "add",
+   "id": "8d68ee922ecdb177",
+   "item": {
+    "type": "markdown",
+    "id": "8d68ee922ecdb177",
+    "text": "## =="
+   },
+   "after": "b5ba0d7bfb595cf0",
+   "date": 1151876442007
+  },
+  {
+   "type": "add",
+   "id": "82f2f485eb4f8a61",
+   "item": {
+    "type": "markdown",
+    "id": "82f2f485eb4f8a61",
+    "text": "Doesn't that imply that you can go back in time following the reverse photon? No==== The time separation of things in space is always positive and proportional to distance, d/c."
+   },
+   "after": "8d68ee922ecdb177",
+   "date": 1151876442008
+  },
+  {
+   "type": "add",
+   "id": "bc9720e28b1590c1",
+   "item": {
+    "type": "markdown",
+    "id": "bc9720e28b1590c1",
+    "text": "## =="
+   },
+   "after": "82f2f485eb4f8a61",
+   "date": 1151876442009
+  },
+  {
+   "type": "add",
+   "id": "6fb93ae8406dab64",
+   "item": {
+    "type": "markdown",
+    "id": "6fb93ae8406dab64",
+    "text": "This thought experiment is key to understanding how to model the emergence of the classical from the quantum.  To consider an unpreferred observer we are not concerned with the perspective of the microcosm participants, but instead with the composite effects manifest to the outside world."
+   },
+   "after": "bc9720e28b1590c1",
+   "date": 1151876442010
+  },
+  {
+   "type": "add",
+   "id": "a17535515924d134",
+   "item": {
+    "type": "markdown",
+    "id": "a17535515924d134",
+    "text": "The [[LightCones]] of you, me, and the distant observers disagree.  This disagreement manifests independent [[ReferenceFrame]]s."
+   },
+   "after": "6fb93ae8406dab64",
+   "date": 1151876442011
+  },
+  {
+   "type": "edit",
+   "id": "2434bd53ba7216a6",
+   "item": {
+    "type": "markdown",
+    "id": "2434bd53ba7216a6",
+    "text": "## The Case of the Electron Collision"
+   },
+   "date": 1152973765000,
+   "author": "KenSchry",
+   "summary": "formatting"
+  },
+  {
+   "type": "edit",
+   "id": "841ac34243e7f79b",
+   "item": {
+    "type": "markdown",
+    "id": "841ac34243e7f79b",
+    "text": "You and I are traveling separately through space, each at rest with respect to an electron. You can think of the electron as cold and dark, because it has no kinetic energy."
+   },
+   "date": 1152973765001
+  },
+  {
+   "type": "edit",
+   "id": "b5ba0d7bfb595cf0",
+   "item": {
+    "type": "markdown",
+    "id": "b5ba0d7bfb595cf0",
+    "text": "---"
+   },
+   "date": 1152973765002
+  },
+  {
+   "type": "edit",
+   "id": "8d68ee922ecdb177",
+   "item": {
+    "type": "markdown",
+    "id": "8d68ee922ecdb177",
+    "text": "Now wait a second. If the speed of light is constant, shouldn't we be able to say which way it went? No, it is constant for you and constant for me, but it has no absolute direction at all. It depends on your window of observation. All observers that we can conceive of in our epoch of the universe agree on the direction most higher energy photons on ordinary and larger scales. Usually we can say definitely with way it was and anyone who disagrees is not in our observable universe."
+   },
+   "date": 1152973765003
+  },
+  {
+   "type": "edit",
+   "id": "82f2f485eb4f8a61",
+   "item": {
+    "type": "markdown",
+    "id": "82f2f485eb4f8a61",
+    "text": "Doesn't that imply that you can go back in time following the reverse photon? No, the time separation of things in space is always positive and proportional to distance, d/c."
+   },
+   "date": 1152973765004
+  },
+  {
+   "type": "remove",
+   "id": "bc9720e28b1590c1",
+   "date": 1152973765005
+  },
+  {
+   "type": "edit",
+   "id": "b5ba0d7bfb595cf0",
+   "item": {
+    "type": "markdown",
+    "id": "b5ba0d7bfb595cf0",
+    "text": "## Which way did it go?"
+   },
+   "date": 1153166171000,
+   "author": "StarPilot",
+   "summary": "Sectionized"
+  },
+  {
+   "type": "edit",
+   "id": "8d68ee922ecdb177",
+   "item": {
+    "type": "markdown",
+    "id": "8d68ee922ecdb177",
+    "text": "Now wait a second. If the speed of light is constant, shouldn't we be able to say which way it went?"
+   },
+   "date": 1153166171001
+  },
+  {
+   "type": "add",
+   "id": "2363b828f0f7d13e",
+   "item": {
+    "type": "markdown",
+    "id": "2363b828f0f7d13e",
+    "text": "No, it is constant for you and constant for me, but it has no absolute direction at all. It depends on your window of observation. All observers that we can conceive of in our epoch of the universe agree on the direction most higher energy photons on ordinary and larger scales. Usually we can say definitely with way it was and anyone who disagrees is not in our observable universe."
+   },
+   "after": "8d68ee922ecdb177",
+   "date": 1153166171002
+  }
+ ]
+}

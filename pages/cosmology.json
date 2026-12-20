@@ -1,0 +1,276 @@
+{
+ "title": "Cosmology",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "4db61c099d9e6174",
+   "text": "## Cosmology: The Study of the Universe"
+  },
+  {
+   "type": "markdown",
+   "id": "7fffcb068f14da71",
+   "text": "What we think we know: * The Universe is 13.7 billion years old (with a margin of 200 million years). * The Universe is 156 Billion light-years wide. * The Milky Way galaxy is approxiamately 13.6 billion years old (with a margin of 800 million years)."
+  },
+  {
+   "type": "markdown",
+   "id": "689d798b38e66dcd",
+   "text": "## Interesting articles/links"
+  },
+  {
+   "type": "markdown",
+   "id": "fe69df11d3679e49",
+   "text": "- [http://www.space.com/scienceastronomy/earth_age_040817.html Milky Way is as approxiamately as old as the Universe]"
+  },
+  {
+   "type": "markdown",
+   "id": "d3aaefe1af47abb5",
+   "text": "- [http://www.space.com/scienceastronomy/mystery_monday_040524.html Universe Measured: We're 156 Billion Light-years Wide]"
+  },
+  {
+   "type": "markdown",
+   "id": "889bb7d3451b5a48",
+   "text": "- [http://www.space.com/scienceastronomy/060727_largest_object.html Largest Object in the Universe Discovered --- 200 million light-years wide, made of galaxies and gas, of course]"
+  },
+  {
+   "type": "markdown",
+   "id": "dbe58ac83e0d3d73",
+   "text": "## Related pages"
+  },
+  {
+   "type": "markdown",
+   "id": "e6e84946b0ccbce1",
+   "text": "Almost everything here at [[WikiWorld]]. ;-)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Cosmology",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "4db61c099d9e6174",
+   "item": {
+    "type": "markdown",
+    "id": "4db61c099d9e6174",
+    "text": "===Cosmology: the study of the Universe"
+   },
+   "date": 1151876422001
+  },
+  {
+   "type": "add",
+   "id": "91bf95480c836304",
+   "item": {
+    "type": "markdown",
+    "id": "91bf95480c836304",
+    "text": "## ="
+   },
+   "after": "4db61c099d9e6174",
+   "date": 1151876422002
+  },
+  {
+   "type": "add",
+   "id": "7fffcb068f14da71",
+   "item": {
+    "type": "markdown",
+    "id": "7fffcb068f14da71",
+    "text": "What we think we know: * The Universe is 13.7 billion years old (with a margin of 200 million years). * The Universe is 156 Billion light-years wide. * The Milky Way galaxy is approxiamately 13.6 billion years old (with a margin of 800 million years)."
+   },
+   "after": "91bf95480c836304",
+   "date": 1151876422003
+  },
+  {
+   "type": "add",
+   "id": "689d798b38e66dcd",
+   "item": {
+    "type": "markdown",
+    "id": "689d798b38e66dcd",
+    "text": "---"
+   },
+   "after": "7fffcb068f14da71",
+   "date": 1151876422004
+  },
+  {
+   "type": "add",
+   "id": "fe69df11d3679e49",
+   "item": {
+    "type": "markdown",
+    "id": "fe69df11d3679e49",
+    "text": "Interesting articles/links: * Milky Way is as approxiamately as old as the Universe==== [http://www.space.com/scienceastronomy/earth*age*040817.html http://www.space.com/scienceastronomy/earth*age*040817.html]"
+   },
+   "after": "689d798b38e66dcd",
+   "date": 1151876422005
+  },
+  {
+   "type": "add",
+   "id": "d3aaefe1af47abb5",
+   "item": {
+    "type": "markdown",
+    "id": "d3aaefe1af47abb5",
+    "text": "## =="
+   },
+   "after": "fe69df11d3679e49",
+   "date": 1151876422006
+  },
+  {
+   "type": "add",
+   "id": "dbe58ac83e0d3d73",
+   "item": {
+    "type": "markdown",
+    "id": "dbe58ac83e0d3d73",
+    "text": "- Universe Measured: We're 156 Billion Light-years Wide==== [http://www.space.com/scienceastronomy/mystery*monday*040524.html http://www.space.com/scienceastronomy/mystery*monday*040524.html]"
+   },
+   "after": "d3aaefe1af47abb5",
+   "date": 1151876422007
+  },
+  {
+   "type": "add",
+   "id": "e6e84946b0ccbce1",
+   "item": {
+    "type": "markdown",
+    "id": "e6e84946b0ccbce1",
+    "text": "## =="
+   },
+   "after": "dbe58ac83e0d3d73",
+   "date": 1151876422008
+  },
+  {
+   "type": "add",
+   "id": "bb9ea38e5bd01314",
+   "item": {
+    "type": "markdown",
+    "id": "bb9ea38e5bd01314",
+    "text": "---"
+   },
+   "after": "e6e84946b0ccbce1",
+   "date": 1151876422009
+  },
+  {
+   "type": "add",
+   "id": "851031d7bbccaf9d",
+   "item": {
+    "type": "markdown",
+    "id": "851031d7bbccaf9d",
+    "text": "Related pages: Almost everything here at [[WikiWorld]]. ;)"
+   },
+   "after": "bb9ea38e5bd01314",
+   "date": 1151876422010
+  },
+  {
+   "type": "edit",
+   "id": "4db61c099d9e6174",
+   "item": {
+    "type": "markdown",
+    "id": "4db61c099d9e6174",
+    "text": "## Cosmology: The Study of the Universe"
+   },
+   "date": 1152649806000,
+   "author": "StarPilot",
+   "summary": "Format and link fix"
+  },
+  {
+   "type": "remove",
+   "id": "91bf95480c836304",
+   "date": 1152649806001
+  },
+  {
+   "type": "edit",
+   "id": "689d798b38e66dcd",
+   "item": {
+    "type": "markdown",
+    "id": "689d798b38e66dcd",
+    "text": "## Interesting articles/links"
+   },
+   "date": 1152649806002
+  },
+  {
+   "type": "edit",
+   "id": "fe69df11d3679e49",
+   "item": {
+    "type": "markdown",
+    "id": "fe69df11d3679e49",
+    "text": "- Milky Way is as approxiamately as old as the Universe[http://www.space.com/scienceastronomy/earth_age_040817.html http://www.space.com/scienceastronomy/earth_age_040817.html]"
+   },
+   "date": 1152649806003
+  },
+  {
+   "type": "edit",
+   "id": "d3aaefe1af47abb5",
+   "item": {
+    "type": "markdown",
+    "id": "d3aaefe1af47abb5",
+    "text": "- Universe Measured: We're 156 Billion Light-years Wide [http://www.space.com/scienceastronomy/mystery_monday_040524.html http://www.space.com/scienceastronomy/mystery_monday_040524.html]"
+   },
+   "date": 1152649806004
+  },
+  {
+   "type": "edit",
+   "id": "dbe58ac83e0d3d73",
+   "item": {
+    "type": "markdown",
+    "id": "dbe58ac83e0d3d73",
+    "text": "## Related pages"
+   },
+   "date": 1152649806005
+  },
+  {
+   "type": "edit",
+   "id": "e6e84946b0ccbce1",
+   "item": {
+    "type": "markdown",
+    "id": "e6e84946b0ccbce1",
+    "text": "Almost everything here at [[WikiWorld]]. ;-)"
+   },
+   "date": 1152649806006
+  },
+  {
+   "type": "remove",
+   "id": "bb9ea38e5bd01314",
+   "date": 1152649806007
+  },
+  {
+   "type": "remove",
+   "id": "851031d7bbccaf9d",
+   "date": 1152649806008
+  },
+  {
+   "type": "edit",
+   "id": "fe69df11d3679e49",
+   "item": {
+    "type": "markdown",
+    "id": "fe69df11d3679e49",
+    "text": "- [http://www.space.com/scienceastronomy/earth_age_040817.html Milky Way is as approxiamately as old as the Universe]"
+   },
+   "date": 1154041205000,
+   "author": "StarPilot",
+   "summary": "/* Interesting articles/links */ New link"
+  },
+  {
+   "type": "edit",
+   "id": "d3aaefe1af47abb5",
+   "item": {
+    "type": "markdown",
+    "id": "d3aaefe1af47abb5",
+    "text": "- [http://www.space.com/scienceastronomy/mystery_monday_040524.html Universe Measured: We're 156 Billion Light-years Wide]"
+   },
+   "date": 1154041205001
+  },
+  {
+   "type": "add",
+   "id": "889bb7d3451b5a48",
+   "item": {
+    "type": "markdown",
+    "id": "889bb7d3451b5a48",
+    "text": "- [http://www.space.com/scienceastronomy/060727_largest_object.html Largest Object in the Universe Discovered --- 200 million light-years wide, made of galaxies and gas, of course]"
+   },
+   "after": "d3aaefe1af47abb5",
+   "date": 1154041205002
+  }
+ ]
+}

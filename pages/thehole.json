@@ -1,0 +1,128 @@
+{
+ "title": "TheHole",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ee49a3431d9f3d96",
+   "text": "the hole%%% it lives it feeds%%% it drains the self of moral curage%%% it drains the will to stand and live%%%"
+  },
+  {
+   "type": "markdown",
+   "id": "3064bb35732c54fa",
+   "text": "what is hope%%% i am%%% an apparition of what could be%%% yet i stand without the cage%%% free%%%"
+  },
+  {
+   "type": "markdown",
+   "id": "6a1db37129c85606",
+   "text": "blinded%%% see%%% i am the next breath%%% the next word%%% the next step%%% see%%% a future confronting the cage%%%"
+  },
+  {
+   "type": "markdown",
+   "id": "0d06e02d0aac7cf5",
+   "text": "no cage to change%%% the earthquake wont free you%%%"
+  },
+  {
+   "type": "markdown",
+   "id": "079f078cbadd87ea",
+   "text": "the future calls through time%%% the great eternal now%%% speaks%%%"
+  },
+  {
+   "type": "markdown",
+   "id": "edba91615d53175b",
+   "text": "Life"
+  },
+  {
+   "type": "markdown",
+   "id": "882c0dc708aa2625",
+   "text": "--DavidSiegel"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "TheHole",
+    "story": []
+   },
+   "date": 1151876442000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ee49a3431d9f3d96",
+   "item": {
+    "type": "markdown",
+    "id": "ee49a3431d9f3d96",
+    "text": "the hole%%% it lives it feeds%%% it drains the self of moral curage%%% it drains the will to stand and live%%%"
+   },
+   "date": 1151876442001
+  },
+  {
+   "type": "add",
+   "id": "3064bb35732c54fa",
+   "item": {
+    "type": "markdown",
+    "id": "3064bb35732c54fa",
+    "text": "what is hope%%% i am%%% an apparition of what could be%%% yet i stand without the cage%%% free%%%"
+   },
+   "after": "ee49a3431d9f3d96",
+   "date": 1151876442002
+  },
+  {
+   "type": "add",
+   "id": "6a1db37129c85606",
+   "item": {
+    "type": "markdown",
+    "id": "6a1db37129c85606",
+    "text": "blinded%%% see%%% i am the next breath%%% the next word%%% the next step%%% see%%% a future confronting the cage%%%"
+   },
+   "after": "3064bb35732c54fa",
+   "date": 1151876442003
+  },
+  {
+   "type": "add",
+   "id": "0d06e02d0aac7cf5",
+   "item": {
+    "type": "markdown",
+    "id": "0d06e02d0aac7cf5",
+    "text": "no cage to change%%% the earthquake wont free you%%%"
+   },
+   "after": "6a1db37129c85606",
+   "date": 1151876442004
+  },
+  {
+   "type": "add",
+   "id": "079f078cbadd87ea",
+   "item": {
+    "type": "markdown",
+    "id": "079f078cbadd87ea",
+    "text": "the future calls through time%%% the great eternal now%%% speaks%%%"
+   },
+   "after": "0d06e02d0aac7cf5",
+   "date": 1151876442005
+  },
+  {
+   "type": "add",
+   "id": "edba91615d53175b",
+   "item": {
+    "type": "markdown",
+    "id": "edba91615d53175b",
+    "text": "Life"
+   },
+   "after": "079f078cbadd87ea",
+   "date": 1151876442006
+  },
+  {
+   "type": "add",
+   "id": "882c0dc708aa2625",
+   "item": {
+    "type": "markdown",
+    "id": "882c0dc708aa2625",
+    "text": "--DavidSiegel"
+   },
+   "after": "edba91615d53175b",
+   "date": 1151876442007
+  }
+ ]
+}

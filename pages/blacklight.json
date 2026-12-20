@@ -1,0 +1,224 @@
+{
+ "title": "BlackLight",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "39a9b26a2332debc",
+   "text": "Synonym for infra red light."
+  },
+  {
+   "type": "markdown",
+   "id": "e9150c5b404f0165",
+   "text": "Also a mythical form of anti-light used in RPGs which makes things darker.  The question is, might it be possible that at some time in the future we could shine real [[BlackLight]] from a flashlight (and not get sucked in to the [[BlackHole]] inside :-) )."
+  },
+  {
+   "type": "markdown",
+   "id": "53278c1ff34c8989",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4a75af11ad033816",
+   "text": "I must be pop culture corrupted. [[BlackLight]] means Ultra-Violet light to me. Like the Black Lights in a club. Makes all the white stuff really stand out while everything else is dim."
+  },
+  {
+   "type": "markdown",
+   "id": "7735675e606a6bd8",
+   "text": "Or do I just have bad data on what frequency those lights are making?"
+  },
+  {
+   "type": "markdown",
+   "id": "82fd3aa57a698fea",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "e65a8e6711030781",
+   "text": "What are commonly called blacklights are ultra-violet, they are at a higher frequency than light, but infra red is also out side the light spectrum and therefore black."
+  },
+  {
+   "type": "markdown",
+   "id": "8f2b3dfced3b8baf",
+   "text": "The true negative of the flashlight would a sort of directed gravity gun.  It would drag you in the direction it pointed.  I have been thinking about some variations of that for high speed space travel.  It would receive the ZPE from one direction and loop it around forward to accelerate the cargo (us) and then loop it back to jet it out the back using supercooled magnets.  If I dissapear for a few hundred years you can assume I got it to work.  Don't hold your breath waiting, lol  -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "03e32374f5e83426",
+   "text": "Ah. Yes. Good. I was hoping I hadn't been that mistaken. :D"
+  },
+  {
+   "type": "markdown",
+   "id": "275879cbba0f78e3",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "5245f48fc18956cf",
+   "text": "Living is learning if you stop being wrong you are dead. (did I just say that somewhere else... senior moment).  Thankfully we can be assured that we are always wrong in some greater context, there is always a higher truth, and we can live on.  It is by error we learn. Whether you were wrong or right you participated in determining the truth.  It is better to act and be wrong, than not act (MyFathersWisdom).  If you try to be right all the time you are bound to be dissapointed."
+  },
+  {
+   "type": "markdown",
+   "id": "1ebdf84b4d5e87b4",
+   "text": "+ + + > I like to learn. I just hope that certain basic things I know are not wrong. That's just embarassing. I don't mind making an ass out of myself on purpose, but if I'd been wrong on this... Goodness==== ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "5ed7c2acdc6a6344",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BlackLight",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "39a9b26a2332debc",
+   "item": {
+    "type": "markdown",
+    "id": "39a9b26a2332debc",
+    "text": "Synonym for infra red light."
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "e9150c5b404f0165",
+   "item": {
+    "type": "markdown",
+    "id": "e9150c5b404f0165",
+    "text": "Also a mythical form of anti-light used in RPGs which makes things darker.  The question is, might it be possible that at some time in the future we could shine real [[BlackLight]] from a flashlight (and not get sucked in to the [[BlackHole]] inside :-) )."
+   },
+   "after": "39a9b26a2332debc",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "53278c1ff34c8989",
+   "item": {
+    "type": "markdown",
+    "id": "53278c1ff34c8989",
+    "text": "---"
+   },
+   "after": "e9150c5b404f0165",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "4a75af11ad033816",
+   "item": {
+    "type": "markdown",
+    "id": "4a75af11ad033816",
+    "text": "I must be pop culture corrupted. [[BlackLight]] means Ultra-Violet light to me. Like the Black Lights in a club. Makes all the white stuff really stand out while everything else is dim."
+   },
+   "after": "53278c1ff34c8989",
+   "date": 1151876420004
+  },
+  {
+   "type": "add",
+   "id": "7735675e606a6bd8",
+   "item": {
+    "type": "markdown",
+    "id": "7735675e606a6bd8",
+    "text": "Or do I just have bad data on what frequency those lights are making?"
+   },
+   "after": "4a75af11ad033816",
+   "date": 1151876420005
+  },
+  {
+   "type": "add",
+   "id": "82fd3aa57a698fea",
+   "item": {
+    "type": "markdown",
+    "id": "82fd3aa57a698fea",
+    "text": "---StarPilot"
+   },
+   "after": "7735675e606a6bd8",
+   "date": 1151876420006
+  },
+  {
+   "type": "add",
+   "id": "e65a8e6711030781",
+   "item": {
+    "type": "markdown",
+    "id": "e65a8e6711030781",
+    "text": "What are commonly called blacklights are ultra-violet, they are at a higher frequency than light, but infra red is also out side the light spectrum and therefore black."
+   },
+   "after": "82fd3aa57a698fea",
+   "date": 1151876420007
+  },
+  {
+   "type": "add",
+   "id": "8f2b3dfced3b8baf",
+   "item": {
+    "type": "markdown",
+    "id": "8f2b3dfced3b8baf",
+    "text": "The true negative of the flashlight would a sort of directed gravity gun.  It would drag you in the direction it pointed.  I have been thinking about some variations of that for high speed space travel.  It would receive the ZPE from one direction and loop it around forward to accelerate the cargo (us) and then loop it back to jet it out the back using supercooled magnets.  If I dissapear for a few hundred years you can assume I got it to work.  Don't hold your breath waiting, lol  -- [[JimScarver]]"
+   },
+   "after": "e65a8e6711030781",
+   "date": 1151876420008
+  },
+  {
+   "type": "add",
+   "id": "03e32374f5e83426",
+   "item": {
+    "type": "markdown",
+    "id": "03e32374f5e83426",
+    "text": "Ah. Yes. Good. I was hoping I hadn't been that mistaken. :D"
+   },
+   "after": "8f2b3dfced3b8baf",
+   "date": 1151876420009
+  },
+  {
+   "type": "add",
+   "id": "275879cbba0f78e3",
+   "item": {
+    "type": "markdown",
+    "id": "275879cbba0f78e3",
+    "text": "---StarPilot"
+   },
+   "after": "03e32374f5e83426",
+   "date": 1151876420010
+  },
+  {
+   "type": "add",
+   "id": "5245f48fc18956cf",
+   "item": {
+    "type": "markdown",
+    "id": "5245f48fc18956cf",
+    "text": "Living is learning if you stop being wrong you are dead. (did I just say that somewhere else... senior moment).  Thankfully we can be assured that we are always wrong in some greater context, there is always a higher truth, and we can live on.  It is by error we learn. Whether you were wrong or right you participated in determining the truth.  It is better to act and be wrong, than not act (MyFathersWisdom).  If you try to be right all the time you are bound to be dissapointed."
+   },
+   "after": "275879cbba0f78e3",
+   "date": 1151876420011
+  },
+  {
+   "type": "add",
+   "id": "1ebdf84b4d5e87b4",
+   "item": {
+    "type": "markdown",
+    "id": "1ebdf84b4d5e87b4",
+    "text": "+ + + > I like to learn. I just hope that certain basic things I know are not wrong. That's just embarassing. I don't mind making an ass out of myself on purpose, but if I'd been wrong on this... Goodness==== ---StarPilot"
+   },
+   "after": "5245f48fc18956cf",
+   "date": 1151876420012
+  },
+  {
+   "type": "add",
+   "id": "5ed7c2acdc6a6344",
+   "item": {
+    "type": "markdown",
+    "id": "5ed7c2acdc6a6344",
+    "text": "## =="
+   },
+   "after": "1ebdf84b4d5e87b4",
+   "date": 1151876420013
+  }
+ ]
+}

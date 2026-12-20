@@ -1,0 +1,49 @@
+{
+ "title": "Olpc",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "e31ae083a7d04457",
+   "text": "801610977772522538597"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Olpc",
+    "story": []
+   },
+   "date": 1173446663000,
+   "author": "64.27.20.205"
+  },
+  {
+   "type": "add",
+   "id": "0a319927fcfb1492",
+   "item": {
+    "type": "markdown",
+    "id": "0a319927fcfb1492",
+    "text": "801610977772522538597"
+   },
+   "date": 1173446663001
+  },
+  {
+   "type": "remove",
+   "id": "0a319927fcfb1492",
+   "date": 1176424257000,
+   "author": "58.26.9.158"
+  },
+  {
+   "type": "add",
+   "id": "e31ae083a7d04457",
+   "item": {
+    "type": "markdown",
+    "id": "e31ae083a7d04457",
+    "text": "801610977772522538597"
+   },
+   "date": 1176586968000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/58.26.9.158|58.26.9.158]] ([[User_talk:58.26.9.158|Talk]]); changed back to last version by [[User:64.27.20.205|64.27.20.205]]"
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "title": "AnimeWikiX5Y5",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d397a40c123aba30",
+   "text": "## Information"
+  },
+  {
+   "type": "markdown",
+   "id": "536f845bfdc4e85c",
+   "text": "You are standing in the middle of an open field. A bulletin board ([[AnimeWikiBBS]]) has been set up on stilts in the field, apparently rather hastily."
+  },
+  {
+   "type": "markdown",
+   "id": "860f34b72e7eb8a8",
+   "text": "## You see"
+  },
+  {
+   "type": "markdown",
+   "id": "9e7c1814740e003b",
+   "text": "To the North ([[AnimeWikiX5Y6]]): You cannot see very well what lies towards the north. It is too hazy. But you think there might be some trees."
+  },
+  {
+   "type": "markdown",
+   "id": "af742a7f9ae8f086",
+   "text": "To the South ([[AnimeWikiX5Y4]]): Ten feet to the south, there is a large hole. Better not fall in!"
+  },
+  {
+   "type": "markdown",
+   "id": "6101d77fd8bd3c07",
+   "text": "To the East ([[AnimeWikiX6Y5]]): A path among a forest of evergreens."
+  },
+  {
+   "type": "markdown",
+   "id": "01453ced993daf74",
+   "text": "To the West ([[AnimeWikiX4Y5]]): An elevated path leading towards a small, high-up village somewhere in the northwest."
+  },
+  {
+   "type": "markdown",
+   "id": "8a72a38f334b24fc",
+   "text": "## Choose"
+  },
+  {
+   "type": "markdown",
+   "id": "573c03c65b8f52d7",
+   "text": "You choose to: * Go North ([[AnimeWikiX5Y6]]) * Go South ([[AnimeWikiX5Y4]]) * Go East ([[AnimeWikiX6Y5]]) * Go West ([[AnimeWikiX4Y5]])"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiX5Y5",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "d397a40c123aba30",
+   "item": {
+    "type": "markdown",
+    "id": "d397a40c123aba30",
+    "text": "You are standing in the middle of an open field. A bulletin board| ([[AnimeWikiBBS]]) has been set up on stilts in the field, apparently rather hastily."
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "536f845bfdc4e85c",
+   "item": {
+    "type": "markdown",
+    "id": "536f845bfdc4e85c",
+    "text": "===Orientation:%%%"
+   },
+   "after": "d397a40c123aba30",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "860f34b72e7eb8a8",
+   "item": {
+    "type": "markdown",
+    "id": "860f34b72e7eb8a8",
+    "text": "## ="
+   },
+   "after": "536f845bfdc4e85c",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "9e7c1814740e003b",
+   "item": {
+    "type": "markdown",
+    "id": "9e7c1814740e003b",
+    "text": "**North:** You cannot see what lies towards the north, there appears to be a haze blocking the trees.%%% **South:** Ten feet to the south, there is a large hole. Better not fall in====%%%"
+   },
+   "after": "860f34b72e7eb8a8",
+   "date": 1151876420004
+  },
+  {
+   "type": "add",
+   "id": "af742a7f9ae8f086",
+   "item": {
+    "type": "markdown",
+    "id": "af742a7f9ae8f086",
+    "text": "## =="
+   },
+   "after": "9e7c1814740e003b",
+   "date": 1151876420005
+  },
+  {
+   "type": "add",
+   "id": "6101d77fd8bd3c07",
+   "item": {
+    "type": "markdown",
+    "id": "6101d77fd8bd3c07",
+    "text": "**East:** A path among a forest of evergreens.%%% **West:**  An elevated path leading towards a small, high-up village somewhere in the northwest.%%%"
+   },
+   "after": "af742a7f9ae8f086",
+   "date": 1151876420006
+  },
+  {
+   "type": "add",
+   "id": "01453ced993daf74",
+   "item": {
+    "type": "markdown",
+    "id": "01453ced993daf74",
+    "text": "***Go North| ([[AnimeWikiX5Y6]])%%% Go West||[[AnimeWikiX4Y5]] ([[AnimeWikiX6Y5]]) + Go East ***Go South| ([[AnimeWikiX5Y4]])"
+   },
+   "after": "6101d77fd8bd3c07",
+   "date": 1151876420007
+  },
+  {
+   "type": "edit",
+   "id": "d397a40c123aba30",
+   "item": {
+    "type": "markdown",
+    "id": "d397a40c123aba30",
+    "text": "## Location Information"
+   },
+   "date": 1153174458000,
+   "author": "StarPilot",
+   "summary": "Format and link fix"
+  },
+  {
+   "type": "edit",
+   "id": "536f845bfdc4e85c",
+   "item": {
+    "type": "markdown",
+    "id": "536f845bfdc4e85c",
+    "text": "You are standing in the middle of an open field. A bulletin board ([[AnimeWikiBBS]]) has been set up on stilts in the field, apparently rather hastily."
+   },
+   "date": 1153174458001
+  },
+  {
+   "type": "edit",
+   "id": "860f34b72e7eb8a8",
+   "item": {
+    "type": "markdown",
+    "id": "860f34b72e7eb8a8",
+    "text": "## You see"
+   },
+   "date": 1153174458002
+  },
+  {
+   "type": "edit",
+   "id": "9e7c1814740e003b",
+   "item": {
+    "type": "markdown",
+    "id": "9e7c1814740e003b",
+    "text": "To the North: You cannot see very well what lies towards the north. It is to hazy. But you think there might be some trees."
+   },
+   "date": 1153174458003
+  },
+  {
+   "type": "edit",
+   "id": "af742a7f9ae8f086",
+   "item": {
+    "type": "markdown",
+    "id": "af742a7f9ae8f086",
+    "text": "To the South: Ten feet to the south, there is a large hole. Better not fall in!"
+   },
+   "date": 1153174458004
+  },
+  {
+   "type": "edit",
+   "id": "6101d77fd8bd3c07",
+   "item": {
+    "type": "markdown",
+    "id": "6101d77fd8bd3c07",
+    "text": "To the East: A path among a forest of evergreens."
+   },
+   "date": 1153174458005
+  },
+  {
+   "type": "edit",
+   "id": "01453ced993daf74",
+   "item": {
+    "type": "markdown",
+    "id": "01453ced993daf74",
+    "text": "To the West: An elevated path leading towards a small, high-up village somewhere in the northwest."
+   },
+   "date": 1153174458006
+  },
+  {
+   "type": "add",
+   "id": "8a72a38f334b24fc",
+   "item": {
+    "type": "markdown",
+    "id": "8a72a38f334b24fc",
+    "text": "## You choose"
+   },
+   "after": "01453ced993daf74",
+   "date": 1153174458007
+  },
+  {
+   "type": "add",
+   "id": "573c03c65b8f52d7",
+   "item": {
+    "type": "markdown",
+    "id": "573c03c65b8f52d7",
+    "text": "You choose to: * Go North ([[AnimeWikiX5Y6]]) * Go West ([[AnimeWikiX6Y5]]) - ? Or is it - [[AnimeWikiX4Y5]] * Go East * Go South ([[AnimeWikiX5Y4]])"
+   },
+   "after": "8a72a38f334b24fc",
+   "date": 1153174458008
+  },
+  {
+   "type": "edit",
+   "id": "573c03c65b8f52d7",
+   "item": {
+    "type": "markdown",
+    "id": "573c03c65b8f52d7",
+    "text": "You choose to: * Go North ([[AnimeWikiX5Y6]]) * Go West ([[AnimeWikiX6Y5]]) * Go East ([[AnimeWikiX4Y5]]) * Go South ([[AnimeWikiX5Y4]])"
+   },
+   "date": 1153174633000,
+   "author": "StarPilot",
+   "summary": "/* You choose */ Link fix"
+  },
+  {
+   "type": "edit",
+   "id": "8a72a38f334b24fc",
+   "item": {
+    "type": "markdown",
+    "id": "8a72a38f334b24fc",
+    "text": "## Choose"
+   },
+   "date": 1153341421000,
+   "author": "StarPilot",
+   "summary": "/* You choose */ Changed section name"
+  },
+  {
+   "type": "edit",
+   "id": "573c03c65b8f52d7",
+   "item": {
+    "type": "markdown",
+    "id": "573c03c65b8f52d7",
+    "text": "You choose to: * Go North ([[AnimeWikiX5Y6]]) * Go West ([[AnimeWikiX4Y5]]) * Go East ([[AnimeWikiX6Y5]]) * Go South ([[AnimeWikiX5Y4]])"
+   },
+   "date": 1153341929000,
+   "author": "StarPilot",
+   "summary": "/* Choose */ West/East was wrong. Fixed."
+  },
+  {
+   "type": "edit",
+   "id": "573c03c65b8f52d7",
+   "item": {
+    "type": "markdown",
+    "id": "573c03c65b8f52d7",
+    "text": "You choose to: * Go North ([[AnimeWikiX5Y6]]) * Go South ([[AnimeWikiX5Y4]]) * Go East ([[AnimeWikiX6Y5]]) * Go West ([[AnimeWikiX4Y5]])"
+   },
+   "date": 1153341983000,
+   "author": "StarPilot",
+   "summary": "/* Choose */ Order fixed to make info listing in above section"
+  },
+  {
+   "type": "edit",
+   "id": "d397a40c123aba30",
+   "item": {
+    "type": "markdown",
+    "id": "d397a40c123aba30",
+    "text": "## Information"
+   },
+   "date": 1153342017000,
+   "author": "StarPilot",
+   "summary": "/* Location Information */ Section renamed"
+  },
+  {
+   "type": "edit",
+   "id": "9e7c1814740e003b",
+   "item": {
+    "type": "markdown",
+    "id": "9e7c1814740e003b",
+    "text": "To the North ([[AnimeWikiX5Y6]]): You cannot see very well what lies towards the north. It is to hazy. But you think there might be some trees."
+   },
+   "date": 1153342140000,
+   "author": "StarPilot",
+   "summary": "Linked directions in the You See section"
+  },
+  {
+   "type": "edit",
+   "id": "af742a7f9ae8f086",
+   "item": {
+    "type": "markdown",
+    "id": "af742a7f9ae8f086",
+    "text": "To the South ([[AnimeWikiX5Y4]]): Ten feet to the south, there is a large hole. Better not fall in!"
+   },
+   "date": 1153342140001
+  },
+  {
+   "type": "edit",
+   "id": "6101d77fd8bd3c07",
+   "item": {
+    "type": "markdown",
+    "id": "6101d77fd8bd3c07",
+    "text": "To the East ([[AnimeWikiX6Y5]]): A path among a forest of evergreens."
+   },
+   "date": 1153342140002
+  },
+  {
+   "type": "edit",
+   "id": "01453ced993daf74",
+   "item": {
+    "type": "markdown",
+    "id": "01453ced993daf74",
+    "text": "To the West ([[AnimeWikiX4Y5]]): An elevated path leading towards a small, high-up village somewhere in the northwest."
+   },
+   "date": 1153342140003
+  },
+  {
+   "type": "edit",
+   "id": "9e7c1814740e003b",
+   "item": {
+    "type": "markdown",
+    "id": "9e7c1814740e003b",
+    "text": "To the North ([[AnimeWikiX5Y6]]): You cannot see very well what lies towards the north. It is too hazy. But you think there might be some trees."
+   },
+   "date": 1168445945000,
+   "author": "Tandoori101",
+   "summary": "Added one"
+  }
+ ]
+}

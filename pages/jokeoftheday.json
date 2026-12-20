@@ -1,0 +1,167 @@
+{
+ "title": "JokeOfTheDay",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3652b66fa1808f6f",
+   "text": "Days in *italics* have jokes.  Other days need jokes."
+  },
+  {
+   "type": "markdown",
+   "id": "c632ffaea8eafdfd",
+   "text": "<calendar>name=JokeOfTheDay view=year format=%name.%year-%m-%d</calendar>"
+  },
+  {
+   "type": "markdown",
+   "id": "25aeda27a800e9b5",
+   "text": "<calendar>name=JokeOfTheDay view=year date=\"-1 year\" format=%name.%year-%m-%d</calendar>"
+  },
+  {
+   "type": "markdown",
+   "id": "97289853b7629684",
+   "text": "<calendar>name=JokeOfTheDay view=year date=\"-2 year\" format=%name.%year-%m-%d</calendar>"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay",
+    "story": []
+   },
+   "date": 1151876431000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "3652b66fa1808f6f",
+   "item": {
+    "type": "markdown",
+    "id": "3652b66fa1808f6f",
+    "text": "Days in *italics* have jokes.  Other days need jokes. <?plugin Calendar?>"
+   },
+   "date": 1151876431001
+  },
+  {
+   "type": "add",
+   "id": "c632ffaea8eafdfd",
+   "item": {
+    "type": "markdown",
+    "id": "c632ffaea8eafdfd",
+    "text": "<calendar>name=JokeOfTheDay view=year</calendar>"
+   },
+   "after": "3652b66fa1808f6f",
+   "date": 1152926400000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "edit",
+   "id": "c632ffaea8eafdfd",
+   "item": {
+    "type": "markdown",
+    "id": "c632ffaea8eafdfd",
+    "text": "<calendar>name=JokeOfTheDay view=year format=%name.%year-%month-%day</calendar>"
+   },
+   "date": 1152926905000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "25aeda27a800e9b5",
+   "item": {
+    "type": "markdown",
+    "id": "25aeda27a800e9b5",
+    "text": "<calendar>name=JokeOfTheDay view=year date=\"-1 year\" format=%name.%year-%month-%day</calendar>"
+   },
+   "after": "c632ffaea8eafdfd",
+   "date": 1152927519000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "97289853b7629684",
+   "item": {
+    "type": "markdown",
+    "id": "97289853b7629684",
+    "text": "<calendar>name=JokeOfTheDay view=year date=\"-2 year\" format=%name.%year-%month-%day</calendar>"
+   },
+   "after": "25aeda27a800e9b5",
+   "date": 1152927519001
+  },
+  {
+   "type": "add",
+   "id": "07d2192dbd3d7934",
+   "item": {
+    "type": "markdown",
+    "id": "07d2192dbd3d7934",
+    "text": "<calendar>name=JokeOfTheDay view=year date=\"-3 year\" format=%name.%year-%month-%day</calendar>"
+   },
+   "after": "97289853b7629684",
+   "date": 1152927519002
+  },
+  {
+   "type": "add",
+   "id": "d419d0bc70512b0c",
+   "item": {
+    "type": "markdown",
+    "id": "d419d0bc70512b0c",
+    "text": "<calendar>name=JokeOfTheDay view=year date=\"-4 year\" format=%name.%year-%month-%day</calendar>"
+   },
+   "after": "07d2192dbd3d7934",
+   "date": 1152927519003
+  },
+  {
+   "type": "edit",
+   "id": "3652b66fa1808f6f",
+   "item": {
+    "type": "markdown",
+    "id": "3652b66fa1808f6f",
+    "text": "Days in *italics* have jokes.  Other days need jokes."
+   },
+   "date": 1152928307000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "c632ffaea8eafdfd",
+   "item": {
+    "type": "markdown",
+    "id": "c632ffaea8eafdfd",
+    "text": "<calendar>name=JokeOfTheDay view=year format=%name.%year-%m-%d</calendar>"
+   },
+   "date": 1152928796000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "edit",
+   "id": "25aeda27a800e9b5",
+   "item": {
+    "type": "markdown",
+    "id": "25aeda27a800e9b5",
+    "text": "<calendar>name=JokeOfTheDay view=year date=\"-1 year\" format=%name.%year-%m-%d</calendar>"
+   },
+   "date": 1152928796001
+  },
+  {
+   "type": "edit",
+   "id": "97289853b7629684",
+   "item": {
+    "type": "markdown",
+    "id": "97289853b7629684",
+    "text": "<calendar>name=JokeOfTheDay view=year date=\"-2 year\" format=%name.%year-%m-%d</calendar>"
+   },
+   "date": 1152928796002
+  },
+  {
+   "type": "remove",
+   "id": "07d2192dbd3d7934",
+   "date": 1152928796003
+  },
+  {
+   "type": "remove",
+   "id": "d419d0bc70512b0c",
+   "date": 1152928796004
+  }
+ ]
+}

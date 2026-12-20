@@ -1,0 +1,288 @@
+{
+ "title": "NetOS",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a9634c101f1d629d",
+   "text": "<WeDo:Formalize this page.  Provide basic structure so the page can more easily develop.>"
+  },
+  {
+   "type": "markdown",
+   "id": "fd16aca2159f98ab",
+   "text": "I moved this to [[NetOS]] as I have [[NetOS]].org registered and did have something else in mind for [[WeInc]].  At the same time this idea IS something that [[WE]] might really be able to sink out teeth into and WE could actually do."
+  },
+  {
+   "type": "markdown",
+   "id": "f8e8ce5fca3867c8",
+   "text": "Business Plan:"
+  },
+  {
+   "type": "markdown",
+   "id": "b96638322120390d",
+   "text": "Develop a conceptual framework for a Massively parallel, Distributed, operating system that integrates MachineAgents and [[HumanAgents]]. The platform will be humans using desktop PC&#8217;s connected by the Internet. Project is constrained to implementing solutions based on current or imminently available hardware. (just a thought :-) --DavidSiegel) (This doesn't sound all that big.  Does it?)"
+  },
+  {
+   "type": "markdown",
+   "id": "fb5281bedd8636c6",
+   "text": "> Nope.  The imminently available hardware part seems reminiscent of something [http://brainstorm.ucsd.edu/index.html http://brainstorm.ucsd.edu/index.html] I||[[LorraineLee]] read about that is called a Brainstorm cluster;"
+  },
+  {
+   "type": "markdown",
+   "id": "2d5ac24c9ceef316",
+   "text": "> This does not have to be rocket science. Most of the standards needed are there already.  Anybody can offer [[WebServices]] on their computer that utilizes unused bandwidth memory and processing capability in exchange for use of the network.  An operating system is simply a collection of services.  Now the services can be distributed anywhere on the Internet.  This is a job for [[CollaborativeWebObjects]].  "
+  },
+  {
+   "type": "markdown",
+   "id": "25628412f5c2b22c",
+   "text": "> What distinguishes a network of computers from a mega-computer is that there is a common operating system.  [[CollaborativeWebObjects]], when they emerge, make the Internet one huge computer everyone's machine is part of and anyone can use.  "
+  },
+  {
+   "type": "markdown",
+   "id": "75c00882b9b4a330",
+   "text": "(I've wondered a several times since I stumbled into [[WikiWorld]], could [[WE]] get a job?  That would be a [[TuringTest]] of sorts for a [[CollectiveIntelligence]]. --DavidSiegel)"
+  },
+  {
+   "type": "markdown",
+   "id": "a887350bba3151eb",
+   "text": "Question:  Is there a methodology for developing a system (company, entity, [[CollectiveIntelligence]]) that integrates [[HumanAgents]] and MachineAgents into one comprehensive whole?  Any entity, whether it is the Salvation Army or Microsoft, is a [[CollectiveIntelligence]] as I understand it.  <aside> That is why we can make such statements like, 'I think the Salvation Army is good and Microsoft is evil.'  Of course one could argue, as an intelligence, Microsoft isn't all that smart.  Does Microsoft think?  Does it have feelings in the same or similar sense that we humans do?  </aside> [[WebServices]] and the [[SemanticWeb]] can accomplish this.  I don't know if anyone is planning to use them this way however, besides us that it."
+  },
+  {
+   "type": "markdown",
+   "id": "b50994bd77ed42cb",
+   "text": "<example> We have an application in our company called Continuous Quality Improvement.  This software was loaded in the mind of each of our employees.  Every area of our company was organized into teams and sub teams.  Each team meets weekly to discuss each of the different subsystems of the company within its domain.  This information is stored in the long-term memory of the company (mostly as paper in three ring binders).  The results of these meetings are then summarized and passed up to the management team for review. (BTW The company happens to be a juice producer.)  This particular example runs almost exclusively on [[HumanAgents]].  Some of the teams utilize machines for long term memory and for compiling results.  This program looks at each area of the system (company) and suggests, evaluates and implements refinements to the system.  </example>"
+  },
+  {
+   "type": "markdown",
+   "id": "b35958f76716da45",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d3c978905dd13743",
+   "text": "Sigh. Sometimes I wonder why people just don't [[GetIt]]. Are they really that unaware, or merely like to be that self-blind?"
+  },
+  {
+   "type": "markdown",
+   "id": "34069b169a7c0e54",
+   "text": "You are already participating in systems that are comprised of Human and Others. Certainly some of those will be Human and Machine."
+  },
+  {
+   "type": "markdown",
+   "id": "7c0a2645de77267f",
+   "text": "- Your stock broker's trade system... combination.\n- The Department of Defense... combination.\n- The school you attend (or Meeshy goes to)... combination."
+  },
+  {
+   "type": "markdown",
+   "id": "f7e61e463a5dc0a7",
+   "text": "[[WikiWorld]] is purely a Human system, as far as I know. It has no actors that are software or hardware based. All actors in it are (I therefore presume), Human."
+  },
+  {
+   "type": "markdown",
+   "id": "ff41cef24e433593",
+   "text": "Any system with actors that include human and not human will be combinational. Some may have some very good non-human differentiating actors, such as the system that detects if an explosion of the United States of America is a nuclear attack, or merely one of the five a year meteors that detonate and explode in the air. Human agents cannot properly determine that in real time to that particular set of events."
+  },
+  {
+   "type": "markdown",
+   "id": "83ff20763b1075f5",
+   "text": "---StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "NetOS",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "a9634c101f1d629d",
+   "item": {
+    "type": "markdown",
+    "id": "a9634c101f1d629d",
+    "text": "<WeDo:Formalize this page.  Provide basic structure so the page can more easily develop.>"
+   },
+   "date": 1151876435001
+  },
+  {
+   "type": "add",
+   "id": "fd16aca2159f98ab",
+   "item": {
+    "type": "markdown",
+    "id": "fd16aca2159f98ab",
+    "text": "I moved this to [[NetOS]] as I have [[NetOS]].org registered and did have something else in mind for [[WeInc]].  At the same time this idea IS something that [[WE]] might really be able to sink out teeth into and WE could actually do."
+   },
+   "after": "a9634c101f1d629d",
+   "date": 1151876435002
+  },
+  {
+   "type": "add",
+   "id": "f8e8ce5fca3867c8",
+   "item": {
+    "type": "markdown",
+    "id": "f8e8ce5fca3867c8",
+    "text": "Business Plan:"
+   },
+   "after": "fd16aca2159f98ab",
+   "date": 1151876435003
+  },
+  {
+   "type": "add",
+   "id": "b96638322120390d",
+   "item": {
+    "type": "markdown",
+    "id": "b96638322120390d",
+    "text": "Develop a conceptual framework for a Massively parallel, Distributed, operating system that integrates MachineAgents and [[HumanAgents]]. The platform will be humans using desktop PC&#8217;s connected by the Internet. Project is constrained to implementing solutions based on current or imminently available hardware. (just a thought :-) --DavidSiegel) (This doesn't sound all that big.  Does it?)"
+   },
+   "after": "f8e8ce5fca3867c8",
+   "date": 1151876435004
+  },
+  {
+   "type": "add",
+   "id": "fb5281bedd8636c6",
+   "item": {
+    "type": "markdown",
+    "id": "fb5281bedd8636c6",
+    "text": "> Nope.  The imminently available hardware part seems reminiscent of something [http://brainstorm.ucsd.edu/index.html http://brainstorm.ucsd.edu/index.html] I||[[LorraineLee]] read about that is called a Brainstorm cluster;"
+   },
+   "after": "b96638322120390d",
+   "date": 1151876435005
+  },
+  {
+   "type": "add",
+   "id": "2d5ac24c9ceef316",
+   "item": {
+    "type": "markdown",
+    "id": "2d5ac24c9ceef316",
+    "text": "> This does not have to be rocket science. Most of the standards needed are there already.  Anybody can offer [[WebServices]] on their computer that utilizes unused bandwidth memory and processing capability in exchange for use of the network.  An operating system is simply a collection of services.  Now the services can be distributed anywhere on the Internet.  This is a job for [[CollaborativeWebObjects]].  "
+   },
+   "after": "fb5281bedd8636c6",
+   "date": 1151876435006
+  },
+  {
+   "type": "add",
+   "id": "25628412f5c2b22c",
+   "item": {
+    "type": "markdown",
+    "id": "25628412f5c2b22c",
+    "text": "> What distinguishes a network of computers from a mega-computer is that there is a common operating system.  [[CollaborativeWebObjects]], when they emerge, make the Internet one huge computer everyone's machine is part of and anyone can use.  "
+   },
+   "after": "2d5ac24c9ceef316",
+   "date": 1151876435007
+  },
+  {
+   "type": "add",
+   "id": "75c00882b9b4a330",
+   "item": {
+    "type": "markdown",
+    "id": "75c00882b9b4a330",
+    "text": "(I've wondered a several times since I stumbled into [[WikiWorld]], could [[WE]] get a job?  That would be a [[TuringTest]] of sorts for a [[CollectiveIntelligence]]. --DavidSiegel)"
+   },
+   "after": "25628412f5c2b22c",
+   "date": 1151876435008
+  },
+  {
+   "type": "add",
+   "id": "a887350bba3151eb",
+   "item": {
+    "type": "markdown",
+    "id": "a887350bba3151eb",
+    "text": "Question:  Is there a methodology for developing a system (company, entity, [[CollectiveIntelligence]]) that integrates [[HumanAgents]] and MachineAgents into one comprehensive whole?  Any entity, whether it is the Salvation Army or Microsoft, is a [[CollectiveIntelligence]] as I understand it.  <aside> That is why we can make such statements like, 'I think the Salvation Army is good and Microsoft is evil.'  Of course one could argue, as an intelligence, Microsoft isn't all that smart.  Does Microsoft think?  Does it have feelings in the same or similar sense that we humans do?  </aside> [[WebServices]] and the [[SemanticWeb]] can accomplish this.  I don't know if anyone is planning to use them this way however, besides us that it."
+   },
+   "after": "75c00882b9b4a330",
+   "date": 1151876435009
+  },
+  {
+   "type": "add",
+   "id": "b50994bd77ed42cb",
+   "item": {
+    "type": "markdown",
+    "id": "b50994bd77ed42cb",
+    "text": "<example> We have an application in our company called Continuous Quality Improvement.  This software was loaded in the mind of each of our employees.  Every area of our company was organized into teams and sub teams.  Each team meets weekly to discuss each of the different subsystems of the company within its domain.  This information is stored in the long-term memory of the company (mostly as paper in three ring binders).  The results of these meetings are then summarized and passed up to the management team for review. (BTW The company happens to be a juice producer.)  This particular example runs almost exclusively on [[HumanAgents]].  Some of the teams utilize machines for long term memory and for compiling results.  This program looks at each area of the system (company) and suggests, evaluates and implements refinements to the system.  </example>"
+   },
+   "after": "a887350bba3151eb",
+   "date": 1151876435010
+  },
+  {
+   "type": "add",
+   "id": "b35958f76716da45",
+   "item": {
+    "type": "markdown",
+    "id": "b35958f76716da45",
+    "text": "---"
+   },
+   "after": "b50994bd77ed42cb",
+   "date": 1151876435011
+  },
+  {
+   "type": "add",
+   "id": "d3c978905dd13743",
+   "item": {
+    "type": "markdown",
+    "id": "d3c978905dd13743",
+    "text": "Sigh. Sometimes I wonder why people just don't [[GetIt]]. Are they really that unaware, or merely like to be that self-blind?"
+   },
+   "after": "b35958f76716da45",
+   "date": 1151876435012
+  },
+  {
+   "type": "add",
+   "id": "34069b169a7c0e54",
+   "item": {
+    "type": "markdown",
+    "id": "34069b169a7c0e54",
+    "text": "You are already participating in systems that are comprised of Human and Others. Certainly some of those will be Human and Machine."
+   },
+   "after": "d3c978905dd13743",
+   "date": 1151876435013
+  },
+  {
+   "type": "add",
+   "id": "7c0a2645de77267f",
+   "item": {
+    "type": "markdown",
+    "id": "7c0a2645de77267f",
+    "text": "- Your stock broker's trade system... combination.\n- The Department of Defense... combination.\n- The school you attend (or Meeshy goes to)... combination."
+   },
+   "after": "34069b169a7c0e54",
+   "date": 1151876435014
+  },
+  {
+   "type": "add",
+   "id": "f7e61e463a5dc0a7",
+   "item": {
+    "type": "markdown",
+    "id": "f7e61e463a5dc0a7",
+    "text": "[[WikiWorld]] is purely a Human system, as far as I know. It has no actors that are software or hardware based. All actors in it are (I therefore presume), Human."
+   },
+   "after": "7c0a2645de77267f",
+   "date": 1151876435015
+  },
+  {
+   "type": "add",
+   "id": "ff41cef24e433593",
+   "item": {
+    "type": "markdown",
+    "id": "ff41cef24e433593",
+    "text": "Any system with actors that include human and not human will be combinational. Some may have some very good non-human differentiating actors, such as the system that detects if an explosion of the United States of America is a nuclear attack, or merely one of the five a year meteors that detonate and explode in the air. Human agents cannot properly determine that in real time to that particular set of events."
+   },
+   "after": "f7e61e463a5dc0a7",
+   "date": 1151876435016
+  },
+  {
+   "type": "add",
+   "id": "83ff20763b1075f5",
+   "item": {
+    "type": "markdown",
+    "id": "83ff20763b1075f5",
+    "text": "---StarPilot"
+   },
+   "after": "ff41cef24e433593",
+   "date": 1151876435017
+  }
+ ]
+}

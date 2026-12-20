@@ -1,0 +1,128 @@
+{
+ "title": "EightYearOld",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "41a7f2a9009e9d58",
+   "text": "I am a confused child, a creature of impulse, and a bundle of emotions.  I am selfish, unreliable and ignorant.  I can not take care of myself.  I need attention to survive.  I'm maladapted, jealous and prideful.  I have an unreasonably high esteem for my own understanding of things, and am always condescending."
+  },
+  {
+   "type": "markdown",
+   "id": "53026e178e7b768d",
+   "text": "I like myself, and I like being me.  You should like me, too.  My flaws are plain.  The lengths to which I will go to generate your interest are nearly limitless.  I will hide my jealousy and veil my pride with generous self-deprecation.  My condescension comes with a healthy dose of feigned humility to make you feel better about yourself.  I'm a goofball, a ham, a sap and a crybaby.  I am, and will always be, an [[EightYearOld]].  How about you?"
+  },
+  {
+   "type": "markdown",
+   "id": "da328a6ded435248",
+   "text": "-OutRadulous"
+  },
+  {
+   "type": "markdown",
+   "id": "a80a60cbddb1b76c",
+   "text": "Also, in the same way that an [[EightYearOld]] might be, you have the ability to make someone feel like they are the brightest star in the sky. You are charming, sometimes in the way that only a child can be. You are royal in the way that only a [[Whitescarver]] can be."
+  },
+  {
+   "type": "markdown",
+   "id": "39b7771b1ec348a5",
+   "text": "-JaLong"
+  },
+  {
+   "type": "markdown",
+   "id": "e36772f1ff2ca3ee",
+   "text": "I never really acted like an [[EightYearOld]] (that I can remember) until I was in College.  My home growing up didn't appreciate, or even recognize [[EightYearOld]] -like behavior. When Greg was a kid, he rarely if ever acted like an [[EightYearOld]].  I think we've found that the rest of the world is a better, more interested and appreciative audience for [[EightYearOld]] behavior."
+  },
+  {
+   "type": "markdown",
+   "id": "11dc8cd50b1f4efa",
+   "text": "-JamesJr"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "EightYearOld",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "41a7f2a9009e9d58",
+   "item": {
+    "type": "markdown",
+    "id": "41a7f2a9009e9d58",
+    "text": "I am a confused child, a creature of impulse, and a bundle of emotions.  I am selfish, unreliable and ignorant.  I can not take care of myself.  I need attention to survive.  I'm maladapted, jealous and prideful.  I have an unreasonably high esteem for my own understanding of things, and am always condescending."
+   },
+   "date": 1151876426001
+  },
+  {
+   "type": "add",
+   "id": "53026e178e7b768d",
+   "item": {
+    "type": "markdown",
+    "id": "53026e178e7b768d",
+    "text": "I like myself, and I like being me.  You should like me, too.  My flaws are plain.  The lengths to which I will go to generate your interest are nearly limitless.  I will hide my jealousy and veil my pride with generous self-deprecation.  My condescension comes with a healthy dose of feigned humility to make you feel better about yourself.  I'm a goofball, a ham, a sap and a crybaby.  I am, and will always be, an [[EightYearOld]].  How about you?"
+   },
+   "after": "41a7f2a9009e9d58",
+   "date": 1151876426002
+  },
+  {
+   "type": "add",
+   "id": "da328a6ded435248",
+   "item": {
+    "type": "markdown",
+    "id": "da328a6ded435248",
+    "text": "-OutRadulous"
+   },
+   "after": "53026e178e7b768d",
+   "date": 1151876426003
+  },
+  {
+   "type": "add",
+   "id": "a80a60cbddb1b76c",
+   "item": {
+    "type": "markdown",
+    "id": "a80a60cbddb1b76c",
+    "text": "Also, in the same way that an [[EightYearOld]] might be, you have the ability to make someone feel like they are the brightest star in the sky. You are charming, sometimes in the way that only a child can be. You are royal in the way that only a [[Whitescarver]] can be."
+   },
+   "after": "da328a6ded435248",
+   "date": 1151876426004
+  },
+  {
+   "type": "add",
+   "id": "39b7771b1ec348a5",
+   "item": {
+    "type": "markdown",
+    "id": "39b7771b1ec348a5",
+    "text": "-JaLong"
+   },
+   "after": "a80a60cbddb1b76c",
+   "date": 1151876426005
+  },
+  {
+   "type": "add",
+   "id": "e36772f1ff2ca3ee",
+   "item": {
+    "type": "markdown",
+    "id": "e36772f1ff2ca3ee",
+    "text": "I never really acted like an [[EightYearOld]] (that I can remember) until I was in College.  My home growing up didn't appreciate, or even recognize [[EightYearOld]] -like behavior. When Greg was a kid, he rarely if ever acted like an [[EightYearOld]].  I think we've found that the rest of the world is a better, more interested and appreciative audience for [[EightYearOld]] behavior."
+   },
+   "after": "39b7771b1ec348a5",
+   "date": 1151876426006
+  },
+  {
+   "type": "add",
+   "id": "11dc8cd50b1f4efa",
+   "item": {
+    "type": "markdown",
+    "id": "11dc8cd50b1f4efa",
+    "text": "-JamesJr"
+   },
+   "after": "e36772f1ff2ca3ee",
+   "date": 1151876426007
+  }
+ ]
+}

@@ -1,0 +1,1265 @@
+{
+ "title": "XanthusInc",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0837111f35f936e9",
+   "text": "Visit the official Xanthus Inc homepage at [http://Xanthus.Net http://Xanthus.Net] for official Xanthus information.  Here on [[WikiWorld]] things are more informal and personal.  It is information in the state of becoming."
+  },
+  {
+   "type": "markdown",
+   "id": "95f7fc4a3e428d0a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0224e1adedddfcec",
+   "text": "Xanthus email hosting now features [[SpamBlock]]"
+  },
+  {
+   "type": "markdown",
+   "id": "b61ab65abad157d1",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "346fcf549659fa23",
+   "text": "[[XanthusCustomerServiceInfo]]"
+  },
+  {
+   "type": "markdown",
+   "id": "42b0c536d45c1be5",
+   "text": "Xanthus was founded by Http://www.njit.edu people and the EIES Legacy NJIT."
+  },
+  {
+   "type": "markdown",
+   "id": "aaa59083c4eb2fcf",
+   "text": "====What we do:"
+  },
+  {
+   "type": "markdown",
+   "id": "cbcbdf516f3f1ed7",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "fd44c47b7187186c",
+   "text": "*Exceed customer expectations in [[InformationTechnology]] for critical [[BusinessProcessSystems]] in order to improve [[OrganizationalProductivity]]*"
+  },
+  {
+   "type": "markdown",
+   "id": "8119d0cead715908",
+   "text": "====How we do IT:"
+  },
+  {
+   "type": "markdown",
+   "id": "450db1cb9913f81f",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "7ed3e24653a4e22e",
+   "text": "You can start with a free Http://synergy.xanthusinc.com/~jim/SWOT/SWOT1.htm S.W.O.T. analysis that will identify your IT [[BusinessProcessSystems]] **S**trengths, **W**eaknesses, **O**pportunities and **T**hreats.  We offer this free service because we are convinced that once you see the value we can provide your business you will come back to us to fill your [[InformationTechnologyGaps]]."
+  },
+  {
+   "type": "markdown",
+   "id": "a07d46bbfa5ce337",
+   "text": "====Who we are:"
+  },
+  {
+   "type": "markdown",
+   "id": "a1488edf4189d62b",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "61de53ce516be3cf",
+   "text": "We are total information systems solution providers, we provide highly cost effective solutions integrating best of breed Open Source tools with our clients enterprise using  XML and [[WebServices]] Architecture."
+  },
+  {
+   "type": "markdown",
+   "id": "3993bc59cd4446b2",
+   "text": "Our partners at [http://StratITech.com http://StratITech.com] Medianow||[http://www.medianow.com http://www.medianow.com] can provide the sizzle while we build the guts that together present your enterprise effectively and integrate your business model with the Internet end to end.  Much of our development has been in cooperation with Medianow.  |[http://infovation.com http://infovation.com] brings in knowledge management, financial and business process expertise.  StraiITech focuses on reliable, redundant, secure and mobile systems.  These companies comprise the MIX group, a power team that is anxious to help you solve the most challenging of your business problems."
+  },
+  {
+   "type": "markdown",
+   "id": "a853e8d6617f4ad8",
+   "text": "We have developed world-class software solutions behind the scenes for companies and universities like: * AT"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "XanthusInc",
+    "story": []
+   },
+   "date": 1151876448000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0837111f35f936e9",
+   "item": {
+    "type": "markdown",
+    "id": "0837111f35f936e9",
+    "text": "Visit the official Xanthus Inc homepage at [http://Xanthus.Net http://Xanthus.Net] for official Xanthus information.  Here on [[WikiWorld]] things are more informal and personal.  It is information in the state of becoming."
+   },
+   "date": 1151876448001
+  },
+  {
+   "type": "add",
+   "id": "95f7fc4a3e428d0a",
+   "item": {
+    "type": "markdown",
+    "id": "95f7fc4a3e428d0a",
+    "text": "---"
+   },
+   "after": "0837111f35f936e9",
+   "date": 1151876448002
+  },
+  {
+   "type": "add",
+   "id": "0224e1adedddfcec",
+   "item": {
+    "type": "markdown",
+    "id": "0224e1adedddfcec",
+    "text": "Xanthus email hosting now features [[SpamBlock]]"
+   },
+   "after": "95f7fc4a3e428d0a",
+   "date": 1151876448003
+  },
+  {
+   "type": "add",
+   "id": "b61ab65abad157d1",
+   "item": {
+    "type": "markdown",
+    "id": "b61ab65abad157d1",
+    "text": "---"
+   },
+   "after": "0224e1adedddfcec",
+   "date": 1151876448004
+  },
+  {
+   "type": "add",
+   "id": "346fcf549659fa23",
+   "item": {
+    "type": "markdown",
+    "id": "346fcf549659fa23",
+    "text": "[[XanthusCustomerServiceInfo]]"
+   },
+   "after": "b61ab65abad157d1",
+   "date": 1151876448005
+  },
+  {
+   "type": "add",
+   "id": "42b0c536d45c1be5",
+   "item": {
+    "type": "markdown",
+    "id": "42b0c536d45c1be5",
+    "text": "Xanthus was founded by [http://www.njit.edu http://www.njit.edu] people and the EIES Legacy NJIT."
+   },
+   "after": "346fcf549659fa23",
+   "date": 1151876448006
+  },
+  {
+   "type": "add",
+   "id": "aaa59083c4eb2fcf",
+   "item": {
+    "type": "markdown",
+    "id": "aaa59083c4eb2fcf",
+    "text": "====What we do:"
+   },
+   "after": "42b0c536d45c1be5",
+   "date": 1151876448007
+  },
+  {
+   "type": "add",
+   "id": "cbcbdf516f3f1ed7",
+   "item": {
+    "type": "markdown",
+    "id": "cbcbdf516f3f1ed7",
+    "text": "## =="
+   },
+   "after": "aaa59083c4eb2fcf",
+   "date": 1151876448008
+  },
+  {
+   "type": "add",
+   "id": "fd44c47b7187186c",
+   "item": {
+    "type": "markdown",
+    "id": "fd44c47b7187186c",
+    "text": "*Exceed customer expectations in [[InformationTechnology]] for critical [[BusinessProcessSystems]] in order to improve [[OrganizationalProductivity]]*"
+   },
+   "after": "cbcbdf516f3f1ed7",
+   "date": 1151876448009
+  },
+  {
+   "type": "add",
+   "id": "8119d0cead715908",
+   "item": {
+    "type": "markdown",
+    "id": "8119d0cead715908",
+    "text": "====How we do IT:"
+   },
+   "after": "fd44c47b7187186c",
+   "date": 1151876448010
+  },
+  {
+   "type": "add",
+   "id": "450db1cb9913f81f",
+   "item": {
+    "type": "markdown",
+    "id": "450db1cb9913f81f",
+    "text": "## =="
+   },
+   "after": "8119d0cead715908",
+   "date": 1151876448011
+  },
+  {
+   "type": "add",
+   "id": "7ed3e24653a4e22e",
+   "item": {
+    "type": "markdown",
+    "id": "7ed3e24653a4e22e",
+    "text": "You can start with a free [http://synergy.xanthusinc.com/~jim/SWOT/SWOT1.htm http://synergy.xanthusinc.com/~jim/SWOT/SWOT1.htm] S.W.O.T. analysis that will identify your IT [[BusinessProcessSystems]] **S**trengths, **W**eaknesses, **O**pportunities and **T**hreats.  We offer this free service because we are convinced that once you see the value we can provide your business you will come back to us to fill your [[InformationTechnologyGaps]]."
+   },
+   "after": "450db1cb9913f81f",
+   "date": 1151876448012
+  },
+  {
+   "type": "add",
+   "id": "a07d46bbfa5ce337",
+   "item": {
+    "type": "markdown",
+    "id": "a07d46bbfa5ce337",
+    "text": "====Who we are:"
+   },
+   "after": "7ed3e24653a4e22e",
+   "date": 1151876448013
+  },
+  {
+   "type": "add",
+   "id": "a1488edf4189d62b",
+   "item": {
+    "type": "markdown",
+    "id": "a1488edf4189d62b",
+    "text": "## =="
+   },
+   "after": "a07d46bbfa5ce337",
+   "date": 1151876448014
+  },
+  {
+   "type": "add",
+   "id": "61de53ce516be3cf",
+   "item": {
+    "type": "markdown",
+    "id": "61de53ce516be3cf",
+    "text": "We are total information systems solution providers, we provide highly cost effective solutions integrating best of breed Open Source tools with our clients enterprise using  XML and [[WebServices]] Architecture."
+   },
+   "after": "a1488edf4189d62b",
+   "date": 1151876448015
+  },
+  {
+   "type": "add",
+   "id": "3993bc59cd4446b2",
+   "item": {
+    "type": "markdown",
+    "id": "3993bc59cd4446b2",
+    "text": "Our partners at [http://StratITech.com http://StratITech.com] Medianow||[http://www.medianow.com http://www.medianow.com] can provide the sizzle while we build the guts that together present your enterprise effectively and integrate your business model with the Internet end to end.  Much of our development has been in cooperation with Medianow.  |[http://infovation.com http://infovation.com] brings in knowledge management, financial and business process expertise.  StraiITech focuses on reliable, redundant, secure and mobile systems.  These companies comprise the MIX group, a power team that is anxious to help you solve the most challenging of your business problems."
+   },
+   "after": "61de53ce516be3cf",
+   "date": 1151876448016
+  },
+  {
+   "type": "add",
+   "id": "a853e8d6617f4ad8",
+   "item": {
+    "type": "markdown",
+    "id": "a853e8d6617f4ad8",
+    "text": "We have developed world-class software solutions behind the scenes for companies and universities like: * AT&T - converted annual reports to HTML, implemented site glossary and linking, response forms etc. for att.com * Merrill Lynch - built interface for web database access. *    Union Camp - built human resources and company information intranet *    Sovereign Bank  - built and support Internet affinity banking *    Liberty Travel, GoGo Worldwide vacations - built scalable online vacation booking; retail, wholesale, and affinity. *    New Jersey Institute of Technology - Continuing Professional Education, Distance Learning, Media Services websites. *    University of Dentistry and Medicine of New Jersey - information technology support, UNIX, ColdFusion, Java"
+   },
+   "after": "3993bc59cd4446b2",
+   "date": 1151876448017
+  },
+  {
+   "type": "add",
+   "id": "07bcef868a44e380",
+   "item": {
+    "type": "markdown",
+    "id": "07bcef868a44e380",
+    "text": "Most recently completed sites include:  [http://ibancAtAAA.1stwbd.com http://ibancAtAAA.1stwbd.com] and [http://cpe.njit.edu http://cpe.njit.edu]"
+   },
+   "after": "a853e8d6617f4ad8",
+   "date": 1151876448018
+  },
+  {
+   "type": "add",
+   "id": "13bb8f34ee43d001",
+   "item": {
+    "type": "markdown",
+    "id": "13bb8f34ee43d001",
+    "text": "====Xanthus/MIX developments include:"
+   },
+   "after": "07bcef868a44e380",
+   "date": 1151876448019
+  },
+  {
+   "type": "add",
+   "id": "db5b7d3d41b93e48",
+   "item": {
+    "type": "markdown",
+    "id": "db5b7d3d41b93e48",
+    "text": "## =="
+   },
+   "after": "13bb8f34ee43d001",
+   "date": 1151876448020
+  },
+  {
+   "type": "add",
+   "id": "969e5c07745a09b5",
+   "item": {
+    "type": "markdown",
+    "id": "969e5c07745a09b5",
+    "text": "==== Internet"
+   },
+   "after": "db5b7d3d41b93e48",
+   "date": 1151876448021
+  },
+  {
+   "type": "add",
+   "id": "c041e528a39d7b8d",
+   "item": {
+    "type": "markdown",
+    "id": "c041e528a39d7b8d",
+    "text": "## =="
+   },
+   "after": "969e5c07745a09b5",
+   "date": 1151876448022
+  },
+  {
+   "type": "add",
+   "id": "9fe7712e81677982",
+   "item": {
+    "type": "markdown",
+    "id": "9fe7712e81677982",
+    "text": "- Web sites that enhance your in house systems with another channel for sales, customer support, and customer relationship management\n- Legacy system integration\n- [[BusinessProcessSystems]]\n- Hosting and co-location"
+   },
+   "after": "c041e528a39d7b8d",
+   "date": 1151876448023
+  },
+  {
+   "type": "add",
+   "id": "846d458f9aadb713",
+   "item": {
+    "type": "markdown",
+    "id": "846d458f9aadb713",
+    "text": "====Intranet"
+   },
+   "after": "9fe7712e81677982",
+   "date": 1151876448024
+  },
+  {
+   "type": "add",
+   "id": "84eac9a4a912fba9",
+   "item": {
+    "type": "markdown",
+    "id": "84eac9a4a912fba9",
+    "text": "## =="
+   },
+   "after": "846d458f9aadb713",
+   "date": 1151876448025
+  },
+  {
+   "type": "add",
+   "id": "4c07740b247baf24",
+   "item": {
+    "type": "markdown",
+    "id": "4c07740b247baf24",
+    "text": "- Data and system security\n- reliability and production control\n- Single corporate signon\n- directories and databases\n- email\n- knowledge management\n- BusinessProcessServices"
+   },
+   "after": "84eac9a4a912fba9",
+   "date": 1151876448026
+  },
+  {
+   "type": "add",
+   "id": "e6e6b657289baf4b",
+   "item": {
+    "type": "markdown",
+    "id": "e6e6b657289baf4b",
+    "text": "====Extranet"
+   },
+   "after": "4c07740b247baf24",
+   "date": 1151876448027
+  },
+  {
+   "type": "add",
+   "id": "e50c9874a61a6642",
+   "item": {
+    "type": "markdown",
+    "id": "e50c9874a61a6642",
+    "text": "## =="
+   },
+   "after": "e6e6b657289baf4b",
+   "date": 1151876448028
+  },
+  {
+   "type": "add",
+   "id": "6f570335e63c3f46",
+   "item": {
+    "type": "markdown",
+    "id": "6f570335e63c3f46",
+    "text": "- customer relationship management\n- supply chain integration"
+   },
+   "after": "e50c9874a61a6642",
+   "date": 1151876448029
+  },
+  {
+   "type": "add",
+   "id": "7fe07685cb84409b",
+   "item": {
+    "type": "markdown",
+    "id": "7fe07685cb84409b",
+    "text": "====e-commerce"
+   },
+   "after": "6f570335e63c3f46",
+   "date": 1151876448030
+  },
+  {
+   "type": "add",
+   "id": "53e5ac2fdf419fa1",
+   "item": {
+    "type": "markdown",
+    "id": "53e5ac2fdf419fa1",
+    "text": "## =="
+   },
+   "after": "7fe07685cb84409b",
+   "date": 1151876448031
+  },
+  {
+   "type": "add",
+   "id": "80e08dc0ccbe030f",
+   "item": {
+    "type": "markdown",
+    "id": "80e08dc0ccbe030f",
+    "text": "We are core developers of the open source ecommerce solution [http://OSCommerce.org http://OSCommerce.org] and operate online total ecommece solutions such as [http://www.medianowav.com http://www.medianowav.com] and [http://GotGrit.com http://GotGrit.com].  We also deploy and support Red Hat's Interchange ecommerce solution."
+   },
+   "after": "53e5ac2fdf419fa1",
+   "date": 1151876448032
+  },
+  {
+   "type": "add",
+   "id": "12ac9e27fa82abb7",
+   "item": {
+    "type": "markdown",
+    "id": "12ac9e27fa82abb7",
+    "text": "====on-line vacation booking"
+   },
+   "after": "80e08dc0ccbe030f",
+   "date": 1151876448033
+  },
+  {
+   "type": "add",
+   "id": "849fdf876e330c5c",
+   "item": {
+    "type": "markdown",
+    "id": "849fdf876e330c5c",
+    "text": "## =="
+   },
+   "after": "12ac9e27fa82abb7",
+   "date": 1151876448034
+  },
+  {
+   "type": "add",
+   "id": "94802f1a36e7f6a6",
+   "item": {
+    "type": "markdown",
+    "id": "94802f1a36e7f6a6",
+    "text": "We developed a web booking engine that can save hundreds of dollars by packaging unpublished air fares with hotel rooms and one stop shopping for just about everything else needed for a perfect vacation.  Several other travel companies including Liberty Travel have used the booking engine we developed successfully.  We handled all the on-line travel booking for one of the largest vacation wholesalers in the world for four years until the capabilities were brought in house.  If you are looking for travel industry experience, you are at the right place.  We have scaled our travel systems to support millions of hits daily."
+   },
+   "after": "849fdf876e330c5c",
+   "date": 1151876448035
+  },
+  {
+   "type": "add",
+   "id": "7618a7d938a35280",
+   "item": {
+    "type": "markdown",
+    "id": "7618a7d938a35280",
+    "text": "====Task coordination"
+   },
+   "after": "94802f1a36e7f6a6",
+   "date": 1151876448036
+  },
+  {
+   "type": "add",
+   "id": "4c385f7878e620dd",
+   "item": {
+    "type": "markdown",
+    "id": "4c385f7878e620dd",
+    "text": "## =="
+   },
+   "after": "7618a7d938a35280",
+   "date": 1151876448037
+  },
+  {
+   "type": "add",
+   "id": "a0ca2e45615a5154",
+   "item": {
+    "type": "markdown",
+    "id": "a0ca2e45615a5154",
+    "text": "To coordinate complex projects in travel and banking which involved cooperation of numerous organizations for success, we developed [http://Xtask.Net http://Xtask.Net] and love it and continually improve it. Xtask uses webflow and active email to insure no tasks get lost and that responsibilities are clearly acknowledged and actively reported, and that our customers can get the status of any of their tasks whenever they want. It even does time accounting and supports ISO9000 Quality Assurance reporting."
+   },
+   "after": "4c385f7878e620dd",
+   "date": 1151876448038
+  },
+  {
+   "type": "add",
+   "id": "1d22f7d7671e1849",
+   "item": {
+    "type": "markdown",
+    "id": "1d22f7d7671e1849",
+    "text": "====Virtual communities"
+   },
+   "after": "a0ca2e45615a5154",
+   "date": 1151876448039
+  },
+  {
+   "type": "add",
+   "id": "454a477c259f34b9",
+   "item": {
+    "type": "markdown",
+    "id": "454a477c259f34b9",
+    "text": "## =="
+   },
+   "after": "1d22f7d7671e1849",
+   "date": 1151876448040
+  },
+  {
+   "type": "add",
+   "id": "8236b3c17f62df33",
+   "item": {
+    "type": "markdown",
+    "id": "8236b3c17f62df33",
+    "text": "Our founders have been building email solutions, virtual communities and groupware for over 25 years| ([[EIES Legacy]]). We provided one for our city, [http://TheRealNewark.com http://TheRealNewark.com]  Others include [http://TheRealNFL http://TheRealNFL] [http://WineScoop.com http://WineScoop.com] and [http://InformationPhysics.com http://InformationPhysics.com]"
+   },
+   "after": "454a477c259f34b9",
+   "date": 1151876448041
+  },
+  {
+   "type": "add",
+   "id": "484ec86cf84f5b00",
+   "item": {
+    "type": "markdown",
+    "id": "484ec86cf84f5b00",
+    "text": "====Web marketing"
+   },
+   "after": "8236b3c17f62df33",
+   "date": 1151876448042
+  },
+  {
+   "type": "add",
+   "id": "f3b966f838f3a273",
+   "item": {
+    "type": "markdown",
+    "id": "f3b966f838f3a273",
+    "text": "## =="
+   },
+   "after": "484ec86cf84f5b00",
+   "date": 1151876448043
+  },
+  {
+   "type": "add",
+   "id": "4fd3de149b0f88f2",
+   "item": {
+    "type": "markdown",
+    "id": "4fd3de149b0f88f2",
+    "text": "We provide aggressive web marketing solutions - by using custom web designs fitting your company products and services, positioning your site to attract maximum attention, utilizing search engine strategy and placement, and utilizing innovative web marketing techniques. We offer marketing probes at a relatively low cost that will help you determine your return on investment in web marketing."
+   },
+   "after": "f3b966f838f3a273",
+   "date": 1151876448044
+  },
+  {
+   "type": "add",
+   "id": "74c4bdfb440e551c",
+   "item": {
+    "type": "markdown",
+    "id": "74c4bdfb440e551c",
+    "text": "====Domain registration and Hosting"
+   },
+   "after": "4fd3de149b0f88f2",
+   "date": 1151876448045
+  },
+  {
+   "type": "add",
+   "id": "9795306ccbd0111c",
+   "item": {
+    "type": "markdown",
+    "id": "9795306ccbd0111c",
+    "text": "## =="
+   },
+   "after": "74c4bdfb440e551c",
+   "date": 1151876448046
+  },
+  {
+   "type": "add",
+   "id": "659339a62311caa9",
+   "item": {
+    "type": "markdown",
+    "id": "659339a62311caa9",
+    "text": "We provide domain name registration, yourcompany.com as low as $9.95 per year with first class customer service and the unsurpassed DynaGen domain name finder via [http://TheRealNIC.com http://TheRealNIC.com]  We will match anyone's price for comparable hosting services."
+   },
+   "after": "9795306ccbd0111c",
+   "date": 1151876448047
+  },
+  {
+   "type": "add",
+   "id": "3953a54f5961a7e7",
+   "item": {
+    "type": "markdown",
+    "id": "3953a54f5961a7e7",
+    "text": "====The online Bank with instant loans."
+   },
+   "after": "659339a62311caa9",
+   "date": 1151876448048
+  },
+  {
+   "type": "add",
+   "id": "a3073364fa4b19a4",
+   "item": {
+    "type": "markdown",
+    "id": "a3073364fa4b19a4",
+    "text": "## =="
+   },
+   "after": "3953a54f5961a7e7",
+   "date": 1151876448049
+  },
+  {
+   "type": "add",
+   "id": "6750df5fd294d2ab",
+   "item": {
+    "type": "markdown",
+    "id": "6750df5fd294d2ab",
+    "text": "We developed an on-line banking system for [http://sovereignbank.com http://sovereignbank.com] which includes real time authentication, real time credit checks and real time account origination. We are moving forward in the development of affinity branded banking with more banks like [http://aaanonj.1stwbd.com http://aaanonj.1stwbd.com] and [http://ibancataaa.com http://ibancataaa.com]"
+   },
+   "after": "a3073364fa4b19a4",
+   "date": 1151876448050
+  },
+  {
+   "type": "add",
+   "id": "40a21e29f90bf6fc",
+   "item": {
+    "type": "markdown",
+    "id": "40a21e29f90bf6fc",
+    "text": "====Merchant services"
+   },
+   "after": "6750df5fd294d2ab",
+   "date": 1151876448051
+  },
+  {
+   "type": "add",
+   "id": "c4d27b3ca986fc02",
+   "item": {
+    "type": "markdown",
+    "id": "c4d27b3ca986fc02",
+    "text": "## =="
+   },
+   "after": "40a21e29f90bf6fc",
+   "date": 1151876448052
+  },
+  {
+   "type": "add",
+   "id": "ce795931939c5d2a",
+   "item": {
+    "type": "markdown",
+    "id": "ce795931939c5d2a",
+    "text": "In the merchant account area we are exclusively offering MerchantPlus services including gift and loyalty cards, cash cards, signature capture for small to medium size organizations.  We provide aggregate and summary reporting not available elsewhere including automated Quickbooks download for invoices, payments by card type, transfers, charge backs and fees.   We specialize in multi-lane and multi- location applications.  In addition, we provide technology to support a unique merchant loan program helping merchants manage cash flow by providing loans on expected credit card receipts."
+   },
+   "after": "c4d27b3ca986fc02",
+   "date": 1151876448053
+  },
+  {
+   "type": "add",
+   "id": "99564099b03f2c0b",
+   "item": {
+    "type": "markdown",
+    "id": "99564099b03f2c0b",
+    "text": "Xanthus has also developed a payment processor suite of products, certified with Global Payment Systems, which is a Swiss army knife like tool, that gateway payments between dial up, X.25 frame relay, DSL, Internet and wireless.  It can do authorizations in less than two seconds and do as many in parallel as the volume demands.  It beats dial up by far and can use an existing Internet link eliminating the need for separate phone lines.  It also handles the management and automation recurring payments.  It may be integrated with application via XML and web services."
+   },
+   "after": "ce795931939c5d2a",
+   "date": 1151876448054
+  },
+  {
+   "type": "add",
+   "id": "cdb49132c0a1d8d6",
+   "item": {
+    "type": "markdown",
+    "id": "cdb49132c0a1d8d6",
+    "text": "- NetAuthorize - process credit cards on your website without dial up or customers leaving your website.\n- Joxy - puts your legacy card processing systems on your local LAN, WAN or securely on the Internet.\n- Joust - There is no faster charge.  Single stream card processing as fast as 2 seconds per transaction.\n- Stampede - handles unlimited parallel streams to handle any processing load.  A must if you are planning on success.\n- Aggregate and custom reporting - to get all the information you need, and get in just one place.\n- Quickbooks integration - download sales, payment and fund transfer records in Quickbooks interchange formats.\n- ecommerce integration - integrate online processing seamlessly with your business."
+   },
+   "after": "99564099b03f2c0b",
+   "date": 1151876448055
+  },
+  {
+   "type": "add",
+   "id": "af3ec8f93ccb2262",
+   "item": {
+    "type": "markdown",
+    "id": "af3ec8f93ccb2262",
+    "text": "==== Educational systems"
+   },
+   "after": "cdb49132c0a1d8d6",
+   "date": 1151876448056
+  },
+  {
+   "type": "add",
+   "id": "1afe7ac413cd1ccb",
+   "item": {
+    "type": "markdown",
+    "id": "1afe7ac413cd1ccb",
+    "text": "## =="
+   },
+   "after": "af3ec8f93ccb2262",
+   "date": 1151876448057
+  },
+  {
+   "type": "add",
+   "id": "755a365aa0906c7c",
+   "item": {
+    "type": "markdown",
+    "id": "755a365aa0906c7c",
+    "text": "In addition, we are building on a history of virtual classroom development building on-line services for Media Services, Distance Learning and Continuing Professional Education for New Jersey Institute of Technology, [http://www.njit.edu http://www.njit.edu] . We are building on a history of successful software systems.  Xanthus also provides information technology support services to [http://umdnj.edu http://umdnj.edu]"
+   },
+   "after": "1afe7ac413cd1ccb",
+   "date": 1151876448058
+  },
+  {
+   "type": "add",
+   "id": "514f03afee37e493",
+   "item": {
+    "type": "markdown",
+    "id": "514f03afee37e493",
+    "text": "====Our process"
+   },
+   "after": "755a365aa0906c7c",
+   "date": 1151876448059
+  },
+  {
+   "type": "add",
+   "id": "24c005831084f048",
+   "item": {
+    "type": "markdown",
+    "id": "24c005831084f048",
+    "text": "## =="
+   },
+   "after": "514f03afee37e493",
+   "date": 1151876448060
+  },
+  {
+   "type": "add",
+   "id": "860afd7a96c7df8a",
+   "item": {
+    "type": "markdown",
+    "id": "860afd7a96c7df8a",
+    "text": "Xanthus develops solutions and solves problems related to applications for e-commerce and the web. We use a careful process of analysis and evaluation to select and propose the solution that best addresses the needs, budget and time frame of our client. Xanthus is a total solutions provider, from domain registration and web hosting, to IT outsourcing and Web Services Architecture Integration."
+   },
+   "after": "24c005831084f048",
+   "date": 1151876448061
+  },
+  {
+   "type": "add",
+   "id": "32384fdaf7efd7bc",
+   "item": {
+    "type": "markdown",
+    "id": "32384fdaf7efd7bc",
+    "text": "Today's web applications are still bound to the same basic rules that were applied when web programming was developed years ago, effective web sites are built on principles that focus on the user. It is of the utmost importance to meet and exceed the expectations of the people who visit your site. Stunning graphics may bring them in, but relevant content that is easy to navigate and up-to-date keeps them coming back. Xanthus knows how to build a site that will impress your clients and prospective customers."
+   },
+   "after": "860afd7a96c7df8a",
+   "date": 1151876448062
+  },
+  {
+   "type": "add",
+   "id": "c9ecff65d578c29b",
+   "item": {
+    "type": "markdown",
+    "id": "c9ecff65d578c29b",
+    "text": "====OUR EXPERTISE"
+   },
+   "after": "32384fdaf7efd7bc",
+   "date": 1151876448063
+  },
+  {
+   "type": "add",
+   "id": "b0addfc1cfdc9e9a",
+   "item": {
+    "type": "markdown",
+    "id": "b0addfc1cfdc9e9a",
+    "text": "## =="
+   },
+   "after": "c9ecff65d578c29b",
+   "date": 1151876448064
+  },
+  {
+   "type": "add",
+   "id": "ee112281403b29ca",
+   "item": {
+    "type": "markdown",
+    "id": "ee112281403b29ca",
+    "text": "Since 1975, Xanthus staff has been involved in research and development of groupware and virtual communities. We have been involved with the World Wide Web development community since its inception. We specialize in creating solutions that allow businesses to make effective use of today's technologies to integrate the web with their current legacy/historical business processes. Xanthus principals have over 50 years experience specializing in solving difficult and challenging technical problems."
+   },
+   "after": "b0addfc1cfdc9e9a",
+   "date": 1151876448065
+  },
+  {
+   "type": "add",
+   "id": "31808cb2542292cf",
+   "item": {
+    "type": "markdown",
+    "id": "31808cb2542292cf",
+    "text": "- We build technology to solve problems that have never been solved before.\n- We developed core technology that powers a branded travel site for use at both the retail and wholesale level.\n- We provide the only fully automated bank account and instant loan origination service on the web.\n- We develop template engines for content management.\n- We build secure web sites that work for you and your customer.\n- Xanthus has the expertise and imagination to assist your firm in integrating the web to your current business processes.\n- We employ [[ExtremeProgramming]] for fast top quality results."
+   },
+   "after": "ee112281403b29ca",
+   "date": 1151876448066
+  },
+  {
+   "type": "add",
+   "id": "e2bf56fc2c48c560",
+   "item": {
+    "type": "markdown",
+    "id": "e2bf56fc2c48c560",
+    "text": "====CORE SKILL SETS"
+   },
+   "after": "31808cb2542292cf",
+   "date": 1151876448067
+  },
+  {
+   "type": "add",
+   "id": "9f5219b5f98356db",
+   "item": {
+    "type": "markdown",
+    "id": "9f5219b5f98356db",
+    "text": "## =="
+   },
+   "after": "e2bf56fc2c48c560",
+   "date": 1151876448068
+  },
+  {
+   "type": "add",
+   "id": "f9ba0a191d6a5b1d",
+   "item": {
+    "type": "markdown",
+    "id": "f9ba0a191d6a5b1d",
+    "text": "Many companies build websites, but few can call upon the range of technologies and techniques that we can.  Xanthus can fill your [[InformationTechnologyGaps]]."
+   },
+   "after": "9f5219b5f98356db",
+   "date": 1151876448069
+  },
+  {
+   "type": "add",
+   "id": "de2f96c7ce258a23",
+   "item": {
+    "type": "markdown",
+    "id": "de2f96c7ce258a23",
+    "text": "Pricing depends on the skills required. Our immediate skill sets include: C, C++, Cobol, SmallTalk, Java, Java Beans, J2EE, JavaScript, HTML, Real Media, DHTML, Flash, CGI, Cold Fusion, ASP, Perl, PHP, XML XTML, CSS, XSLT, SOAP, WSDL, WSFL, SQL, SMTP, LDAP, IMAP, POP, HTTP, Semantic Web, Web Services, Open Source integration, legacy systems interface, database development and performance tuning, networking/internetworking, systems security, systems analysis and usability studies."
+   },
+   "after": "f9ba0a191d6a5b1d",
+   "date": 1151876448070
+  },
+  {
+   "type": "add",
+   "id": "29f94469464fba1b",
+   "item": {
+    "type": "markdown",
+    "id": "29f94469464fba1b",
+    "text": "If you don’t see your particular needs in the above list, let us know, we have a network of dozens of professionals with whom we have a proven track record of successful projects to meet virtually any information technology related need. We also have some pre-packaged software that is available to be licensed. Licensed software is often better and cheaper to deal with, and customization of the packages are always possible."
+   },
+   "after": "de2f96c7ce258a23",
+   "date": 1151876448071
+  },
+  {
+   "type": "add",
+   "id": "d5f24dc89251df3e",
+   "item": {
+    "type": "markdown",
+    "id": "d5f24dc89251df3e",
+    "text": "Xanthus does IT| ([[InformationTechnology]])===="
+   },
+   "after": "29f94469464fba1b",
+   "date": 1151876448072
+  },
+  {
+   "type": "add",
+   "id": "17aafc4a5d4013e9",
+   "item": {
+    "type": "markdown",
+    "id": "17aafc4a5d4013e9",
+    "text": "## =="
+   },
+   "after": "d5f24dc89251df3e",
+   "date": 1151876448073
+  },
+  {
+   "type": "add",
+   "id": "a5025c82daa7fefa",
+   "item": {
+    "type": "markdown",
+    "id": "a5025c82daa7fefa",
+    "text": "---"
+   },
+   "after": "17aafc4a5d4013e9",
+   "date": 1151876448074
+  },
+  {
+   "type": "add",
+   "id": "db2247a6c67250b9",
+   "item": {
+    "type": "markdown",
+    "id": "db2247a6c67250b9",
+    "text": "[[CrossLinks]]"
+   },
+   "after": "a5025c82daa7fefa",
+   "date": 1151876448075
+  },
+  {
+   "type": "edit",
+   "id": "42b0c536d45c1be5",
+   "item": {
+    "type": "markdown",
+    "id": "42b0c536d45c1be5",
+    "text": "Xanthus was founded by Http://www.njit.edu people and the EIES Legacy NJIT."
+   },
+   "date": 1168304487000,
+   "author": "86.141.133.109",
+   "summary": "/* Task coordination */"
+  },
+  {
+   "type": "edit",
+   "id": "7ed3e24653a4e22e",
+   "item": {
+    "type": "markdown",
+    "id": "7ed3e24653a4e22e",
+    "text": "You can start with a free Http://synergy.xanthusinc.com/~jim/SWOT/SWOT1.htm S.W.O.T. analysis that will identify your IT [[BusinessProcessSystems]] **S**trengths, **W**eaknesses, **O**pportunities and **T**hreats.  We offer this free service because we are convinced that once you see the value we can provide your business you will come back to us to fill your [[InformationTechnologyGaps]]."
+   },
+   "date": 1168304487001
+  },
+  {
+   "type": "add",
+   "id": "9b2964a8add63581",
+   "item": {
+    "type": "markdown",
+    "id": "9b2964a8add63581",
+    "text": "Great news !!"
+   },
+   "after": "a0ca2e45615a5154",
+   "date": 1168304487002
+  },
+  {
+   "type": "edit",
+   "id": "a853e8d6617f4ad8",
+   "item": {
+    "type": "markdown",
+    "id": "a853e8d6617f4ad8",
+    "text": "We have developed world-class software solutions behind the scenes for companies and universities like: * AT"
+   },
+   "date": 1176223264000,
+   "author": "220.121.236.114"
+  },
+  {
+   "type": "remove",
+   "id": "07bcef868a44e380",
+   "date": 1176223264001
+  },
+  {
+   "type": "remove",
+   "id": "13bb8f34ee43d001",
+   "date": 1176223264002
+  },
+  {
+   "type": "remove",
+   "id": "db5b7d3d41b93e48",
+   "date": 1176223264003
+  },
+  {
+   "type": "remove",
+   "id": "969e5c07745a09b5",
+   "date": 1176223264004
+  },
+  {
+   "type": "remove",
+   "id": "c041e528a39d7b8d",
+   "date": 1176223264005
+  },
+  {
+   "type": "remove",
+   "id": "9fe7712e81677982",
+   "date": 1176223264006
+  },
+  {
+   "type": "remove",
+   "id": "846d458f9aadb713",
+   "date": 1176223264007
+  },
+  {
+   "type": "remove",
+   "id": "84eac9a4a912fba9",
+   "date": 1176223264008
+  },
+  {
+   "type": "remove",
+   "id": "4c07740b247baf24",
+   "date": 1176223264009
+  },
+  {
+   "type": "remove",
+   "id": "e6e6b657289baf4b",
+   "date": 1176223264010
+  },
+  {
+   "type": "remove",
+   "id": "e50c9874a61a6642",
+   "date": 1176223264011
+  },
+  {
+   "type": "remove",
+   "id": "6f570335e63c3f46",
+   "date": 1176223264012
+  },
+  {
+   "type": "remove",
+   "id": "7fe07685cb84409b",
+   "date": 1176223264013
+  },
+  {
+   "type": "remove",
+   "id": "53e5ac2fdf419fa1",
+   "date": 1176223264014
+  },
+  {
+   "type": "remove",
+   "id": "80e08dc0ccbe030f",
+   "date": 1176223264015
+  },
+  {
+   "type": "remove",
+   "id": "12ac9e27fa82abb7",
+   "date": 1176223264016
+  },
+  {
+   "type": "remove",
+   "id": "849fdf876e330c5c",
+   "date": 1176223264017
+  },
+  {
+   "type": "remove",
+   "id": "94802f1a36e7f6a6",
+   "date": 1176223264018
+  },
+  {
+   "type": "remove",
+   "id": "7618a7d938a35280",
+   "date": 1176223264019
+  },
+  {
+   "type": "remove",
+   "id": "4c385f7878e620dd",
+   "date": 1176223264020
+  },
+  {
+   "type": "remove",
+   "id": "a0ca2e45615a5154",
+   "date": 1176223264021
+  },
+  {
+   "type": "remove",
+   "id": "9b2964a8add63581",
+   "date": 1176223264022
+  },
+  {
+   "type": "remove",
+   "id": "1d22f7d7671e1849",
+   "date": 1176223264023
+  },
+  {
+   "type": "remove",
+   "id": "454a477c259f34b9",
+   "date": 1176223264024
+  },
+  {
+   "type": "remove",
+   "id": "8236b3c17f62df33",
+   "date": 1176223264025
+  },
+  {
+   "type": "remove",
+   "id": "484ec86cf84f5b00",
+   "date": 1176223264026
+  },
+  {
+   "type": "remove",
+   "id": "f3b966f838f3a273",
+   "date": 1176223264027
+  },
+  {
+   "type": "remove",
+   "id": "4fd3de149b0f88f2",
+   "date": 1176223264028
+  },
+  {
+   "type": "remove",
+   "id": "74c4bdfb440e551c",
+   "date": 1176223264029
+  },
+  {
+   "type": "remove",
+   "id": "9795306ccbd0111c",
+   "date": 1176223264030
+  },
+  {
+   "type": "remove",
+   "id": "659339a62311caa9",
+   "date": 1176223264031
+  },
+  {
+   "type": "remove",
+   "id": "3953a54f5961a7e7",
+   "date": 1176223264032
+  },
+  {
+   "type": "remove",
+   "id": "a3073364fa4b19a4",
+   "date": 1176223264033
+  },
+  {
+   "type": "remove",
+   "id": "6750df5fd294d2ab",
+   "date": 1176223264034
+  },
+  {
+   "type": "remove",
+   "id": "40a21e29f90bf6fc",
+   "date": 1176223264035
+  },
+  {
+   "type": "remove",
+   "id": "c4d27b3ca986fc02",
+   "date": 1176223264036
+  },
+  {
+   "type": "remove",
+   "id": "ce795931939c5d2a",
+   "date": 1176223264037
+  },
+  {
+   "type": "remove",
+   "id": "99564099b03f2c0b",
+   "date": 1176223264038
+  },
+  {
+   "type": "remove",
+   "id": "cdb49132c0a1d8d6",
+   "date": 1176223264039
+  },
+  {
+   "type": "remove",
+   "id": "af3ec8f93ccb2262",
+   "date": 1176223264040
+  },
+  {
+   "type": "remove",
+   "id": "1afe7ac413cd1ccb",
+   "date": 1176223264041
+  },
+  {
+   "type": "remove",
+   "id": "755a365aa0906c7c",
+   "date": 1176223264042
+  },
+  {
+   "type": "remove",
+   "id": "514f03afee37e493",
+   "date": 1176223264043
+  },
+  {
+   "type": "remove",
+   "id": "24c005831084f048",
+   "date": 1176223264044
+  },
+  {
+   "type": "remove",
+   "id": "860afd7a96c7df8a",
+   "date": 1176223264045
+  },
+  {
+   "type": "remove",
+   "id": "32384fdaf7efd7bc",
+   "date": 1176223264046
+  },
+  {
+   "type": "remove",
+   "id": "c9ecff65d578c29b",
+   "date": 1176223264047
+  },
+  {
+   "type": "remove",
+   "id": "b0addfc1cfdc9e9a",
+   "date": 1176223264048
+  },
+  {
+   "type": "remove",
+   "id": "ee112281403b29ca",
+   "date": 1176223264049
+  },
+  {
+   "type": "remove",
+   "id": "31808cb2542292cf",
+   "date": 1176223264050
+  },
+  {
+   "type": "remove",
+   "id": "e2bf56fc2c48c560",
+   "date": 1176223264051
+  },
+  {
+   "type": "remove",
+   "id": "9f5219b5f98356db",
+   "date": 1176223264052
+  },
+  {
+   "type": "remove",
+   "id": "f9ba0a191d6a5b1d",
+   "date": 1176223264053
+  },
+  {
+   "type": "remove",
+   "id": "de2f96c7ce258a23",
+   "date": 1176223264054
+  },
+  {
+   "type": "remove",
+   "id": "29f94469464fba1b",
+   "date": 1176223264055
+  },
+  {
+   "type": "remove",
+   "id": "d5f24dc89251df3e",
+   "date": 1176223264056
+  },
+  {
+   "type": "remove",
+   "id": "17aafc4a5d4013e9",
+   "date": 1176223264057
+  },
+  {
+   "type": "remove",
+   "id": "a5025c82daa7fefa",
+   "date": 1176223264058
+  },
+  {
+   "type": "remove",
+   "id": "db2247a6c67250b9",
+   "date": 1176223264059
+  }
+ ]
+}

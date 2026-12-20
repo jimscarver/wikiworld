@@ -1,0 +1,64 @@
+{
+ "title": "AnewGoIncCEO",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b0d3d78b17ab4b6d",
+   "text": "[[AnewGoInc]] Chief Executice Officer"
+  },
+  {
+   "type": "markdown",
+   "id": "b824fbb64f1195f1",
+   "text": "Responsibilities:"
+  },
+  {
+   "type": "markdown",
+   "id": "0d9f4028a9d37cc7",
+   "text": "Candidates: [[AnewGo]] ([[PhillipBannigan]])(votes: KenSchry 2003-05-12, [[JimScarver]] 2003-05-12, your name here) *You going to vote for yourself? :) *** Why Not? Shows you at least have confidence that you think you can do the job. ;) ****No, I was asking [[PhillipBannigan]]. He put his name without putting his own. Wasn't a literal question. ***'***Interesting Question. It is an ethical question. One view is that it is a vote of self confindence, but in the question of a deciding vote it becomes corruption. It may be interesting to consider a [[AnewGoConflictOfInterest]] Act. Which may outlaw voting for oneself, on the grounds that it is unethical - [[PhillipBannigan]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoIncCEO",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "b0d3d78b17ab4b6d",
+   "item": {
+    "type": "markdown",
+    "id": "b0d3d78b17ab4b6d",
+    "text": "[[AnewGoInc]] Chief Executice Officer"
+   },
+   "date": 1151876418001
+  },
+  {
+   "type": "add",
+   "id": "b824fbb64f1195f1",
+   "item": {
+    "type": "markdown",
+    "id": "b824fbb64f1195f1",
+    "text": "Responsibilities:"
+   },
+   "after": "b0d3d78b17ab4b6d",
+   "date": 1151876418002
+  },
+  {
+   "type": "add",
+   "id": "0d9f4028a9d37cc7",
+   "item": {
+    "type": "markdown",
+    "id": "0d9f4028a9d37cc7",
+    "text": "Candidates: [[AnewGo]] ([[PhillipBannigan]])(votes: KenSchry 2003-05-12, [[JimScarver]] 2003-05-12, your name here) *You going to vote for yourself? :) *** Why Not? Shows you at least have confidence that you think you can do the job. ;) ****No, I was asking [[PhillipBannigan]]. He put his name without putting his own. Wasn't a literal question. ***'***Interesting Question. It is an ethical question. One view is that it is a vote of self confindence, but in the question of a deciding vote it becomes corruption. It may be interesting to consider a [[AnewGoConflictOfInterest]] Act. Which may outlaw voting for oneself, on the grounds that it is unethical - [[PhillipBannigan]]"
+   },
+   "after": "b824fbb64f1195f1",
+   "date": 1151876418003
+  }
+ ]
+}

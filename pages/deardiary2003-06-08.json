@@ -1,0 +1,307 @@
+{
+ "title": "DearDiary.2003-06-08",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "30a2dfe7236af374",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "b24b9378b06d3fc9",
+   "text": "My son left this cool message on wikiWorld [[HomePage]]"
+  },
+  {
+   "type": "markdown",
+   "id": "a37c5846de8901a1",
+   "text": "Happy Father's Day [[JimScarver]] * For Giving freely of all the knowledge, money and wisdom you have ever earned. * for sharing your love of nature with us. * for leaving all the doors of opportunity and possibility OPEN. * for allowing us to make our mistakes. * for trumpeting our successes. * for loving unconditionally. * for dedicating your life to the greater good. Happy Father's Day! from [[JamesJr]]"
+  },
+  {
+   "type": "markdown",
+   "id": "96864e1d2440ad4b",
+   "text": "-To the friend who has dedicated his life to defeating Entropy, Happy Father's Day -KenSchry"
+  },
+  {
+   "type": "markdown",
+   "id": "341b78b7790de73f",
+   "text": "I'll add pics as soon a my son-in-law mike posts them, I has a **GREAT** fathers day sailing, hiking, swimming.... The message from [[JamesJr]] was the icing on the cake."
+  },
+  {
+   "type": "markdown",
+   "id": "f6707f91f32e68d5",
+   "text": "Guess the following can come off [[HomePage]] also....."
+  },
+  {
+   "type": "markdown",
+   "id": "37d0b51112b4de26",
+   "text": "Use 1002 of duct tape, Homeland Security|!"
+  },
+  {
+   "type": "markdown",
+   "id": "4896575dd903d761",
+   "text": "Latest kindred spirit found on the web (featured link of the moment): [http://www.highintelligence.com/ http://www.highintelligence.com/]"
+  },
+  {
+   "type": "markdown",
+   "id": "1c6777a19ae5329f",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2003-06-08",
+    "story": []
+   },
+   "date": 1151876424000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "30a2dfe7236af374",
+   "item": {
+    "type": "markdown",
+    "id": "30a2dfe7236af374",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876424001
+  },
+  {
+   "type": "add",
+   "id": "b24b9378b06d3fc9",
+   "item": {
+    "type": "markdown",
+    "id": "b24b9378b06d3fc9",
+    "text": "My son left this cool message on wikiWorld [[HomePage]]"
+   },
+   "after": "30a2dfe7236af374",
+   "date": 1151876424002
+  },
+  {
+   "type": "add",
+   "id": "a37c5846de8901a1",
+   "item": {
+    "type": "markdown",
+    "id": "a37c5846de8901a1",
+    "text": "===Happy Father's Day [[JimScarver]]"
+   },
+   "after": "b24b9378b06d3fc9",
+   "date": 1151876424003
+  },
+  {
+   "type": "add",
+   "id": "96864e1d2440ad4b",
+   "item": {
+    "type": "markdown",
+    "id": "96864e1d2440ad4b",
+    "text": "## ="
+   },
+   "after": "a37c5846de8901a1",
+   "date": 1151876424004
+  },
+  {
+   "type": "add",
+   "id": "850f39970ca234b2",
+   "item": {
+    "type": "markdown",
+    "id": "850f39970ca234b2",
+    "text": "- For Giving freely of all the knowledge, money and wisdom you have ever earned.\n- for sharing your love of nature with us.\n- for leaving all the doors of opportunity and possibility OPEN.\n- for allowing us to make our mistakes.\n- for trumpeting our successes.\n- for loving unconditionally.\n- for dedicating your life to the greater good."
+   },
+   "after": "96864e1d2440ad4b",
+   "date": 1151876424005
+  },
+  {
+   "type": "add",
+   "id": "5b76aa52f0fb61c3",
+   "item": {
+    "type": "markdown",
+    "id": "5b76aa52f0fb61c3",
+    "text": "====Happy Father's Day! from [[JamesJr]]"
+   },
+   "after": "850f39970ca234b2",
+   "date": 1151876424006
+  },
+  {
+   "type": "add",
+   "id": "c0541ad3b7f69d14",
+   "item": {
+    "type": "markdown",
+    "id": "c0541ad3b7f69d14",
+    "text": "## =="
+   },
+   "after": "5b76aa52f0fb61c3",
+   "date": 1151876424007
+  },
+  {
+   "type": "add",
+   "id": "5e0c1c2a8e91c67b",
+   "item": {
+    "type": "markdown",
+    "id": "5e0c1c2a8e91c67b",
+    "text": "-To the friend who has dedicated his life to defeating Entropy, Happy Father's Day==== -KenSchry"
+   },
+   "after": "c0541ad3b7f69d14",
+   "date": 1151876424008
+  },
+  {
+   "type": "add",
+   "id": "95b844770f8e9092",
+   "item": {
+    "type": "markdown",
+    "id": "95b844770f8e9092",
+    "text": "## =="
+   },
+   "after": "5e0c1c2a8e91c67b",
+   "date": 1151876424009
+  },
+  {
+   "type": "add",
+   "id": "341b78b7790de73f",
+   "item": {
+    "type": "markdown",
+    "id": "341b78b7790de73f",
+    "text": "I'll add pics as soon a my son-in-law mike posts them, I has a **GREAT** fathers day sailing, hiking, swimming.... The message from [[JamesJr]] was the icing on the cake."
+   },
+   "after": "95b844770f8e9092",
+   "date": 1151876424010
+  },
+  {
+   "type": "add",
+   "id": "f6707f91f32e68d5",
+   "item": {
+    "type": "markdown",
+    "id": "f6707f91f32e68d5",
+    "text": "Guess the following can come off [[HomePage]] also....."
+   },
+   "after": "341b78b7790de73f",
+   "date": 1151876424011
+  },
+  {
+   "type": "add",
+   "id": "37d0b51112b4de26",
+   "item": {
+    "type": "markdown",
+    "id": "37d0b51112b4de26",
+    "text": "====Use 1002 of duct tape, Homeland Security|!"
+   },
+   "after": "f6707f91f32e68d5",
+   "date": 1151876424012
+  },
+  {
+   "type": "add",
+   "id": "4896575dd903d761",
+   "item": {
+    "type": "markdown",
+    "id": "4896575dd903d761",
+    "text": "## =="
+   },
+   "after": "37d0b51112b4de26",
+   "date": 1151876424013
+  },
+  {
+   "type": "add",
+   "id": "1c6777a19ae5329f",
+   "item": {
+    "type": "markdown",
+    "id": "1c6777a19ae5329f",
+    "text": "====Latest kindred spirit found on the web (featured link of the moment): [http://www.highintelligence.com/ http://www.highintelligence.com/]"
+   },
+   "after": "4896575dd903d761",
+   "date": 1151876424014
+  },
+  {
+   "type": "add",
+   "id": "9a9c2b44ef5d11a6",
+   "item": {
+    "type": "markdown",
+    "id": "9a9c2b44ef5d11a6",
+    "text": "## =="
+   },
+   "after": "1c6777a19ae5329f",
+   "date": 1151876424015
+  },
+  {
+   "type": "edit",
+   "id": "a37c5846de8901a1",
+   "item": {
+    "type": "markdown",
+    "id": "a37c5846de8901a1",
+    "text": "Happy Father's Day [[JimScarver]] * For Giving freely of all the knowledge, money and wisdom you have ever earned. * for sharing your love of nature with us. * for leaving all the doors of opportunity and possibility OPEN. * for allowing us to make our mistakes. * for trumpeting our successes. * for loving unconditionally. * for dedicating your life to the greater good. Happy Father's Day! from [[JamesJr]]"
+   },
+   "date": 1151973120000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "96864e1d2440ad4b",
+   "item": {
+    "type": "markdown",
+    "id": "96864e1d2440ad4b",
+    "text": "-To the friend who has dedicated his life to defeating Entropy, Happy Father's Day -KenSchry"
+   },
+   "date": 1151973120001
+  },
+  {
+   "type": "remove",
+   "id": "850f39970ca234b2",
+   "date": 1151973120002
+  },
+  {
+   "type": "remove",
+   "id": "5b76aa52f0fb61c3",
+   "date": 1151973120003
+  },
+  {
+   "type": "remove",
+   "id": "c0541ad3b7f69d14",
+   "date": 1151973120004
+  },
+  {
+   "type": "remove",
+   "id": "5e0c1c2a8e91c67b",
+   "date": 1151973120005
+  },
+  {
+   "type": "remove",
+   "id": "95b844770f8e9092",
+   "date": 1151973120006
+  },
+  {
+   "type": "edit",
+   "id": "37d0b51112b4de26",
+   "item": {
+    "type": "markdown",
+    "id": "37d0b51112b4de26",
+    "text": "Use 1002 of duct tape, Homeland Security|!"
+   },
+   "date": 1151973120007
+  },
+  {
+   "type": "edit",
+   "id": "4896575dd903d761",
+   "item": {
+    "type": "markdown",
+    "id": "4896575dd903d761",
+    "text": "Latest kindred spirit found on the web (featured link of the moment): [http://www.highintelligence.com/ http://www.highintelligence.com/]"
+   },
+   "date": 1151973120008
+  },
+  {
+   "type": "edit",
+   "id": "1c6777a19ae5329f",
+   "item": {
+    "type": "markdown",
+    "id": "1c6777a19ae5329f",
+    "text": "Categories: DearDiary"
+   },
+   "date": 1151973120009
+  },
+  {
+   "type": "remove",
+   "id": "9a9c2b44ef5d11a6",
+   "date": 1151973120010
+  }
+ ]
+}

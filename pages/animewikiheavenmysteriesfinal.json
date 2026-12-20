@@ -1,0 +1,96 @@
+{
+ "title": "AnimeWikiHeavenMysteriesFinal",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c471a7ae7b5f143e",
+   "text": "You wake up. Crap====="
+  },
+  {
+   "type": "markdown",
+   "id": "bd15d99257e704df",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "3397eed841c7f566",
+   "text": "It was all a dream. There was no death, no adventure, no Water purification tablets, and no stupid Bullitin Board."
+  },
+  {
+   "type": "markdown",
+   "id": "fb990dc6cc42f257",
+   "text": "Oh Well. It was a good Dream. Time to get up to reality."
+  },
+  {
+   "type": "markdown",
+   "id": "be8d76174f1cafac",
+   "text": "The End."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiHeavenMysteriesFinal",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c471a7ae7b5f143e",
+   "item": {
+    "type": "markdown",
+    "id": "c471a7ae7b5f143e",
+    "text": "You wake up. Crap====="
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "bd15d99257e704df",
+   "item": {
+    "type": "markdown",
+    "id": "bd15d99257e704df",
+    "text": "## ="
+   },
+   "after": "c471a7ae7b5f143e",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "3397eed841c7f566",
+   "item": {
+    "type": "markdown",
+    "id": "3397eed841c7f566",
+    "text": "It was all a dream. There was no death, no adventure, no Water purification tablets, and no stupid Bullitin Board."
+   },
+   "after": "bd15d99257e704df",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "fb990dc6cc42f257",
+   "item": {
+    "type": "markdown",
+    "id": "fb990dc6cc42f257",
+    "text": "Oh Well. It was a good Dream. Time to get up to reality."
+   },
+   "after": "3397eed841c7f566",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "be8d76174f1cafac",
+   "item": {
+    "type": "markdown",
+    "id": "be8d76174f1cafac",
+    "text": "The End."
+   },
+   "after": "fb990dc6cc42f257",
+   "date": 1151876419005
+  }
+ ]
+}

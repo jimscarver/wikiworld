@@ -1,0 +1,256 @@
+{
+ "title": "PayPal",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "21032ea071005833",
+   "text": "Did you know you can send money online with [[PayPal]]?"
+  },
+  {
+   "type": "markdown",
+   "id": "bdb8632aa4780bd6",
+   "text": "[[PayPal]] lets you send money safely and securely to anyone with an email address. You can settle restaurant tabs with colleagues, pay friends for movie tickets, or buy a baseball card at an online auction. You can also send personalized money requests to your friends for a group event or party."
+  },
+  {
+   "type": "markdown",
+   "id": "1ab739aaa9ccd3e8",
+   "text": "[[PayPal]], the world's #1 online payment service, is accepted on over 3 million eBay(TM) auctions and by thousands of online shops. Over 20 million people in 38 countries worldwide use [[PayPal]]."
+  },
+  {
+   "type": "markdown",
+   "id": "c0bd086a3c7b3044",
+   "text": "Signing up for [[PayPal]] is easy.  It takes two minutes, and you'll even get $5 when you complete [[PayPal]]'s new account bonus requirements. To learn more, or get started, visit [[PayPal]]'s website at:"
+  },
+  {
+   "type": "markdown",
+   "id": "53165d4f27fd5ca2",
+   "text": "[https://www.paypal.com/refer/pal=jwhitesc%40hotmail.com https://www.paypal.com/refer/pal=jwhitesc%40hotmail.com] Click here to sign up."
+  },
+  {
+   "type": "markdown",
+   "id": "c82b9b2a3bd6279b",
+   "text": "(this helps support [[JeffAndErin]]'s GPS fund)"
+  },
+  {
+   "type": "markdown",
+   "id": "cbb5f1f86a8be203",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "25ee45cb2e3ff683",
+   "text": "I'd rather just send Jeff $5 cash in the mail, or a money order. I've had too many friends and associates get continually screwed by [[PayPal]]. I'd never support them in any fashion I am not forced to. Not many companies are further down on my lists. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "1ecbfc428a1c801f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "72e0026eddd42760",
+   "text": "We offer merchant services but often can't underwrite card processing for internet startups.  The monthly fees are are a hardship for startups.  In addition we sometimes require an escrow deposit against high risk accounts. [[PayPal]] allows anyone with a bank account to accept cerdit cards and echecks.  In addition, it provides safty to the shopper in that they do not need to give any credit card information to vendors that accept paypal.  It is just about the safest way to shop. It enables business on the internet for the little guy.  There are really no alternatives with the services and safety paypal offers with no monthly fees."
+  },
+  {
+   "type": "markdown",
+   "id": "4503ae67bebc3178",
+   "text": "I don't like giving personal information to sites such as paypal, but it is better to give it in one place than everyplace. I like having the chioce to use paypal at shops and will use it just to save rekeying all my info, i can uderstand that other like to choice to not use it but many businesses or individuals can't justify a real merchant account. ProPay is an option, without the security benefits however."
+  },
+  {
+   "type": "markdown",
+   "id": "07a75ec54e6d9d73",
+   "text": "The downside of any credit card provcessing is that your money is withheld when there is a dispute. I don't know if it is worse with [[PayPal]]. Many people I know use [[PayPal]] and like it.  -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "67490298ebadcce8",
+   "text": "[https://www.paypal.com/refer/pal=jwhitesc%40hotmail.com https://www.paypal.com/refer/pal=jwhitesc%40hotmail.com] Click here to sign up."
+  },
+  {
+   "type": "markdown",
+   "id": "5401c0874728d112",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "14856d07881602d7",
+   "text": "So how goes the GPS fund?"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PayPal",
+    "story": []
+   },
+   "date": 1151876436000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "21032ea071005833",
+   "item": {
+    "type": "markdown",
+    "id": "21032ea071005833",
+    "text": "Did you know you can send money online with [[PayPal]]?"
+   },
+   "date": 1151876436001
+  },
+  {
+   "type": "add",
+   "id": "bdb8632aa4780bd6",
+   "item": {
+    "type": "markdown",
+    "id": "bdb8632aa4780bd6",
+    "text": "[[PayPal]] lets you send money safely and securely to anyone with an email address. You can settle restaurant tabs with colleagues, pay friends for movie tickets, or buy a baseball card at an online auction. You can also send personalized money requests to your friends for a group event or party."
+   },
+   "after": "21032ea071005833",
+   "date": 1151876436002
+  },
+  {
+   "type": "add",
+   "id": "1ab739aaa9ccd3e8",
+   "item": {
+    "type": "markdown",
+    "id": "1ab739aaa9ccd3e8",
+    "text": "[[PayPal]], the world's #1 online payment service, is accepted on over 3 million eBay(TM) auctions and by thousands of online shops. Over 20 million people in 38 countries worldwide use [[PayPal]]."
+   },
+   "after": "bdb8632aa4780bd6",
+   "date": 1151876436003
+  },
+  {
+   "type": "add",
+   "id": "c0bd086a3c7b3044",
+   "item": {
+    "type": "markdown",
+    "id": "c0bd086a3c7b3044",
+    "text": "Signing up for [[PayPal]] is easy.  It takes two minutes, and you'll even get $5 when you complete [[PayPal]]'s new account bonus requirements. To learn more, or get started, visit [[PayPal]]'s website at:"
+   },
+   "after": "1ab739aaa9ccd3e8",
+   "date": 1151876436004
+  },
+  {
+   "type": "add",
+   "id": "53165d4f27fd5ca2",
+   "item": {
+    "type": "markdown",
+    "id": "53165d4f27fd5ca2",
+    "text": "[https://www.paypal.com/refer/pal=jwhitesc%40hotmail.com https://www.paypal.com/refer/pal=jwhitesc%40hotmail.com] Click here to sign up."
+   },
+   "after": "c0bd086a3c7b3044",
+   "date": 1151876436005
+  },
+  {
+   "type": "add",
+   "id": "c82b9b2a3bd6279b",
+   "item": {
+    "type": "markdown",
+    "id": "c82b9b2a3bd6279b",
+    "text": "(this helps support [[JeffAndErin]]'s GPS fund)"
+   },
+   "after": "53165d4f27fd5ca2",
+   "date": 1151876436006
+  },
+  {
+   "type": "add",
+   "id": "cbb5f1f86a8be203",
+   "item": {
+    "type": "markdown",
+    "id": "cbb5f1f86a8be203",
+    "text": "---"
+   },
+   "after": "c82b9b2a3bd6279b",
+   "date": 1151876436007
+  },
+  {
+   "type": "add",
+   "id": "25ee45cb2e3ff683",
+   "item": {
+    "type": "markdown",
+    "id": "25ee45cb2e3ff683",
+    "text": "I'd rather just send Jeff $5 cash in the mail, or a money order. I've had too many friends and associates get continually screwed by [[PayPal]]. I'd never support them in any fashion I am not forced to. Not many companies are further down on my lists. ---StarPilot"
+   },
+   "after": "cbb5f1f86a8be203",
+   "date": 1151876436008
+  },
+  {
+   "type": "add",
+   "id": "1ecbfc428a1c801f",
+   "item": {
+    "type": "markdown",
+    "id": "1ecbfc428a1c801f",
+    "text": "---"
+   },
+   "after": "25ee45cb2e3ff683",
+   "date": 1151876436009
+  },
+  {
+   "type": "add",
+   "id": "72e0026eddd42760",
+   "item": {
+    "type": "markdown",
+    "id": "72e0026eddd42760",
+    "text": "We offer merchant services but often can't underwrite card processing for internet startups.  The monthly fees are are a hardship for startups.  In addition we sometimes require an escrow deposit against high risk accounts. [[PayPal]] allows anyone with a bank account to accept cerdit cards and echecks.  In addition, it provides safty to the shopper in that they do not need to give any credit card information to vendors that accept paypal.  It is just about the safest way to shop. It enables business on the internet for the little guy.  There are really no alternatives with the services and safety paypal offers with no monthly fees."
+   },
+   "after": "1ecbfc428a1c801f",
+   "date": 1151876436010
+  },
+  {
+   "type": "add",
+   "id": "4503ae67bebc3178",
+   "item": {
+    "type": "markdown",
+    "id": "4503ae67bebc3178",
+    "text": "I don't like giving personal information to sites such as paypal, but it is better to give it in one place than everyplace. I like having the chioce to use paypal at shops and will use it just to save rekeying all my info, i can uderstand that other like to choice to not use it but many businesses or individuals can't justify a real merchant account. ProPay is an option, without the security benefits however."
+   },
+   "after": "72e0026eddd42760",
+   "date": 1151876436011
+  },
+  {
+   "type": "add",
+   "id": "07a75ec54e6d9d73",
+   "item": {
+    "type": "markdown",
+    "id": "07a75ec54e6d9d73",
+    "text": "The downside of any credit card provcessing is that your money is withheld when there is a dispute. I don't know if it is worse with [[PayPal]]. Many people I know use [[PayPal]] and like it.  -- [[JimScarver]]"
+   },
+   "after": "4503ae67bebc3178",
+   "date": 1151876436012
+  },
+  {
+   "type": "add",
+   "id": "67490298ebadcce8",
+   "item": {
+    "type": "markdown",
+    "id": "67490298ebadcce8",
+    "text": "[https://www.paypal.com/refer/pal=jwhitesc%40hotmail.com https://www.paypal.com/refer/pal=jwhitesc%40hotmail.com] Click here to sign up."
+   },
+   "after": "07a75ec54e6d9d73",
+   "date": 1151876436013
+  },
+  {
+   "type": "add",
+   "id": "5401c0874728d112",
+   "item": {
+    "type": "markdown",
+    "id": "5401c0874728d112",
+    "text": "---"
+   },
+   "after": "67490298ebadcce8",
+   "date": 1151876436014
+  },
+  {
+   "type": "add",
+   "id": "14856d07881602d7",
+   "item": {
+    "type": "markdown",
+    "id": "14856d07881602d7",
+    "text": "So how goes the GPS fund?"
+   },
+   "after": "5401c0874728d112",
+   "date": 1151876436015
+  }
+ ]
+}

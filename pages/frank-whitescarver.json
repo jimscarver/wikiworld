@@ -1,0 +1,64 @@
+{
+ "title": "Frank Whitescarver",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d7f121dd419f4567",
+   "text": "Frank Whitescarver *b. March 3, 1863 *Lived in Virginia *d. July 19, 1947"
+  },
+  {
+   "type": "markdown",
+   "id": "c3bf6c4b07a95c25",
+   "text": "- Father: [[Charles Whitescarver]]\n- Mother: Elmira Kyle"
+  },
+  {
+   "type": "markdown",
+   "id": "89d80927dd495feb",
+   "text": "- Child: [[Paul Whitescarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Frank Whitescarver",
+    "story": []
+   },
+   "date": 1151876427000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "d7f121dd419f4567",
+   "item": {
+    "type": "markdown",
+    "id": "d7f121dd419f4567",
+    "text": "Frank Whitescarver *b. March 3, 1863 *Lived in Virginia *d. July 19, 1947"
+   },
+   "date": 1151876427001
+  },
+  {
+   "type": "add",
+   "id": "c3bf6c4b07a95c25",
+   "item": {
+    "type": "markdown",
+    "id": "c3bf6c4b07a95c25",
+    "text": "- Father: [[Charles Whitescarver]]\n- Mother: Elmira Kyle"
+   },
+   "after": "d7f121dd419f4567",
+   "date": 1151876427002
+  },
+  {
+   "type": "add",
+   "id": "89d80927dd495feb",
+   "item": {
+    "type": "markdown",
+    "id": "89d80927dd495feb",
+    "text": "- Child: [[Paul Whitescarver]]"
+   },
+   "after": "c3bf6c4b07a95c25",
+   "date": 1151876427003
+  }
+ ]
+}

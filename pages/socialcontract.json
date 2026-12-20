@@ -1,0 +1,530 @@
+{
+ "title": "SocialContract",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "7ac9ce00941f4252",
+   "text": "[[WE]] as individuals form collaborations called governance to meet our common interests.  We agree to allow each other to live [[TheGoodLife]] in our own way as long as it doesn't interfere with our freedom to live as we wish.  We have a responsibility all our collaborative activities to minimally restrict the activity or mandate actions by our individuals."
+  },
+  {
+   "type": "markdown",
+   "id": "d003cb08310254d8",
+   "text": "As [[HumanBeing]]s Live and let live requires that we collectively protect the lives of our individuals against war, murder, and enslavement and theft of property."
+  },
+  {
+   "type": "markdown",
+   "id": "2e1daf554a0867ff",
+   "text": "Collective solutions must be evolutionary, not revolutionary in our changing world.  Flexibility and diversity in our endeavors is required to make them resilient to change."
+  },
+  {
+   "type": "markdown",
+   "id": "e23e0b39c4f1a33c",
+   "text": "We agree all creatures have property rights to a reasonable share of our shared resources, and that we collectively have the responsibility to manage our shared resources profitably by facilitating the creation of value and discouraging the destruction of value in all our laws and policies.  This amounts to sustaining our planet and economy with objective, responsible and holistic policies supporting the principle of [[CooperativeDiversity]]."
+  },
+  {
+   "type": "markdown",
+   "id": "8d911e10fe0fd655",
+   "text": "The objective methodology that allows us to build bridges and buildings that don't fall down and go safely to the moon, can and should be applied to building our future.  As we learn from our mistakes the domain of problems that succumb to analysis with objective criteria to provide proven solutions to the changing needs and environment."
+  },
+  {
+   "type": "markdown",
+   "id": "850f8ba72f4ad82b",
+   "text": "We must be conservative in application of objective truth in collective solutions since there is no absolute truth, truth is relative to some logical context.  Our solutions must also be holistic and consider all perspectives of all problem domain and solution domain issues and stake holders."
+  },
+  {
+   "type": "markdown",
+   "id": "e4ded87e523ed490",
+   "text": "Collective solutions must minimize intrusion into the lives of ordinary citizens.  We should not add complexity or demand servitude of our citizens (except in emergency)."
+  },
+  {
+   "type": "markdown",
+   "id": "9598bdd2d59ec5ce",
+   "text": "Thus in our collaboration we consent to be driven by:"
+  },
+  {
+   "type": "markdown",
+   "id": "a9e2d615a3efe9a6",
+   "text": "1. Protecting the rights of individuals, families, and communities to live [[TheGoodLife]] and perform their [[SocialDuty]] their own way.\n1. Sustaining our planet.\n1. Promoting the creation of value.\n1. Investing in our long term [[FutureValue]]."
+  },
+  {
+   "type": "markdown",
+   "id": "982e3fb062eb7232",
+   "text": "The methodology in carrying out these responsibility will include:"
+  },
+  {
+   "type": "markdown",
+   "id": "d1513210ef8641d8",
+   "text": "1. Objective, Holistic, Flexible, and Diverse, and Unobtrusive criteria for our collective endeavors.\n1. [[Expert consensus]] validation and assessment of social, economic and environmental issues.\n1. Executive action by initiatives of our duly elected and appointed representatives.\n1. Common belief as evidenced by the majority (3/4ths needed for overriding above).\n1. Court system validation of collective action consistency with this social contract and protection of the rights of our individuals provided here-in."
+  },
+  {
+   "type": "markdown",
+   "id": "5330992a2ee2ed24",
+   "text": "The [[DeclarationOfInterdependence]] is a call to action to employ objective criteria in social action to achieve the objectives of our social contract here on earth and the [[MarsFrontier]] and beyond."
+  },
+  {
+   "type": "markdown",
+   "id": "d02e551707cbe157",
+   "text": "See [[HumanRights]], [[AmericanVanguard]], [[AnewGo]]"
+  },
+  {
+   "type": "markdown",
+   "id": "9788e9a56310e8a6",
+   "text": "To be clear, as in most all [[WikiWorld]] documents, this document stands independently of referenced supporting documents which are living documents themselves not to be considered inclusions in this document."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SocialContract",
+    "story": []
+   },
+   "date": 1151876440000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "7ac9ce00941f4252",
+   "item": {
+    "type": "markdown",
+    "id": "7ac9ce00941f4252",
+    "text": "[[WE]] as individuals form collaborations called government to meet our common interests.  We agree to allow each other to live [[TheGoodLife]] in our own way as long as it doesn't interfere with our freedom to live as we wish.  We have a responsibility all our collaborative activities to minimally restrict the activity or mandate actions by our individuals."
+   },
+   "date": 1151876440001
+  },
+  {
+   "type": "add",
+   "id": "d003cb08310254d8",
+   "item": {
+    "type": "markdown",
+    "id": "d003cb08310254d8",
+    "text": "As [[HumanBeing]]s Live and let live requires that we collectively protect the lives of our individuals against war, murder, and enslavement and theft of property."
+   },
+   "after": "7ac9ce00941f4252",
+   "date": 1151876440002
+  },
+  {
+   "type": "add",
+   "id": "2e1daf554a0867ff",
+   "item": {
+    "type": "markdown",
+    "id": "2e1daf554a0867ff",
+    "text": "Collective solutions must be evolutionary, not revolutionary in our changing world.  Flexibility and diversity in our endeavors is required to make them resilient to change."
+   },
+   "after": "d003cb08310254d8",
+   "date": 1151876440003
+  },
+  {
+   "type": "add",
+   "id": "e23e0b39c4f1a33c",
+   "item": {
+    "type": "markdown",
+    "id": "e23e0b39c4f1a33c",
+    "text": "We agree all creatures have property rights to a reasonable share of our shared resources, and that we collectively have the responsibility to manage our shared resources profitably by facilitating the creation of value and discouraging the destruction of value in all our laws and policies.  This amounts to sustaining our planet and economy with objective, responsible and holistic policies supporting the principle of [[CooperativeDiversity]]."
+   },
+   "after": "2e1daf554a0867ff",
+   "date": 1151876440004
+  },
+  {
+   "type": "add",
+   "id": "8d911e10fe0fd655",
+   "item": {
+    "type": "markdown",
+    "id": "8d911e10fe0fd655",
+    "text": "The objective methodology that allows us to build bridges and buildings that don't fall down and go safely to the moon, can and should be applied to building our future.  As we learn from our mistakes the domain of problems that succumb to analysis with objective criteria to provide proven solutions to the changing needs and environment."
+   },
+   "after": "e23e0b39c4f1a33c",
+   "date": 1151876440005
+  },
+  {
+   "type": "add",
+   "id": "850f8ba72f4ad82b",
+   "item": {
+    "type": "markdown",
+    "id": "850f8ba72f4ad82b",
+    "text": "We must be conservative in application of objective truth in collective solutions since there is no absolute truth, truth is relative to some logical context.  Our solutions must also be holistic and consider all perspectives of all problem domain and solution domain issues and stake holders."
+   },
+   "after": "8d911e10fe0fd655",
+   "date": 1151876440006
+  },
+  {
+   "type": "add",
+   "id": "e4ded87e523ed490",
+   "item": {
+    "type": "markdown",
+    "id": "e4ded87e523ed490",
+    "text": "Collective solutions must minimize intrusion into the lives of ordinary citizens.  We should not add complexity or demand servitude of our citizens (except in emergency)."
+   },
+   "after": "850f8ba72f4ad82b",
+   "date": 1151876440007
+  },
+  {
+   "type": "add",
+   "id": "9598bdd2d59ec5ce",
+   "item": {
+    "type": "markdown",
+    "id": "9598bdd2d59ec5ce",
+    "text": "Thus in our collaboration we consent to be driven by:"
+   },
+   "after": "e4ded87e523ed490",
+   "date": 1151876440008
+  },
+  {
+   "type": "add",
+   "id": "a9e2d615a3efe9a6",
+   "item": {
+    "type": "markdown",
+    "id": "a9e2d615a3efe9a6",
+    "text": "1. . Protecting the rights of individuals to live [[TheGoodLife]] and perform their [[SocialDuty]] their own way.\n1. . Sustaining our planet.\n1. . Promoting the creation of value.\n1. . Investing in our long term [[FutureValue]]."
+   },
+   "after": "9598bdd2d59ec5ce",
+   "date": 1151876440009
+  },
+  {
+   "type": "add",
+   "id": "982e3fb062eb7232",
+   "item": {
+    "type": "markdown",
+    "id": "982e3fb062eb7232",
+    "text": "The methodology in carrying out these responsibility will include:"
+   },
+   "after": "a9e2d615a3efe9a6",
+   "date": 1151876440010
+  },
+  {
+   "type": "add",
+   "id": "d1513210ef8641d8",
+   "item": {
+    "type": "markdown",
+    "id": "d1513210ef8641d8",
+    "text": "1. .  Objective, Holistic, Flexible, and Diverse, and Unobtrusive criteria for our collective endeavors.\n1. .  Expert consensus validation and assessment of social, economic and environmental issues.\n1. . Executive action by initiatives of our duly elected and appointed representatives.\n1. .  Common belief as evidenced by the majority (3/4ths needed for overriding above).\n1. . Court system validation of collective action consistance with this social contract and protection of the rights of our individuals provided here-in."
+   },
+   "after": "982e3fb062eb7232",
+   "date": 1151876440011
+  },
+  {
+   "type": "add",
+   "id": "5330992a2ee2ed24",
+   "item": {
+    "type": "markdown",
+    "id": "5330992a2ee2ed24",
+    "text": "The [[DeclarationOfInterdependence]] is a call to action to employ objective criteria in social action to achieve the objectives of our social contract here on earth and the [[MarsFrontier]] and beyond."
+   },
+   "after": "d1513210ef8641d8",
+   "date": 1151876440012
+  },
+  {
+   "type": "add",
+   "id": "d02e551707cbe157",
+   "item": {
+    "type": "markdown",
+    "id": "d02e551707cbe157",
+    "text": "See [[HumanRights]], [[AmericanVanguard]], [[AnewGo]]"
+   },
+   "after": "5330992a2ee2ed24",
+   "date": 1151876440013
+  },
+  {
+   "type": "add",
+   "id": "9788e9a56310e8a6",
+   "item": {
+    "type": "markdown",
+    "id": "9788e9a56310e8a6",
+    "text": "To be clear, as in most all [[WikiWorld]] documents, this document stands independently of referenced supporting documents which are living documents themselves not to be considered inclusions in this document."
+   },
+   "after": "d02e551707cbe157",
+   "date": 1151876440014
+  },
+  {
+   "type": "add",
+   "id": "0f0755d1c3b65b79",
+   "item": {
+    "type": "markdown",
+    "id": "0f0755d1c3b65b79",
+    "text": "---"
+   },
+   "after": "9788e9a56310e8a6",
+   "date": 1151876440015
+  },
+  {
+   "type": "add",
+   "id": "f2490c639e8b1618",
+   "item": {
+    "type": "markdown",
+    "id": "f2490c639e8b1618",
+    "text": "[[CanerOnoglu]]:"
+   },
+   "after": "0f0755d1c3b65b79",
+   "date": 1151876440016
+  },
+  {
+   "type": "add",
+   "id": "db98a00cf5211c9e",
+   "item": {
+    "type": "markdown",
+    "id": "db98a00cf5211c9e",
+    "text": "If you believe in that the truth is relative to the point of view, than what is the use of \"the expert consensus\" For instance is there an expert consensus on \"how to raise a child?\" or \"how to build a house\" I believe if we really believe in democracy we better stop thinking on building structures where people will better live. People may live better only when we let them to create their own structures without any autocratic interference."
+   },
+   "after": "f2490c639e8b1618",
+   "date": 1151876440017
+  },
+  {
+   "type": "add",
+   "id": "947b4850bf2ffa42",
+   "item": {
+    "type": "markdown",
+    "id": "947b4850bf2ffa42",
+    "text": "---"
+   },
+   "after": "db98a00cf5211c9e",
+   "date": 1151876440018
+  },
+  {
+   "type": "add",
+   "id": "3b6b4fd5c2e18ff0",
+   "item": {
+    "type": "markdown",
+    "id": "3b6b4fd5c2e18ff0",
+    "text": "[[CanerOnoglu]], some matters, such as building a house, have a strong, easily verifiable aspect... like how well constructed the infra and super structure are. Poorly built houses fall down easily, after all. And when they fall, people might get hurt. At the point people get hurt, the greater community becomes involved, as anything past minor injuries generally requires your greater community helping you until such time as you are self sufficent again. For this reason, the greater community feels entitled, for its own good, to be able to regulate how you build a house if you are going to be a member of it (the community)."
+   },
+   "after": "947b4850bf2ffa42",
+   "date": 1151876440019
+  },
+  {
+   "type": "add",
+   "id": "3eb1633aa8e9317a",
+   "item": {
+    "type": "markdown",
+    "id": "3eb1633aa8e9317a",
+    "text": "This reasoning applies to why the larger communities you are a part of feel they are authorities (that they know better then you) on \"How you should raise your child\". Odds are that one day, if your child survives your care, it will become a member of the greater community, and that greater community wants that future member to believe as it wants, and to do what it thinks needs doing. It's purely self interest of the memes of the communities. But the price remains the same... if you are a member of the SocialUnit (community) then you must follow its social rule (see: [[SocialDuty]])."
+   },
+   "after": "3b6b4fd5c2e18ff0",
+   "date": 1151876440020
+  },
+  {
+   "type": "add",
+   "id": "915e8b9a3962a7a0",
+   "item": {
+    "type": "markdown",
+    "id": "915e8b9a3962a7a0",
+    "text": "Remember, it's never about you. It's always about the larger SocialUnit and your cost to buy in and maintain membership in that SocialUnit."
+   },
+   "after": "3eb1633aa8e9317a",
+   "date": 1151876440021
+  },
+  {
+   "type": "add",
+   "id": "b85c78593303bb18",
+   "item": {
+    "type": "markdown",
+    "id": "b85c78593303bb18",
+    "text": "---StarPilot"
+   },
+   "after": "915e8b9a3962a7a0",
+   "date": 1151876440022
+  },
+  {
+   "type": "add",
+   "id": "885deee2bcc867ce",
+   "item": {
+    "type": "markdown",
+    "id": "885deee2bcc867ce",
+    "text": "---"
+   },
+   "after": "b85c78593303bb18",
+   "date": 1151876440023
+  },
+  {
+   "type": "add",
+   "id": "14654c7a2fdba0a2",
+   "item": {
+    "type": "markdown",
+    "id": "14654c7a2fdba0a2",
+    "text": "Note, [[CanerOnoglu]], that the purpose of our social contract is that we do not tell each other how to live except necessary to protect our freedoms.  Should we collaborate on building a bridge, we want an objective assesment on whether the bridge will fall or not.  Expert oppinion may be wrong, but applying objective criteria the truth can be determined.  The holistic approach requires that all points of view are are considered, not just the most popular."
+   },
+   "after": "885deee2bcc867ce",
+   "date": 1151876440024
+  },
+  {
+   "type": "add",
+   "id": "847a8b37b59ea024",
+   "item": {
+    "type": "markdown",
+    "id": "847a8b37b59ea024",
+    "text": "It is very true that in many cases no objective decision is possible.  In these cases the rights of the individual should never be restricted.  To insure that \"bad science\" is not used to restrict individual freedom, perhaps we need to include specific scientific method requiements and limits on the application of \"statistical significance\" to help insure science is not perverted in our collective action."
+   },
+   "after": "14654c7a2fdba0a2",
+   "date": 1151876440025
+  },
+  {
+   "type": "add",
+   "id": "6e67c6f4c78f9422",
+   "item": {
+    "type": "markdown",
+    "id": "6e67c6f4c78f9422",
+    "text": "The first principle of the social contract is \"Protecting the rights of individuals to live [[TheGoodLife]] and perform their [[SocialDuty]] their own way.\"  This is not ambiguous.  The purpose of our collective action is to protect us, not control us, and this should be guarenteed by contract, not by the whims of common law."
+   },
+   "after": "847a8b37b59ea024",
+   "date": 1151876440026
+  },
+  {
+   "type": "add",
+   "id": "a331c59737d39f21",
+   "item": {
+    "type": "markdown",
+    "id": "a331c59737d39f21",
+    "text": "Local communities may impose behaivioural and building standards.  Communities, by 2/3 majority, have rights as well as individuals.  All we can do in our social contract is to maximally decentralize these controls to minimize the tyranny of the majority.  I do not agree that anyone must \"fit in\" with any social unit, but they should respect in practice their right to live as they wish in exchange for their ability to live in their own way."
+   },
+   "after": "6e67c6f4c78f9422",
+   "date": 1151876440027
+  },
+  {
+   "type": "add",
+   "id": "02e7dd305eecdeb6",
+   "item": {
+    "type": "markdown",
+    "id": "02e7dd305eecdeb6",
+    "text": "--JimScarver"
+   },
+   "after": "a331c59737d39f21",
+   "date": 1151876440028
+  },
+  {
+   "type": "edit",
+   "id": "d1513210ef8641d8",
+   "item": {
+    "type": "markdown",
+    "id": "d1513210ef8641d8",
+    "text": "1. .  Objective, Holistic, Flexible, and Diverse, and Unobtrusive criteria for our collective endeavors.\n1. .  [[Expert consensus]] validation and assessment of social, economic and environmental issues.\n1. . Executive action by initiatives of our duly elected and appointed representatives.\n1. .  Common belief as evidenced by the majority (3/4ths needed for overriding above).\n1. . Court system validation of collective action consistance with this social contract and protection of the rights of our individuals provided here-in."
+   },
+   "date": 1152268456000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "remove",
+   "id": "0f0755d1c3b65b79",
+   "date": 1152268456001
+  },
+  {
+   "type": "remove",
+   "id": "f2490c639e8b1618",
+   "date": 1152268456002
+  },
+  {
+   "type": "remove",
+   "id": "db98a00cf5211c9e",
+   "date": 1152268456003
+  },
+  {
+   "type": "remove",
+   "id": "947b4850bf2ffa42",
+   "date": 1152268456004
+  },
+  {
+   "type": "remove",
+   "id": "3b6b4fd5c2e18ff0",
+   "date": 1152268456005
+  },
+  {
+   "type": "remove",
+   "id": "3eb1633aa8e9317a",
+   "date": 1152268456006
+  },
+  {
+   "type": "remove",
+   "id": "915e8b9a3962a7a0",
+   "date": 1152268456007
+  },
+  {
+   "type": "remove",
+   "id": "b85c78593303bb18",
+   "date": 1152268456008
+  },
+  {
+   "type": "remove",
+   "id": "885deee2bcc867ce",
+   "date": 1152268456009
+  },
+  {
+   "type": "remove",
+   "id": "14654c7a2fdba0a2",
+   "date": 1152268456010
+  },
+  {
+   "type": "remove",
+   "id": "847a8b37b59ea024",
+   "date": 1152268456011
+  },
+  {
+   "type": "remove",
+   "id": "6e67c6f4c78f9422",
+   "date": 1152268456012
+  },
+  {
+   "type": "remove",
+   "id": "a331c59737d39f21",
+   "date": 1152268456013
+  },
+  {
+   "type": "remove",
+   "id": "02e7dd305eecdeb6",
+   "date": 1152268456014
+  },
+  {
+   "type": "edit",
+   "id": "a9e2d615a3efe9a6",
+   "item": {
+    "type": "markdown",
+    "id": "a9e2d615a3efe9a6",
+    "text": "1. Protecting the rights of individuals to live [[TheGoodLife]] and perform their [[SocialDuty]] their own way.\n1. Sustaining our planet.\n1. Promoting the creation of value.\n1. Investing in our long term [[FutureValue]]."
+   },
+   "date": 1152304765000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "d1513210ef8641d8",
+   "item": {
+    "type": "markdown",
+    "id": "d1513210ef8641d8",
+    "text": "1. Objective, Holistic, Flexible, and Diverse, and Unobtrusive criteria for our collective endeavors.\n1. [[Expert consensus]] validation and assessment of social, economic and environmental issues.\n1. Executive action by initiatives of our duly elected and appointed representatives.\n1. Common belief as evidenced by the majority (3/4ths needed for overriding above).\n1. Court system validation of collective action consistance with this social contract and protection of the rights of our individuals provided here-in."
+   },
+   "date": 1152304765001
+  },
+  {
+   "type": "edit",
+   "id": "a9e2d615a3efe9a6",
+   "item": {
+    "type": "markdown",
+    "id": "a9e2d615a3efe9a6",
+    "text": "1. Protecting the rights of individuals, families, and communities to live [[TheGoodLife]] and perform their [[SocialDuty]] their own way.\n1. Sustaining our planet.\n1. Promoting the creation of value.\n1. Investing in our long term [[FutureValue]]."
+   },
+   "date": 1227127947000,
+   "author": "JimScarver",
+   "summary": "added families and communities"
+  },
+  {
+   "type": "edit",
+   "id": "d1513210ef8641d8",
+   "item": {
+    "type": "markdown",
+    "id": "d1513210ef8641d8",
+    "text": "1. Objective, Holistic, Flexible, and Diverse, and Unobtrusive criteria for our collective endeavors.\n1. [[Expert consensus]] validation and assessment of social, economic and environmental issues.\n1. Executive action by initiatives of our duly elected and appointed representatives.\n1. Common belief as evidenced by the majority (3/4ths needed for overriding above).\n1. Court system validation of collective action consistency with this social contract and protection of the rights of our individuals provided here-in."
+   },
+   "date": 1227127947001
+  },
+  {
+   "type": "edit",
+   "id": "7ac9ce00941f4252",
+   "item": {
+    "type": "markdown",
+    "id": "7ac9ce00941f4252",
+    "text": "[[WE]] as individuals form collaborations called governance to meet our common interests.  We agree to allow each other to live [[TheGoodLife]] in our own way as long as it doesn't interfere with our freedom to live as we wish.  We have a responsibility all our collaborative activities to minimally restrict the activity or mandate actions by our individuals."
+   },
+   "date": 1467408091000,
+   "author": "JimScarver"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "title": "DearDiary.2005-05-19",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c85d827a372a0c93",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "90ddb2d0b4198be0",
+   "text": "We now have 31 rabbits."
+  },
+  {
+   "type": "markdown",
+   "id": "18d13b0571ca1c54",
+   "text": "Charlotte has been busy becomming an \"official\" rabbit recue."
+  },
+  {
+   "type": "markdown",
+   "id": "df8087e19405f121",
+   "text": "She has not had much time to work on the website [http://LesLapins.org http://LesLapins.org]"
+  },
+  {
+   "type": "markdown",
+   "id": "28303c852c9568d6",
+   "text": "The say that rabbits cause rabbit feaver and worse"
+  },
+  {
+   "type": "markdown",
+   "id": "9b669c32526efb92",
+   "text": "[http://www.whitescarver.com/albums/DootsMom/DSCN0502.thumb.jpg http://www.whitescarver.com/albums/DootsMom/DSCN0502.thumb.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "a27688f4220e25a7",
+   "text": "But I can assure you that it has had no adverse effect on us."
+  },
+  {
+   "type": "markdown",
+   "id": "bdd4dd364e7f024e",
+   "text": "Just look at this picture of me working outside on the computer while Charlotte is pruning the garden."
+  },
+  {
+   "type": "markdown",
+   "id": "56833cf197e53833",
+   "text": "[http://www.whitescarver.com/albums/DootsMom/DSCN1326.thumb.jpg http://www.whitescarver.com/albums/DootsMom/DSCN1326.thumb.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "553e004ae77f8417",
+   "text": "You can see how healty and happy we are...."
+  },
+  {
+   "type": "markdown",
+   "id": "3af1349777bad91c",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2005-05-19",
+    "story": []
+   },
+   "date": 1151876425000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c85d827a372a0c93",
+   "item": {
+    "type": "markdown",
+    "id": "c85d827a372a0c93",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876425001
+  },
+  {
+   "type": "add",
+   "id": "90ddb2d0b4198be0",
+   "item": {
+    "type": "markdown",
+    "id": "90ddb2d0b4198be0",
+    "text": "## We now have 31 rabbits=="
+   },
+   "after": "c85d827a372a0c93",
+   "date": 1151876425002
+  },
+  {
+   "type": "add",
+   "id": "249166d5c4aab12a",
+   "item": {
+    "type": "markdown",
+    "id": "249166d5c4aab12a",
+    "text": "## =="
+   },
+   "after": "90ddb2d0b4198be0",
+   "date": 1151876425003
+  },
+  {
+   "type": "add",
+   "id": "18d13b0571ca1c54",
+   "item": {
+    "type": "markdown",
+    "id": "18d13b0571ca1c54",
+    "text": "Charlotte has been busy becomming an \"official\" rabbit recue."
+   },
+   "after": "249166d5c4aab12a",
+   "date": 1151876425004
+  },
+  {
+   "type": "add",
+   "id": "df8087e19405f121",
+   "item": {
+    "type": "markdown",
+    "id": "df8087e19405f121",
+    "text": "She has not had much time to work on the website [http://LesLapins.org http://LesLapins.org]"
+   },
+   "after": "18d13b0571ca1c54",
+   "date": 1151876425005
+  },
+  {
+   "type": "add",
+   "id": "28303c852c9568d6",
+   "item": {
+    "type": "markdown",
+    "id": "28303c852c9568d6",
+    "text": "The say that rabbits cause rabbit feaver and worse===="
+   },
+   "after": "df8087e19405f121",
+   "date": 1151876425006
+  },
+  {
+   "type": "add",
+   "id": "32d8038ee549078b",
+   "item": {
+    "type": "markdown",
+    "id": "32d8038ee549078b",
+    "text": "## =="
+   },
+   "after": "28303c852c9568d6",
+   "date": 1151876425007
+  },
+  {
+   "type": "add",
+   "id": "9b669c32526efb92",
+   "item": {
+    "type": "markdown",
+    "id": "9b669c32526efb92",
+    "text": "[http://www.whitescarver.com/albums/DootsMom/DSCN0502.thumb.jpg http://www.whitescarver.com/albums/DootsMom/DSCN0502.thumb.jpg]"
+   },
+   "after": "32d8038ee549078b",
+   "date": 1151876425008
+  },
+  {
+   "type": "add",
+   "id": "a27688f4220e25a7",
+   "item": {
+    "type": "markdown",
+    "id": "a27688f4220e25a7",
+    "text": "But I can assure you that it has had no adverse effect on us."
+   },
+   "after": "9b669c32526efb92",
+   "date": 1151876425009
+  },
+  {
+   "type": "add",
+   "id": "bdd4dd364e7f024e",
+   "item": {
+    "type": "markdown",
+    "id": "bdd4dd364e7f024e",
+    "text": "Just look at this picture of me working outside on the computer while Charlotte is pruning the garden."
+   },
+   "after": "a27688f4220e25a7",
+   "date": 1151876425010
+  },
+  {
+   "type": "add",
+   "id": "56833cf197e53833",
+   "item": {
+    "type": "markdown",
+    "id": "56833cf197e53833",
+    "text": "[http://www.whitescarver.com/albums/DootsMom/DSCN1326.thumb.jpg http://www.whitescarver.com/albums/DootsMom/DSCN1326.thumb.jpg]"
+   },
+   "after": "bdd4dd364e7f024e",
+   "date": 1151876425011
+  },
+  {
+   "type": "add",
+   "id": "553e004ae77f8417",
+   "item": {
+    "type": "markdown",
+    "id": "553e004ae77f8417",
+    "text": "You can see how healty and happy we are...."
+   },
+   "after": "56833cf197e53833",
+   "date": 1151876425012
+  },
+  {
+   "type": "edit",
+   "id": "90ddb2d0b4198be0",
+   "item": {
+    "type": "markdown",
+    "id": "90ddb2d0b4198be0",
+    "text": "We now have 31 rabbits."
+   },
+   "date": 1151975429000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "remove",
+   "id": "249166d5c4aab12a",
+   "date": 1151975429001
+  },
+  {
+   "type": "edit",
+   "id": "28303c852c9568d6",
+   "item": {
+    "type": "markdown",
+    "id": "28303c852c9568d6",
+    "text": "The say that rabbits cause rabbit feaver and worse"
+   },
+   "date": 1151975429002
+  },
+  {
+   "type": "remove",
+   "id": "32d8038ee549078b",
+   "date": 1151975429003
+  },
+  {
+   "type": "add",
+   "id": "3af1349777bad91c",
+   "item": {
+    "type": "markdown",
+    "id": "3af1349777bad91c",
+    "text": "Categories: DearDiary"
+   },
+   "after": "553e004ae77f8417",
+   "date": 1151975429004
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "title": "Synthesism",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c1ce031003623dcc",
+   "text": "Quote of the Week: 2006-09-09"
+  },
+  {
+   "type": "markdown",
+   "id": "fb8292e93dc9921b",
+   "text": "“...the argument for liberty is not an argument against organization, which is one of the most powerful tools human reason can employ, but an argument against all exclusive, privileged, monopolistic organization, against the use of coercion to prevent others from doing better.”"
+  },
+  {
+   "type": "markdown",
+   "id": "a3ad580f13c1832c",
+   "text": "F.A Hayek"
+  },
+  {
+   "type": "markdown",
+   "id": "8546c818f075d88f",
+   "text": "[http://www.synthesism.com/ http://www.synthesism.com/]"
+  },
+  {
+   "type": "markdown",
+   "id": "6d43af6fb7259517",
+   "text": "“There are only problems and there is only one way to learn to understand a serious problem… this is to try and solve it, and to fail.” ---Sir Karl Popper"
+  },
+  {
+   "type": "markdown",
+   "id": "09ff5a1c414b7b8b",
+   "text": "By failing in our endeavors to solve them, we find out what doesn’t work. This in turn enables us to become aware of what does. Popper continues, “when we find some facile and obvious solution does not solve our problem, do we begin to understand it. For a problem is a difficulty. Understanding means experiencing this difficulty.”"
+  },
+  {
+   "type": "markdown",
+   "id": "4dfdae642bf25e0a",
+   "text": "From a sociological perspective, we can apply the knowledge from our past to the present situation so that our natural and social conditions can be improved for the future. We can continue as we are, and fail, because failing in our attempts allows us to eliminate the current philosophy, and glimpses of viable solutions may seep through. Failing allows the next best theory to take effect and allows the growth of human knowledge to prosper by letting the fittest theories survive. This is known as the 'natural selection of hypotheses'. Popper states, \"Our knowledge consists of those hypotheses which have shown their fitness by surviving so far in their struggle for existence, a competitive struggle which eliminates those hypotheses which are unfit.\""
+  },
+  {
+   "type": "markdown",
+   "id": "940eb5fc93444dec",
+   "text": "Keep in mind that accepting our best theories, working with them and applying them, does not mean we have come to any final truths. We just get closer to figuring things out by eliminating the theories that do not work, and we stop wasting time on theories that have been proven unworkable or illogical."
+  },
+  {
+   "type": "markdown",
+   "id": "fc5bcd2fa33ee024",
+   "text": "By combining these best theories, a skeletal framework of knowledge appears. I have called this framework SYNTHESISM."
+  },
+  {
+   "type": "markdown",
+   "id": "31b0bd58a8243c8a",
+   "text": "- Knowledge\n- Rationality, Autonomy, and The Collective\n- Connections\n- Darwinism\n- The Selfish Gene\n- Selfishness is a Virtue\n- Meme Theory\n- Karl Popper\n- Myth of the Framework\n- Critical Rationalism\n- Dialectic Idealism\n- Taoism\n- Zen\n- Dualistic Thinking\n- Quantum Mechanics\n- Unplanned Order\n- Free Markets\n- Socialism\n- Within The Collective\n- About\n- Contact\n- Message Board"
+  },
+  {
+   "type": "markdown",
+   "id": "987126e1c7545bdf",
+   "text": "[http://www.synthesism.com/ http://www.synthesism.com/]"
+  },
+  {
+   "type": "markdown",
+   "id": "5910236498e8f368",
+   "text": "Synthesism in action?"
+  },
+  {
+   "type": "markdown",
+   "id": "64460dea280c4dec",
+   "text": "Not all human enterprize is free.  There is a social cost of libery.  Decentralized taxation is the synergetic means of control and ought to be a prerequisit to regulation."
+  },
+  {
+   "type": "markdown",
+   "id": "80ce311b72cb93c9",
+   "text": "Regulation should be avoided whenever possible.  All law should fit in one book such that it can be known.  Law should expire in ten years unless reinacted.  The totality of civil law is Thou shall not kill, and thou shall not steal my freedom, my identity or property given I use an acceptable personal share of our planets resources.  The rest is between individuals and their God, not a matter of government."
+  },
+  {
+   "type": "markdown",
+   "id": "93e5bf0914c9f70d",
+   "text": "In chaotic economic systems taxing the positive indicators, income and sales, results in downturns.  Enterprize that is taxed, is not free.  Taxation is a powerful control on human enterprize.  It ought control that which has social cost, not that which is desirable.  Objective criterial must adjust taxation to reflect changing economic condition free of political influence as is possible.   Taxation of resource utilization, for example, could thus guarentee the preservation of our scarce resources, while taxing those who consume the most, rather than those who need government services the most and cannot afford them."
+  },
+  {
+   "type": "markdown",
+   "id": "a686d06b0d898045",
+   "text": "Taxation has been arbitrary.  Any change ought not be just another political whim method.  It is only desirable to change taxation if we are constrained to employ the best economic models available (e.g. Federal Reserve Board)."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Synthesism",
+    "story": []
+   },
+   "date": 1156623404000,
+   "author": "JimScarver",
+   "summary": "http://www.synthesism.com/"
+  },
+  {
+   "type": "add",
+   "id": "8546c818f075d88f",
+   "item": {
+    "type": "markdown",
+    "id": "8546c818f075d88f",
+    "text": "[http://www.synthesism.com/ http://www.synthesism.com/]"
+   },
+   "date": 1156623404001
+  },
+  {
+   "type": "add",
+   "id": "6d43af6fb7259517",
+   "item": {
+    "type": "markdown",
+    "id": "6d43af6fb7259517",
+    "text": "“There are only problems and there is only one way to learn to understand a serious problem… this is to try and solve it, and to fail.” ---Sir Karl Popper"
+   },
+   "after": "8546c818f075d88f",
+   "date": 1156623404002
+  },
+  {
+   "type": "add",
+   "id": "09ff5a1c414b7b8b",
+   "item": {
+    "type": "markdown",
+    "id": "09ff5a1c414b7b8b",
+    "text": "By failing in our endeavors to solve them, we find out what doesn’t work. This in turn enables us to become aware of what does. Popper continues, “when we find some facile and obvious solution does not solve our problem, do we begin to understand it. For a problem is a difficulty. Understanding means experiencing this difficulty.”"
+   },
+   "after": "6d43af6fb7259517",
+   "date": 1156623404003
+  },
+  {
+   "type": "add",
+   "id": "4dfdae642bf25e0a",
+   "item": {
+    "type": "markdown",
+    "id": "4dfdae642bf25e0a",
+    "text": "From a sociological perspective, we can apply the knowledge from our past to the present situation so that our natural and social conditions can be improved for the future. We can continue as we are, and fail, because failing in our attempts allows us to eliminate the current philosophy, and glimpses of viable solutions may seep through. Failing allows the next best theory to take effect and allows the growth of human knowledge to prosper by letting the fittest theories survive. This is known as the 'natural selection of hypotheses'. Popper states, \"Our knowledge consists of those hypotheses which have shown their fitness by surviving so far in their struggle for existence, a competitive struggle which eliminates those hypotheses which are unfit.\""
+   },
+   "after": "09ff5a1c414b7b8b",
+   "date": 1156623404004
+  },
+  {
+   "type": "add",
+   "id": "940eb5fc93444dec",
+   "item": {
+    "type": "markdown",
+    "id": "940eb5fc93444dec",
+    "text": "Keep in mind that accepting our best theories, working with them and applying them, does not mean we have come to any final truths. We just get closer to figuring things out by eliminating the theories that do not work, and we stop wasting time on theories that have been proven unworkable or illogical."
+   },
+   "after": "4dfdae642bf25e0a",
+   "date": 1156623404005
+  },
+  {
+   "type": "add",
+   "id": "fc5bcd2fa33ee024",
+   "item": {
+    "type": "markdown",
+    "id": "fc5bcd2fa33ee024",
+    "text": "By combining these best theories, a skeletal framework of knowledge appears. I have called this framework SYNTHESISM."
+   },
+   "after": "940eb5fc93444dec",
+   "date": 1156623404006
+  },
+  {
+   "type": "add",
+   "id": "31b0bd58a8243c8a",
+   "item": {
+    "type": "markdown",
+    "id": "31b0bd58a8243c8a",
+    "text": "- Knowledge\n- Rationality, Autonomy, and The Collective\n- Connections\n- Darwinism\n- The Selfish Gene\n- Selfishness is a Virtue\n- Meme Theory\n- Karl Popper\n- Myth of the Framework\n- Critical Rationalism\n- Dialectic Idealism\n- Taoism\n- Zen\n- Dualistic Thinking\n- Quantum Mechanics\n- Unplanned Order\n- Free Markets\n- Socialism\n- Within The Collective\n- About\n- Contact\n- Message Board"
+   },
+   "after": "fc5bcd2fa33ee024",
+   "date": 1156623404007
+  },
+  {
+   "type": "add",
+   "id": "987126e1c7545bdf",
+   "item": {
+    "type": "markdown",
+    "id": "987126e1c7545bdf",
+    "text": "[http://www.synthesism.com/ http://www.synthesism.com/]"
+   },
+   "after": "31b0bd58a8243c8a",
+   "date": 1156623404008
+  },
+  {
+   "type": "add",
+   "id": "c1ce031003623dcc",
+   "item": {
+    "type": "markdown",
+    "id": "c1ce031003623dcc",
+    "text": "Quote of the Week: 2006-09-09"
+   },
+   "date": 1157972310000,
+   "author": "JimScarver",
+   "summary": "great quote of the week"
+  },
+  {
+   "type": "add",
+   "id": "fb8292e93dc9921b",
+   "item": {
+    "type": "markdown",
+    "id": "fb8292e93dc9921b",
+    "text": "“...the argument for liberty is not an argument against organization, which is one of the most powerful tools human reason can employ, but an argument against all exclusive, privileged, monopolistic organization, against the use of coercion to prevent others from doing better.”"
+   },
+   "after": "c1ce031003623dcc",
+   "date": 1157972310001
+  },
+  {
+   "type": "add",
+   "id": "a3ad580f13c1832c",
+   "item": {
+    "type": "markdown",
+    "id": "a3ad580f13c1832c",
+    "text": "F.A Hayek"
+   },
+   "after": "fb8292e93dc9921b",
+   "date": 1157972310002
+  },
+  {
+   "type": "add",
+   "id": "5910236498e8f368",
+   "item": {
+    "type": "markdown",
+    "id": "5910236498e8f368",
+    "text": "Synthesism in action?"
+   },
+   "after": "987126e1c7545bdf",
+   "date": 1157975833000,
+   "author": "JimScarver",
+   "summary": "Synthesism in action?"
+  },
+  {
+   "type": "add",
+   "id": "64460dea280c4dec",
+   "item": {
+    "type": "markdown",
+    "id": "64460dea280c4dec",
+    "text": "Not all human enterprize is free.  There is a social cost of libery.  Decentralized taxation is the synergetic means of control and ought to be a prerequisit to regulation."
+   },
+   "after": "5910236498e8f368",
+   "date": 1157975833001
+  },
+  {
+   "type": "add",
+   "id": "80ce311b72cb93c9",
+   "item": {
+    "type": "markdown",
+    "id": "80ce311b72cb93c9",
+    "text": "Regulation should be avoided whenever possible.  All law should fit in one book such that it can be known.  Law should expire in ten years unless reinacted.  The totality of civil law is Thou shall not kill, and thou shall not steal my freedom, my identity or property given I use an acceptable personal share of our planets resources.  The rest is between individuals and their God, not a matter of government."
+   },
+   "after": "64460dea280c4dec",
+   "date": 1157975833002
+  },
+  {
+   "type": "add",
+   "id": "93e5bf0914c9f70d",
+   "item": {
+    "type": "markdown",
+    "id": "93e5bf0914c9f70d",
+    "text": "In chaotic economic systems taxing the positive indicators, income and sales, results in downturns.  Enterprize that is taxed, is not free.  Taxation is a powerful control on human enterprize.  It ought control that which has social cost, not that which is desirable.  Objective criterial must adjust taxation to reflect changing economic condition free of political influence as is possible.   Taxation of resource utilization, for example, could thus guarentee the preservation of our scarce resources, while taxing those who consume the most, rather than those who need government services the most and cannot afford them."
+   },
+   "after": "80ce311b72cb93c9",
+   "date": 1157975833003
+  },
+  {
+   "type": "add",
+   "id": "a686d06b0d898045",
+   "item": {
+    "type": "markdown",
+    "id": "a686d06b0d898045",
+    "text": "Taxation has been arbitrary.  Any change ought not be just another political whim method.  It is only desirable to change taxation if we are constrained to employ the best economic models available (e.g. Federal Reserve Board)."
+   },
+   "after": "93e5bf0914c9f70d",
+   "date": 1157975833004
+  }
+ ]
+}

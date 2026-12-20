@@ -1,0 +1,240 @@
+{
+ "title": "InformationVacuum",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "2ec23f01a93a017f",
+   "text": "[[InformationVacuum]] (n) # That which sucks up information # A place where there is no information # One of the [[EmotionalPitfalls]] triggered by [[InformationAsymmetry]], i.e. a feeling that one is under-informed. # Management # ~50% of your co-workers"
+  },
+  {
+   "type": "markdown",
+   "id": "102cc19911370864",
+   "text": "Analogy between [[InformationVacuum]] and Vacuum in the physics sense is dubious."
+  },
+  {
+   "type": "markdown",
+   "id": "4e9f1ac98a2c9da0",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "de5b5e2b491955f4",
+   "text": "The vacuum has 185 gigivolts of information density, The [[BlackHole]] from our perspecive is the information vacuum except the information is in there, we just can't get it out, it releases it slowly as babble."
+  },
+  {
+   "type": "markdown",
+   "id": "bd9cb5dc4d4d656b",
+   "text": "> Black Holes do communicate. Via Gravity. They say... Come Here==== and I'm A Lot Of Matter And Very Dense! --StarPilot  "
+  },
+  {
+   "type": "markdown",
+   "id": "eae2fd1bc7d1adbf",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "4c9ee92fa737c1c3",
+   "text": "There is no pull force of gravity, only decreasing space between objects.  Space  is not empty, it is zpe (zero point energy), what must happen to zpe at the surface of the black hole?  It must be consumed.  That explains the derease in distance to the black hole, no need to conger up strange voodoo forces at a distance.  Bet against Einstein and you will generally lose.  You are a victom of classical physics thinking. - [[JimScarver]] (go back to the [[InformationPhysicsVirtualClassroom]] for proof) :)"
+  },
+  {
+   "type": "markdown",
+   "id": "66983ece5bdbe1a7",
+   "text": "> Yeah, but that's still a communication. It's just a pull method, rather then a push (broadcasting, such as emitting a photon). --StarPilot  "
+  },
+  {
+   "type": "markdown",
+   "id": "b5ca737002e2acf0",
+   "text": "> If you hope to grok IP you must first create an information vacuum.  Everything you were taught and all you have learned is wrong.  Classical concepts must go.  The IS no pull or push that we can measure, only appearent acceleration manifest as decreased space (distance) between objects. -- [[JimScarver]]  "
+  },
+  {
+   "type": "markdown",
+   "id": "7b45aa546080b21b",
+   "text": "> O.K. Jim I'll give that a try and create an information vacuum inside my head.  Why are my ears popping Jim?  Why is my skull collapsing?  Why are my language skills disap...  "
+  },
+  {
+   "type": "markdown",
+   "id": "403e977a978de5b8",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "5a886c565c9b6316",
+   "text": "A well hoovered mind is full of [[InformationVacuum]].  Zen may be one route to it."
+  },
+  {
+   "type": "markdown",
+   "id": "e2b3354e56a595e2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a579dd1e6df0385d",
+   "text": "Zen halts self controlled information processing.  Reducing the power to the brain makes it act as a receiver rather than a transmitter."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "InformationVacuum",
+    "story": []
+   },
+   "date": 1151876430000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2ec23f01a93a017f",
+   "item": {
+    "type": "markdown",
+    "id": "2ec23f01a93a017f",
+    "text": "[[InformationVacuum]] (n) # That which sucks up information # A place where there is no information # One of the [[EmotionalPitfalls]] triggered by [[InformationAsymmetry]], i.e. a feeling that one is under-informed. # Management # ~50% of your co-workers"
+   },
+   "date": 1151876430001
+  },
+  {
+   "type": "add",
+   "id": "102cc19911370864",
+   "item": {
+    "type": "markdown",
+    "id": "102cc19911370864",
+    "text": "Analogy between [[InformationVacuum]] and Vacuum in the physics sense is dubious."
+   },
+   "after": "2ec23f01a93a017f",
+   "date": 1151876430002
+  },
+  {
+   "type": "add",
+   "id": "4e9f1ac98a2c9da0",
+   "item": {
+    "type": "markdown",
+    "id": "4e9f1ac98a2c9da0",
+    "text": "---"
+   },
+   "after": "102cc19911370864",
+   "date": 1151876430003
+  },
+  {
+   "type": "add",
+   "id": "de5b5e2b491955f4",
+   "item": {
+    "type": "markdown",
+    "id": "de5b5e2b491955f4",
+    "text": "The vacuum has 185 gigivolts of information density, The [[BlackHole]] from our perspecive is the information vacuum except the information is in there, we just can't get it out, it releases it slowly as babble."
+   },
+   "after": "4e9f1ac98a2c9da0",
+   "date": 1151876430004
+  },
+  {
+   "type": "add",
+   "id": "bd9cb5dc4d4d656b",
+   "item": {
+    "type": "markdown",
+    "id": "bd9cb5dc4d4d656b",
+    "text": "> Black Holes do communicate. Via Gravity. They say... Come Here==== and I'm A Lot Of Matter And Very Dense! --StarPilot  "
+   },
+   "after": "de5b5e2b491955f4",
+   "date": 1151876430005
+  },
+  {
+   "type": "add",
+   "id": "eae2fd1bc7d1adbf",
+   "item": {
+    "type": "markdown",
+    "id": "eae2fd1bc7d1adbf",
+    "text": "## =="
+   },
+   "after": "bd9cb5dc4d4d656b",
+   "date": 1151876430006
+  },
+  {
+   "type": "add",
+   "id": "4c9ee92fa737c1c3",
+   "item": {
+    "type": "markdown",
+    "id": "4c9ee92fa737c1c3",
+    "text": "There is no pull force of gravity, only decreasing space between objects.  Space  is not empty, it is zpe (zero point energy), what must happen to zpe at the surface of the black hole?  It must be consumed.  That explains the derease in distance to the black hole, no need to conger up strange voodoo forces at a distance.  Bet against Einstein and you will generally lose.  You are a victom of classical physics thinking. - [[JimScarver]] (go back to the [[InformationPhysicsVirtualClassroom]] for proof) :)"
+   },
+   "after": "eae2fd1bc7d1adbf",
+   "date": 1151876430007
+  },
+  {
+   "type": "add",
+   "id": "66983ece5bdbe1a7",
+   "item": {
+    "type": "markdown",
+    "id": "66983ece5bdbe1a7",
+    "text": "> Yeah, but that's still a communication. It's just a pull method, rather then a push (broadcasting, such as emitting a photon). --StarPilot  "
+   },
+   "after": "4c9ee92fa737c1c3",
+   "date": 1151876430008
+  },
+  {
+   "type": "add",
+   "id": "b5ca737002e2acf0",
+   "item": {
+    "type": "markdown",
+    "id": "b5ca737002e2acf0",
+    "text": "> If you hope to grok IP you must first create an information vacuum.  Everything you were taught and all you have learned is wrong.  Classical concepts must go.  The IS no pull or push that we can measure, only appearent acceleration manifest as decreased space (distance) between objects. -- [[JimScarver]]  "
+   },
+   "after": "66983ece5bdbe1a7",
+   "date": 1151876430009
+  },
+  {
+   "type": "add",
+   "id": "7b45aa546080b21b",
+   "item": {
+    "type": "markdown",
+    "id": "7b45aa546080b21b",
+    "text": "> O.K. Jim I'll give that a try and create an information vacuum inside my head.  Why are my ears popping Jim?  Why is my skull collapsing?  Why are my language skills disap...  "
+   },
+   "after": "b5ca737002e2acf0",
+   "date": 1151876430010
+  },
+  {
+   "type": "add",
+   "id": "403e977a978de5b8",
+   "item": {
+    "type": "markdown",
+    "id": "403e977a978de5b8",
+    "text": "---"
+   },
+   "after": "7b45aa546080b21b",
+   "date": 1151876430011
+  },
+  {
+   "type": "add",
+   "id": "5a886c565c9b6316",
+   "item": {
+    "type": "markdown",
+    "id": "5a886c565c9b6316",
+    "text": "A well hoovered mind is full of [[InformationVacuum]].  Zen may be one route to it."
+   },
+   "after": "403e977a978de5b8",
+   "date": 1151876430012
+  },
+  {
+   "type": "add",
+   "id": "e2b3354e56a595e2",
+   "item": {
+    "type": "markdown",
+    "id": "e2b3354e56a595e2",
+    "text": "---"
+   },
+   "after": "5a886c565c9b6316",
+   "date": 1151876430013
+  },
+  {
+   "type": "add",
+   "id": "a579dd1e6df0385d",
+   "item": {
+    "type": "markdown",
+    "id": "a579dd1e6df0385d",
+    "text": "Zen halts self controlled information processing.  Reducing the power to the brain makes it act as a receiver rather than a transmitter."
+   },
+   "after": "e2b3354e56a595e2",
+   "date": 1151876430014
+  }
+ ]
+}

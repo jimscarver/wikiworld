@@ -1,0 +1,343 @@
+{
+ "title": "RobustInstructionSet",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "51f7defbb3b3dcdd",
+   "text": "**Definition:** A robust instruction set is one which is not broken by small changes but instead makes 'small' changes in the immediate outcome of its execution.  The prime (and only?) example is DNA.  Small changes have small effect locally.  (Though a small change to a subsystem at a high meta level such as a system producing a growth hormone can have a large effect overall on the phenotype."
+  },
+  {
+   "type": "markdown",
+   "id": "3b6f54fab28cb07a",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "c0142a22dae4b193",
+   "text": "Discussion"
+  },
+  {
+   "type": "markdown",
+   "id": "8525fdbd2dc90eef",
+   "text": "An instruction set that uses error correcting code to recover in most cases is NOT robust by this definition.  It either makes no change at all or breaks beyond a certain level of change."
+  },
+  {
+   "type": "markdown",
+   "id": "4c469130b8e660c8",
+   "text": "A [[RobustInstructionSet]] probably has to be based around stochastic behaviour - that is its outcomes are the aggregate of many small events.  Even without mutation to a program the output of a program will not be 100% reliably the same from one run to the next."
+  },
+  {
+   "type": "markdown",
+   "id": "be07b7739dd05100",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "ec2829d3740d2c87",
+   "text": "The Java machine nearly meets this requirement.  It enforces object protocols ensuring correct behaivior of well defined objects.  Exceptions are signalled allowing recovery.  But a recovery methodology is needed to complete the picture.  DNA employs numerous error correction stratgies at various levels of organization."
+  },
+  {
+   "type": "markdown",
+   "id": "df73983d080c7e0e",
+   "text": "Moreover DNA is far less susceptible to single bit errors.  Damage generally degrades behaviour gracefully - and may lead to interesting new behaviour.  By contrast single bit errors in the encoded Java instructions will generally lead to broken code, e.g. code which loops forever."
+  },
+  {
+   "type": "markdown",
+   "id": "f5c71c5476c2d620",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d788ddb4051ef179",
+   "text": "A CommunicationMachineArchetechure, like the [[HumanBrain]], DNA ([[EvolutionaryGameTheory]]), and the universe itself ([[InformationPhysics]]) could have these properties.  It would need some organizing priciple, like Minsky's [[SocietyOfMind]].  It would also be easily scalable and would no doubt come up with [[FortyTwo]] :)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RobustInstructionSet",
+    "story": []
+   },
+   "date": 1151876439000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "51f7defbb3b3dcdd",
+   "item": {
+    "type": "markdown",
+    "id": "51f7defbb3b3dcdd",
+    "text": "**Definition:** A robust instruction set is one which is not broken by small changes but instead makes 'small' changes in the immediate outcome of its execution.  The prime (and only?) example is DNA.  Small changes have small effect locally.  (Though a small change to a subsystem at a high meta level such as a system producing a growth hormone can have a large effect overall on the phenotype."
+   },
+   "date": 1151876439001
+  },
+  {
+   "type": "add",
+   "id": "5dc4e7f0353c0efb",
+   "item": {
+    "type": "markdown",
+    "id": "5dc4e7f0353c0efb",
+    "text": "---"
+   },
+   "after": "51f7defbb3b3dcdd",
+   "date": 1151876439002
+  },
+  {
+   "type": "add",
+   "id": "136a7b9727b33e2e",
+   "item": {
+    "type": "markdown",
+    "id": "136a7b9727b33e2e",
+    "text": "Discussion"
+   },
+   "after": "5dc4e7f0353c0efb",
+   "date": 1151876439003
+  },
+  {
+   "type": "add",
+   "id": "a0096987ebe97849",
+   "item": {
+    "type": "markdown",
+    "id": "a0096987ebe97849",
+    "text": "An instruction set that uses error correcting code to recover in most cases is NOT robust by this definition.  It either makes no change at all or breaks beyond a certain level of change."
+   },
+   "after": "136a7b9727b33e2e",
+   "date": 1151876439004
+  },
+  {
+   "type": "add",
+   "id": "3d7669493f8ae41b",
+   "item": {
+    "type": "markdown",
+    "id": "3d7669493f8ae41b",
+    "text": "A [[RobustInstructionSet]] probably has to be based around stochastic behaviour - that is its outcomes are the aggregate of many small events.  Even without mutation to a program the output of a program will not be 100% reliably the same from one run to the next."
+   },
+   "after": "a0096987ebe97849",
+   "date": 1151876439005
+  },
+  {
+   "type": "add",
+   "id": "a7092405796d5f3b",
+   "item": {
+    "type": "markdown",
+    "id": "a7092405796d5f3b",
+    "text": "---"
+   },
+   "after": "3d7669493f8ae41b",
+   "date": 1151876439006
+  },
+  {
+   "type": "add",
+   "id": "2160c691784df5d2",
+   "item": {
+    "type": "markdown",
+    "id": "2160c691784df5d2",
+    "text": "The Java machine nearly meets this requirement.  It enforces object protocols ensuring correct behaivior of well defined objects.  Exceptions are signalled allowing recovery.  But a recovery methodology is needed to complete the picture.  DNA employs numerous error correction stratgies at various levels of organization."
+   },
+   "after": "a7092405796d5f3b",
+   "date": 1151876439007
+  },
+  {
+   "type": "add",
+   "id": "5e026bde7cc74c25",
+   "item": {
+    "type": "markdown",
+    "id": "5e026bde7cc74c25",
+    "text": "Moreover DNA is far less susceptible to single bit errors.  Damage generally degrades behaviour gracefully - and may lead to interesting new behaviour.  By contrast single bit errors in the encoded Java instructions will generally lead to broken code, e.g. code which loops forever."
+   },
+   "after": "2160c691784df5d2",
+   "date": 1151876439008
+  },
+  {
+   "type": "add",
+   "id": "5de89959785a1c2e",
+   "item": {
+    "type": "markdown",
+    "id": "5de89959785a1c2e",
+    "text": "---"
+   },
+   "after": "5e026bde7cc74c25",
+   "date": 1151876439009
+  },
+  {
+   "type": "add",
+   "id": "582cade600ce6a59",
+   "item": {
+    "type": "markdown",
+    "id": "582cade600ce6a59",
+    "text": "A CommunicationMachineArchetechure, like the [[HumanBrain]], DNA ([[EvolutionaryGameTheory]]), and the universe itself ([[InformationPhysics]]) could have these properties.  It would need some organizing priciple, like Minsky's [[SocietyOfMind]].  It would also be easily scalable and would no doubt come up with [[FortyTwo]] :)"
+   },
+   "after": "5de89959785a1c2e",
+   "date": 1151876439010
+  },
+  {
+   "type": "edit",
+   "id": "51f7defbb3b3dcdd",
+   "item": {
+    "type": "markdown",
+    "id": "51f7defbb3b3dcdd",
+    "text": "This site is gay. Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160669265000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "5dc4e7f0353c0efb",
+   "date": 1160669265001
+  },
+  {
+   "type": "remove",
+   "id": "136a7b9727b33e2e",
+   "date": 1160669265002
+  },
+  {
+   "type": "remove",
+   "id": "a0096987ebe97849",
+   "date": 1160669265003
+  },
+  {
+   "type": "remove",
+   "id": "3d7669493f8ae41b",
+   "date": 1160669265004
+  },
+  {
+   "type": "remove",
+   "id": "a7092405796d5f3b",
+   "date": 1160669265005
+  },
+  {
+   "type": "remove",
+   "id": "2160c691784df5d2",
+   "date": 1160669265006
+  },
+  {
+   "type": "remove",
+   "id": "5e026bde7cc74c25",
+   "date": 1160669265007
+  },
+  {
+   "type": "remove",
+   "id": "5de89959785a1c2e",
+   "date": 1160669265008
+  },
+  {
+   "type": "remove",
+   "id": "582cade600ce6a59",
+   "date": 1160669265009
+  },
+  {
+   "type": "edit",
+   "id": "51f7defbb3b3dcdd",
+   "item": {
+    "type": "markdown",
+    "id": "51f7defbb3b3dcdd",
+    "text": "**Definition:** A robust instruction set is one which is not broken by small changes but instead makes 'small' changes in the immediate outcome of its execution.  The prime (and only?) example is DNA.  Small changes have small effect locally.  (Though a small change to a subsystem at a high meta level such as a system producing a growth hormone can have a large effect overall on the phenotype."
+   },
+   "date": 1160698224000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:Admin|Admin]]"
+  },
+  {
+   "type": "add",
+   "id": "3b6f54fab28cb07a",
+   "item": {
+    "type": "markdown",
+    "id": "3b6f54fab28cb07a",
+    "text": "---"
+   },
+   "after": "51f7defbb3b3dcdd",
+   "date": 1160698224001
+  },
+  {
+   "type": "add",
+   "id": "c0142a22dae4b193",
+   "item": {
+    "type": "markdown",
+    "id": "c0142a22dae4b193",
+    "text": "Discussion"
+   },
+   "after": "3b6f54fab28cb07a",
+   "date": 1160698224002
+  },
+  {
+   "type": "add",
+   "id": "8525fdbd2dc90eef",
+   "item": {
+    "type": "markdown",
+    "id": "8525fdbd2dc90eef",
+    "text": "An instruction set that uses error correcting code to recover in most cases is NOT robust by this definition.  It either makes no change at all or breaks beyond a certain level of change."
+   },
+   "after": "c0142a22dae4b193",
+   "date": 1160698224003
+  },
+  {
+   "type": "add",
+   "id": "4c469130b8e660c8",
+   "item": {
+    "type": "markdown",
+    "id": "4c469130b8e660c8",
+    "text": "A [[RobustInstructionSet]] probably has to be based around stochastic behaviour - that is its outcomes are the aggregate of many small events.  Even without mutation to a program the output of a program will not be 100% reliably the same from one run to the next."
+   },
+   "after": "8525fdbd2dc90eef",
+   "date": 1160698224004
+  },
+  {
+   "type": "add",
+   "id": "be07b7739dd05100",
+   "item": {
+    "type": "markdown",
+    "id": "be07b7739dd05100",
+    "text": "---"
+   },
+   "after": "4c469130b8e660c8",
+   "date": 1160698224005
+  },
+  {
+   "type": "add",
+   "id": "ec2829d3740d2c87",
+   "item": {
+    "type": "markdown",
+    "id": "ec2829d3740d2c87",
+    "text": "The Java machine nearly meets this requirement.  It enforces object protocols ensuring correct behaivior of well defined objects.  Exceptions are signalled allowing recovery.  But a recovery methodology is needed to complete the picture.  DNA employs numerous error correction stratgies at various levels of organization."
+   },
+   "after": "be07b7739dd05100",
+   "date": 1160698224006
+  },
+  {
+   "type": "add",
+   "id": "df73983d080c7e0e",
+   "item": {
+    "type": "markdown",
+    "id": "df73983d080c7e0e",
+    "text": "Moreover DNA is far less susceptible to single bit errors.  Damage generally degrades behaviour gracefully - and may lead to interesting new behaviour.  By contrast single bit errors in the encoded Java instructions will generally lead to broken code, e.g. code which loops forever."
+   },
+   "after": "ec2829d3740d2c87",
+   "date": 1160698224007
+  },
+  {
+   "type": "add",
+   "id": "f5c71c5476c2d620",
+   "item": {
+    "type": "markdown",
+    "id": "f5c71c5476c2d620",
+    "text": "---"
+   },
+   "after": "df73983d080c7e0e",
+   "date": 1160698224008
+  },
+  {
+   "type": "add",
+   "id": "d788ddb4051ef179",
+   "item": {
+    "type": "markdown",
+    "id": "d788ddb4051ef179",
+    "text": "A CommunicationMachineArchetechure, like the [[HumanBrain]], DNA ([[EvolutionaryGameTheory]]), and the universe itself ([[InformationPhysics]]) could have these properties.  It would need some organizing priciple, like Minsky's [[SocietyOfMind]].  It would also be easily scalable and would no doubt come up with [[FortyTwo]] :)"
+   },
+   "after": "f5c71c5476c2d620",
+   "date": 1160698224009
+  }
+ ]
+}

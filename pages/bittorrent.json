@@ -1,0 +1,176 @@
+{
+ "title": "BitTorrent",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1f1cc36639d8781f",
+   "text": "What is [[BitTorrent]]?"
+  },
+  {
+   "type": "markdown",
+   "id": "7a708976725eb5f1",
+   "text": "[[BitTorrent]] is a free speech tool."
+  },
+  {
+   "type": "markdown",
+   "id": "9fba9aa113d7fd60",
+   "text": "[[BitTorrent]] gives you the same freedom to publish previously enjoyed by only a select few with special equipment and lots of money. (\"Freedom of the press is limited to those who own one\" -- journalist A.J. Liebling.)"
+  },
+  {
+   "type": "markdown",
+   "id": "ee00bb842c0d79a3",
+   "text": "You have something terrific to publish -- a large music or video file, software, a game or anything else that many people would like to have. But the more popular your file becomes, the more you are punished by soaring bandwidth costs. If your file becomes phenomenally successful and a flash crowd of hundreds or thousands try to get it at once, your server simply crashes and no one gets it."
+  },
+  {
+   "type": "markdown",
+   "id": "4e8314190eb947db",
+   "text": "There is a solution to this vicious cycle. [[BitTorrent]], the result of over two years of intensive development, is a simple and free software product that addresses all of these problems."
+  },
+  {
+   "type": "markdown",
+   "id": "57335ab9510c3aef",
+   "text": "The key to scaleable and robust distribution is cooperation. With [[BitTorrent]], those who get your file tap into their upload capacity to give the file to others at the same time. Those that provide the most to others get the best treatment in return. (\"Give and ye shall receive====\")"
+  },
+  {
+   "type": "markdown",
+   "id": "c694a41731298c6f",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ee29440992dc08ba",
+   "text": "Cooperative distribution can grow almost without limit, because each new participant brings not only demand, but also supply. Instead of a vicious cycle, popularity creates a virtuous circle. And because each new participant brings new resources to the distribution, you get limitless scalability for a nearly fixed cost."
+  },
+  {
+   "type": "markdown",
+   "id": "47fb418daf65ad53",
+   "text": "[[BitTorrent]] is not just a concept, but has an easy-to-use implementation capable of swarming downloads across unreliable networks. [[BitTorrent]] has been embraced by numerous publishers to distribute to millions of users."
+  },
+  {
+   "type": "markdown",
+   "id": "95fc9a193c4482a4",
+   "text": "With [[BitTorrent]] free speech no longer has a high price."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BitTorrent",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1f1cc36639d8781f",
+   "item": {
+    "type": "markdown",
+    "id": "1f1cc36639d8781f",
+    "text": "What is [[BitTorrent]]?"
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "7a708976725eb5f1",
+   "item": {
+    "type": "markdown",
+    "id": "7a708976725eb5f1",
+    "text": "[[BitTorrent]] is a free speech tool."
+   },
+   "after": "1f1cc36639d8781f",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "9fba9aa113d7fd60",
+   "item": {
+    "type": "markdown",
+    "id": "9fba9aa113d7fd60",
+    "text": "[[BitTorrent]] gives you the same freedom to publish previously enjoyed by only a select few with special equipment and lots of money. (\"Freedom of the press is limited to those who own one\" -- journalist A.J. Liebling.)"
+   },
+   "after": "7a708976725eb5f1",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "ee00bb842c0d79a3",
+   "item": {
+    "type": "markdown",
+    "id": "ee00bb842c0d79a3",
+    "text": "You have something terrific to publish -- a large music or video file, software, a game or anything else that many people would like to have. But the more popular your file becomes, the more you are punished by soaring bandwidth costs. If your file becomes phenomenally successful and a flash crowd of hundreds or thousands try to get it at once, your server simply crashes and no one gets it."
+   },
+   "after": "9fba9aa113d7fd60",
+   "date": 1151876420004
+  },
+  {
+   "type": "add",
+   "id": "4e8314190eb947db",
+   "item": {
+    "type": "markdown",
+    "id": "4e8314190eb947db",
+    "text": "There is a solution to this vicious cycle. [[BitTorrent]], the result of over two years of intensive development, is a simple and free software product that addresses all of these problems."
+   },
+   "after": "ee00bb842c0d79a3",
+   "date": 1151876420005
+  },
+  {
+   "type": "add",
+   "id": "57335ab9510c3aef",
+   "item": {
+    "type": "markdown",
+    "id": "57335ab9510c3aef",
+    "text": "The key to scaleable and robust distribution is cooperation. With [[BitTorrent]], those who get your file tap into their upload capacity to give the file to others at the same time. Those that provide the most to others get the best treatment in return. (\"Give and ye shall receive====\")"
+   },
+   "after": "4e8314190eb947db",
+   "date": 1151876420006
+  },
+  {
+   "type": "add",
+   "id": "c694a41731298c6f",
+   "item": {
+    "type": "markdown",
+    "id": "c694a41731298c6f",
+    "text": "## =="
+   },
+   "after": "57335ab9510c3aef",
+   "date": 1151876420007
+  },
+  {
+   "type": "add",
+   "id": "ee29440992dc08ba",
+   "item": {
+    "type": "markdown",
+    "id": "ee29440992dc08ba",
+    "text": "Cooperative distribution can grow almost without limit, because each new participant brings not only demand, but also supply. Instead of a vicious cycle, popularity creates a virtuous circle. And because each new participant brings new resources to the distribution, you get limitless scalability for a nearly fixed cost."
+   },
+   "after": "c694a41731298c6f",
+   "date": 1151876420008
+  },
+  {
+   "type": "add",
+   "id": "47fb418daf65ad53",
+   "item": {
+    "type": "markdown",
+    "id": "47fb418daf65ad53",
+    "text": "[[BitTorrent]] is not just a concept, but has an easy-to-use implementation capable of swarming downloads across unreliable networks. [[BitTorrent]] has been embraced by numerous publishers to distribute to millions of users."
+   },
+   "after": "ee29440992dc08ba",
+   "date": 1151876420009
+  },
+  {
+   "type": "add",
+   "id": "95fc9a193c4482a4",
+   "item": {
+    "type": "markdown",
+    "id": "95fc9a193c4482a4",
+    "text": "With [[BitTorrent]] free speech no longer has a high price."
+   },
+   "after": "47fb418daf65ad53",
+   "date": 1151876420010
+  }
+ ]
+}

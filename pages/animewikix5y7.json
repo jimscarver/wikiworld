@@ -1,0 +1,126 @@
+{
+ "title": "AnimeWikiX5Y7",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8003ffc8b5a08274",
+   "text": "## Information"
+  },
+  {
+   "type": "markdown",
+   "id": "213de90aec0b0c56",
+   "text": "As you reach the crest of the hill, the cause of the smoke is readily apparent to you. It appears that a small village *was* on fire, *was* being the operative word. All that is left is rubble and rubbish. However, there are people sifting through the smoldering wreckage. As you stand there, someone begins walking up the path headed directly at you. He doesn't look happy."
+  },
+  {
+   "type": "markdown",
+   "id": "4fded9311006d137",
+   "text": "## Choose"
+  },
+  {
+   "type": "markdown",
+   "id": "2292321d81554019",
+   "text": "- Stay where you are and see what the approaching stranger wants.\n- Go North (Run away and ignore the approaching stranger).\n- Go South ([[AnimeWikiX5Y6]]) : There seems to be a dirt path leading to the south.\n- Go East\n- Go West ([[AnimeWikiX4Y7]])"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiX5Y7",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8003ffc8b5a08274",
+   "item": {
+    "type": "markdown",
+    "id": "8003ffc8b5a08274",
+    "text": "As you reach the crest of the hill, the cause of the smoke is readily apparent to you. It appears that a small village *was* on fire, 'was' being the cointive word. All that is left is rubble and rubbish. However, there are people sifting through the smoldering wreckage. As you stand there, someone begins up the path headed directly at you. He doesn't look happy."
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "213de90aec0b0c56",
+   "item": {
+    "type": "markdown",
+    "id": "213de90aec0b0c56",
+    "text": "Go North (Run past the person)||AnimeWikiX5Y8 ([[AnimeWikiX5Y6]]) || |AnimeWikiX5Y7A2 || Go South"
+   },
+   "after": "8003ffc8b5a08274",
+   "date": 1151876420002
+  },
+  {
+   "type": "edit",
+   "id": "8003ffc8b5a08274",
+   "item": {
+    "type": "markdown",
+    "id": "8003ffc8b5a08274",
+    "text": "## Information"
+   },
+   "date": 1153514910000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "213de90aec0b0c56",
+   "item": {
+    "type": "markdown",
+    "id": "213de90aec0b0c56",
+    "text": "As you reach the crest of the hill, the cause of the smoke is readily apparent to you. It appears that a small village *was* on fire, *was* being the operative word. All that is left is rubble and rubbish. However, there are people sifting through the smoldering wreckage. As you stand there, someone begins walking up the path headed directly at you. He doesn't look happy."
+   },
+   "date": 1153514910001
+  },
+  {
+   "type": "add",
+   "id": "4fded9311006d137",
+   "item": {
+    "type": "markdown",
+    "id": "4fded9311006d137",
+    "text": "## Choose"
+   },
+   "after": "213de90aec0b0c56",
+   "date": 1153514910002
+  },
+  {
+   "type": "add",
+   "id": "2292321d81554019",
+   "item": {
+    "type": "markdown",
+    "id": "2292321d81554019",
+    "text": "- Go North (Run away and ignore the approaching stranger).\n- Go South ([[AnimeWikiX5Y6]])\n- Stay where you are and see what the approaching stranger wants.\n- Go East\n- Go West ([[AnimeWikiX4Y7]])"
+   },
+   "after": "4fded9311006d137",
+   "date": 1153514910003
+  },
+  {
+   "type": "edit",
+   "id": "2292321d81554019",
+   "item": {
+    "type": "markdown",
+    "id": "2292321d81554019",
+    "text": "- Stay where you are and see what the approaching stranger wants.\n- Go North (Run away and ignore the approaching stranger).\n- Go South ([[AnimeWikiX5Y6]])\n- Go East\n- Go West ([[AnimeWikiX4Y7]])"
+   },
+   "date": 1153514956000,
+   "author": "StarPilot",
+   "summary": "/* Choose */ Reordered"
+  },
+  {
+   "type": "edit",
+   "id": "2292321d81554019",
+   "item": {
+    "type": "markdown",
+    "id": "2292321d81554019",
+    "text": "- Stay where you are and see what the approaching stranger wants.\n- Go North (Run away and ignore the approaching stranger).\n- Go South ([[AnimeWikiX5Y6]]) : There seems to be a dirt path leading to the south.\n- Go East\n- Go West ([[AnimeWikiX4Y7]])"
+   },
+   "date": 1153515102000,
+   "author": "StarPilot",
+   "summary": "/* Choose */ Added South's description"
+  }
+ ]
+}

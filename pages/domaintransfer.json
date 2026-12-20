@@ -1,0 +1,311 @@
+{
+ "title": "DomainTransfer",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "634acfd19e8507c6",
+   "text": "Check the current registrar information at [http://synergy.xanthusinc.com/~jim/whois.php http://synergy.xanthusinc.com/~jim/whois.php]"
+  },
+  {
+   "type": "markdown",
+   "id": "9ec05771dd729b64",
+   "text": "You must use the same email addresses shown for the current contacts of your transfer may fail.  Allow a month or more if possible since the $9.95 transfer fee is not refundable should the transfer fail to complete before it expires.  It is suggested that you do not attempt transfer if you have less than one week before expiration."
+  },
+  {
+   "type": "markdown",
+   "id": "9dee7594ccb2cc99",
+   "text": "Go to [http://TheRealNIC.com http://TheRealNIC.com] and select \"Transfer Domain Now\" enter your domain name, yourcompany.com enter your current registrar: e.g. NETWORK SOLUTIONS"
+  },
+  {
+   "type": "markdown",
+   "id": "2a2cd500be2e62da",
+   "text": "Create an account.  Enter the following to complete the transfer request.  Cost of $15 includes 1 year renewal."
+  },
+  {
+   "type": "markdown",
+   "id": "8560b1407dff09cd",
+   "text": "Technical Contact: %%%      Moulton, Tom  Put the email address of the current contact here or tom@xanthus.net %%%      Xanthus Inc. %%%      Suite 305 %%%      105 Lock Street %%%      Newark, NJ 07103 %%%      United States %%%      973-643-0920"
+  },
+  {
+   "type": "markdown",
+   "id": "f0e63ab3e9f1dbfa",
+   "text": "Administrative Contact: %%%      Whitescarver, James  Put the email address of the current contact here or jim@xanthus.net %%%      Xanthus Inc. %%%      Suite 305 %%%      105 Lock Street %%%      Newark, NJ 07103 %%%      United States %%%      973-643-0920"
+  },
+  {
+   "type": "markdown",
+   "id": "fe0d3d8d9b7fc27c",
+   "text": "Registrant and Billing Contact:"
+  },
+  {
+   "type": "markdown",
+   "id": "f9c9d1e6310cbdb5",
+   "text": "That's you. use your name, company and address, it is your domain."
+  },
+  {
+   "type": "markdown",
+   "id": "bdd6f4e72c4733f3",
+   "text": "[[XanthusCustomerServiceInfo]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DomainTransfer",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "634acfd19e8507c6",
+   "item": {
+    "type": "markdown",
+    "id": "634acfd19e8507c6",
+    "text": "Check the current registrar information at [http://synergy.xanthusinc.com/~jim/whois.php http://synergy.xanthusinc.com/~jim/whois.php]"
+   },
+   "date": 1151876426001
+  },
+  {
+   "type": "add",
+   "id": "6fbdf9ed231f4ff9",
+   "item": {
+    "type": "markdown",
+    "id": "6fbdf9ed231f4ff9",
+    "text": "You must use the same email addresses shown for the current contacts of your transfer may fail.  Allow a month or more if possible since the $9.95 transfer fee is not refundable should the transfer fail to complete before it expires.  It is suggested that you do not attempt transfer if you have less than one week before expiration."
+   },
+   "after": "634acfd19e8507c6",
+   "date": 1151876426002
+  },
+  {
+   "type": "add",
+   "id": "4b83ae97f8e3f28e",
+   "item": {
+    "type": "markdown",
+    "id": "4b83ae97f8e3f28e",
+    "text": "Go to [http://TheRealNIC.com http://TheRealNIC.com] and select \"Transfer Domain Now\" enter your domain name, yourcompany.com enter your current registrar: e.g. NETWORK SOLUTIONS"
+   },
+   "after": "6fbdf9ed231f4ff9",
+   "date": 1151876426003
+  },
+  {
+   "type": "add",
+   "id": "0a1ff00927ab0d3a",
+   "item": {
+    "type": "markdown",
+    "id": "0a1ff00927ab0d3a",
+    "text": "Create an account.  Enter the following to complete the transfer request.  Cost of $15 includes 1 year renewal."
+   },
+   "after": "4b83ae97f8e3f28e",
+   "date": 1151876426004
+  },
+  {
+   "type": "add",
+   "id": "4be1c0677d78547c",
+   "item": {
+    "type": "markdown",
+    "id": "4be1c0677d78547c",
+    "text": "Technical Contact: %%%      Moulton, Tom  Put the email address of the current contact here or tom@xanthus.net %%%      Xanthus Inc. %%%      Suite 305 %%%      105 Lock Street %%%      Newark, NJ 07103 %%%      United States %%%      973-643-0920"
+   },
+   "after": "0a1ff00927ab0d3a",
+   "date": 1151876426005
+  },
+  {
+   "type": "add",
+   "id": "202aff549ac0daee",
+   "item": {
+    "type": "markdown",
+    "id": "202aff549ac0daee",
+    "text": "Administrative Contact: %%%      Whitescarver, James  Put the email address of the current contact here or jim@xanthus.net %%%      Xanthus Inc. %%%      Suite 305 %%%      105 Lock Street %%%      Newark, NJ 07103 %%%      United States %%%      973-643-0920"
+   },
+   "after": "4be1c0677d78547c",
+   "date": 1151876426006
+  },
+  {
+   "type": "add",
+   "id": "b3cbd6433cc720f9",
+   "item": {
+    "type": "markdown",
+    "id": "b3cbd6433cc720f9",
+    "text": "Registrant and Billing Contact:"
+   },
+   "after": "202aff549ac0daee",
+   "date": 1151876426007
+  },
+  {
+   "type": "add",
+   "id": "b224cee6c639aebe",
+   "item": {
+    "type": "markdown",
+    "id": "b224cee6c639aebe",
+    "text": "That's you. use your name, company and address, it is your domain."
+   },
+   "after": "b3cbd6433cc720f9",
+   "date": 1151876426008
+  },
+  {
+   "type": "add",
+   "id": "baa67424b701a6d4",
+   "item": {
+    "type": "markdown",
+    "id": "baa67424b701a6d4",
+    "text": "[[XanthusCustomerServiceInfo]]"
+   },
+   "after": "b224cee6c639aebe",
+   "date": 1151876426009
+  },
+  {
+   "type": "edit",
+   "id": "634acfd19e8507c6",
+   "item": {
+    "type": "markdown",
+    "id": "634acfd19e8507c6",
+    "text": "This site is gay. Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160669732000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "6fbdf9ed231f4ff9",
+   "date": 1160669732001
+  },
+  {
+   "type": "remove",
+   "id": "4b83ae97f8e3f28e",
+   "date": 1160669732002
+  },
+  {
+   "type": "remove",
+   "id": "0a1ff00927ab0d3a",
+   "date": 1160669732003
+  },
+  {
+   "type": "remove",
+   "id": "4be1c0677d78547c",
+   "date": 1160669732004
+  },
+  {
+   "type": "remove",
+   "id": "202aff549ac0daee",
+   "date": 1160669732005
+  },
+  {
+   "type": "remove",
+   "id": "b3cbd6433cc720f9",
+   "date": 1160669732006
+  },
+  {
+   "type": "remove",
+   "id": "b224cee6c639aebe",
+   "date": 1160669732007
+  },
+  {
+   "type": "remove",
+   "id": "baa67424b701a6d4",
+   "date": 1160669732008
+  },
+  {
+   "type": "edit",
+   "id": "634acfd19e8507c6",
+   "item": {
+    "type": "markdown",
+    "id": "634acfd19e8507c6",
+    "text": "Check the current registrar information at [http://synergy.xanthusinc.com/~jim/whois.php http://synergy.xanthusinc.com/~jim/whois.php]"
+   },
+   "date": 1160690146000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:Admin|Admin]]"
+  },
+  {
+   "type": "add",
+   "id": "9ec05771dd729b64",
+   "item": {
+    "type": "markdown",
+    "id": "9ec05771dd729b64",
+    "text": "You must use the same email addresses shown for the current contacts of your transfer may fail.  Allow a month or more if possible since the $9.95 transfer fee is not refundable should the transfer fail to complete before it expires.  It is suggested that you do not attempt transfer if you have less than one week before expiration."
+   },
+   "after": "634acfd19e8507c6",
+   "date": 1160690146001
+  },
+  {
+   "type": "add",
+   "id": "9dee7594ccb2cc99",
+   "item": {
+    "type": "markdown",
+    "id": "9dee7594ccb2cc99",
+    "text": "Go to [http://TheRealNIC.com http://TheRealNIC.com] and select \"Transfer Domain Now\" enter your domain name, yourcompany.com enter your current registrar: e.g. NETWORK SOLUTIONS"
+   },
+   "after": "9ec05771dd729b64",
+   "date": 1160690146002
+  },
+  {
+   "type": "add",
+   "id": "2a2cd500be2e62da",
+   "item": {
+    "type": "markdown",
+    "id": "2a2cd500be2e62da",
+    "text": "Create an account.  Enter the following to complete the transfer request.  Cost of $15 includes 1 year renewal."
+   },
+   "after": "9dee7594ccb2cc99",
+   "date": 1160690146003
+  },
+  {
+   "type": "add",
+   "id": "8560b1407dff09cd",
+   "item": {
+    "type": "markdown",
+    "id": "8560b1407dff09cd",
+    "text": "Technical Contact: %%%      Moulton, Tom  Put the email address of the current contact here or tom@xanthus.net %%%      Xanthus Inc. %%%      Suite 305 %%%      105 Lock Street %%%      Newark, NJ 07103 %%%      United States %%%      973-643-0920"
+   },
+   "after": "2a2cd500be2e62da",
+   "date": 1160690146004
+  },
+  {
+   "type": "add",
+   "id": "f0e63ab3e9f1dbfa",
+   "item": {
+    "type": "markdown",
+    "id": "f0e63ab3e9f1dbfa",
+    "text": "Administrative Contact: %%%      Whitescarver, James  Put the email address of the current contact here or jim@xanthus.net %%%      Xanthus Inc. %%%      Suite 305 %%%      105 Lock Street %%%      Newark, NJ 07103 %%%      United States %%%      973-643-0920"
+   },
+   "after": "8560b1407dff09cd",
+   "date": 1160690146005
+  },
+  {
+   "type": "add",
+   "id": "fe0d3d8d9b7fc27c",
+   "item": {
+    "type": "markdown",
+    "id": "fe0d3d8d9b7fc27c",
+    "text": "Registrant and Billing Contact:"
+   },
+   "after": "f0e63ab3e9f1dbfa",
+   "date": 1160690146006
+  },
+  {
+   "type": "add",
+   "id": "f9c9d1e6310cbdb5",
+   "item": {
+    "type": "markdown",
+    "id": "f9c9d1e6310cbdb5",
+    "text": "That's you. use your name, company and address, it is your domain."
+   },
+   "after": "fe0d3d8d9b7fc27c",
+   "date": 1160690146007
+  },
+  {
+   "type": "add",
+   "id": "bdd6f4e72c4733f3",
+   "item": {
+    "type": "markdown",
+    "id": "bdd6f4e72c4733f3",
+    "text": "[[XanthusCustomerServiceInfo]]"
+   },
+   "after": "f9c9d1e6310cbdb5",
+   "date": 1160690146008
+  }
+ ]
+}

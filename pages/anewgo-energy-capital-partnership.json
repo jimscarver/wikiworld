@@ -1,0 +1,79 @@
+{
+ "title": "AnewGo Energy Capital Partnership",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a0b7dd7baa73d20a",
+   "text": "[[AnewGo]] Energy [http://sites.google.com/a/monetaryreformact.org/monetary-reform-act/capital-partnerships Capital Partnership]"
+  },
+  {
+   "type": "markdown",
+   "id": "83c7359124834860",
+   "text": "The opportunity to invest in unitized [[FutureValue]] solar capability and other viable energy resource will be capitalized on with the intent to deliver ubiquitous free energy for equitable and responsible use by our individuals."
+  },
+  {
+   "type": "markdown",
+   "id": "bcbec4a94fa29ea2",
+   "text": "Investors own the energy production potential of the cells produced by their investment.  Ownership of solar cells entitles the barer to the energy potential of the lifetime of the cells in vouchers that are convertible to [[TheAnewGo]].  Cells on cell farms accumulate value for investors as cells as produced in 10% decreased (taxed) value after costs.  One in ten cells produced is public to be applied to cover potential value losses do to disaster and other diverse public investment hedging against loss in value of energy."
+  },
+  {
+   "type": "markdown",
+   "id": "26ea07ab69c37e49",
+   "text": "[[ToDo]]: acquire resources and interest free capital to establish [[SolarCellFarms]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGo Energy Capital Partnership",
+    "story": []
+   },
+   "date": 1231002724000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "a0b7dd7baa73d20a",
+   "item": {
+    "type": "markdown",
+    "id": "a0b7dd7baa73d20a",
+    "text": "[[AnewGo]] Energy [http://sites.google.com/a/monetaryreformact.org/monetary-reform-act/capital-partnerships Capital Partnership]"
+   },
+   "date": 1231002724001
+  },
+  {
+   "type": "add",
+   "id": "83c7359124834860",
+   "item": {
+    "type": "markdown",
+    "id": "83c7359124834860",
+    "text": "The opportunity to invest in unitized [[FutureValue]] solar capability and other viable energy resource will be capitalized on with the intent to deliver ubiquitous free energy for equitable and responsible use by our individuals."
+   },
+   "after": "a0b7dd7baa73d20a",
+   "date": 1231002724002
+  },
+  {
+   "type": "add",
+   "id": "bcbec4a94fa29ea2",
+   "item": {
+    "type": "markdown",
+    "id": "bcbec4a94fa29ea2",
+    "text": "Investors own the energy production potential of the cells produced by their investment.  Ownership of solar cells entitles the barer to the energy potential of the lifetime of the cells in vouchers that are convertible to [[TheAnewGo]].  Cells on cell farms accumulate value for investors as cells as produced in 10% decreased (taxed) value after costs.  One in ten cells produced is public to be applied to cover potential value losses do to disaster and other diverse public investment hedging against loss in value of energy."
+   },
+   "after": "83c7359124834860",
+   "date": 1231002724003
+  },
+  {
+   "type": "add",
+   "id": "26ea07ab69c37e49",
+   "item": {
+    "type": "markdown",
+    "id": "26ea07ab69c37e49",
+    "text": "[[ToDo]]: acquire resources and interest free capital to establish [[SolarCellFarms]]."
+   },
+   "after": "bcbec4a94fa29ea2",
+   "date": 1231002724004
+  }
+ ]
+}

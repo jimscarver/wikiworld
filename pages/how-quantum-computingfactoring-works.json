@@ -1,0 +1,1356 @@
+{
+ "title": "How Quantum Computing/Factoring Works?",
+ "story": [
+  {
+   "type": "code",
+   "id": "b44f3e29cb228ba5",
+   "text": "Hi Nicolaas\n\nFirst, let me say that i m just an ordinary student of physics. The\npeople here have a lot more experience than i do.\n\nAnyways, i will give u some pointers.\n\nQuantum Computers do not function like classical computers and so you\ncannot program them like classical computers. Things like loops, if\nstatements, etc do not directly make sense.\n\nBasically, here a description of a Quantum Computer and how it is\nsupposed to work. The description is a little bit amateurish.\n\nIn Quantum mechanics, we talk about ensembles and how things can\nexists in superposition of states.\n\nFor example. Here's the classical analogy\n\nImagine the boolean  gate  OR Function\n\nOR(X,Y) = X' * Y + X * Y +  X * Y'\n\nBasically, according to classical boolean theory,\n\nOR(X,Y) will be a 1  if X'*Y is or 1  , that is to say  X=0, Y = 1, or\nX*Y is a 1, X=1,Y=1, and of if X*Y' is 1, that is X=1, Y=0.\n\nBasically, u also need to notice that  X'*Y is orthogonal to X*Y'\n\nthat means X'*Y*X*Y' = 0 which is true because X'*X =0 and Y'*Y=0\n\n\nNow, the above expression can be rewritten as follow\n\nOR = |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|\n\nOn a classical computer, at one time  X can be either 0 or 1, and so\ndoes Y, so that output is also only allowed to be 1 or 0.\n\nNow, on the otherhand, in Quantum mechanics, particles, can exists in\nsuperposition of states, that means that,\n\nX can be expressed as a combination of 0 or 1.\n|X =  c_x0 |0 + c_x1|1\n\nBasically,  |c_x0|^2 is taken to be the probability of X being a 1.\nThat means that if you measure the state of a particle |X>, you are\ngaurrented to get 0 or 1, not both at the same time. However, you\ncannot predict with certainty which state you are going to get.\nHowever, the only certainty is probability of getting 0 at X is\n|c_x0|^2 and probability of getting 1 is |c_x1|^2\n\nMoreover, interestingly, c_x0 can also be complex numbers.\n\nSo, you may wonder if X what it means to say that X is in\nsuperposition of both 1 and 0. There are many interpretations. One\ninteresting one is the many world interpretation.\n\nIt says that when a particle is prepared in a superposition of states,\nlike our |X>. the world diverges with X=0 with |c_x0|^2 and X=1 with\n|c_x1|^2.\n\nwhere |c_x0|^2 + |c_x1|^2 = 1\n\nAnd so, can we expression Y as follows\n|Y> =  c_y0 |0> + c_y1|1>\n\nNow, if you increase the number of input variables, for example say n\n= 128, you have in fact, prepared a system with 2^128 states. However,\nif you try to measure the state of |X_1,X_2,...X_n>, you will only get\none of all possible 2^128 states. Because of this dynamics, a Quantum\nComputer can try 2^128 states in parallel at the same time.\n\nNow, our expression  is still given by\n\nOR(X,Y) = X' * Y + X * Y +  X * Y'\n\nHowever, you need to understand since X and Y are no longer binary,\nOR(X,Y) is not gaureented to be 1 or 0. Rather OR(X,Y) has a\nprobability of being 1 or 0.\n\nUpto now, you will be inclined to say, that well, how is it useful.\nAfter all, you are preparing a system in 2^128 states. And you get\nonly one answer. So, you may ask, how can i get the answer i am\nlooking for example.\n\nNow, Quantum Mechanics is not so simple, as the worlds diverging. In\nfact, the worlds can interfere and cancel themselves out.\n\n|c_x0|^2 is the probability of getting x=0,however, c_x0 can also be\na complex number. So, it has has phase. c_x0 = p_x0 exp(i theta_x0).\nThis makes matters a lot of complicated.\n\nThe innocent looking presence of phase allows the different worlds\nto interfere.\n\nOur expression\n\nOR = |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|\n\nOur OR gate, can be seen as an evolution device. In Quantum Mechanics,the word used to denote an OR like device is operator. Basically, the application of the OR gate to the  quantum sytem input system X,Y , evolves it from that state to the state at the output.\n\nAfter all, this is even classical gates do. Given an input state, they take it to the output state.\n\nMoreover, just as our classical device, |k><i,j| is othogonal to |k'><i',j'|\n\nwhere k' != k and i' != i and j' != j. Where a != b means a is not equal to b.\n\n\n\nIn Quantum mechanics, there is a requirment for probability conservation\n\nBasically, it goes something like this\n\nsum_i |c_xi|^2  = 1\n\nThis is true of any probability theory. The sum of probabilities is always\n1. After all, this is an axiom of probability theory.\n\nThere is another equivalent statement called the Unitary requirement that has the same effect as probability conservation.\n\nOur expression\nOR = |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|\n\n[Thanks to Kevin Scaledeferri, for pointing out the correct form of the expression]\n\nSuppose we rewrite or OR expression as\n\nOR = a[01->1] |1><0,1| + a[10->1] |1><1,0| + a[11->1] |1><1,1| + a[00->0] |0><0,0|\n\nComparing the 2 expression above, we can decipher that\n\na[ij->k] = 1.\n\nHowever sum_[ij->k]  |a_[ij->k]|^2 /= 1. And so it does not converse probability.\n\n\nHowever, for example,\n\nOR = (1/sqrt(4)) ( |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|)\n\ndoes\n\na_[ij->k] = 1/2\n\nsum_i  |a_[ij->k]|^2 = 1\n\n\nNow, suppose multiply |X> and |Y>, we get\n|X>|Y> = c_x0 c_y0 |X=0>|Y=0> +  c_x1 c_y0 |X=1>|Y=0> + c_x0c_y1\n|X=0>|Y=1> + c_y1 c_x1|X=1>|Y=1>\n\nothewise written as,\n\n|X,Y> = c_x0 c_y0 |0,0> + c_x1 c_y0 |1,0> + c_x0c_y1|0,1> + c_y1 c_x1 |1,1>\n\n\nWhere |c_x0 c_y0|^2 is the probability of getting a X=0,Y=0. It isalso consitent wth |c_x0 c_y0|^2 =  |c_x0|^2|c_y0|^2. This expression means that p(X = 0 and Y=0) = p(X=0) p(Y=0). This is a natural expression for the probability of independent events.\n\nNow, back to our OR operator\n\nNow, if i apply the OR operator to our input state |X,Y>\n\nOR|X,Y> =  (1/sqrt(4)) ( |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|)\n\nc_x0 c_y0 |0,0> + c_x1 c_y0 |1,0> + c_x0c_y1|0,1> + c_y1 c_x1 |1,1>\n\n\nthe resulting expression is\n\n        = (1/2) |1> ( c_x1 c_y0  +  c_x0c_y1 + c_y1 c_x1 ) +\n          (1/2) |0> ( c_x0 c_y0)\n\n\n\nSo, the probability of getting a 1, is\n\n\n|<1|OR|X,Y>|^2 = (1/4)  | c_x1 c_y0 + c_x0c_y1 + c_y1 c_x1|^2\n\n= 1/4 |p_x1p_y1 exp(i (theta_x1 + theta_y1) ) + p_x1p_y0 exp(\ni(theta_x1 + theta_y0)) + p_x0 p_y1 exp( i(theta_x0 + theta_y1))|^2\n\nIn the above expression, it is important to notice that the phases\ninterfere with each other and cancel each other out.  This is what\ncreates all the difference in the world. The phases are not innocuous\nas we had thought them to be.\n\nSo, not only do the worlds seperate at each instant, they also interfere\nwith each other. So, voila, parallel computing.\n\n----\nRevisible Computing and answers to NP-completeness\n\nA example of factorization\n----\n\nBasically, suppose we take a (2n)-bit multiplier with 2 n-bit\nmultiplicand with (2n)-bit output.  Now, suppose we interested to know\na few things. We take the output of the (2n-bit) multiplier and put a\nbig AND gate at end. The output of this gate is true, if in fact, an\ninput combination of mutiplicand produces the the number to be\nfactored at the output. Suppose We are interested in factoring\n[O_0,O_1,O_2...,O_n] = [0,1,1,0...,1] . Let's call this number N . Our\nAND gate basically, is O_0'*O_1*O_2*O_0'...*O_n\n\nIn normal binary computers, certain operations are not reversible.\n\nFor example, back to our OR gate.\n\nSuppose X=0,Y=1. The output of the OR gate is 1. However, based on the\noutput, we cannot tell if the input was X=0,Y=1, or X=1,Y=1 or\nX=1,Y=0. So, you can even say that information is lost from inputs to\nthe outputs. Suppose, i have  a random binary generator at the input.\nBased on the output of a classical gate, mostly impossible to tell\nwhat the inputs of the circuit were.\n\nNow, the idea of Quantum Computing, leads to reversible computing. [I\nm not an expert on this topic either. I am not sure if Quantum\nComputing requires reservsible computing]. However, a Quantum\nequivalent of 2-bit AND Gate, has 4 not 3 connections coming in and going\nout.\n\na Quantum 2-qubit AND gate needs to have 2 inputs, one output, and one\nrevisibility channel.\n\nSo, now, suppose, we have  the quantum equivalent of this\nclassical multiplier, because of reversibility of we can propogate the\n1 from the output of our AND gate, in our multiplier, and trace them back\nto the input combinations that generate the 1 at the output. Notably,\nthese combinations are also factors or our number N.\n\n\nShor's algorithm is different. But, hopefully, this helps."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "How Quantum Computing/Factoring Works?",
+    "story": []
+   },
+   "date": 1151876429000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "b44f3e29cb228ba5",
+   "item": {
+    "type": "markdown",
+    "id": "b44f3e29cb228ba5",
+    "text": "Hi Nicolaas"
+   },
+   "date": 1151876429001
+  },
+  {
+   "type": "add",
+   "id": "a21a0bf070f76b6d",
+   "item": {
+    "type": "markdown",
+    "id": "a21a0bf070f76b6d",
+    "text": "First, let me say that i m just an ordinary student of physics. The people here have a lot more experience than i do."
+   },
+   "after": "b44f3e29cb228ba5",
+   "date": 1151876429002
+  },
+  {
+   "type": "add",
+   "id": "ecc772a20715112a",
+   "item": {
+    "type": "markdown",
+    "id": "ecc772a20715112a",
+    "text": "Anyways, i will give u some pointers."
+   },
+   "after": "a21a0bf070f76b6d",
+   "date": 1151876429003
+  },
+  {
+   "type": "add",
+   "id": "5a8810a34649a8e1",
+   "item": {
+    "type": "markdown",
+    "id": "5a8810a34649a8e1",
+    "text": "Quantum Computers do not function like classical computers and so you cannot program them like classical computers. Things like loops, if statements, etc do not directly make sense."
+   },
+   "after": "ecc772a20715112a",
+   "date": 1151876429004
+  },
+  {
+   "type": "add",
+   "id": "d5e2e90ef0a0106e",
+   "item": {
+    "type": "markdown",
+    "id": "d5e2e90ef0a0106e",
+    "text": "Basically, here a description of a Quantum Computer and how it is supposed to work. The description is a little bit amateurish."
+   },
+   "after": "5a8810a34649a8e1",
+   "date": 1151876429005
+  },
+  {
+   "type": "add",
+   "id": "8a632e4675a450cc",
+   "item": {
+    "type": "markdown",
+    "id": "8a632e4675a450cc",
+    "text": "In Quantum mechanics, we talk about ensembles and how things can exists in superposition of states."
+   },
+   "after": "d5e2e90ef0a0106e",
+   "date": 1151876429006
+  },
+  {
+   "type": "add",
+   "id": "892f5315b461ad64",
+   "item": {
+    "type": "markdown",
+    "id": "892f5315b461ad64",
+    "text": "For example. Here's the classical analogy"
+   },
+   "after": "8a632e4675a450cc",
+   "date": 1151876429007
+  },
+  {
+   "type": "add",
+   "id": "5827a2207e7b5b3e",
+   "item": {
+    "type": "markdown",
+    "id": "5827a2207e7b5b3e",
+    "text": "Imagine the boolean  gate  OR Function"
+   },
+   "after": "892f5315b461ad64",
+   "date": 1151876429008
+  },
+  {
+   "type": "add",
+   "id": "6a218e2c7a571678",
+   "item": {
+    "type": "markdown",
+    "id": "6a218e2c7a571678",
+    "text": "OR(X,Y) = X' ** Y + X ** Y +  X * Y'"
+   },
+   "after": "5827a2207e7b5b3e",
+   "date": 1151876429009
+  },
+  {
+   "type": "add",
+   "id": "2eacbb1d15cc55f8",
+   "item": {
+    "type": "markdown",
+    "id": "2eacbb1d15cc55f8",
+    "text": "Basically, according to classical boolean theory,"
+   },
+   "after": "6a218e2c7a571678",
+   "date": 1151876429010
+  },
+  {
+   "type": "add",
+   "id": "bf192002c6bbe074",
+   "item": {
+    "type": "markdown",
+    "id": "bf192002c6bbe074",
+    "text": "OR(X,Y) will be a 1  if X'*Y is or 1  , that is to say  X<code>0, Y </code> 1, or X**Y is a 1, X<code>1,Y</code>1, and of if X**Y' is 1, that is X<code>1, Y</code>0."
+   },
+   "after": "2eacbb1d15cc55f8",
+   "date": 1151876429011
+  },
+  {
+   "type": "add",
+   "id": "11ccdc7390898451",
+   "item": {
+    "type": "markdown",
+    "id": "11ccdc7390898451",
+    "text": "Basically, u also need to notice that  X**Y is orthogonal to X**Y'"
+   },
+   "after": "bf192002c6bbe074",
+   "date": 1151876429012
+  },
+  {
+   "type": "add",
+   "id": "5a44e768be88eafc",
+   "item": {
+    "type": "markdown",
+    "id": "5a44e768be88eafc",
+    "text": "that means X**Y**X**Y' <code> 0 which is true because X**X </code>0 and Y'*Y=0"
+   },
+   "after": "11ccdc7390898451",
+   "date": 1151876429013
+  },
+  {
+   "type": "add",
+   "id": "33d2df5fedb568b1",
+   "item": {
+    "type": "markdown",
+    "id": "33d2df5fedb568b1",
+    "text": "Now, the above expression can be rewritten as follow"
+   },
+   "after": "5a44e768be88eafc",
+   "date": 1151876429014
+  },
+  {
+   "type": "add",
+   "id": "cf7d64255cf3d0cb",
+   "item": {
+    "type": "markdown",
+    "id": "cf7d64255cf3d0cb",
+    "text": "OR = ||1><0,1|| + ||1><1,0|| + ||1><1,1|| + ||0><0,0||"
+   },
+   "after": "33d2df5fedb568b1",
+   "date": 1151876429015
+  },
+  {
+   "type": "add",
+   "id": "a3adfe332c74ea3b",
+   "item": {
+    "type": "markdown",
+    "id": "a3adfe332c74ea3b",
+    "text": "On a classical computer, at one time  X can be either 0 or 1, and so does Y, so that output is also only allowed to be 1 or 0."
+   },
+   "after": "cf7d64255cf3d0cb",
+   "date": 1151876429016
+  },
+  {
+   "type": "add",
+   "id": "b374b69ad7956df8",
+   "item": {
+    "type": "markdown",
+    "id": "b374b69ad7956df8",
+    "text": "Now, on the otherhand, in Quantum mechanics, particles, can exists in superposition of states, that means that,"
+   },
+   "after": "a3adfe332c74ea3b",
+   "date": 1151876429017
+  },
+  {
+   "type": "add",
+   "id": "7011fb745eb701cb",
+   "item": {
+    "type": "markdown",
+    "id": "7011fb745eb701cb",
+    "text": "X can be expressed as a combination of 0 or 1. |- |X =  c*x0 ||0 + c*x1||1"
+   },
+   "after": "b374b69ad7956df8",
+   "date": 1151876429018
+  },
+  {
+   "type": "add",
+   "id": "782a289605ac0830",
+   "item": {
+    "type": "markdown",
+    "id": "782a289605ac0830",
+    "text": "Basically,  ||c_x0||^2 is taken to be the probability of X being a 1. That means that if you measure the state of a particle ||X>, you are gaurrented to get 0 or 1, not both at the same time. However, you cannot predict with certainty which state you are going to get. However, the only certainty is probability of getting 0 at X is |- |c*x0||^2 and probability of getting 1 is ||c*x1||^2"
+   },
+   "after": "7011fb745eb701cb",
+   "date": 1151876429019
+  },
+  {
+   "type": "add",
+   "id": "bf119410e07d05e6",
+   "item": {
+    "type": "markdown",
+    "id": "bf119410e07d05e6",
+    "text": "Moreover, interestingly, c_x0 can also be complex numbers."
+   },
+   "after": "782a289605ac0830",
+   "date": 1151876429020
+  },
+  {
+   "type": "add",
+   "id": "d56c0ed5df2bd7be",
+   "item": {
+    "type": "markdown",
+    "id": "d56c0ed5df2bd7be",
+    "text": "So, you may wonder if X what it means to say that X is in superposition of both 1 and 0. There are many interpretations. One interesting one is the many world interpretation."
+   },
+   "after": "bf119410e07d05e6",
+   "date": 1151876429021
+  },
+  {
+   "type": "add",
+   "id": "c24432522b980989",
+   "item": {
+    "type": "markdown",
+    "id": "c24432522b980989",
+    "text": "It says that when a particle is prepared in a superposition of states, like our ||X>. the world diverges with X<code>0 with ||c_x0||^2 and X</code>1 with |- |c_x1||^2."
+   },
+   "after": "d56c0ed5df2bd7be",
+   "date": 1151876429022
+  },
+  {
+   "type": "add",
+   "id": "e13e070e8fa7a572",
+   "item": {
+    "type": "markdown",
+    "id": "e13e070e8fa7a572",
+    "text": "where ||c*x0||^2 + ||c*x1||^2 = 1"
+   },
+   "after": "c24432522b980989",
+   "date": 1151876429023
+  },
+  {
+   "type": "add",
+   "id": "55177ab318e01199",
+   "item": {
+    "type": "markdown",
+    "id": "55177ab318e01199",
+    "text": "And so, can we expression Y as follows |- |Y> =  c*y0 ||0> + c*y1||1>"
+   },
+   "after": "e13e070e8fa7a572",
+   "date": 1151876429024
+  },
+  {
+   "type": "add",
+   "id": "6e11d217a828d571",
+   "item": {
+    "type": "markdown",
+    "id": "6e11d217a828d571",
+    "text": "Now, if you increase the number of input variables, for example say n = 128, you have in fact, prepared a system with 2^128 states. However, if you try to measure the state of ||X*1,X*2,...X_n>, you will only get one of all possible 2^128 states. Because of this dynamics, a Quantum Computer can try 2^128 states in parallel at the same time."
+   },
+   "after": "55177ab318e01199",
+   "date": 1151876429025
+  },
+  {
+   "type": "add",
+   "id": "2e71fb44837ea25e",
+   "item": {
+    "type": "markdown",
+    "id": "2e71fb44837ea25e",
+    "text": "Now, our expression  is still given by"
+   },
+   "after": "6e11d217a828d571",
+   "date": 1151876429026
+  },
+  {
+   "type": "add",
+   "id": "ce9b05c198cf949a",
+   "item": {
+    "type": "markdown",
+    "id": "ce9b05c198cf949a",
+    "text": "OR(X,Y) = X' ** Y + X ** Y +  X * Y'"
+   },
+   "after": "2e71fb44837ea25e",
+   "date": 1151876429027
+  },
+  {
+   "type": "add",
+   "id": "fb6e7d77d254329c",
+   "item": {
+    "type": "markdown",
+    "id": "fb6e7d77d254329c",
+    "text": "However, you need to understand since X and Y are no longer binary, OR(X,Y) is not gaureented to be 1 or 0. Rather OR(X,Y) has a probability of being 1 or 0."
+   },
+   "after": "ce9b05c198cf949a",
+   "date": 1151876429028
+  },
+  {
+   "type": "add",
+   "id": "50f50ca889bbbfc2",
+   "item": {
+    "type": "markdown",
+    "id": "50f50ca889bbbfc2",
+    "text": "Upto now, you will be inclined to say, that well, how is it useful. After all, you are preparing a system in 2^128 states. And you get only one answer. So, you may ask, how can i get the answer i am looking for example."
+   },
+   "after": "fb6e7d77d254329c",
+   "date": 1151876429029
+  },
+  {
+   "type": "add",
+   "id": "97ed0c3ff0fe5332",
+   "item": {
+    "type": "markdown",
+    "id": "97ed0c3ff0fe5332",
+    "text": "Now, Quantum Mechanics is not so simple, as the worlds diverging. In fact, the worlds can interfere and cancel themselves out."
+   },
+   "after": "50f50ca889bbbfc2",
+   "date": 1151876429030
+  },
+  {
+   "type": "add",
+   "id": "ebfc9aa255832044",
+   "item": {
+    "type": "markdown",
+    "id": "ebfc9aa255832044",
+    "text": "|- |c*x0||^2 is the probability of getting x=0,however, c*x0 can also be a complex number. So, it has has phase. c*x0 = p*x0 exp(i theta_x0). This makes matters a lot of complicated."
+   },
+   "after": "97ed0c3ff0fe5332",
+   "date": 1151876429031
+  },
+  {
+   "type": "add",
+   "id": "9232ab370e9cb9b1",
+   "item": {
+    "type": "markdown",
+    "id": "9232ab370e9cb9b1",
+    "text": "The innocent looking presence of phase allows the different worlds to interfere."
+   },
+   "after": "ebfc9aa255832044",
+   "date": 1151876429032
+  },
+  {
+   "type": "add",
+   "id": "bf0c7ed6c73ed732",
+   "item": {
+    "type": "markdown",
+    "id": "bf0c7ed6c73ed732",
+    "text": "Our expression"
+   },
+   "after": "9232ab370e9cb9b1",
+   "date": 1151876429033
+  },
+  {
+   "type": "add",
+   "id": "f85d389970579b3d",
+   "item": {
+    "type": "markdown",
+    "id": "f85d389970579b3d",
+    "text": "OR = ||1><0,1|| + ||1><1,0|| + ||1><1,1|| + ||0><0,0||"
+   },
+   "after": "bf0c7ed6c73ed732",
+   "date": 1151876429034
+  },
+  {
+   "type": "add",
+   "id": "36357bd4eae391af",
+   "item": {
+    "type": "markdown",
+    "id": "36357bd4eae391af",
+    "text": "Our OR gate, can be seen as an evolution device. In Quantum Mechanics,the word used to denote an OR like device is operator. Basically, the application of the OR gate to the  quantum sytem input system X,Y , evolves it from that state to the state at the output."
+   },
+   "after": "f85d389970579b3d",
+   "date": 1151876429035
+  },
+  {
+   "type": "add",
+   "id": "5889065498a5565f",
+   "item": {
+    "type": "markdown",
+    "id": "5889065498a5565f",
+    "text": "After all, this is even classical gates do. Given an input state, they take it to the output state."
+   },
+   "after": "36357bd4eae391af",
+   "date": 1151876429036
+  },
+  {
+   "type": "add",
+   "id": "031d0eb062d8d125",
+   "item": {
+    "type": "markdown",
+    "id": "031d0eb062d8d125",
+    "text": "Moreover, just as our classical device, ||k><i,j|| is othogonal to ||k'><i',j'||"
+   },
+   "after": "5889065498a5565f",
+   "date": 1151876429037
+  },
+  {
+   "type": "add",
+   "id": "2585f633192b7400",
+   "item": {
+    "type": "markdown",
+    "id": "2585f633192b7400",
+    "text": "where k' ====<code> k and i' !</code> i and j' !<code> j. Where a !</code> b means a is not equal to b."
+   },
+   "after": "031d0eb062d8d125",
+   "date": 1151876429038
+  },
+  {
+   "type": "add",
+   "id": "b828cffff61b19a2",
+   "item": {
+    "type": "markdown",
+    "id": "b828cffff61b19a2",
+    "text": "## =="
+   },
+   "after": "2585f633192b7400",
+   "date": 1151876429039
+  },
+  {
+   "type": "add",
+   "id": "e918a7b0822a3918",
+   "item": {
+    "type": "markdown",
+    "id": "e918a7b0822a3918",
+    "text": "In Quantum mechanics, there is a requirment for probability conservation"
+   },
+   "after": "b828cffff61b19a2",
+   "date": 1151876429040
+  },
+  {
+   "type": "add",
+   "id": "5bf3ca9c70ab141d",
+   "item": {
+    "type": "markdown",
+    "id": "5bf3ca9c70ab141d",
+    "text": "Basically, it goes something like this"
+   },
+   "after": "e918a7b0822a3918",
+   "date": 1151876429041
+  },
+  {
+   "type": "add",
+   "id": "81d5ae874da5ac0d",
+   "item": {
+    "type": "markdown",
+    "id": "81d5ae874da5ac0d",
+    "text": "sum*i ||c*xi||^2  = 1"
+   },
+   "after": "5bf3ca9c70ab141d",
+   "date": 1151876429042
+  },
+  {
+   "type": "add",
+   "id": "03d947b2c8ed6c59",
+   "item": {
+    "type": "markdown",
+    "id": "03d947b2c8ed6c59",
+    "text": "This is true of any probability theory. The sum of probabilities is always 1. After all, this is an axiom of probability theory."
+   },
+   "after": "81d5ae874da5ac0d",
+   "date": 1151876429043
+  },
+  {
+   "type": "add",
+   "id": "f5065ad2130d448d",
+   "item": {
+    "type": "markdown",
+    "id": "f5065ad2130d448d",
+    "text": "There is another equivalent statement called the Unitary requirement that has the same effect as probability conservation."
+   },
+   "after": "03d947b2c8ed6c59",
+   "date": 1151876429044
+  },
+  {
+   "type": "add",
+   "id": "bc5cf7c6323b0021",
+   "item": {
+    "type": "markdown",
+    "id": "bc5cf7c6323b0021",
+    "text": "Our expression OR = ||1><0,1|| + ||1><1,0|| + ||1><1,1|| + ||0><0,0||"
+   },
+   "after": "f5065ad2130d448d",
+   "date": 1151876429045
+  },
+  {
+   "type": "add",
+   "id": "b50675890457f972",
+   "item": {
+    "type": "markdown",
+    "id": "b50675890457f972",
+    "text": "Thanks to Kevin Scaledeferri, for pointing out the correct form of the expression"
+   },
+   "after": "bc5cf7c6323b0021",
+   "date": 1151876429046
+  },
+  {
+   "type": "add",
+   "id": "3da00e7d3713e71a",
+   "item": {
+    "type": "markdown",
+    "id": "3da00e7d3713e71a",
+    "text": "Suppose we rewrite or OR expression as"
+   },
+   "after": "b50675890457f972",
+   "date": 1151876429047
+  },
+  {
+   "type": "add",
+   "id": "9817564a48353054",
+   "item": {
+    "type": "markdown",
+    "id": "9817564a48353054",
+    "text": "OR = a[[ + a[00->0|01->1]] ||1><0,1|| + a10->1 ||1><1,0|| + a11->1 ||1><1,1|] ||0><0,0||"
+   },
+   "after": "3da00e7d3713e71a",
+   "date": 1151876429048
+  },
+  {
+   "type": "add",
+   "id": "0347bffca97740f0",
+   "item": {
+    "type": "markdown",
+    "id": "0347bffca97740f0",
+    "text": "Comparing the 2 expression above, we can decipher that"
+   },
+   "after": "9817564a48353054",
+   "date": 1151876429049
+  },
+  {
+   "type": "add",
+   "id": "46ca57ac9ffc647c",
+   "item": {
+    "type": "markdown",
+    "id": "46ca57ac9ffc647c",
+    "text": "aIj->k = 1."
+   },
+   "after": "0347bffca97740f0",
+   "date": 1151876429050
+  },
+  {
+   "type": "add",
+   "id": "ba4648f27a169d56",
+   "item": {
+    "type": "markdown",
+    "id": "ba4648f27a169d56",
+    "text": "However sum*[[a*[ij->k|ij->k]]  |]||^2 /= 1. And so it does not converse probability."
+   },
+   "after": "46ca57ac9ffc647c",
+   "date": 1151876429051
+  },
+  {
+   "type": "add",
+   "id": "e76e19d9978dce78",
+   "item": {
+    "type": "markdown",
+    "id": "e76e19d9978dce78",
+    "text": "However, for example,"
+   },
+   "after": "ba4648f27a169d56",
+   "date": 1151876429052
+  },
+  {
+   "type": "add",
+   "id": "0e3b81b7d702d977",
+   "item": {
+    "type": "markdown",
+    "id": "0e3b81b7d702d977",
+    "text": "OR = (1/sqrt(4)) ( ||1><0,1|| + ||1><1,0|| + ||1><1,1|| + ||0><0,0||)"
+   },
+   "after": "e76e19d9978dce78",
+   "date": 1151876429053
+  },
+  {
+   "type": "add",
+   "id": "86125b2ffec859c4",
+   "item": {
+    "type": "markdown",
+    "id": "86125b2ffec859c4",
+    "text": "does"
+   },
+   "after": "0e3b81b7d702d977",
+   "date": 1151876429054
+  },
+  {
+   "type": "add",
+   "id": "ce2fffbeb847cb20",
+   "item": {
+    "type": "markdown",
+    "id": "ce2fffbeb847cb20",
+    "text": "a_Ij->k = 1/2"
+   },
+   "after": "86125b2ffec859c4",
+   "date": 1151876429055
+  },
+  {
+   "type": "add",
+   "id": "ebb1aabcaff6dba7",
+   "item": {
+    "type": "markdown",
+    "id": "ebb1aabcaff6dba7",
+    "text": "sum*i  ||a*Ij->k||^2 = 1"
+   },
+   "after": "ce2fffbeb847cb20",
+   "date": 1151876429056
+  },
+  {
+   "type": "add",
+   "id": "53cbf38aa109225d",
+   "item": {
+    "type": "markdown",
+    "id": "53cbf38aa109225d",
+    "text": "Now, suppose multiply ||X> and ||Y>, we get |- |X>||Y> <code> c*x0 c*y0 ||X</code>0>||Y<code>0> +  c*x1 c*y0 ||X</code>1>||Y=0> + c*x0c*y1 |- |X<code>0>||Y</code>1> + c*y1 c*x1||X<code>1>||Y</code>1>"
+   },
+   "after": "ebb1aabcaff6dba7",
+   "date": 1151876429057
+  },
+  {
+   "type": "add",
+   "id": "798f83f81e740ced",
+   "item": {
+    "type": "markdown",
+    "id": "798f83f81e740ced",
+    "text": "othewise written as,"
+   },
+   "after": "53cbf38aa109225d",
+   "date": 1151876429058
+  },
+  {
+   "type": "add",
+   "id": "875b4633574ce881",
+   "item": {
+    "type": "markdown",
+    "id": "875b4633574ce881",
+    "text": "|- |X,Y> = c*x0 c*y0 ||0,0> + c*x1 c*y0 ||1,0> + c*x0c*y1||0,1> + c*y1 c*x1 ||1,1>"
+   },
+   "after": "798f83f81e740ced",
+   "date": 1151876429059
+  },
+  {
+   "type": "add",
+   "id": "ee4de299e276487d",
+   "item": {
+    "type": "markdown",
+    "id": "ee4de299e276487d",
+    "text": "Where ||c*x0 c*y0||^2 is the probability of getting a X<code>0,Y</code>0. It isalso consitent wth ||c*x0 c*y0||^2 <code>  ||c*x0||^2||c*y0||^2. This expression means that p(X </code> 0 and Y<code>0) </code> p(X<code>0) p(Y</code>0). This is a natural expression for the probability of independent events."
+   },
+   "after": "875b4633574ce881",
+   "date": 1151876429060
+  },
+  {
+   "type": "add",
+   "id": "559093770a2f2861",
+   "item": {
+    "type": "markdown",
+    "id": "559093770a2f2861",
+    "text": "Now, back to our OR operator"
+   },
+   "after": "ee4de299e276487d",
+   "date": 1151876429061
+  },
+  {
+   "type": "add",
+   "id": "13e307af7ac0a455",
+   "item": {
+    "type": "markdown",
+    "id": "13e307af7ac0a455",
+    "text": "Now, if i apply the OR operator to our input state ||X,Y>"
+   },
+   "after": "559093770a2f2861",
+   "date": 1151876429062
+  },
+  {
+   "type": "add",
+   "id": "5af86a38c492a10e",
+   "item": {
+    "type": "markdown",
+    "id": "5af86a38c492a10e",
+    "text": "OR||X,Y> =  (1/sqrt(4)) ( ||1><0,1|| + ||1><1,0|| + ||1><1,1|| + ||0><0,0||)"
+   },
+   "after": "13e307af7ac0a455",
+   "date": 1151876429063
+  },
+  {
+   "type": "add",
+   "id": "98aa3926a17bcff9",
+   "item": {
+    "type": "markdown",
+    "id": "98aa3926a17bcff9",
+    "text": "c*x0 c*y0 ||0,0> + c*x1 c*y0 ||1,0> + c*x0c*y1||0,1> + c*y1 c*x1 ||1,1>"
+   },
+   "after": "5af86a38c492a10e",
+   "date": 1151876429064
+  },
+  {
+   "type": "add",
+   "id": "70bd47c7e64af4dd",
+   "item": {
+    "type": "markdown",
+    "id": "70bd47c7e64af4dd",
+    "text": "the resulting expression is"
+   },
+   "after": "98aa3926a17bcff9",
+   "date": 1151876429065
+  },
+  {
+   "type": "add",
+   "id": "fb52d8e735eaa4ee",
+   "item": {
+    "type": "markdown",
+    "id": "fb52d8e735eaa4ee",
+    "text": "> = (1/2) ||1> ( c*x1 c*y0  +  c*x0c*y1 + c*y1 c*x1 ) +  \n> (1/2) ||0> ( c*x0 c*y0)  "
+   },
+   "after": "70bd47c7e64af4dd",
+   "date": 1151876429066
+  },
+  {
+   "type": "add",
+   "id": "605a475f9b3beaaa",
+   "item": {
+    "type": "markdown",
+    "id": "605a475f9b3beaaa",
+    "text": "So, the probability of getting a 1, is"
+   },
+   "after": "fb52d8e735eaa4ee",
+   "date": 1151876429067
+  },
+  {
+   "type": "add",
+   "id": "5a7e4577422bb447",
+   "item": {
+    "type": "markdown",
+    "id": "5a7e4577422bb447",
+    "text": "|- |<1||OR||X,Y>||^2 = (1/4)  || c*x1 c*y0 + c*x0c*y1 + c*y1 c*x1||^2"
+   },
+   "after": "605a475f9b3beaaa",
+   "date": 1151876429068
+  },
+  {
+   "type": "add",
+   "id": "8d14af3b13130d4c",
+   "item": {
+    "type": "markdown",
+    "id": "8d14af3b13130d4c",
+    "text": "= 1/4 ||p*x1p*y1 exp(i (theta*x1 + theta*y1) ) + p*x1p*y0 exp( i(theta*x1 + theta*y0)) + p*x0 p*y1 exp( i(theta*x0 + theta*y1))||^2"
+   },
+   "after": "5a7e4577422bb447",
+   "date": 1151876429069
+  },
+  {
+   "type": "add",
+   "id": "f856316de8208d03",
+   "item": {
+    "type": "markdown",
+    "id": "f856316de8208d03",
+    "text": "In the above expression, it is important to notice that the phases interfere with each other and cancel each other out.  This is what creates all the difference in the world. The phases are not innocuous as we had thought them to be."
+   },
+   "after": "8d14af3b13130d4c",
+   "date": 1151876429070
+  },
+  {
+   "type": "add",
+   "id": "11feb8a923ab9540",
+   "item": {
+    "type": "markdown",
+    "id": "11feb8a923ab9540",
+    "text": "So, not only do the worlds seperate at each instant, they also interfere with each other. So, voila, parallel computing."
+   },
+   "after": "f856316de8208d03",
+   "date": 1151876429071
+  },
+  {
+   "type": "add",
+   "id": "0ef85f3e6fd6dc7d",
+   "item": {
+    "type": "markdown",
+    "id": "0ef85f3e6fd6dc7d",
+    "text": "---"
+   },
+   "after": "11feb8a923ab9540",
+   "date": 1151876429072
+  },
+  {
+   "type": "add",
+   "id": "d650e9033301186a",
+   "item": {
+    "type": "markdown",
+    "id": "d650e9033301186a",
+    "text": "Revisible Computing and answers to NP-completeness"
+   },
+   "after": "0ef85f3e6fd6dc7d",
+   "date": 1151876429073
+  },
+  {
+   "type": "add",
+   "id": "fa0dd04a262d5c50",
+   "item": {
+    "type": "markdown",
+    "id": "fa0dd04a262d5c50",
+    "text": "A example of factorization"
+   },
+   "after": "d650e9033301186a",
+   "date": 1151876429074
+  },
+  {
+   "type": "add",
+   "id": "923f106fe745c1b8",
+   "item": {
+    "type": "markdown",
+    "id": "923f106fe745c1b8",
+    "text": "---"
+   },
+   "after": "fa0dd04a262d5c50",
+   "date": 1151876429075
+  },
+  {
+   "type": "add",
+   "id": "2c1468ef9dabc948",
+   "item": {
+    "type": "markdown",
+    "id": "2c1468ef9dabc948",
+    "text": "Basically, suppose we take a (2n)-bit multiplier with 2 n-bit multiplicand with (2n)-bit output.  Now, suppose we interested to know a few things. We take the output of the (2n-bit) multiplier and put a big AND gate at end. The output of this gate is true, if in fact, an input combination of mutiplicand produces the the number to be factored at the output. Suppose We are interested in factoring O*0,O*1,O*2...,O*n = 0,1,1,0...,1 . Let's call this number N . Our AND gate basically, is O*0**O*1**O*2**O*0'...**O_n"
+   },
+   "after": "923f106fe745c1b8",
+   "date": 1151876429076
+  },
+  {
+   "type": "add",
+   "id": "239a3074d06eb48a",
+   "item": {
+    "type": "markdown",
+    "id": "239a3074d06eb48a",
+    "text": "In normal binary computers, certain operations are not reversible."
+   },
+   "after": "2c1468ef9dabc948",
+   "date": 1151876429077
+  },
+  {
+   "type": "add",
+   "id": "a000b81d50539062",
+   "item": {
+    "type": "markdown",
+    "id": "a000b81d50539062",
+    "text": "For example, back to our OR gate."
+   },
+   "after": "239a3074d06eb48a",
+   "date": 1151876429078
+  },
+  {
+   "type": "add",
+   "id": "85e22946487aef01",
+   "item": {
+    "type": "markdown",
+    "id": "85e22946487aef01",
+    "text": "Suppose X<code>0,Y</code>1. The output of the OR gate is 1. However, based on the output, we cannot tell if the input was X<code>0,Y</code>1, or X<code>1,Y</code>1 or X<code>1,Y</code>0. So, you can even say that information is lost from inputs to the outputs. Suppose, i have  a random binary generator at the input. Based on the output of a classical gate, mostly impossible to tell what the inputs of the circuit were."
+   },
+   "after": "a000b81d50539062",
+   "date": 1151876429079
+  },
+  {
+   "type": "add",
+   "id": "9597635413f51465",
+   "item": {
+    "type": "markdown",
+    "id": "9597635413f51465",
+    "text": "Now, the idea of Quantum Computing, leads to reversible computing. [I m not an expert on this topic either. I am not sure if Quantum Computing requires reservsible computing]. However, a Quantum equivalent of 2-bit AND Gate, has 4 not 3 connections coming in and going out."
+   },
+   "after": "85e22946487aef01",
+   "date": 1151876429080
+  },
+  {
+   "type": "add",
+   "id": "46597b68fe841b52",
+   "item": {
+    "type": "markdown",
+    "id": "46597b68fe841b52",
+    "text": "a Quantum 2-qubit AND gate needs to have 2 inputs, one output, and one revisibility channel."
+   },
+   "after": "9597635413f51465",
+   "date": 1151876429081
+  },
+  {
+   "type": "add",
+   "id": "108ad35bf87b6617",
+   "item": {
+    "type": "markdown",
+    "id": "108ad35bf87b6617",
+    "text": "So, now, suppose, we have  the quantum equivalent of this classical multiplier, because of reversibility of we can propogate the 1 from the output of our AND gate, in our multiplier, and trace them back to the input combinations that generate the 1 at the output. Notably, these combinations are also factors or our number N."
+   },
+   "after": "46597b68fe841b52",
+   "date": 1151876429082
+  },
+  {
+   "type": "add",
+   "id": "dc0f0298810b5c4a",
+   "item": {
+    "type": "markdown",
+    "id": "dc0f0298810b5c4a",
+    "text": "Shor's algorithm is different. But, hopefully, this helps."
+   },
+   "after": "108ad35bf87b6617",
+   "date": 1151876429083
+  },
+  {
+   "type": "edit",
+   "id": "b44f3e29cb228ba5",
+   "item": {
+    "type": "code",
+    "id": "b44f3e29cb228ba5",
+    "text": "Hi Nicolaas\n\nFirst, let me say that i m just an ordinary student of physics. The\npeople here have a lot more experience than i do.\n\nAnyways, i will give u some pointers.\n\nQuantum Computers do not function like classical computers and so you\ncannot program them like classical computers. Things like loops, if\nstatements, etc do not directly make sense.\n\nBasically, here a description of a Quantum Computer and how it is\nsupposed to work. The description is a little bit amateurish.\n\nIn Quantum mechanics, we talk about ensembles and how things can\nexists in superposition of states.\n\nFor example. Here's the classical analogy\n\nImagine the boolean  gate  OR Function\n\nOR(X,Y) = X' * Y + X * Y +  X * Y'\n\nBasically, according to classical boolean theory,\n\nOR(X,Y) will be a 1  if X'*Y is or 1  , that is to say  X=0, Y = 1, or\nX*Y is a 1, X=1,Y=1, and of if X*Y' is 1, that is X=1, Y=0.\n\nBasically, u also need to notice that  X'*Y is orthogonal to X*Y'\n\nthat means X'*Y*X*Y' = 0 which is true because X'*X =0 and Y'*Y=0\n\n\nNow, the above expression can be rewritten as follow\n\nOR = |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|\n\nOn a classical computer, at one time  X can be either 0 or 1, and so\ndoes Y, so that output is also only allowed to be 1 or 0.\n\nNow, on the otherhand, in Quantum mechanics, particles, can exists in\nsuperposition of states, that means that,\n\nX can be expressed as a combination of 0 or 1.\n|X =  c_x0 |0 + c_x1|1\n\nBasically,  |c_x0|^2 is taken to be the probability of X being a 1.\nThat means that if you measure the state of a particle |X>, you are\ngaurrented to get 0 or 1, not both at the same time. However, you\ncannot predict with certainty which state you are going to get.\nHowever, the only certainty is probability of getting 0 at X is\n|c_x0|^2 and probability of getting 1 is |c_x1|^2\n\nMoreover, interestingly, c_x0 can also be complex numbers.\n\nSo, you may wonder if X what it means to say that X is in\nsuperposition of both 1 and 0. There are many interpretations. One\ninteresting one is the many world interpretation.\n\nIt says that when a particle is prepared in a superposition of states,\nlike our |X>. the world diverges with X=0 with |c_x0|^2 and X=1 with\n|c_x1|^2.\n\nwhere |c_x0|^2 + |c_x1|^2 = 1\n\nAnd so, can we expression Y as follows\n|Y> =  c_y0 |0> + c_y1|1>\n\nNow, if you increase the number of input variables, for example say n\n= 128, you have in fact, prepared a system with 2^128 states. However,\nif you try to measure the state of |X_1,X_2,...X_n>, you will only get\none of all possible 2^128 states. Because of this dynamics, a Quantum\nComputer can try 2^128 states in parallel at the same time.\n\nNow, our expression  is still given by\n\nOR(X,Y) = X' * Y + X * Y +  X * Y'\n\nHowever, you need to understand since X and Y are no longer binary,\nOR(X,Y) is not gaureented to be 1 or 0. Rather OR(X,Y) has a\nprobability of being 1 or 0.\n\nUpto now, you will be inclined to say, that well, how is it useful.\nAfter all, you are preparing a system in 2^128 states. And you get\nonly one answer. So, you may ask, how can i get the answer i am\nlooking for example.\n\nNow, Quantum Mechanics is not so simple, as the worlds diverging. In\nfact, the worlds can interfere and cancel themselves out.\n\n|c_x0|^2 is the probability of getting x=0,however, c_x0 can also be\na complex number. So, it has has phase. c_x0 = p_x0 exp(i theta_x0).\nThis makes matters a lot of complicated.\n\nThe innocent looking presence of phase allows the different worlds\nto interfere.\n\nOur expression\n\nOR = |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|\n\nOur OR gate, can be seen as an evolution device. In Quantum Mechanics,the word used to denote an OR like device is operator. Basically, the application of the OR gate to the  quantum sytem input system X,Y , evolves it from that state to the state at the output.\n\nAfter all, this is even classical gates do. Given an input state, they take it to the output state.\n\nMoreover, just as our classical device, |k><i,j| is othogonal to |k'><i',j'|\n\nwhere k' != k and i' != i and j' != j. Where a != b means a is not equal to b.\n\n\n\nIn Quantum mechanics, there is a requirment for probability conservation\n\nBasically, it goes something like this\n\nsum_i |c_xi|^2  = 1\n\nThis is true of any probability theory. The sum of probabilities is always\n1. After all, this is an axiom of probability theory.\n\nThere is another equivalent statement called the Unitary requirement that has the same effect as probability conservation.\n\nOur expression\nOR = |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|\n\n[Thanks to Kevin Scaledeferri, for pointing out the correct form of the expression]\n\nSuppose we rewrite or OR expression as\n\nOR = a[01->1] |1><0,1| + a[10->1] |1><1,0| + a[11->1] |1><1,1| + a[00->0] |0><0,0|\n\nComparing the 2 expression above, we can decipher that\n\na[ij->k] = 1.\n\nHowever sum_[ij->k]  |a_[ij->k]|^2 /= 1. And so it does not converse probability.\n\n\nHowever, for example,\n\nOR = (1/sqrt(4)) ( |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|)\n\ndoes\n\na_[ij->k] = 1/2\n\nsum_i  |a_[ij->k]|^2 = 1\n\n\nNow, suppose multiply |X> and |Y>, we get\n|X>|Y> = c_x0 c_y0 |X=0>|Y=0> +  c_x1 c_y0 |X=1>|Y=0> + c_x0c_y1\n|X=0>|Y=1> + c_y1 c_x1|X=1>|Y=1>\n\nothewise written as,\n\n|X,Y> = c_x0 c_y0 |0,0> + c_x1 c_y0 |1,0> + c_x0c_y1|0,1> + c_y1 c_x1 |1,1>\n\n\nWhere |c_x0 c_y0|^2 is the probability of getting a X=0,Y=0. It isalso consitent wth |c_x0 c_y0|^2 =  |c_x0|^2|c_y0|^2. This expression means that p(X = 0 and Y=0) = p(X=0) p(Y=0). This is a natural expression for the probability of independent events.\n\nNow, back to our OR operator\n\nNow, if i apply the OR operator to our input state |X,Y>\n\nOR|X,Y> =  (1/sqrt(4)) ( |1><0,1| + |1><1,0| + |1><1,1| + |0><0,0|)\n\nc_x0 c_y0 |0,0> + c_x1 c_y0 |1,0> + c_x0c_y1|0,1> + c_y1 c_x1 |1,1>\n\n\nthe resulting expression is\n\n        = (1/2) |1> ( c_x1 c_y0  +  c_x0c_y1 + c_y1 c_x1 ) +\n          (1/2) |0> ( c_x0 c_y0)\n\n\n\nSo, the probability of getting a 1, is\n\n\n|<1|OR|X,Y>|^2 = (1/4)  | c_x1 c_y0 + c_x0c_y1 + c_y1 c_x1|^2\n\n= 1/4 |p_x1p_y1 exp(i (theta_x1 + theta_y1) ) + p_x1p_y0 exp(\ni(theta_x1 + theta_y0)) + p_x0 p_y1 exp( i(theta_x0 + theta_y1))|^2\n\nIn the above expression, it is important to notice that the phases\ninterfere with each other and cancel each other out.  This is what\ncreates all the difference in the world. The phases are not innocuous\nas we had thought them to be.\n\nSo, not only do the worlds seperate at each instant, they also interfere\nwith each other. So, voila, parallel computing.\n\n----\nRevisible Computing and answers to NP-completeness\n\nA example of factorization\n----\n\nBasically, suppose we take a (2n)-bit multiplier with 2 n-bit\nmultiplicand with (2n)-bit output.  Now, suppose we interested to know\na few things. We take the output of the (2n-bit) multiplier and put a\nbig AND gate at end. The output of this gate is true, if in fact, an\ninput combination of mutiplicand produces the the number to be\nfactored at the output. Suppose We are interested in factoring\n[O_0,O_1,O_2...,O_n] = [0,1,1,0...,1] . Let's call this number N . Our\nAND gate basically, is O_0'*O_1*O_2*O_0'...*O_n\n\nIn normal binary computers, certain operations are not reversible.\n\nFor example, back to our OR gate.\n\nSuppose X=0,Y=1. The output of the OR gate is 1. However, based on the\noutput, we cannot tell if the input was X=0,Y=1, or X=1,Y=1 or\nX=1,Y=0. So, you can even say that information is lost from inputs to\nthe outputs. Suppose, i have  a random binary generator at the input.\nBased on the output of a classical gate, mostly impossible to tell\nwhat the inputs of the circuit were.\n\nNow, the idea of Quantum Computing, leads to reversible computing. [I\nm not an expert on this topic either. I am not sure if Quantum\nComputing requires reservsible computing]. However, a Quantum\nequivalent of 2-bit AND Gate, has 4 not 3 connections coming in and going\nout.\n\na Quantum 2-qubit AND gate needs to have 2 inputs, one output, and one\nrevisibility channel.\n\nSo, now, suppose, we have  the quantum equivalent of this\nclassical multiplier, because of reversibility of we can propogate the\n1 from the output of our AND gate, in our multiplier, and trace them back\nto the input combinations that generate the 1 at the output. Notably,\nthese combinations are also factors or our number N.\n\n\nShor's algorithm is different. But, hopefully, this helps."
+   },
+   "date": 1157378250000,
+   "author": "KenSchry",
+   "summary": "restoring page not converted in original port"
+  },
+  {
+   "type": "remove",
+   "id": "a21a0bf070f76b6d",
+   "date": 1157378250001
+  },
+  {
+   "type": "remove",
+   "id": "ecc772a20715112a",
+   "date": 1157378250002
+  },
+  {
+   "type": "remove",
+   "id": "5a8810a34649a8e1",
+   "date": 1157378250003
+  },
+  {
+   "type": "remove",
+   "id": "d5e2e90ef0a0106e",
+   "date": 1157378250004
+  },
+  {
+   "type": "remove",
+   "id": "8a632e4675a450cc",
+   "date": 1157378250005
+  },
+  {
+   "type": "remove",
+   "id": "892f5315b461ad64",
+   "date": 1157378250006
+  },
+  {
+   "type": "remove",
+   "id": "5827a2207e7b5b3e",
+   "date": 1157378250007
+  },
+  {
+   "type": "remove",
+   "id": "6a218e2c7a571678",
+   "date": 1157378250008
+  },
+  {
+   "type": "remove",
+   "id": "2eacbb1d15cc55f8",
+   "date": 1157378250009
+  },
+  {
+   "type": "remove",
+   "id": "bf192002c6bbe074",
+   "date": 1157378250010
+  },
+  {
+   "type": "remove",
+   "id": "11ccdc7390898451",
+   "date": 1157378250011
+  },
+  {
+   "type": "remove",
+   "id": "5a44e768be88eafc",
+   "date": 1157378250012
+  },
+  {
+   "type": "remove",
+   "id": "33d2df5fedb568b1",
+   "date": 1157378250013
+  },
+  {
+   "type": "remove",
+   "id": "cf7d64255cf3d0cb",
+   "date": 1157378250014
+  },
+  {
+   "type": "remove",
+   "id": "a3adfe332c74ea3b",
+   "date": 1157378250015
+  },
+  {
+   "type": "remove",
+   "id": "b374b69ad7956df8",
+   "date": 1157378250016
+  },
+  {
+   "type": "remove",
+   "id": "7011fb745eb701cb",
+   "date": 1157378250017
+  },
+  {
+   "type": "remove",
+   "id": "782a289605ac0830",
+   "date": 1157378250018
+  },
+  {
+   "type": "remove",
+   "id": "bf119410e07d05e6",
+   "date": 1157378250019
+  },
+  {
+   "type": "remove",
+   "id": "d56c0ed5df2bd7be",
+   "date": 1157378250020
+  },
+  {
+   "type": "remove",
+   "id": "c24432522b980989",
+   "date": 1157378250021
+  },
+  {
+   "type": "remove",
+   "id": "e13e070e8fa7a572",
+   "date": 1157378250022
+  },
+  {
+   "type": "remove",
+   "id": "55177ab318e01199",
+   "date": 1157378250023
+  },
+  {
+   "type": "remove",
+   "id": "6e11d217a828d571",
+   "date": 1157378250024
+  },
+  {
+   "type": "remove",
+   "id": "2e71fb44837ea25e",
+   "date": 1157378250025
+  },
+  {
+   "type": "remove",
+   "id": "ce9b05c198cf949a",
+   "date": 1157378250026
+  },
+  {
+   "type": "remove",
+   "id": "fb6e7d77d254329c",
+   "date": 1157378250027
+  },
+  {
+   "type": "remove",
+   "id": "50f50ca889bbbfc2",
+   "date": 1157378250028
+  },
+  {
+   "type": "remove",
+   "id": "97ed0c3ff0fe5332",
+   "date": 1157378250029
+  },
+  {
+   "type": "remove",
+   "id": "ebfc9aa255832044",
+   "date": 1157378250030
+  },
+  {
+   "type": "remove",
+   "id": "9232ab370e9cb9b1",
+   "date": 1157378250031
+  },
+  {
+   "type": "remove",
+   "id": "bf0c7ed6c73ed732",
+   "date": 1157378250032
+  },
+  {
+   "type": "remove",
+   "id": "f85d389970579b3d",
+   "date": 1157378250033
+  },
+  {
+   "type": "remove",
+   "id": "36357bd4eae391af",
+   "date": 1157378250034
+  },
+  {
+   "type": "remove",
+   "id": "5889065498a5565f",
+   "date": 1157378250035
+  },
+  {
+   "type": "remove",
+   "id": "031d0eb062d8d125",
+   "date": 1157378250036
+  },
+  {
+   "type": "remove",
+   "id": "2585f633192b7400",
+   "date": 1157378250037
+  },
+  {
+   "type": "remove",
+   "id": "b828cffff61b19a2",
+   "date": 1157378250038
+  },
+  {
+   "type": "remove",
+   "id": "e918a7b0822a3918",
+   "date": 1157378250039
+  },
+  {
+   "type": "remove",
+   "id": "5bf3ca9c70ab141d",
+   "date": 1157378250040
+  },
+  {
+   "type": "remove",
+   "id": "81d5ae874da5ac0d",
+   "date": 1157378250041
+  },
+  {
+   "type": "remove",
+   "id": "03d947b2c8ed6c59",
+   "date": 1157378250042
+  },
+  {
+   "type": "remove",
+   "id": "f5065ad2130d448d",
+   "date": 1157378250043
+  },
+  {
+   "type": "remove",
+   "id": "bc5cf7c6323b0021",
+   "date": 1157378250044
+  },
+  {
+   "type": "remove",
+   "id": "b50675890457f972",
+   "date": 1157378250045
+  },
+  {
+   "type": "remove",
+   "id": "3da00e7d3713e71a",
+   "date": 1157378250046
+  },
+  {
+   "type": "remove",
+   "id": "9817564a48353054",
+   "date": 1157378250047
+  },
+  {
+   "type": "remove",
+   "id": "0347bffca97740f0",
+   "date": 1157378250048
+  },
+  {
+   "type": "remove",
+   "id": "46ca57ac9ffc647c",
+   "date": 1157378250049
+  },
+  {
+   "type": "remove",
+   "id": "ba4648f27a169d56",
+   "date": 1157378250050
+  },
+  {
+   "type": "remove",
+   "id": "e76e19d9978dce78",
+   "date": 1157378250051
+  },
+  {
+   "type": "remove",
+   "id": "0e3b81b7d702d977",
+   "date": 1157378250052
+  },
+  {
+   "type": "remove",
+   "id": "86125b2ffec859c4",
+   "date": 1157378250053
+  },
+  {
+   "type": "remove",
+   "id": "ce2fffbeb847cb20",
+   "date": 1157378250054
+  },
+  {
+   "type": "remove",
+   "id": "ebb1aabcaff6dba7",
+   "date": 1157378250055
+  },
+  {
+   "type": "remove",
+   "id": "53cbf38aa109225d",
+   "date": 1157378250056
+  },
+  {
+   "type": "remove",
+   "id": "798f83f81e740ced",
+   "date": 1157378250057
+  },
+  {
+   "type": "remove",
+   "id": "875b4633574ce881",
+   "date": 1157378250058
+  },
+  {
+   "type": "remove",
+   "id": "ee4de299e276487d",
+   "date": 1157378250059
+  },
+  {
+   "type": "remove",
+   "id": "559093770a2f2861",
+   "date": 1157378250060
+  },
+  {
+   "type": "remove",
+   "id": "13e307af7ac0a455",
+   "date": 1157378250061
+  },
+  {
+   "type": "remove",
+   "id": "5af86a38c492a10e",
+   "date": 1157378250062
+  },
+  {
+   "type": "remove",
+   "id": "98aa3926a17bcff9",
+   "date": 1157378250063
+  },
+  {
+   "type": "remove",
+   "id": "70bd47c7e64af4dd",
+   "date": 1157378250064
+  },
+  {
+   "type": "remove",
+   "id": "fb52d8e735eaa4ee",
+   "date": 1157378250065
+  },
+  {
+   "type": "remove",
+   "id": "605a475f9b3beaaa",
+   "date": 1157378250066
+  },
+  {
+   "type": "remove",
+   "id": "5a7e4577422bb447",
+   "date": 1157378250067
+  },
+  {
+   "type": "remove",
+   "id": "8d14af3b13130d4c",
+   "date": 1157378250068
+  },
+  {
+   "type": "remove",
+   "id": "f856316de8208d03",
+   "date": 1157378250069
+  },
+  {
+   "type": "remove",
+   "id": "11feb8a923ab9540",
+   "date": 1157378250070
+  },
+  {
+   "type": "remove",
+   "id": "0ef85f3e6fd6dc7d",
+   "date": 1157378250071
+  },
+  {
+   "type": "remove",
+   "id": "d650e9033301186a",
+   "date": 1157378250072
+  },
+  {
+   "type": "remove",
+   "id": "fa0dd04a262d5c50",
+   "date": 1157378250073
+  },
+  {
+   "type": "remove",
+   "id": "923f106fe745c1b8",
+   "date": 1157378250074
+  },
+  {
+   "type": "remove",
+   "id": "2c1468ef9dabc948",
+   "date": 1157378250075
+  },
+  {
+   "type": "remove",
+   "id": "239a3074d06eb48a",
+   "date": 1157378250076
+  },
+  {
+   "type": "remove",
+   "id": "a000b81d50539062",
+   "date": 1157378250077
+  },
+  {
+   "type": "remove",
+   "id": "85e22946487aef01",
+   "date": 1157378250078
+  },
+  {
+   "type": "remove",
+   "id": "9597635413f51465",
+   "date": 1157378250079
+  },
+  {
+   "type": "remove",
+   "id": "46597b68fe841b52",
+   "date": 1157378250080
+  },
+  {
+   "type": "remove",
+   "id": "108ad35bf87b6617",
+   "date": 1157378250081
+  },
+  {
+   "type": "remove",
+   "id": "dc0f0298810b5c4a",
+   "date": 1157378250082
+  }
+ ]
+}

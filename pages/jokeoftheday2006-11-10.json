@@ -1,0 +1,255 @@
+{
+ "title": "JokeOfTheDay.2006-11-10",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "dd9823ad61d53221",
+   "text": "[[JokeOfTheDay]]"
+  },
+  {
+   "type": "markdown",
+   "id": "868791e76a3e56c6",
+   "text": "-THE 6 BEST SMART ASS ANSWERS OF 2006"
+  },
+  {
+   "type": "markdown",
+   "id": "d280c23c74b05cf5",
+   "text": "SMART ASS ANSWER #6"
+  },
+  {
+   "type": "markdown",
+   "id": "c25a5560bb7d7a11",
+   "text": "It was mealtime during a flight on Hooters Airline. \"Would you like dinner?\" the flight attendant asked John, seated in front. \"What are my choices?\" John asked. \"Yes or no,\" she replied."
+  },
+  {
+   "type": "markdown",
+   "id": "99da4a4ddbe9001c",
+   "text": "SMART ASS ANSWER #5"
+  },
+  {
+   "type": "markdown",
+   "id": "ee6424af5f8b28cd",
+   "text": "A flight attendant was stationed at the departure gate to check tickets. As a man approached, she extended her hand for the ticket and he opened his trench coat and flashed her. Without missing a beat, she said, \"Sir, I need to see your ticket not your stub.\""
+  },
+  {
+   "type": "markdown",
+   "id": "4a91e99b5ac51464",
+   "text": "SMART ASS ANSWER #4"
+  },
+  {
+   "type": "markdown",
+   "id": "93c9cd3a47f67a41",
+   "text": "A lady was picking through the frozen turkeys at the grocery store but she couldn't find one big enough for her family. She asked a stock boy, \"Do these turkeys get any bigger?\" The stock boy replied, \"No ma'am, they're dead.\""
+  },
+  {
+   "type": "markdown",
+   "id": "4ddc2733c527e95c",
+   "text": "SMART ASS ANSWER #3"
+  },
+  {
+   "type": "markdown",
+   "id": "6a31ee6982af1b05",
+   "text": "The cop got out of his car and the kid who was stopped for speeding rolled down his window. \"I've been waiting for you all day,\" the cop said. The kid replied, \"Yeah, well I got here as fast as I could.\""
+  },
+  {
+   "type": "markdown",
+   "id": "a8c248a28d5adcb5",
+   "text": "When the cop finally stopped laughing, he sent the kid on his way without a ticket."
+  },
+  {
+   "type": "markdown",
+   "id": "99d71d0e5fbb2d9d",
+   "text": "SMART ASS ANSWER #2"
+  },
+  {
+   "type": "markdown",
+   "id": "a4b9a8d679be286d",
+   "text": "A truck driver was driving along on the freeway. A sign comes up that reads, \"Low Bridge Ahead.\" Before he knows it, the bridge is right ahead of him and he gets stuck under the bridge. Cars are backed up for miles. Finally, a police car comes up. The cop gets out of his car and walks to the truck driver, puts his hands on his hips and says, \"Got stuck, huh?\" The truck driver says, \"No, I was delivering this bridge and ran out of gas.\""
+  },
+  {
+   "type": "markdown",
+   "id": "a216f79b61be0d3b",
+   "text": "SMART ASS ANSWER OF THE YEAR 2006"
+  },
+  {
+   "type": "markdown",
+   "id": "f0e900b3ea358bb8",
+   "text": "A college teacher reminds her class of tomorrow's final exam. \"Now class, I won't tolerate any excuses for you not being here tomorrow. I might consider a nuclear attack or a serious personal injury, illness, or a death in your immediate family, but that's it, no other excuses whatsoever!\" A smart-ass guy in the back of the room raised his hand and asked, \"What would you say if tomorrow I said I was suffering from complete and utter sexual exhaustion?\" The entire class is reduced to laughter and snickering. When silence is r! estored, the teacher smiles knowingly at the student, shakes her head and sweetly says, \"Well, I guess you'd have to write the exam with your other hand.\""
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2006-11-10",
+    "story": []
+   },
+   "date": 1163199490000,
+   "author": "JimScarver"
+  },
+  {
+   "type": "add",
+   "id": "868791e76a3e56c6",
+   "item": {
+    "type": "markdown",
+    "id": "868791e76a3e56c6",
+    "text": "-THE 6 BEST SMART ASS ANSWERS OF 2006"
+   },
+   "date": 1163199490001
+  },
+  {
+   "type": "add",
+   "id": "d280c23c74b05cf5",
+   "item": {
+    "type": "markdown",
+    "id": "d280c23c74b05cf5",
+    "text": "SMART ASS ANSWER #6"
+   },
+   "after": "868791e76a3e56c6",
+   "date": 1163199490002
+  },
+  {
+   "type": "add",
+   "id": "c25a5560bb7d7a11",
+   "item": {
+    "type": "markdown",
+    "id": "c25a5560bb7d7a11",
+    "text": "It was mealtime during a flight on Hooters Airline. \"Would you like dinner?\" the flight attendant asked John, seated in front. \"What are my choices?\" John asked. \"Yes or no,\" she replied."
+   },
+   "after": "d280c23c74b05cf5",
+   "date": 1163199490003
+  },
+  {
+   "type": "add",
+   "id": "99da4a4ddbe9001c",
+   "item": {
+    "type": "markdown",
+    "id": "99da4a4ddbe9001c",
+    "text": "SMART ASS ANSWER #5"
+   },
+   "after": "c25a5560bb7d7a11",
+   "date": 1163199490004
+  },
+  {
+   "type": "add",
+   "id": "ee6424af5f8b28cd",
+   "item": {
+    "type": "markdown",
+    "id": "ee6424af5f8b28cd",
+    "text": "A flight attendant was stationed at the departure gate to check tickets. As a man approached, she extended her hand for the ticket and he opened his trench coat and flashed her. Without missing a beat, she said, \"Sir, I need to see your ticket not your stub.\""
+   },
+   "after": "99da4a4ddbe9001c",
+   "date": 1163199490005
+  },
+  {
+   "type": "add",
+   "id": "4a91e99b5ac51464",
+   "item": {
+    "type": "markdown",
+    "id": "4a91e99b5ac51464",
+    "text": "SMART ASS ANSWER #4"
+   },
+   "after": "ee6424af5f8b28cd",
+   "date": 1163199490006
+  },
+  {
+   "type": "add",
+   "id": "93c9cd3a47f67a41",
+   "item": {
+    "type": "markdown",
+    "id": "93c9cd3a47f67a41",
+    "text": "A lady was picking through the frozen turkeys at the grocery store but she couldn't find one big enough for her family. She asked a stock boy, \"Do these turkeys get any bigger?\" The stock boy replied, \"No ma'am, they're dead.\""
+   },
+   "after": "4a91e99b5ac51464",
+   "date": 1163199490007
+  },
+  {
+   "type": "add",
+   "id": "4ddc2733c527e95c",
+   "item": {
+    "type": "markdown",
+    "id": "4ddc2733c527e95c",
+    "text": "SMART ASS ANSWER #3"
+   },
+   "after": "93c9cd3a47f67a41",
+   "date": 1163199490008
+  },
+  {
+   "type": "add",
+   "id": "6a31ee6982af1b05",
+   "item": {
+    "type": "markdown",
+    "id": "6a31ee6982af1b05",
+    "text": "The cop got out of his car and the kid who was stopped for speeding rolled down his window. \"I've been waiting for you all day,\" the cop said. The kid replied, \"Yeah, well I got here as fast as I could.\""
+   },
+   "after": "4ddc2733c527e95c",
+   "date": 1163199490009
+  },
+  {
+   "type": "add",
+   "id": "a8c248a28d5adcb5",
+   "item": {
+    "type": "markdown",
+    "id": "a8c248a28d5adcb5",
+    "text": "When the cop finally stopped laughing, he sent the kid on his way without a ticket."
+   },
+   "after": "6a31ee6982af1b05",
+   "date": 1163199490010
+  },
+  {
+   "type": "add",
+   "id": "99d71d0e5fbb2d9d",
+   "item": {
+    "type": "markdown",
+    "id": "99d71d0e5fbb2d9d",
+    "text": "SMART ASS ANSWER #2"
+   },
+   "after": "a8c248a28d5adcb5",
+   "date": 1163199490011
+  },
+  {
+   "type": "add",
+   "id": "a4b9a8d679be286d",
+   "item": {
+    "type": "markdown",
+    "id": "a4b9a8d679be286d",
+    "text": "A truck driver was driving along on the freeway. A sign comes up that reads, \"Low Bridge Ahead.\" Before he knows it, the bridge is right ahead of him and he gets stuck under the bridge. Cars are backed up for miles. Finally, a police car comes up. The cop gets out of his car and walks to the truck driver, puts his hands on his hips and says, \"Got stuck, huh?\" The truck driver says, \"No, I was delivering this bridge and ran out of gas.\""
+   },
+   "after": "99d71d0e5fbb2d9d",
+   "date": 1163199490012
+  },
+  {
+   "type": "add",
+   "id": "a216f79b61be0d3b",
+   "item": {
+    "type": "markdown",
+    "id": "a216f79b61be0d3b",
+    "text": "SMART ASS ANSWER OF THE YEAR 2006"
+   },
+   "after": "a4b9a8d679be286d",
+   "date": 1163199490013
+  },
+  {
+   "type": "add",
+   "id": "f0e900b3ea358bb8",
+   "item": {
+    "type": "markdown",
+    "id": "f0e900b3ea358bb8",
+    "text": "A college teacher reminds her class of tomorrow's final exam. \"Now class, I won't tolerate any excuses for you not being here tomorrow. I might consider a nuclear attack or a serious personal injury, illness, or a death in your immediate family, but that's it, no other excuses whatsoever!\" A smart-ass guy in the back of the room raised his hand and asked, \"What would you say if tomorrow I said I was suffering from complete and utter sexual exhaustion?\" The entire class is reduced to laughter and snickering. When silence is r! estored, the teacher smiles knowingly at the student, shakes her head and sweetly says, \"Well, I guess you'd have to write the exam with your other hand.\""
+   },
+   "after": "a216f79b61be0d3b",
+   "date": 1163199490014
+  },
+  {
+   "type": "add",
+   "id": "dd9823ad61d53221",
+   "item": {
+    "type": "markdown",
+    "id": "dd9823ad61d53221",
+    "text": "[[JokeOfTheDay]]"
+   },
+   "date": 1163199532000,
+   "author": "JimScarver"
+  }
+ ]
+}

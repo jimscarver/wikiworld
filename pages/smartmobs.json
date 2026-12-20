@@ -1,0 +1,128 @@
+{
+ "title": "SmartMobs",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "40cf5bf0646508a3",
+   "text": "==== [http://www.smartmobs.com/index.html http://www.smartmobs.com/index.html] Smart Mobs: The Next Social Revolution"
+  },
+  {
+   "type": "markdown",
+   "id": "c1d728787767b20a",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "ea7906df1935e927",
+   "text": "Smart mobs emerge when communication and computing technologies amplify human talents for cooperation. The impacts of smart mob technology already appear to be both beneficial and destructive, used by some of its earliest adopters to support democracy and by others to coordinate terrorist attacks. The technologies that are beginning to make smart mobs possible are mobile communication devices and pervasive computing - inexpensive microprocessors embedded in everyday objects and environments. Already, governments have fallen, youth subcultures have blossomed from Asia to Scandinavia, new industries have been born and older industries have launched furious counterattacks."
+  },
+  {
+   "type": "markdown",
+   "id": "bec09f1e9a9e1c91",
+   "text": "See [[NetworkTheory]], [[SmallWorld]]"
+  },
+  {
+   "type": "markdown",
+   "id": "3c0c26daf3dc6451",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d95a866d82225374",
+   "text": "I| ([[LorraineLee]]) assume by mobs you mean rather inclusive chunks of humynyty.  The communication and computing technologies are great, but what of data capture technologies?  It is in this area that the mobs have been content to leave the driving to someone else, in my opinion to their own detriment."
+  },
+  {
+   "type": "markdown",
+   "id": "3decd0841b8898cf",
+   "text": "Interesting you should mention Asia.  It appears that in Asia, particularly the Indian subcontinent, the consumer movement is starting to turn a critical eye to data mining, not just on privacy grounds like everyone else, but on [[TransParency]] grounds."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SmartMobs",
+    "story": []
+   },
+   "date": 1151876440000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "40cf5bf0646508a3",
+   "item": {
+    "type": "markdown",
+    "id": "40cf5bf0646508a3",
+    "text": "==== [http://www.smartmobs.com/index.html http://www.smartmobs.com/index.html] Smart Mobs: The Next Social Revolution"
+   },
+   "date": 1151876440001
+  },
+  {
+   "type": "add",
+   "id": "c1d728787767b20a",
+   "item": {
+    "type": "markdown",
+    "id": "c1d728787767b20a",
+    "text": "## =="
+   },
+   "after": "40cf5bf0646508a3",
+   "date": 1151876440002
+  },
+  {
+   "type": "add",
+   "id": "ea7906df1935e927",
+   "item": {
+    "type": "markdown",
+    "id": "ea7906df1935e927",
+    "text": "Smart mobs emerge when communication and computing technologies amplify human talents for cooperation. The impacts of smart mob technology already appear to be both beneficial and destructive, used by some of its earliest adopters to support democracy and by others to coordinate terrorist attacks. The technologies that are beginning to make smart mobs possible are mobile communication devices and pervasive computing - inexpensive microprocessors embedded in everyday objects and environments. Already, governments have fallen, youth subcultures have blossomed from Asia to Scandinavia, new industries have been born and older industries have launched furious counterattacks."
+   },
+   "after": "c1d728787767b20a",
+   "date": 1151876440003
+  },
+  {
+   "type": "add",
+   "id": "bec09f1e9a9e1c91",
+   "item": {
+    "type": "markdown",
+    "id": "bec09f1e9a9e1c91",
+    "text": "See [[NetworkTheory]], [[SmallWorld]]"
+   },
+   "after": "ea7906df1935e927",
+   "date": 1151876440004
+  },
+  {
+   "type": "add",
+   "id": "3c0c26daf3dc6451",
+   "item": {
+    "type": "markdown",
+    "id": "3c0c26daf3dc6451",
+    "text": "---"
+   },
+   "after": "bec09f1e9a9e1c91",
+   "date": 1151876440005
+  },
+  {
+   "type": "add",
+   "id": "d95a866d82225374",
+   "item": {
+    "type": "markdown",
+    "id": "d95a866d82225374",
+    "text": "I| ([[LorraineLee]]) assume by mobs you mean rather inclusive chunks of humynyty.  The communication and computing technologies are great, but what of data capture technologies?  It is in this area that the mobs have been content to leave the driving to someone else, in my opinion to their own detriment."
+   },
+   "after": "3c0c26daf3dc6451",
+   "date": 1151876440006
+  },
+  {
+   "type": "add",
+   "id": "3decd0841b8898cf",
+   "item": {
+    "type": "markdown",
+    "id": "3decd0841b8898cf",
+    "text": "Interesting you should mention Asia.  It appears that in Asia, particularly the Indian subcontinent, the consumer movement is starting to turn a critical eye to data mining, not just on privacy grounds like everyone else, but on [[TransParency]] grounds."
+   },
+   "after": "d95a866d82225374",
+   "date": 1151876440007
+  }
+ ]
+}

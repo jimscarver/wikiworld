@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OrdinalObjects — WikiWorld</title>
+    <meta name="description" content="OrdinalObject (OrdinalObjects): An object that represents itself. The object and its value are the same thing." />
+    <link rel="canonical" href="https://wikiworld.com/view/ordinalobjects/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/ordinalobjects.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>OrdinalObjects</h1>
+      <article class="article"><p><strong>OrdinalObject (<a class="internal" href="/view/ordinalobjects/" data-slug="ordinalobjects">OrdinalObjects</a>): An object that represents itself. The object and its value are the same thing.</strong></p>
+<p>Stings and numbers in <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> are ordinal objects.  That means they represent themselves.  The Word "dog" has the value "dog".  The Number 123 has the value 123.</p>
+<p>These ordinal objects are built in to <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>.  We don't need to say:</p>
+<blockquote>
+<p>class: WikiObject<br />
+class: Word<br />
+name: dog<br />
+value: dog  </p>
+</blockquote>
+<p>since strings simply represent themselves.</p>
+<p>Ordinal objects are immutable, they cannot be modified.  If you send the message "+ 1" to the object 123, a different object, 124 is returned, the object 123 cannot be changed because it represents itself.</p>
+<p>Note, this implies that Strings also cannot be changed.  And yet, except for Symbols, which only stand for themselves, we often seek to modify Strings. In <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>, we can provide for this by defining update methods invoked on a String which will mutate the String into a Text object with an attribute value of the string which may be changed to another string (except Symbols which are Strings that forbid changes).</p>
+<p>In <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> we make little distinction between instances, classes and meta-classes.   An object can inherit from any object.  In other words you can use any existing object as a model for making a new object.</p></article><footer class="page-foot"><p>2 revisions, 2006, by Admin, StarPilot.</p><p class="meta"><a href="/ordinalobjects.json">Page JSON</a> · <a href="/#/ordinalobjects">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20OrdinalObjects">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

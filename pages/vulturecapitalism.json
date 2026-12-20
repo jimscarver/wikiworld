@@ -1,0 +1,264 @@
+{
+ "title": "VultureCapitalism",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8b7c9e113e34a8ea",
+   "text": "## Definition"
+  },
+  {
+   "type": "markdown",
+   "id": "af03bd9d36af777b",
+   "text": "[[VultureCapitalism]] was the original meaning of [[HumanGreed]], sorry to all who were confused by it. And thanks to Jim for clearing it up for me. But hey, not all bad came out of it, I got some great starting basIs."
+  },
+  {
+   "type": "markdown",
+   "id": "8ee6063d0ec01c36",
+   "text": "So what is [[VultureCapitalism]]? Basically the idea that a company would lie, cheat, and run other companies into the ground, .....etc. and such. That is the (bad) part of [[HumanGreed]]."
+  },
+  {
+   "type": "markdown",
+   "id": "292493f1d4485a89",
+   "text": "## Sorry, I had meant predatory capitalism"
+  },
+  {
+   "type": "markdown",
+   "id": "a63cee915518563a",
+   "text": "What I mean by vulture capitalism is really predatory. I don't mean to degrade vultures that do a necessary job of scavenging value from a fallen organization."
+  },
+  {
+   "type": "markdown",
+   "id": "a6807b561076a363",
+   "text": "The common usage refers to aquiring companies, by hostile takeover, with a book value greater than thier stock value, liquidating their resources to make a quick buck while putting the company out of business and all the employees out of work."
+  },
+  {
+   "type": "markdown",
+   "id": "a5b1fbce65821556",
+   "text": "I also include in that catagory companies that buy out other value producing companies, in a forced takeover, for the purpose of putting them out of business.  This is where the deep pockets stifle innovation and destroy value."
+  },
+  {
+   "type": "markdown",
+   "id": "d88ec87ef9e2ba30",
+   "text": "Perhaps there is a better name for it."
+  },
+  {
+   "type": "markdown",
+   "id": "87c32eef28958086",
+   "text": "Dog eat dog is similar except the market is stolen at great expense rather than with stocks purchased.  \"Dog-Eat-Dog\" Vultures ([[DogEatDogCapitalism]]) like Microsoft usually offer to buy you out before they put you out of business by stealing your market.  Software companies in the US can only survive by the grace of Microsoft."
+  },
+  {
+   "type": "markdown",
+   "id": "091a1c870d6d0237",
+   "text": "## See Also"
+  },
+  {
+   "type": "markdown",
+   "id": "94768fcd60a5bf0e",
+   "text": "See also: [[HumanGreed]], [[DogEatDogCapitalism]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "VultureCapitalism",
+    "story": []
+   },
+   "date": 1151876444000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8b7c9e113e34a8ea",
+   "item": {
+    "type": "markdown",
+    "id": "8b7c9e113e34a8ea",
+    "text": "[[VultureCapitalism]] was the origional meaning of [[HumanGreed]], sorry to all who were confused by it. And thanks to Jim for clearing it up for me. But hey, not all bad came out of it, I got some great starting bases."
+   },
+   "date": 1151876444001
+  },
+  {
+   "type": "add",
+   "id": "8ee6063d0ec01c36",
+   "item": {
+    "type": "markdown",
+    "id": "8ee6063d0ec01c36",
+    "text": "So what is [[VultureCapitalism]]? Basically the idea that a company would lie, cheat, and run other companies into the ground, .....etc. and such. That is the (bad) part of [[HumanGreed]]."
+   },
+   "after": "8b7c9e113e34a8ea",
+   "date": 1151876444002
+  },
+  {
+   "type": "add",
+   "id": "292493f1d4485a89",
+   "item": {
+    "type": "markdown",
+    "id": "292493f1d4485a89",
+    "text": "---"
+   },
+   "after": "8ee6063d0ec01c36",
+   "date": 1151876444003
+  },
+  {
+   "type": "add",
+   "id": "a63cee915518563a",
+   "item": {
+    "type": "markdown",
+    "id": "a63cee915518563a",
+    "text": "What I mean by vulture capitalism is really preditory. I don't mean to degrade vultures that do a necessary job of scavenging value from a fallen organization."
+   },
+   "after": "292493f1d4485a89",
+   "date": 1151876444004
+  },
+  {
+   "type": "add",
+   "id": "a6807b561076a363",
+   "item": {
+    "type": "markdown",
+    "id": "a6807b561076a363",
+    "text": "The common usage refers to aquiring companies, by hostile takeover, with a book value greater than thier stock value, liquidating their resources to make a quick buck while putting the company out of business and all the employees out of work."
+   },
+   "after": "a63cee915518563a",
+   "date": 1151876444005
+  },
+  {
+   "type": "add",
+   "id": "a5b1fbce65821556",
+   "item": {
+    "type": "markdown",
+    "id": "a5b1fbce65821556",
+    "text": "I also include in that catagory companies that buy out other value producing companies, in a forsed takeover, for the purpose of putting them out of business.  This is where the deep pockets stifle innovation and destroy value."
+   },
+   "after": "a6807b561076a363",
+   "date": 1151876444006
+  },
+  {
+   "type": "add",
+   "id": "d88ec87ef9e2ba30",
+   "item": {
+    "type": "markdown",
+    "id": "d88ec87ef9e2ba30",
+    "text": "Perhaps there is a better name for it."
+   },
+   "after": "a5b1fbce65821556",
+   "date": 1151876444007
+  },
+  {
+   "type": "add",
+   "id": "87c32eef28958086",
+   "item": {
+    "type": "markdown",
+    "id": "87c32eef28958086",
+    "text": "Dog eat dog is similar except the market is stolen at great expence rather than the stocks purchased.  DogEatDogVultures like Microsoft usually offer to buy you out before they put you out of business by stealing your market.  Software companies in the US can only survive by the grace of Microsoft."
+   },
+   "after": "d88ec87ef9e2ba30",
+   "date": 1151876444008
+  },
+  {
+   "type": "add",
+   "id": "091a1c870d6d0237",
+   "item": {
+    "type": "markdown",
+    "id": "091a1c870d6d0237",
+    "text": "---"
+   },
+   "after": "87c32eef28958086",
+   "date": 1151876444009
+  },
+  {
+   "type": "add",
+   "id": "94768fcd60a5bf0e",
+   "item": {
+    "type": "markdown",
+    "id": "94768fcd60a5bf0e",
+    "text": "See [[HumanGreed]], [[DogEatDogCapitalism]]"
+   },
+   "after": "091a1c870d6d0237",
+   "date": 1151876444010
+  },
+  {
+   "type": "edit",
+   "id": "8b7c9e113e34a8ea",
+   "item": {
+    "type": "markdown",
+    "id": "8b7c9e113e34a8ea",
+    "text": "## Definition"
+   },
+   "date": 1153516827000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "add",
+   "id": "af03bd9d36af777b",
+   "item": {
+    "type": "markdown",
+    "id": "af03bd9d36af777b",
+    "text": "[[VultureCapitalism]] was the original meaning of [[HumanGreed]], sorry to all who were confused by it. And thanks to Jim for clearing it up for me. But hey, not all bad came out of it, I got some great starting basIs."
+   },
+   "after": "8b7c9e113e34a8ea",
+   "date": 1153516827001
+  },
+  {
+   "type": "edit",
+   "id": "292493f1d4485a89",
+   "item": {
+    "type": "markdown",
+    "id": "292493f1d4485a89",
+    "text": "## Sorry, I had meant predatory capitalism"
+   },
+   "date": 1153516827002
+  },
+  {
+   "type": "edit",
+   "id": "a63cee915518563a",
+   "item": {
+    "type": "markdown",
+    "id": "a63cee915518563a",
+    "text": "What I mean by vulture capitalism is really predatory. I don't mean to degrade vultures that do a necessary job of scavenging value from a fallen organization."
+   },
+   "date": 1153516827003
+  },
+  {
+   "type": "edit",
+   "id": "a5b1fbce65821556",
+   "item": {
+    "type": "markdown",
+    "id": "a5b1fbce65821556",
+    "text": "I also include in that catagory companies that buy out other value producing companies, in a forced takeover, for the purpose of putting them out of business.  This is where the deep pockets stifle innovation and destroy value."
+   },
+   "date": 1153516827004
+  },
+  {
+   "type": "edit",
+   "id": "87c32eef28958086",
+   "item": {
+    "type": "markdown",
+    "id": "87c32eef28958086",
+    "text": "Dog eat dog is similar except the market is stolen at great expense rather than with stocks purchased.  \"Dog-Eat-Dog\" Vultures ([[DogEatDogCapitalism]]) like Microsoft usually offer to buy you out before they put you out of business by stealing your market.  Software companies in the US can only survive by the grace of Microsoft."
+   },
+   "date": 1153516827005
+  },
+  {
+   "type": "edit",
+   "id": "091a1c870d6d0237",
+   "item": {
+    "type": "markdown",
+    "id": "091a1c870d6d0237",
+    "text": "## See Also"
+   },
+   "date": 1153516827006
+  },
+  {
+   "type": "edit",
+   "id": "94768fcd60a5bf0e",
+   "item": {
+    "type": "markdown",
+    "id": "94768fcd60a5bf0e",
+    "text": "See also: [[HumanGreed]], [[DogEatDogCapitalism]]"
+   },
+   "date": 1153516827007
+  }
+ ]
+}

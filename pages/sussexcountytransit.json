@@ -1,0 +1,112 @@
+{
+ "title": "SussexCountyTransit",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "d2de2ebaa138349c",
+   "text": "This cool bus comes almost right to my house.  To bad it does not run more often. --JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "a6c34d1eb20cafe7",
+   "text": "Be sure to have 50 cents exact change.  I failed to find the schedule online so here it is.  Call 973-579-0480 for more info."
+  },
+  {
+   "type": "markdown",
+   "id": "e7ac9c1ca61a35b1",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/SCT.gif http://synergy.xanthusinc.com/~jim/images/SCT.gif]"
+  },
+  {
+   "type": "markdown",
+   "id": "312446a9c243eec0",
+   "text": "Larger, more readable, version of monday, wednesday, friday schedule (Hopatcong)."
+  },
+  {
+   "type": "markdown",
+   "id": "8812bafad10ba3ea",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/SCTmwf.gif http://synergy.xanthusinc.com/~jim/images/SCTmwf.gif]"
+  },
+  {
+   "type": "markdown",
+   "id": "b4e0764655480e3f",
+   "text": "[[NewJersey]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SussexCountyTransit",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "d2de2ebaa138349c",
+   "item": {
+    "type": "markdown",
+    "id": "d2de2ebaa138349c",
+    "text": "This cool bus comes almost right to my house.  To bad it does not run more often. --JimScarver"
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "a6c34d1eb20cafe7",
+   "item": {
+    "type": "markdown",
+    "id": "a6c34d1eb20cafe7",
+    "text": "Be sure to have 50 cents exact change.  I failed to find the schedule online so here it is.  Call 973-579-0480 for more info."
+   },
+   "after": "d2de2ebaa138349c",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "e7ac9c1ca61a35b1",
+   "item": {
+    "type": "markdown",
+    "id": "e7ac9c1ca61a35b1",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/SCT.gif http://synergy.xanthusinc.com/~jim/images/SCT.gif]"
+   },
+   "after": "a6c34d1eb20cafe7",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "312446a9c243eec0",
+   "item": {
+    "type": "markdown",
+    "id": "312446a9c243eec0",
+    "text": "Larger, more readable, version of monday, wednesday, friday schedule (Hopatcong)."
+   },
+   "after": "e7ac9c1ca61a35b1",
+   "date": 1151876441004
+  },
+  {
+   "type": "add",
+   "id": "8812bafad10ba3ea",
+   "item": {
+    "type": "markdown",
+    "id": "8812bafad10ba3ea",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/SCTmwf.gif http://synergy.xanthusinc.com/~jim/images/SCTmwf.gif]"
+   },
+   "after": "312446a9c243eec0",
+   "date": 1151876441005
+  },
+  {
+   "type": "add",
+   "id": "b4e0764655480e3f",
+   "item": {
+    "type": "markdown",
+    "id": "b4e0764655480e3f",
+    "text": "[[NewJersey]]"
+   },
+   "after": "8812bafad10ba3ea",
+   "date": 1151876441006
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "AnewGoLawGeographicalEdition",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "955793ec7379af94",
+   "text": "These are a set of Laws that recognise the needs of citizens whose primary citizenship is a geographical State. They govern those citizens when they are residing in that state."
+  },
+  {
+   "type": "markdown",
+   "id": "01fd39570e97e3db",
+   "text": "They do not govern citizens whose primary citizenship is not of that state, who are only governed by [[AnewGoLaw]], International Law and the Laws of the state they are presently in."
+  },
+  {
+   "type": "markdown",
+   "id": "6ce7675c6861cc5a",
+   "text": "Format:"
+  },
+  {
+   "type": "markdown",
+   "id": "cd6ae8dac2927fb8",
+   "text": "[[AnewGoLaw]]<Name of Geographical state>"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoLawGeographicalEdition",
+    "story": []
+   },
+   "date": 1151876418000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "955793ec7379af94",
+   "item": {
+    "type": "markdown",
+    "id": "955793ec7379af94",
+    "text": "These are a set of Laws that recognise the needs of citizens whose primary citizenship is a geographical State. They govern those citizens when they are residing in that state."
+   },
+   "date": 1151876418001
+  },
+  {
+   "type": "add",
+   "id": "01fd39570e97e3db",
+   "item": {
+    "type": "markdown",
+    "id": "01fd39570e97e3db",
+    "text": "They do not govern citizens whose primary citizenship is not of that state, who are only governed by [[AnewGoLaw]], International Law and the Laws of the state they are presently in."
+   },
+   "after": "955793ec7379af94",
+   "date": 1151876418002
+  },
+  {
+   "type": "add",
+   "id": "6ce7675c6861cc5a",
+   "item": {
+    "type": "markdown",
+    "id": "6ce7675c6861cc5a",
+    "text": "Format:"
+   },
+   "after": "01fd39570e97e3db",
+   "date": 1151876418003
+  },
+  {
+   "type": "add",
+   "id": "cd6ae8dac2927fb8",
+   "item": {
+    "type": "markdown",
+    "id": "cd6ae8dac2927fb8",
+    "text": "[[AnewGoLaw]]<Name of Geographical state>"
+   },
+   "after": "6ce7675c6861cc5a",
+   "date": 1151876418004
+  }
+ ]
+}

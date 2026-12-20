@@ -1,0 +1,320 @@
+{
+ "title": "HyperHelixStructureOfMatter",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "37ccba024489e91a",
+   "text": "The structure of matter, as modeled in [[InformationPhysics]], is constrained logically, not physically."
+  },
+  {
+   "type": "markdown",
+   "id": "4e89e4d44e489f82",
+   "text": "Nature is most easily understood as [[BinaryDifferentials]].  A binary differential is the minimal differentiation from nothingness.  It acts to undo itself.  Each bit of change manifests opposite change, osscolating forever.  Every Bit of information is potentially independent, manifesting its own binary dimension, or a universe of practically infinite dimension."
+  },
+  {
+   "type": "markdown",
+   "id": "1d56e35e3763028d",
+   "text": "Two independent binary differentials define the four corners a tetrahedron.  It is not an ordinary tetrahedron, however, as it is composed of only right angles. Independent variables only define right angles.  Three binary differentials define a hyper tetrahedron, which turns out to be the basic structure of the hydrogen atom as the simplest stucture having an extra internal dimension and a representation of a four dimensional state space."
+  },
+  {
+   "type": "markdown",
+   "id": "39d9b931e87731b4",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "21df20f93d81f7e8",
+   "text": "[http://www.xanthus.net/crazylegs/hydrogen.gif http://www.xanthus.net/crazylegs/hydrogen.gif]"
+  },
+  {
+   "type": "markdown",
+   "id": "d21875cf1e8181bd",
+   "text": "Above is Greg's first attempt at rendition.  This is close, but the electron has two dimensions not one."
+  },
+  {
+   "type": "markdown",
+   "id": "3d5155ee046593c3",
+   "text": "With the 50th anniversary of the discovery of the double helix structure of DNA, I was contemplating how the neucleatides conspired with a twist to make a stable DNA latter.  It occurred to me there is a parallel with the structure of matter."
+  },
+  {
+   "type": "markdown",
+   "id": "12382ffa668de653",
+   "text": "I now see the dynamics of hydrogen atom's hypertetrahedral as a double hyper helix. it is not a single stairway twisting into a fourth dimension, it is a double stairway twisting to the left into one hidden dimension, and to the right into another.  Thought they can interact we cannot observe those secrete interactions.  State changes twist in and twist out of this little knot in space time (state change) information."
+  },
+  {
+   "type": "markdown",
+   "id": "35453cf4924e37a3",
+   "text": "If we combine a left helix, //, and a right helix //, we get a basic picture."
+  },
+  {
+   "type": "markdown",
+   "id": "3f53f2f34257c22f",
+   "text": "3D outside XXXX 2D inside"
+  },
+  {
+   "type": "markdown",
+   "id": "dfba10e1c86cb17a",
+   "text": "showing two hanging differentials on the outside (left end) manifesting an electron,  helical twisting in opposite directions two half differentials hanging on the inside."
+  },
+  {
+   "type": "markdown",
+   "id": "692e32fe6b8e0d4c",
+   "text": "State changes always try to go to zero.  But by a trick of time they are always too late.  They neutralize the ghosts (virtual particles) of past changes creating the future. <pre>"
+  },
+  {
+   "type": "markdown",
+   "id": "d0a53b9f8c817e30",
+   "text": "> +   ||       propagating virtual state changes of binary dimensions  \n> -  ||  \n> + ||       + - + - + - ...  \n> || charge  "
+  },
+  {
+   "type": "markdown",
+   "id": "6a5dfa597e8efa3b",
+   "text": "- + XXXX---- /  || spin / + ||       + - / -  || / +   ||"
+  },
+  {
+   "type": "markdown",
+   "id": "b85448bb34b1ce1c",
+   "text": "</verbatim> Two dimensional signals (state change propagations) across time (a 3rd) manifest three external dimensions logically and physically."
+  },
+  {
+   "type": "markdown",
+   "id": "284a2cbc96db1a52",
+   "text": "Internal propagations are isolated in two logical dimensions.  We would expect the internal and external event clocks to be interacting at the same rate.  This corresponds to the entanglement of the external electron and internal positron."
+  },
+  {
+   "type": "markdown",
+   "id": "3c142c520d3dffa7",
+   "text": "It has not escaped my notice that getting information in or out of this structure requires a state change in three dimensions.  This insures a stable structure on the independent inner and outer worlds of the atom in the world of two dimensional electro-magnetic information signals."
+  },
+  {
+   "type": "markdown",
+   "id": "13a3b63b93b512ba",
+   "text": "--JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "8fa10208c75ac85f",
+   "text": "See [[ManifestDestiny]], [[ExperienceModel]], [[BinaryDifferentials]], [[InformationPhysics]], [[InformationUniverse]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "HyperHelixStructureOfMatter",
+    "story": []
+   },
+   "date": 1151876429000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "37ccba024489e91a",
+   "item": {
+    "type": "markdown",
+    "id": "37ccba024489e91a",
+    "text": "The structure of matter, as modeled in [[InformationPhysics]], is constrained logically, not physically."
+   },
+   "date": 1151876429001
+  },
+  {
+   "type": "add",
+   "id": "4e89e4d44e489f82",
+   "item": {
+    "type": "markdown",
+    "id": "4e89e4d44e489f82",
+    "text": "Nature is most easily understood as [[BinaryDifferentials]].  A binary differential is the minimal differentiation from nothingness.  It acts to undo itself.  Each bit of change manifests opposite change, osscolating forever.  Every Bit of information is potentially independent, manifesting its own binary dimension, or a universe of practically infinite dimension."
+   },
+   "after": "37ccba024489e91a",
+   "date": 1151876429002
+  },
+  {
+   "type": "add",
+   "id": "1d56e35e3763028d",
+   "item": {
+    "type": "markdown",
+    "id": "1d56e35e3763028d",
+    "text": "Two independent binary differentials define the four corners a tetrahedron.  It is not an ordinary tetrahedron, however, as it is composed of only right angles. Independent variables only define right angles.  Three binary differentials define a hyper tetrahedron, which turns out to be the basic structure of the hydrogen atom as the simplest stucture having an extra internal dimension and a representation of a four dimensional state space."
+   },
+   "after": "4e89e4d44e489f82",
+   "date": 1151876429003
+  },
+  {
+   "type": "add",
+   "id": "39d9b931e87731b4",
+   "item": {
+    "type": "markdown",
+    "id": "39d9b931e87731b4",
+    "text": "---"
+   },
+   "after": "1d56e35e3763028d",
+   "date": 1151876429004
+  },
+  {
+   "type": "add",
+   "id": "21df20f93d81f7e8",
+   "item": {
+    "type": "markdown",
+    "id": "21df20f93d81f7e8",
+    "text": "[http://www.xanthus.net/crazylegs/hydrogen.gif http://www.xanthus.net/crazylegs/hydrogen.gif]"
+   },
+   "after": "39d9b931e87731b4",
+   "date": 1151876429005
+  },
+  {
+   "type": "add",
+   "id": "d21875cf1e8181bd",
+   "item": {
+    "type": "markdown",
+    "id": "d21875cf1e8181bd",
+    "text": "Above is Greg's first attempt at rendition.  This is close, but the electron has two dimensions not one."
+   },
+   "after": "21df20f93d81f7e8",
+   "date": 1151876429006
+  },
+  {
+   "type": "add",
+   "id": "3d5155ee046593c3",
+   "item": {
+    "type": "markdown",
+    "id": "3d5155ee046593c3",
+    "text": "With the 50th anniversary of the discovery of the double helix structure of DNA, I was contemplating how the neucleatides conspired with a twist to make a stable DNA latter.  It occurred to me there is a parallel with the structure of matter."
+   },
+   "after": "d21875cf1e8181bd",
+   "date": 1151876429007
+  },
+  {
+   "type": "add",
+   "id": "12382ffa668de653",
+   "item": {
+    "type": "markdown",
+    "id": "12382ffa668de653",
+    "text": "I now see the dynamics of hydrogen atom's hypertetrahedral as a double hyper helix. it is not a single stairway twisting into a fourth dimension, it is a double stairway twisting to the left into one hidden dimension, and to the right into another.  Thought they can interact we cannot observe those secrete interactions.  State changes twist in and twist out of this little knot in space time (state change) information."
+   },
+   "after": "3d5155ee046593c3",
+   "date": 1151876429008
+  },
+  {
+   "type": "add",
+   "id": "35453cf4924e37a3",
+   "item": {
+    "type": "markdown",
+    "id": "35453cf4924e37a3",
+    "text": "If we combine a left helix, //, and a right helix //, we get a basic picture."
+   },
+   "after": "12382ffa668de653",
+   "date": 1151876429009
+  },
+  {
+   "type": "add",
+   "id": "3f53f2f34257c22f",
+   "item": {
+    "type": "markdown",
+    "id": "3f53f2f34257c22f",
+    "text": "3D outside XXXX 2D inside"
+   },
+   "after": "35453cf4924e37a3",
+   "date": 1151876429010
+  },
+  {
+   "type": "add",
+   "id": "dfba10e1c86cb17a",
+   "item": {
+    "type": "markdown",
+    "id": "dfba10e1c86cb17a",
+    "text": "showing two hanging differentials on the outside (left end) manifesting an electron,  helical twisting in opposite directions two half differentials hanging on the inside."
+   },
+   "after": "3f53f2f34257c22f",
+   "date": 1151876429011
+  },
+  {
+   "type": "add",
+   "id": "692e32fe6b8e0d4c",
+   "item": {
+    "type": "markdown",
+    "id": "692e32fe6b8e0d4c",
+    "text": "State changes always try to go to zero.  But by a trick of time they are always too late.  They neutralize the ghosts (virtual particles) of past changes creating the future. <pre>"
+   },
+   "after": "dfba10e1c86cb17a",
+   "date": 1151876429012
+  },
+  {
+   "type": "add",
+   "id": "d0a53b9f8c817e30",
+   "item": {
+    "type": "markdown",
+    "id": "d0a53b9f8c817e30",
+    "text": "> +   ||       propagating virtual state changes of binary dimensions  \n> -  ||  \n> + ||       + - + - + - ...  \n> || charge  "
+   },
+   "after": "692e32fe6b8e0d4c",
+   "date": 1151876429013
+  },
+  {
+   "type": "add",
+   "id": "6a5dfa597e8efa3b",
+   "item": {
+    "type": "markdown",
+    "id": "6a5dfa597e8efa3b",
+    "text": "- + XXXX---- /  || spin / + ||       + - / -  || / +   ||"
+   },
+   "after": "d0a53b9f8c817e30",
+   "date": 1151876429014
+  },
+  {
+   "type": "add",
+   "id": "b85448bb34b1ce1c",
+   "item": {
+    "type": "markdown",
+    "id": "b85448bb34b1ce1c",
+    "text": "</verbatim> Two dimensional signals (state change propagations) across time (a 3rd) manifest three external dimensions logically and physically."
+   },
+   "after": "6a5dfa597e8efa3b",
+   "date": 1151876429015
+  },
+  {
+   "type": "add",
+   "id": "284a2cbc96db1a52",
+   "item": {
+    "type": "markdown",
+    "id": "284a2cbc96db1a52",
+    "text": "Internal propagations are isolated in two logical dimensions.  We would expect the internal and external event clocks to be interacting at the same rate.  This corresponds to the entanglement of the external electron and internal positron."
+   },
+   "after": "b85448bb34b1ce1c",
+   "date": 1151876429016
+  },
+  {
+   "type": "add",
+   "id": "3c142c520d3dffa7",
+   "item": {
+    "type": "markdown",
+    "id": "3c142c520d3dffa7",
+    "text": "It has not escaped my notice that getting information in or out of this structure requires a state change in three dimensions.  This insures a stable structure on the independent inner and outer worlds of the atom in the world of two dimensional electro-magnetic information signals."
+   },
+   "after": "284a2cbc96db1a52",
+   "date": 1151876429017
+  },
+  {
+   "type": "add",
+   "id": "13a3b63b93b512ba",
+   "item": {
+    "type": "markdown",
+    "id": "13a3b63b93b512ba",
+    "text": "--JimScarver"
+   },
+   "after": "3c142c520d3dffa7",
+   "date": 1151876429018
+  },
+  {
+   "type": "add",
+   "id": "8fa10208c75ac85f",
+   "item": {
+    "type": "markdown",
+    "id": "8fa10208c75ac85f",
+    "text": "See [[ManifestDestiny]], [[ExperienceModel]], [[BinaryDifferentials]], [[InformationPhysics]], [[InformationUniverse]]"
+   },
+   "after": "13a3b63b93b512ba",
+   "date": 1151876429019
+  }
+ ]
+}

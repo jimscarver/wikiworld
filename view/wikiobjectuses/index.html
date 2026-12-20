@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WikiObjectUses — WikiWorld</title>
+    <meta name="description" content="1. manage wiki catagories. add pulldowns to EditPage (edit button fuction) to add and remove catagories. 1. Add comment box to bottom of display page for DiscussionThreadClass…" />
+    <link rel="canonical" href="https://wikiworld.com/view/wikiobjectuses/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/wikiobjectuses.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>WikiObjectUses</h1>
+      <article class="article"><ol>
+<li>manage wiki catagories.  add pulldowns to EditPage (edit button fuction) to add and remove catagories.</li>
+<li>Add comment box to bottom of display page for DiscussionThreadClass wiki pages.</li>
+</ol>
+<ul>
+<li>insert comment with header: author, date, subject and reply button. * comment display by date, thread, author, etc., asending or decendong. * Insert top or or bottom by <strong>insertComment</strong> attribute of <span class="missing">CatagoryDiscussionThreadClass</span>. # add CatagoryVotableItemclass, select from set or range.</li>
+</ul>
+<hr />
+<p>In <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>, every reference or link to an object represents a use case.  See <a class="internal" href="/view/wikireference/" data-slug="wikireference">WikiReference</a>.  We are not following particular programming standards here yet as we have not set them.  We are building statement gradually trying to keep it as simple as possible. ====Class: WikiObject</p>
+<h2>==</h2>
+<p>I introduce a class so that I can omit the outer brackets on my statements a make the code readable.  The class context might be further refined in links to references on this page.</p>
+<p>aWiki: Generate input form to create a new <a class="internal" href="/view/wikiwikiobject/" data-slug="wikiwikiobject">WikiWikiObject</a> || <a class="internal" href="/view/wikiwikiobject/" data-slug="wikiwikiobject">WikiWikiObject</a>.input</p>
+<p>modWiki: Modify the <a class="internal" href="/view/wikiwiki/" data-slug="wikiwiki">WikiWiki</a> || aWiki:=aWiki.input</p>
+<p>modWiki: Modify some other <a class="internal" href="/view/wikiwiki/" data-slug="wikiwiki">WikiWiki</a> || aWiki:<code><a class="internal" href="/view/wikiwikiobject/" data-slug="wikiwikiobject">WikiWikiObject</a>.name</code>"Xyzwiki".input</p>
+<p>myTable: || <a class="internal" href="/view/relationalobjects/" data-slug="relationalobjects">RelationalObjects</a>.new || address:<code>zzz; database</code>clients; query="select *"</p>
+<hr />
+<p>This is a can of worms.  The intension of <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a> is that they be general purpose.  The papers I list their cover the general requirements we have identified which are made Wiki specific to some extent in <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a>.  I'll start with some categories of uses and everyone can add their own use case desires.</p>
+<p>See <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> description and the <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a> syntax or the <a class="internal" href="/view/collaborativewebobjects/" data-slug="collaborativewebobjects">CollaborativeWebObjects</a> project page. ===General capabilities</p>
+<h2>=</h2>
+<p>====Element reuse.</p>
+<h2>==</h2>
+<p>Rather than copying texts they can be referenced so that there is only one authoritive copy and dependencies are maintained by the system.  Updates can be done in only place no matter how often the information is used. ====Automation of repetitive tasks.</p>
+<h2>==</h2>
+<p>You can define norms for a group process but you cannot make people follow them and they may make errors and omission in the process.  Automating a process make it easy for a person to do the operation correctly while saving time and effort that can be used to more useful purpose than following procedure.  Managing categorization is an example. ====InterWiki shared pages and shared authentication</p>
+<h2>==</h2>
+<p>====Database and object store.</p>
+<h2>==</h2>
+<p><a class="internal" href="/view/wikiwiki/" data-slug="wikiwiki">WikiWiki</a> itself becomes a programmable object store database.</p>
+<p>Wiki objects (pages and elements) can be made available to other applications via web services (e.g. SOAP).  <a class="internal" href="/view/wikiwiki/" data-slug="wikiwiki">WikiWiki</a> becomes a collaborative tool for both effective content management and data management tool usable in a standard way with external applications.  A standard object methodology means our separate efforts combine into a greater whole. ====Agents - rule set management that support a role</p>
+<h2>==</h2>
+<ul>
+<li>programming by doing/example (repetitive tasks)</li>
+<li>work flow rules</li>
+<li>information filters</li>
+</ul>
+<p>====HTML segment objects</p>
+<h2>==</h2>
+<ul>
+<li>interface object tailoring - widgets</li>
+<li>basic media integration</li>
+<li>can't tell this is a wiki interfaces</li>
+</ul>
+<p>====Media object support</p>
+<h2>==</h2>
+<ul>
+<li>for full multi-media management and</li>
+<li>production via SMIL analog.</li>
+</ul>
+<p>====Discussions</p>
+<h2>==</h2>
+<ul>
+<li>ThreadPageClass - basic wiki page commenting facilitation</li>
+<li>attached to any object in a</li>
+<li>discussion hierarchy with</li>
+<li>summary reporting including unseen objects and object updates etc.</li>
+</ul>
+<p>===Specific applications</p>
+<h2>=</h2>
+<p>====VirtualClassroom</p>
+<h2>==</h2>
+<ul>
+<li>Question/brainstorming activity</li>
+<li>Exam activity</li>
+<li>Grade book</li>
+<li>Instructor, Student, and Admin agents.</li>
+</ul>
+<p>====Task coordination</p>
+<h2>==</h2>
+<p>====Decision Support</p>
+<h2>==</h2>
+<ul>
+<li>voting alternative/scales</li>
+<li>ranking</li>
+<li>assessments</li>
+<li>work flows</li>
+<li>real time wiki</li>
+</ul>
+<p>For example you could add an "I agree" and "I disagree" button on a page that maintains pro and con lists and show the tallies in the item if you wish.</p>
+<p>Buttons like "Add Problem" and "Add Alternative", "Add Pro" and "Add Con" can not only capture the relationship amoung items but allow summary reporting and add appropriate functionality buttons to the pages being added.</p>
+<p>====Information Overload Management</p>
+<h2>==</h2>
+<p>====Knowledge Management</p>
+<h2>==</h2>
+<ul>
+<li>CategoryClass - facilitation of wiki category management</li>
+</ul>
+<p>====Project Management</p>
+<h2>==</h2>
+<p>====Mobile and Redundant Objects</p>
+<h2>==</h2>
+<p>====Secure Objects and Proven System Security</p>
+<h2>==</h2>
+<p>-- time to run, more later -- <a class="internal" href="/view/jimscarver/" data-slug="jimscarver">JimScarver</a></p></article><footer class="page-foot"><p>1 revision, 2006, by Admin.</p><p class="meta"><a href="/wikiobjectuses.json">Page JSON</a> · <a href="/#/wikiobjectuses">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20WikiObjectUses">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

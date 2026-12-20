@@ -1,0 +1,299 @@
+{
+ "title": "RoundToit",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "dd7e3658ac3fe023",
+   "text": "## Introducing the round toit"
+  },
+  {
+   "type": "markdown",
+   "id": "be28fa92129717c6",
+   "text": "Don't you wish you could get a round toit?  Think of all you could do it you just got around toit.  What comes around goes around and when you get a round toit you improve the quality of your life in little ways that add up to [[TheGoodLife]]."
+  },
+  {
+   "type": "markdown",
+   "id": "2754e7b4ad185511",
+   "text": "Round toits are on special at [[XanthusInc]] this week only! Go to [http://Xanthus.Net http://Xanthus.Net] and Choose \"Make a Payment\" and reserve your Round Toit now! We will send you a Round Toit with free shipping and handling for just three easy payment of $39.95.  If at any time your are not satisfied that they are reasonably round, we will gladly refund your purchase price for a small handling fee of $9.95.  You can keep the Round Toit as our gift for trying our product. We thank you for your support!"
+  },
+  {
+   "type": "markdown",
+   "id": "24ed28e6dcc24ead",
+   "text": "## What was the punch line again?"
+  },
+  {
+   "type": "markdown",
+   "id": "59caf90fba129621",
+   "text": "A friend had a round toit, he said it came in real handy, and yeah, I forgot the punch line.  What was it?  I can't believe I really added this... guess you had to be there.  I can be funny but I'm known for [[DaddyJokes]]- sure to bring a sigh. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "a94d152fc40f69dd",
+   "text": "## I've seen these before"
+  },
+  {
+   "type": "markdown",
+   "id": "d3ac9ec833b07265",
+   "text": "I've seen these things on people's desks.  (My first j&#x014D;b was as a janit&#x014D;r, and I wish they had unicode support here)  One minor variation...I'm more familiar with the spelling \"tuit\".  These tuits actually have \"TUIT\" written on them in capital letters so there's everyone knows exactly what they are.  When I first saw [[RoundToit]] at this website, the first thought that entered my mind sounded like \"Round Twa\".  -- [[LorraineLee]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RoundToit",
+    "story": []
+   },
+   "date": 1151876439000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "dd7e3658ac3fe023",
+   "item": {
+    "type": "markdown",
+    "id": "dd7e3658ac3fe023",
+    "text": "Don't you wish you could get a round toit.  Think of all you could do it you just got around toit.  What comes around goes around and when you get a round toit you improve the quality of your life in little ways that add up to [[TheGoodLife]]."
+   },
+   "date": 1151876439001
+  },
+  {
+   "type": "add",
+   "id": "dae3d51ec9de0beb",
+   "item": {
+    "type": "markdown",
+    "id": "dae3d51ec9de0beb",
+    "text": "Round toits are on special at [[XanthusInc]] this week only==== Go to [http://Xanthus.Net http://Xanthus.Net] and Choose \"Make a Payment\" and reserve your Round Toit now! We will send you a Round Toit with free shipping and handling for just three easy payment of $39.95.  If at any time your are not satisfied that they are reasonably round, we will gladly refund your purchase price  for a small handling fee of $9.95.  You can keep the Round Toit as our gift for trying our product. We thank you for your support!"
+   },
+   "after": "dd7e3658ac3fe023",
+   "date": 1151876439002
+  },
+  {
+   "type": "add",
+   "id": "5365682596c5c852",
+   "item": {
+    "type": "markdown",
+    "id": "5365682596c5c852",
+    "text": "## =="
+   },
+   "after": "dae3d51ec9de0beb",
+   "date": 1151876439003
+  },
+  {
+   "type": "add",
+   "id": "aa9a415145dd01f4",
+   "item": {
+    "type": "markdown",
+    "id": "aa9a415145dd01f4",
+    "text": "---"
+   },
+   "after": "5365682596c5c852",
+   "date": 1151876439004
+  },
+  {
+   "type": "add",
+   "id": "55395af90b36df62",
+   "item": {
+    "type": "markdown",
+    "id": "55395af90b36df62",
+    "text": "A friend had a round toit, he said it came in real handy, and yeah, I forgot the punch line.  What was it?  I can't believe I really added this... guess you had to be there.  I can be funny but I'm known for [[DaddyJokes]]- sure to bring a sigh. -- [[JimScarver]]"
+   },
+   "after": "aa9a415145dd01f4",
+   "date": 1151876439005
+  },
+  {
+   "type": "add",
+   "id": "6828ae5bf896eb13",
+   "item": {
+    "type": "markdown",
+    "id": "6828ae5bf896eb13",
+    "text": "---"
+   },
+   "after": "55395af90b36df62",
+   "date": 1151876439006
+  },
+  {
+   "type": "add",
+   "id": "b5f49a4fc49c7cbb",
+   "item": {
+    "type": "markdown",
+    "id": "b5f49a4fc49c7cbb",
+    "text": "I've seen these things on people's desks.  (My first j&#x014D;b was as a janit&#x014D;r, and I wish they had unicode support here)  One minor variation...I'm more familiar with the spelling \"tuit\".  These tuits actually have \"TUIT\" written on them in capital letters so there's everyone knows exactly what they are.  When I first saw [[RoundToit]] at this website, the first thought that entered my mind sounded like \"Round Twa\".  -- [[LorraineLee]]"
+   },
+   "after": "6828ae5bf896eb13",
+   "date": 1151876439007
+  },
+  {
+   "type": "edit",
+   "id": "dd7e3658ac3fe023",
+   "item": {
+    "type": "markdown",
+    "id": "dd7e3658ac3fe023",
+    "text": "## Introducing the round toit"
+   },
+   "date": 1153339385000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "dae3d51ec9de0beb",
+   "item": {
+    "type": "markdown",
+    "id": "dae3d51ec9de0beb",
+    "text": "Don't you wish you could get a round toit?  Think of all you could do it you just got around toit.  What comes around goes around and when you get a round toit you improve the quality of your life in little ways that add up to [[TheGoodLife]]."
+   },
+   "date": 1153339385001
+  },
+  {
+   "type": "edit",
+   "id": "5365682596c5c852",
+   "item": {
+    "type": "markdown",
+    "id": "5365682596c5c852",
+    "text": "Round toits are on special at [[XanthusInc]] this week only! Go to [http://Xanthus.Net http://Xanthus.Net] and Choose \"Make a Payment\" and reserve your Round Toit now! We will send you a Round Toit with free shipping and handling for just three easy payment of $39.95.  If at any time your are not satisfied that they are reasonably round, we will gladly refund your purchase price for a small handling fee of $9.95.  You can keep the Round Toit as our gift for trying our product. We thank you for your support!"
+   },
+   "date": 1153339385002
+  },
+  {
+   "type": "edit",
+   "id": "aa9a415145dd01f4",
+   "item": {
+    "type": "markdown",
+    "id": "aa9a415145dd01f4",
+    "text": "## What was the punch line again?"
+   },
+   "date": 1153339385003
+  },
+  {
+   "type": "edit",
+   "id": "6828ae5bf896eb13",
+   "item": {
+    "type": "markdown",
+    "id": "6828ae5bf896eb13",
+    "text": "## I've seen these before"
+   },
+   "date": 1153339385004
+  },
+  {
+   "type": "edit",
+   "id": "dd7e3658ac3fe023",
+   "item": {
+    "type": "markdown",
+    "id": "dd7e3658ac3fe023",
+    "text": "Lol, what?"
+   },
+   "date": 1165427721000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "dae3d51ec9de0beb",
+   "date": 1165427721001
+  },
+  {
+   "type": "remove",
+   "id": "5365682596c5c852",
+   "date": 1165427721002
+  },
+  {
+   "type": "remove",
+   "id": "aa9a415145dd01f4",
+   "date": 1165427721003
+  },
+  {
+   "type": "remove",
+   "id": "55395af90b36df62",
+   "date": 1165427721004
+  },
+  {
+   "type": "remove",
+   "id": "6828ae5bf896eb13",
+   "date": 1165427721005
+  },
+  {
+   "type": "remove",
+   "id": "b5f49a4fc49c7cbb",
+   "date": 1165427721006
+  },
+  {
+   "type": "edit",
+   "id": "dd7e3658ac3fe023",
+   "item": {
+    "type": "markdown",
+    "id": "dd7e3658ac3fe023",
+    "text": "## Introducing the round toit"
+   },
+   "date": 1165455762000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:StarPilot|StarPilot]]"
+  },
+  {
+   "type": "add",
+   "id": "be28fa92129717c6",
+   "item": {
+    "type": "markdown",
+    "id": "be28fa92129717c6",
+    "text": "Don't you wish you could get a round toit?  Think of all you could do it you just got around toit.  What comes around goes around and when you get a round toit you improve the quality of your life in little ways that add up to [[TheGoodLife]]."
+   },
+   "after": "dd7e3658ac3fe023",
+   "date": 1165455762001
+  },
+  {
+   "type": "add",
+   "id": "2754e7b4ad185511",
+   "item": {
+    "type": "markdown",
+    "id": "2754e7b4ad185511",
+    "text": "Round toits are on special at [[XanthusInc]] this week only! Go to [http://Xanthus.Net http://Xanthus.Net] and Choose \"Make a Payment\" and reserve your Round Toit now! We will send you a Round Toit with free shipping and handling for just three easy payment of $39.95.  If at any time your are not satisfied that they are reasonably round, we will gladly refund your purchase price for a small handling fee of $9.95.  You can keep the Round Toit as our gift for trying our product. We thank you for your support!"
+   },
+   "after": "be28fa92129717c6",
+   "date": 1165455762002
+  },
+  {
+   "type": "add",
+   "id": "24ed28e6dcc24ead",
+   "item": {
+    "type": "markdown",
+    "id": "24ed28e6dcc24ead",
+    "text": "## What was the punch line again?"
+   },
+   "after": "2754e7b4ad185511",
+   "date": 1165455762003
+  },
+  {
+   "type": "add",
+   "id": "59caf90fba129621",
+   "item": {
+    "type": "markdown",
+    "id": "59caf90fba129621",
+    "text": "A friend had a round toit, he said it came in real handy, and yeah, I forgot the punch line.  What was it?  I can't believe I really added this... guess you had to be there.  I can be funny but I'm known for [[DaddyJokes]]- sure to bring a sigh. -- [[JimScarver]]"
+   },
+   "after": "24ed28e6dcc24ead",
+   "date": 1165455762004
+  },
+  {
+   "type": "add",
+   "id": "a94d152fc40f69dd",
+   "item": {
+    "type": "markdown",
+    "id": "a94d152fc40f69dd",
+    "text": "## I've seen these before"
+   },
+   "after": "59caf90fba129621",
+   "date": 1165455762005
+  },
+  {
+   "type": "add",
+   "id": "d3ac9ec833b07265",
+   "item": {
+    "type": "markdown",
+    "id": "d3ac9ec833b07265",
+    "text": "I've seen these things on people's desks.  (My first j&#x014D;b was as a janit&#x014D;r, and I wish they had unicode support here)  One minor variation...I'm more familiar with the spelling \"tuit\".  These tuits actually have \"TUIT\" written on them in capital letters so there's everyone knows exactly what they are.  When I first saw [[RoundToit]] at this website, the first thought that entered my mind sounded like \"Round Twa\".  -- [[LorraineLee]]"
+   },
+   "after": "a94d152fc40f69dd",
+   "date": 1165455762006
+  }
+ ]
+}

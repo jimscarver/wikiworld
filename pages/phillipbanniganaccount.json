@@ -1,0 +1,32 @@
+{
+ "title": "PhillipBanniganAccount",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a9888e061cfceded",
+   "text": "credit @ngo 30"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PhillipBanniganAccount",
+    "story": []
+   },
+   "date": 1151876436000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "a9888e061cfceded",
+   "item": {
+    "type": "markdown",
+    "id": "a9888e061cfceded",
+    "text": "credit @ngo 30"
+   },
+   "date": 1151876436001
+  }
+ ]
+}

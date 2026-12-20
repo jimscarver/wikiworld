@@ -1,0 +1,520 @@
+{
+ "title": "GlennWalsh",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "12dc5e731359d706",
+   "text": "## Glenn F. Walsh"
+  },
+  {
+   "type": "markdown",
+   "id": "676f3a580304ce59",
+   "text": "Philosophy Instructor"
+  },
+  {
+   "type": "markdown",
+   "id": "1dee44fc1bcf4d55",
+   "text": "Experienced in teaching, sales managing, counseling and running my own businesses."
+  },
+  {
+   "type": "markdown",
+   "id": "5d642ac62312fa14",
+   "text": "Inventor- designed, patented, marketed and produced my own products."
+  },
+  {
+   "type": "markdown",
+   "id": "7a43b172f28d353d",
+   "text": "## EMPLOYMENT"
+  },
+  {
+   "type": "markdown",
+   "id": "029508def5b441dc",
+   "text": "2000 to Present - Adjunct Instructor of Philosophy , Manor College , Jenkintown , PA"
+  },
+  {
+   "type": "markdown",
+   "id": "725de3122e340b33",
+   "text": "2000 to Present - Adjunct Instructor of Philosophy, Delaware Valley College Doylestown, PA"
+  },
+  {
+   "type": "markdown",
+   "id": "b6ed42f3b735c974",
+   "text": "1996 to Present - Adjunct Instructor of Philosophy,World Religions and Ethics Delaware County Community College, Media, PA"
+  },
+  {
+   "type": "markdown",
+   "id": "43d1d8e9aea85adc",
+   "text": "1997 to 1999 - Adjunct Instructor of Philosophy, Montgomery County Community College, Blue Bell, PA"
+  },
+  {
+   "type": "markdown",
+   "id": "2a6bc26112152bed",
+   "text": "1986 to 1988 - Instructor of Philosophy ,Manor Junior College , Jenkintown , PA"
+  },
+  {
+   "type": "markdown",
+   "id": "6f338d1efbfda6cc",
+   "text": "1999 to 2000 - Test Specialist Assistant- Manor Junior College,Jenkintown, PA"
+  },
+  {
+   "type": "markdown",
+   "id": "33b9e4fe5d719318",
+   "text": "1976 to Present - Vice-President, Spring Valley Day Camp, INC., Started, built, own and operate family owned summer day camp business : Huntingdon Valley, Pa."
+  },
+  {
+   "type": "markdown",
+   "id": "95ff58f182e70a7f",
+   "text": "1993 to 1997 - Technical Director/Sales Manager , J.Kevin Odhner Graphic Art  Services"
+  },
+  {
+   "type": "markdown",
+   "id": "ab85571ecbf6a744",
+   "text": "1982 to 1993 - Sales Manager/Purchasing Manager, L.W.VOLZ TRUCK EQUIPT.CO. Abington, PA"
+  },
+  {
+   "type": "markdown",
+   "id": "a74dd0e868cbeeb6",
+   "text": "1986 to 1987 - Basketball Coach at The Academy of the New Church in Bryn Athyn, PA."
+  },
+  {
+   "type": "markdown",
+   "id": "e42c8468742a86fc",
+   "text": "1973 to 1982 - Owner/Operater, Huntingdon Valley Pool Service"
+  },
+  {
+   "type": "markdown",
+   "id": "831f27cc1b084857",
+   "text": "## EDUCATION"
+  },
+  {
+   "type": "markdown",
+   "id": "6d08c740d3e9564c",
+   "text": "Master of  Arts in Humanities, Arcadia University, 1982 :Majored in Philosophy/Religion - First to be awarded the Masters of Arts In Humanities Degree"
+  },
+  {
+   "type": "markdown",
+   "id": "c8ddda1447d38752",
+   "text": "Bachelor of Arts, Temple University, 1973, Comparative Religion"
+  },
+  {
+   "type": "markdown",
+   "id": "bbc7ef9db00e5d55",
+   "text": "## OTHER ACCOMPLISHMENTS AND INTERESTS"
+  },
+  {
+   "type": "markdown",
+   "id": "93f75be024877c4e",
+   "text": "-Workshop Leader-  Men's Gathering 2000  Bryn Athyn, PA :Presented program \"Coming to Terms With The Big Picture\""
+  },
+  {
+   "type": "markdown",
+   "id": "dbcbb5068094e3cf",
+   "text": "-Awarded Patent # 4,400,044 by United States Patent Office- 1984"
+  },
+  {
+   "type": "markdown",
+   "id": "1cf4dcf500fe30eb",
+   "text": "-President of Bryn Athyn Civic and Social Club- 1996-2000"
+  },
+  {
+   "type": "markdown",
+   "id": "7bc2deac6656426f",
+   "text": "-Member of Bryn Athyn Community Theater since 1982"
+  },
+  {
+   "type": "markdown",
+   "id": "f71ebf11f8054924",
+   "text": "-Member of Helping Hands for the Homeless"
+  },
+  {
+   "type": "markdown",
+   "id": "a3b76f59cb366852",
+   "text": "-Selected to be in \"Who's Who in Technology\"-1982"
+  },
+  {
+   "type": "markdown",
+   "id": "f2d584ec2933fe5e",
+   "text": "-Certified  as a Computer Repair Technician"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "GlennWalsh",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "12dc5e731359d706",
+   "item": {
+    "type": "markdown",
+    "id": "12dc5e731359d706",
+    "text": "Glenn F. Walsh"
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "676f3a580304ce59",
+   "item": {
+    "type": "markdown",
+    "id": "676f3a580304ce59",
+    "text": "-Philosophy Instructor -Experienced in teaching, sales managing, counseling and running my own businesses. -Inventor- designed, patented, marketed and produced my own products."
+   },
+   "after": "12dc5e731359d706",
+   "date": 1151876428002
+  },
+  {
+   "type": "add",
+   "id": "1dee44fc1bcf4d55",
+   "item": {
+    "type": "markdown",
+    "id": "1dee44fc1bcf4d55",
+    "text": ". EMPLOYMENT 2000 to Present -   Adjunct Instructor of Philosophy , Manor College , Jenkintown , PA 2000 to Present -  Adjunct Instructor of Philosophy, Delaware Valley College Doylestown, PA 1996 to Present - Adjunct Instructor of Philosophy,World Religions and Ethics Delaware County Community College, Media, PA 1997 to 1999 -      Adjunct Instructor of Philosophy, Montgomery County Community College, Blue Bell, PA 1986 to 1988 -      Instructor of Philosophy ,Manor Junior College , Jenkintown , PA 1999 to 2000           Test Specialist Assistant- Manor Junior College, Jenkintown, PA 1976 to Present -     Vice-President, Spring Valley Day Camp, INC., Started, built, own and operate family owned summer day camp business : Huntingdon Valley, Pa. 1993 to 1997 -        Technical Director/Sales Manager , J.Kevin Odhner Graphic Art  Services 1982 to 1993 -       Sales Manager/Purchasing Manager, L.W.VOLZ TRUCK EQUIPT.CO. Abington, PA 1986 to 1987 -        Basketball Coach at The Academy of the New Church in Bryn Athyn, PA. 1973 to 1982 -       Owner/Operater, Huntingdon Valley Pool Service"
+   },
+   "after": "676f3a580304ce59",
+   "date": 1151876428003
+  },
+  {
+   "type": "add",
+   "id": "5d642ac62312fa14",
+   "item": {
+    "type": "markdown",
+    "id": "5d642ac62312fa14",
+    "text": "EDUCATION"
+   },
+   "after": "1dee44fc1bcf4d55",
+   "date": 1151876428004
+  },
+  {
+   "type": "add",
+   "id": "7a43b172f28d353d",
+   "item": {
+    "type": "markdown",
+    "id": "7a43b172f28d353d",
+    "text": "Master of  Arts in Humanities, Arcadia University, 1982 Majored in Philosophy/Religion - First to be awarded the Masters of Arts In Humanities Degree Bachelor of Arts, Temple University, 1973, Comparative Religion"
+   },
+   "after": "5d642ac62312fa14",
+   "date": 1151876428005
+  },
+  {
+   "type": "add",
+   "id": "029508def5b441dc",
+   "item": {
+    "type": "markdown",
+    "id": "029508def5b441dc",
+    "text": "OTHER ACCOMPLISHMENTS AND INTERESTS"
+   },
+   "after": "7a43b172f28d353d",
+   "date": 1151876428006
+  },
+  {
+   "type": "add",
+   "id": "725de3122e340b33",
+   "item": {
+    "type": "markdown",
+    "id": "725de3122e340b33",
+    "text": "-Workshop Leader-  Men's Gathering 2000  Bryn Athyn, PA Presented program \"Coming to Terms With The Big Picture\" -Awarded Patent # 4,400,044 by United States Patent Office- 1984 -President of Bryn Athyn Civic and Social Club- 1996-2000 -Member of Bryn Athyn Community Theater since 1982 -Member of Helping Hands for the Homeless -Selected to be in \"Who's Who in Technology\"-1982 -Certified  as a Computer Repair Technician"
+   },
+   "after": "029508def5b441dc",
+   "date": 1151876428007
+  },
+  {
+   "type": "edit",
+   "id": "12dc5e731359d706",
+   "item": {
+    "type": "markdown",
+    "id": "12dc5e731359d706",
+    "text": "## Glenn F. Walsh"
+   },
+   "date": 1152649430000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "676f3a580304ce59",
+   "item": {
+    "type": "markdown",
+    "id": "676f3a580304ce59",
+    "text": "Philosophy Instructor"
+   },
+   "date": 1152649430001
+  },
+  {
+   "type": "edit",
+   "id": "1dee44fc1bcf4d55",
+   "item": {
+    "type": "markdown",
+    "id": "1dee44fc1bcf4d55",
+    "text": "Experienced in teaching, sales managing, counseling and running my own businesses."
+   },
+   "date": 1152649430002
+  },
+  {
+   "type": "edit",
+   "id": "5d642ac62312fa14",
+   "item": {
+    "type": "markdown",
+    "id": "5d642ac62312fa14",
+    "text": "Inventor- designed, patented, marketed and produced my own products."
+   },
+   "date": 1152649430003
+  },
+  {
+   "type": "edit",
+   "id": "7a43b172f28d353d",
+   "item": {
+    "type": "markdown",
+    "id": "7a43b172f28d353d",
+    "text": "## EMPLOYMENT"
+   },
+   "date": 1152649430004
+  },
+  {
+   "type": "edit",
+   "id": "029508def5b441dc",
+   "item": {
+    "type": "markdown",
+    "id": "029508def5b441dc",
+    "text": "2000 to Present - Adjunct Instructor of Philosophy , Manor College , Jenkintown , PA"
+   },
+   "date": 1152649430005
+  },
+  {
+   "type": "edit",
+   "id": "725de3122e340b33",
+   "item": {
+    "type": "markdown",
+    "id": "725de3122e340b33",
+    "text": "2000 to Present - Adjunct Instructor of Philosophy, Delaware Valley College Doylestown, PA"
+   },
+   "date": 1152649430006
+  },
+  {
+   "type": "add",
+   "id": "b6ed42f3b735c974",
+   "item": {
+    "type": "markdown",
+    "id": "b6ed42f3b735c974",
+    "text": "1996 to Present - Adjunct Instructor of Philosophy,World Religions and Ethics Delaware County Community College, Media, PA"
+   },
+   "after": "725de3122e340b33",
+   "date": 1152649430007
+  },
+  {
+   "type": "add",
+   "id": "43d1d8e9aea85adc",
+   "item": {
+    "type": "markdown",
+    "id": "43d1d8e9aea85adc",
+    "text": "1997 to 1999 - Adjunct Instructor of Philosophy, Montgomery County Community College, Blue Bell, PA"
+   },
+   "after": "b6ed42f3b735c974",
+   "date": 1152649430008
+  },
+  {
+   "type": "add",
+   "id": "2a6bc26112152bed",
+   "item": {
+    "type": "markdown",
+    "id": "2a6bc26112152bed",
+    "text": "1986 to 1988 - Instructor of Philosophy ,Manor Junior College , Jenkintown , PA"
+   },
+   "after": "43d1d8e9aea85adc",
+   "date": 1152649430009
+  },
+  {
+   "type": "add",
+   "id": "6f338d1efbfda6cc",
+   "item": {
+    "type": "markdown",
+    "id": "6f338d1efbfda6cc",
+    "text": "1999 to 2000 - Test Specialist Assistant- Manor Junior College,Jenkintown, PA"
+   },
+   "after": "2a6bc26112152bed",
+   "date": 1152649430010
+  },
+  {
+   "type": "add",
+   "id": "33b9e4fe5d719318",
+   "item": {
+    "type": "markdown",
+    "id": "33b9e4fe5d719318",
+    "text": "1976 to Present - Vice-President, Spring Valley Day Camp, INC., Started, built, own and operate family owned summer day camp business : Huntingdon Valley, Pa."
+   },
+   "after": "6f338d1efbfda6cc",
+   "date": 1152649430011
+  },
+  {
+   "type": "add",
+   "id": "95ff58f182e70a7f",
+   "item": {
+    "type": "markdown",
+    "id": "95ff58f182e70a7f",
+    "text": "1993 to 1997 - Technical Director/Sales Manager , J.Kevin Odhner Graphic Art  Services"
+   },
+   "after": "33b9e4fe5d719318",
+   "date": 1152649430012
+  },
+  {
+   "type": "add",
+   "id": "ab85571ecbf6a744",
+   "item": {
+    "type": "markdown",
+    "id": "ab85571ecbf6a744",
+    "text": "1982 to 1993 - Sales Manager/Purchasing Manager, L.W.VOLZ TRUCK EQUIPT.CO. Abington, PA"
+   },
+   "after": "95ff58f182e70a7f",
+   "date": 1152649430013
+  },
+  {
+   "type": "add",
+   "id": "a74dd0e868cbeeb6",
+   "item": {
+    "type": "markdown",
+    "id": "a74dd0e868cbeeb6",
+    "text": "1986 to 1987 - Basketball Coach at The Academy of the New Church in Bryn Athyn, PA."
+   },
+   "after": "ab85571ecbf6a744",
+   "date": 1152649430014
+  },
+  {
+   "type": "add",
+   "id": "e42c8468742a86fc",
+   "item": {
+    "type": "markdown",
+    "id": "e42c8468742a86fc",
+    "text": "1973 to 1982 - Owner/Operater, Huntingdon Valley Pool Service"
+   },
+   "after": "a74dd0e868cbeeb6",
+   "date": 1152649430015
+  },
+  {
+   "type": "add",
+   "id": "831f27cc1b084857",
+   "item": {
+    "type": "markdown",
+    "id": "831f27cc1b084857",
+    "text": "## EDUCATION"
+   },
+   "after": "e42c8468742a86fc",
+   "date": 1152649430016
+  },
+  {
+   "type": "add",
+   "id": "6d08c740d3e9564c",
+   "item": {
+    "type": "markdown",
+    "id": "6d08c740d3e9564c",
+    "text": "Master of  Arts in Humanities, Arcadia University, 1982 :Majored in Philosophy/Religion - First to be awarded the Masters of Arts In Humanities Degree"
+   },
+   "after": "831f27cc1b084857",
+   "date": 1152649430017
+  },
+  {
+   "type": "add",
+   "id": "c8ddda1447d38752",
+   "item": {
+    "type": "markdown",
+    "id": "c8ddda1447d38752",
+    "text": "Bachelor of Arts, Temple University, 1973, Comparative Religion"
+   },
+   "after": "6d08c740d3e9564c",
+   "date": 1152649430018
+  },
+  {
+   "type": "add",
+   "id": "bbc7ef9db00e5d55",
+   "item": {
+    "type": "markdown",
+    "id": "bbc7ef9db00e5d55",
+    "text": "## OTHER ACCOMPLISHMENTS AND INTERESTS"
+   },
+   "after": "c8ddda1447d38752",
+   "date": 1152649430019
+  },
+  {
+   "type": "add",
+   "id": "93f75be024877c4e",
+   "item": {
+    "type": "markdown",
+    "id": "93f75be024877c4e",
+    "text": "-Workshop Leader-  Men's Gathering 2000  Bryn Athyn, PA :Presented program \"Coming to Terms With The Big Picture\""
+   },
+   "after": "bbc7ef9db00e5d55",
+   "date": 1152649430020
+  },
+  {
+   "type": "add",
+   "id": "dbcbb5068094e3cf",
+   "item": {
+    "type": "markdown",
+    "id": "dbcbb5068094e3cf",
+    "text": "-Awarded Patent # 4,400,044 by United States Patent Office- 1984"
+   },
+   "after": "93f75be024877c4e",
+   "date": 1152649430021
+  },
+  {
+   "type": "add",
+   "id": "1cf4dcf500fe30eb",
+   "item": {
+    "type": "markdown",
+    "id": "1cf4dcf500fe30eb",
+    "text": "-President of Bryn Athyn Civic and Social Club- 1996-2000"
+   },
+   "after": "dbcbb5068094e3cf",
+   "date": 1152649430022
+  },
+  {
+   "type": "add",
+   "id": "7bc2deac6656426f",
+   "item": {
+    "type": "markdown",
+    "id": "7bc2deac6656426f",
+    "text": "-Member of Bryn Athyn Community Theater since 1982"
+   },
+   "after": "1cf4dcf500fe30eb",
+   "date": 1152649430023
+  },
+  {
+   "type": "add",
+   "id": "f71ebf11f8054924",
+   "item": {
+    "type": "markdown",
+    "id": "f71ebf11f8054924",
+    "text": "-Member of Helping Hands for the Homeless"
+   },
+   "after": "7bc2deac6656426f",
+   "date": 1152649430024
+  },
+  {
+   "type": "add",
+   "id": "a3b76f59cb366852",
+   "item": {
+    "type": "markdown",
+    "id": "a3b76f59cb366852",
+    "text": "-Selected to be in \"Who's Who in Technology\"-1982"
+   },
+   "after": "f71ebf11f8054924",
+   "date": 1152649430025
+  },
+  {
+   "type": "add",
+   "id": "f2d584ec2933fe5e",
+   "item": {
+    "type": "markdown",
+    "id": "f2d584ec2933fe5e",
+    "text": "-Certified  as a Computer Repair Technician"
+   },
+   "after": "a3b76f59cb366852",
+   "date": 1152649430026
+  }
+ ]
+}

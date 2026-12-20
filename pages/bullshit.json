@@ -1,0 +1,56 @@
+{
+ "title": "BullShit",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "74e1159c16fa8564",
+   "text": "[http://www.joeham.com/archives/image/kerry-talking-_twofaced1.jpg http://www.joeham.com/archives/image/kerry-talking-_twofaced1.jpg] [http://www.websophist.com/KerryHFlipperO.jpg http://www.websophist.com/KerryHFlipperO.jpg] [http://www.dwtoons.com/Top%20Secret/Regular%20images/Terrorists.jpg http://www.dwtoons.com/Top%20Secret/Regular%20images/Terrorists.jpg] [http://www.phosphor.net/~dmiller/kerry_herman.jpg http://www.phosphor.net/~dmiller/kerry_herman.jpg] [http://www.angelfire.com/ak2/intelligencerreport/images/osama3.jpg http://www.angelfire.com/ak2/intelligencerreport/images/osama3.jpg] [http://www.sendcoffee.com/fun/nickle.jpg http://www.sendcoffee.com/fun/nickle.jpg]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "BullShit",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "74e1159c16fa8564",
+   "item": {
+    "type": "markdown",
+    "id": "74e1159c16fa8564",
+    "text": "[http://www.joeham.com/archives/image/kerry-talking-_twofaced1.jpg http://www.joeham.com/archives/image/kerry-talking-_twofaced1.jpg] pic [http://www.websophist.com/KerryHFlipperO.jpg http://www.websophist.com/KerryHFlipperO.jpg] pic [http://www.dwtoons.com/Top%20Secret/Regular%20images/Terrorists.jpg http://www.dwtoons.com/Top%20Secret/Regular%20images/Terrorists.jpg] pic [http://www.phosphor.net/~dmiller/kerry_herman.jpg http://www.phosphor.net/~dmiller/kerry_herman.jpg] pic [http://www.angelfire.com/ak2/intelligencerreport/images/osama3.jpg http://www.angelfire.com/ak2/intelligencerreport/images/osama3.jpg] pic [http://www.sendcoffee.com/fun/nickle.jpg http://www.sendcoffee.com/fun/nickle.jpg] pic"
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "edit",
+   "id": "74e1159c16fa8564",
+   "item": {
+    "type": "markdown",
+    "id": "74e1159c16fa8564",
+    "text": "Http://www.joeham.com/archives/image/kerry-talking- twofaced1.jpg pic Http://www.websophist.com/KerryHFlipperO.jpg pic Http://www.dwtoons.com/Top Secret/Regular images/Terrorists.jpg pic Http://www.phosphor.net/~dmiller/kerry herman.jpg pic Http://www.angelfire.com/ak2/intelligencerreport/images/osama3.jpg pic Http://www.sendcoffee.com/fun/nickle.jpg pic"
+   },
+   "date": 1153174790000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "74e1159c16fa8564",
+   "item": {
+    "type": "markdown",
+    "id": "74e1159c16fa8564",
+    "text": "[http://www.joeham.com/archives/image/kerry-talking-_twofaced1.jpg http://www.joeham.com/archives/image/kerry-talking-_twofaced1.jpg] [http://www.websophist.com/KerryHFlipperO.jpg http://www.websophist.com/KerryHFlipperO.jpg] [http://www.dwtoons.com/Top%20Secret/Regular%20images/Terrorists.jpg http://www.dwtoons.com/Top%20Secret/Regular%20images/Terrorists.jpg] [http://www.phosphor.net/~dmiller/kerry_herman.jpg http://www.phosphor.net/~dmiller/kerry_herman.jpg] [http://www.angelfire.com/ak2/intelligencerreport/images/osama3.jpg http://www.angelfire.com/ak2/intelligencerreport/images/osama3.jpg] [http://www.sendcoffee.com/fun/nickle.jpg http://www.sendcoffee.com/fun/nickle.jpg]"
+   },
+   "date": 1153174870000,
+   "author": "StarPilot",
+   "summary": "Inline format fix"
+  }
+ ]
+}

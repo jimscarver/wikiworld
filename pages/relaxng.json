@@ -1,0 +1,294 @@
+{
+ "title": "RelaxNg",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "c5ef32d8627489ce",
+   "text": "RELAX NG [http://www.oasis-open.org/committees/relax-ng/compact-20021121.html http://www.oasis-open.org/committees/relax-ng/compact-20021121.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "edfea382d92e113b",
+   "text": "RELAX NG Compact Syntax Committee Specification 21 November 2002"
+  },
+  {
+   "type": "markdown",
+   "id": "e11d2a9053782877",
+   "text": "Topologi Collaborative Markup Editor Supports RELAX NG. [http://xml.coverpages.org/ni2002-04-05-a.html http://xml.coverpages.org/ni2002-04-05-a.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "20ff553f37eb603d",
+   "text": "RELAX NG: DTDs on Warp Drive A major goal of RELAX NG is that it be easy to learn and easy to use. Schemas can be patterned after the structure of the documents they describe, but need not be: definitions to be composed from other definitions in a variety of ways. Attributes and elements are treated uniformly as much as possible. RELAX NG supports pluggable simple datatype libraries, from a trivial one that describes only strings and tokens to the full XML Schema Part 2; new ones can be readily designed and built as needed. RELAX NG provides full support for namespaces. RELAX NG provides two interconvertible syntaxes, an XML one for processing, and a compact non-XML one for human authoring."
+  },
+  {
+   "type": "markdown",
+   "id": "76c1b67401914152",
+   "text": "You will learn how to use the RELAX NG schema language, an alternative schema language for XML. RELAX NG allows easy and intuitive descriptions of just what is and what is not allowed in an XML document. It is simple enough to learn in a few hours, and rich and flexible enough to support the design and validation of every kind of document from the very simple to the very complex. Once RELAX NG's concepts have crossed the blood-brain barrier, you will never be able to take any other schema language seriously again. [http://www.xmlconference.org/xmlusa/2002/mondaypm.asp http://www.xmlconference.org/xmlusa/2002/mondaypm.asp]"
+  },
+  {
+   "type": "markdown",
+   "id": "cfc872ed4a9c3b23",
+   "text": "[http://www.oasis-open.org/committees/relax-ng/tutorial-20011203.html http://www.oasis-open.org/committees/relax-ng/tutorial-20011203.html]"
+  },
+  {
+   "type": "code",
+   "id": "0eb9135cd707f6ee",
+   "text": "namespace x = \"http://www.example.com\"\nexternal \"foo.rng\" inherit = x\n\nis equivalent to\n\n<externalRef href=\"foo.rng\"\n  ns=\"http://www.example.com\"\n  xmlns=\"http://relaxng.org/ns/structure/1.0\"/>\n\nand\n\n## Represents a language\nelement lang {\n  ## English\n  \"en\" ||\n  ## Japanese\n  \"jp\"\n}\n\nturns into\n\n<element name=\"lang\"\n    xmlns:a=\"http://relaxng.org/ns/compatibility/annotations/1.0\"\n    xmlns=\"http://relaxng.org/ns/structure/1.0\">\n  <a:documentation>Represents a language</a:documentation>\n  <choice>\n    <value>en</value>\n    <a:documentation>English</a:documentation>\n    <value>jp</value>\n    <a:documentation>Japanese</a:documentation>\n  </choice>\n</element>"
+  },
+  {
+   "type": "markdown",
+   "id": "b2d6b73d5455fb14",
+   "text": "This is very muck like what [[WikiTalk]].  Is [[WikiTalk]] really necessary anymore?  It is at the very least a place to do RELAX NG and all the other good stuff at [http://www.w3.org/ http://www.w3.org/] collaboratively,  [[WikiObjects]] will be BIG fun toys."
+  },
+  {
+   "type": "markdown",
+   "id": "4469ffaa9963904d",
+   "text": "[http://www.oasis-open.org/committees/relax-ng/compact-20021121.html http://www.oasis-open.org/committees/relax-ng/compact-20021121.html]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RelaxNg",
+    "story": []
+   },
+   "date": 1151876439000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "c5ef32d8627489ce",
+   "item": {
+    "type": "markdown",
+    "id": "c5ef32d8627489ce",
+    "text": "RELAX NG [http://www.oasis-open.org/committees/relax-ng/compact-20021121.html http://www.oasis-open.org/committees/relax-ng/compact-20021121.html]"
+   },
+   "date": 1151876439001
+  },
+  {
+   "type": "add",
+   "id": "edfea382d92e113b",
+   "item": {
+    "type": "markdown",
+    "id": "edfea382d92e113b",
+    "text": "RELAX NG Compact Syntax Committee Specification 21 November 2002"
+   },
+   "after": "c5ef32d8627489ce",
+   "date": 1151876439002
+  },
+  {
+   "type": "add",
+   "id": "e11d2a9053782877",
+   "item": {
+    "type": "markdown",
+    "id": "e11d2a9053782877",
+    "text": "Topologi Collaborative Markup Editor Supports RELAX NG. [http://xml.coverpages.org/ni2002-04-05-a.html http://xml.coverpages.org/ni2002-04-05-a.html]"
+   },
+   "after": "edfea382d92e113b",
+   "date": 1151876439003
+  },
+  {
+   "type": "add",
+   "id": "20ff553f37eb603d",
+   "item": {
+    "type": "markdown",
+    "id": "20ff553f37eb603d",
+    "text": "RELAX NG: DTDs on Warp Drive A major goal of RELAX NG is that it be easy to learn and easy to use. Schemas can be patterned after the structure of the documents they describe, but need not be: definitions to be composed from other definitions in a variety of ways. Attributes and elements are treated uniformly as much as possible. RELAX NG supports pluggable simple datatype libraries, from a trivial one that describes only strings and tokens to the full XML Schema Part 2; new ones can be readily designed and built as needed. RELAX NG provides full support for namespaces. RELAX NG provides two interconvertible syntaxes, an XML one for processing, and a compact non-XML one for human authoring."
+   },
+   "after": "e11d2a9053782877",
+   "date": 1151876439004
+  },
+  {
+   "type": "add",
+   "id": "76c1b67401914152",
+   "item": {
+    "type": "markdown",
+    "id": "76c1b67401914152",
+    "text": "You will learn how to use the RELAX NG schema language, an alternative schema language for XML. RELAX NG allows easy and intuitive descriptions of just what is and what is not allowed in an XML document. It is simple enough to learn in a few hours, and rich and flexible enough to support the design and validation of every kind of document from the very simple to the very complex. Once RELAX NG's concepts have crossed the blood-brain barrier, you will never be able to take any other schema language seriously again. [http://www.xmlconference.org/xmlusa/2002/mondaypm.asp http://www.xmlconference.org/xmlusa/2002/mondaypm.asp]"
+   },
+   "after": "20ff553f37eb603d",
+   "date": 1151876439005
+  },
+  {
+   "type": "add",
+   "id": "cfc872ed4a9c3b23",
+   "item": {
+    "type": "markdown",
+    "id": "cfc872ed4a9c3b23",
+    "text": "[http://www.oasis-open.org/committees/relax-ng/tutorial-20011203.html http://www.oasis-open.org/committees/relax-ng/tutorial-20011203.html]"
+   },
+   "after": "76c1b67401914152",
+   "date": 1151876439006
+  },
+  {
+   "type": "add",
+   "id": "0eb9135cd707f6ee",
+   "item": {
+    "type": "markdown",
+    "id": "0eb9135cd707f6ee",
+    "text": "<pre> namespace x = \"http://www.example.com\" external \"foo.rng\" inherit = x"
+   },
+   "after": "cfc872ed4a9c3b23",
+   "date": 1151876439007
+  },
+  {
+   "type": "add",
+   "id": "b2d6b73d5455fb14",
+   "item": {
+    "type": "markdown",
+    "id": "b2d6b73d5455fb14",
+    "text": "is equivalent to"
+   },
+   "after": "0eb9135cd707f6ee",
+   "date": 1151876439008
+  },
+  {
+   "type": "add",
+   "id": "2fa4d5fce4d9d641",
+   "item": {
+    "type": "markdown",
+    "id": "2fa4d5fce4d9d641",
+    "text": "<externalRef href=\"foo.rng\" ns=\"http://www.example.com\" xmlns=\"http://relaxng.org/ns/structure/1.0\"/>"
+   },
+   "after": "b2d6b73d5455fb14",
+   "date": 1151876439009
+  },
+  {
+   "type": "add",
+   "id": "08fcf0cdf26b49a3",
+   "item": {
+    "type": "markdown",
+    "id": "08fcf0cdf26b49a3",
+    "text": "and"
+   },
+   "after": "2fa4d5fce4d9d641",
+   "date": 1151876439010
+  },
+  {
+   "type": "add",
+   "id": "4f3d76069a343cd5",
+   "item": {
+    "type": "markdown",
+    "id": "4f3d76069a343cd5",
+    "text": "    1. Represents a language"
+   },
+   "after": "08fcf0cdf26b49a3",
+   "date": 1151876439011
+  },
+  {
+   "type": "add",
+   "id": "c5a9efcdbb6b69a5",
+   "item": {
+    "type": "markdown",
+    "id": "c5a9efcdbb6b69a5",
+    "text": "element lang { ## English \"en\" || ## Japanese \"jp\" }"
+   },
+   "after": "4f3d76069a343cd5",
+   "date": 1151876439012
+  },
+  {
+   "type": "add",
+   "id": "f10ab541a3a99489",
+   "item": {
+    "type": "markdown",
+    "id": "f10ab541a3a99489",
+    "text": "turns into"
+   },
+   "after": "c5a9efcdbb6b69a5",
+   "date": 1151876439013
+  },
+  {
+   "type": "add",
+   "id": "2229e97be7e250a6",
+   "item": {
+    "type": "markdown",
+    "id": "2229e97be7e250a6",
+    "text": "<element name=\"lang\" xmlns:a=\"http://relaxng.org/ns/compatibility/annotations/1.0\" xmlns=\"http://relaxng.org/ns/structure/1.0\"> <a:documentation>Represents a language</a:documentation> <choice> <value>en</value> <a:documentation>English</a:documentation> <value>jp</value> <a:documentation>Japanese</a:documentation> </choice> </element>"
+   },
+   "after": "f10ab541a3a99489",
+   "date": 1151876439014
+  },
+  {
+   "type": "add",
+   "id": "02818793a644f5c1",
+   "item": {
+    "type": "markdown",
+    "id": "02818793a644f5c1",
+    "text": "</verbatim> This is very muck like what [[WikiTalk]].  Is [[WikiTalk]] really necessary anymore?  It is at the very least a place to do RELAX NG and all the other good stuff at [http://www.w3.org/ http://www.w3.org/] collaboratively,  [[WikiObjects]] will be BIG fun toys."
+   },
+   "after": "2229e97be7e250a6",
+   "date": 1151876439015
+  },
+  {
+   "type": "add",
+   "id": "4469ffaa9963904d",
+   "item": {
+    "type": "markdown",
+    "id": "4469ffaa9963904d",
+    "text": "[http://www.oasis-open.org/committees/relax-ng/compact-20021121.html http://www.oasis-open.org/committees/relax-ng/compact-20021121.html]"
+   },
+   "after": "02818793a644f5c1",
+   "date": 1151876439016
+  },
+  {
+   "type": "edit",
+   "id": "0eb9135cd707f6ee",
+   "item": {
+    "type": "code",
+    "id": "0eb9135cd707f6ee",
+    "text": "namespace x = \"http://www.example.com\"\nexternal \"foo.rng\" inherit = x\n\nis equivalent to\n\n<externalRef href=\"foo.rng\"\n  ns=\"http://www.example.com\"\n  xmlns=\"http://relaxng.org/ns/structure/1.0\"/>\n\nand\n\n## Represents a language\nelement lang {\n  ## English\n  \"en\" ||\n  ## Japanese\n  \"jp\"\n}\n\nturns into\n\n<element name=\"lang\"\n    xmlns:a=\"http://relaxng.org/ns/compatibility/annotations/1.0\"\n    xmlns=\"http://relaxng.org/ns/structure/1.0\">\n  <a:documentation>Represents a language</a:documentation>\n  <choice>\n    <value>en</value>\n    <a:documentation>English</a:documentation>\n    <value>jp</value>\n    <a:documentation>Japanese</a:documentation>\n  </choice>\n</element>"
+   },
+   "date": 1152220057000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "b2d6b73d5455fb14",
+   "item": {
+    "type": "markdown",
+    "id": "b2d6b73d5455fb14",
+    "text": "This is very muck like what [[WikiTalk]].  Is [[WikiTalk]] really necessary anymore?  It is at the very least a place to do RELAX NG and all the other good stuff at [http://www.w3.org/ http://www.w3.org/] collaboratively,  [[WikiObjects]] will be BIG fun toys."
+   },
+   "date": 1152220057001
+  },
+  {
+   "type": "remove",
+   "id": "2fa4d5fce4d9d641",
+   "date": 1152220057002
+  },
+  {
+   "type": "remove",
+   "id": "08fcf0cdf26b49a3",
+   "date": 1152220057003
+  },
+  {
+   "type": "remove",
+   "id": "4f3d76069a343cd5",
+   "date": 1152220057004
+  },
+  {
+   "type": "remove",
+   "id": "c5a9efcdbb6b69a5",
+   "date": 1152220057005
+  },
+  {
+   "type": "remove",
+   "id": "f10ab541a3a99489",
+   "date": 1152220057006
+  },
+  {
+   "type": "remove",
+   "id": "2229e97be7e250a6",
+   "date": 1152220057007
+  },
+  {
+   "type": "remove",
+   "id": "02818793a644f5c1",
+   "date": 1152220057008
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "title": "7chan",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ff9ac87409ff46f5",
+   "text": "**Bold text**7chan.org**Bold text** 7chan was created mostly for the random section.  When 4chan's /b/ started going crazy, a few /b/tards decided to make their own chan.  This is were most of 4chan's /b/tards went, along with 2chan.ru and that faggatory _invasion place."
+  },
+  {
+   "type": "markdown",
+   "id": "d2f84726b8232fb8",
+   "text": "This requires more info for anyone who wishes to take the time to make it."
+  },
+  {
+   "type": "markdown",
+   "id": "7fc3851e14d76093",
+   "text": "Someone in [http://img.7chan.org/i/res/20751.html#20751 http://img.7chan.org/i/res/20751.html#20751] posted *\"/i/! I have invaded wikiworld.com with the message \"This site is gay. Go to [http://wikipedia.org http://wikipedia.org] for the real site.\" HELP ME CONTINUE!\"*  and then look what the guy did [http://wikiworld.com/wiki/index.php?title=Special:Contributions&target=71.91.137.1 http://wikiworld.com/wiki/index.php?title=Special:Contributions&target=71.91.137.1]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "7chan",
+    "story": []
+   },
+   "date": 1157329755000,
+   "author": "Simster001"
+  },
+  {
+   "type": "add",
+   "id": "ff9ac87409ff46f5",
+   "item": {
+    "type": "markdown",
+    "id": "ff9ac87409ff46f5",
+    "text": "**Bold text**7chan.org**Bold text** 7chan was created mostly for the random section.  When 4chan's /b/ started going crazy, a few /b/tards decided to make their own chan.  This is were most of 4chan's /b/tards went, along with 2chan.ru and that faggatory _invasion place."
+   },
+   "date": 1157329755001
+  },
+  {
+   "type": "add",
+   "id": "d2f84726b8232fb8",
+   "item": {
+    "type": "markdown",
+    "id": "d2f84726b8232fb8",
+    "text": "This requires more info for anyone who wishes to take the time to make it."
+   },
+   "after": "ff9ac87409ff46f5",
+   "date": 1157329755002
+  },
+  {
+   "type": "add",
+   "id": "7fc3851e14d76093",
+   "item": {
+    "type": "markdown",
+    "id": "7fc3851e14d76093",
+    "text": "Someone in [http://img.7chan.org/i/res/20751.html#20751 http://img.7chan.org/i/res/20751.html#20751] posted *\"/i/! I have invaded wikiworld.com with the message \"This site is gay. Go to [http://wikipedia.org http://wikipedia.org] for the real site.\" HELP ME CONTINUE!\"*  and then look what the guy did [http://wikiworld.com/wiki/index.php?title=Special:Contributions&target=71.91.137.1 http://wikiworld.com/wiki/index.php?title=Special:Contributions&target=71.91.137.1]"
+   },
+   "after": "d2f84726b8232fb8",
+   "date": 1160662618000,
+   "author": "12.72.93.16"
+  }
+ ]
+}

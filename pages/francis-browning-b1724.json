@@ -1,0 +1,95 @@
+{
+ "title": "Francis Browning b.1724",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "155d3615929777c6",
+   "text": "Francis Browning"
+  },
+  {
+   "type": "markdown",
+   "id": "668b3be4889e05f4",
+   "text": "- Born: abt 1700\n- Died: ?"
+  },
+  {
+   "type": "markdown",
+   "id": "64ca48c23558262d",
+   "text": "- Married: Elizabeth Lloyd"
+  },
+  {
+   "type": "markdown",
+   "id": "f15b183247ae09d4",
+   "text": "- Child: [[John Browning]]"
+  },
+  {
+   "type": "markdown",
+   "id": "47e3ff60e7e2f3db",
+   "text": "This Francis Browning is the Ancestor of Barack Obama through his son John Browning"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Francis Browning b.1724",
+    "story": []
+   },
+   "date": 1165827143000,
+   "author": "69.253.15.210"
+  },
+  {
+   "type": "add",
+   "id": "155d3615929777c6",
+   "item": {
+    "type": "markdown",
+    "id": "155d3615929777c6",
+    "text": "Francis Browning"
+   },
+   "date": 1165827143001
+  },
+  {
+   "type": "add",
+   "id": "668b3be4889e05f4",
+   "item": {
+    "type": "markdown",
+    "id": "668b3be4889e05f4",
+    "text": "- Born: abt 1700\n- Died: ?"
+   },
+   "after": "155d3615929777c6",
+   "date": 1165827143002
+  },
+  {
+   "type": "add",
+   "id": "64ca48c23558262d",
+   "item": {
+    "type": "markdown",
+    "id": "64ca48c23558262d",
+    "text": "- Married: Elizabeth Lloyd"
+   },
+   "after": "668b3be4889e05f4",
+   "date": 1165827143003
+  },
+  {
+   "type": "add",
+   "id": "f15b183247ae09d4",
+   "item": {
+    "type": "markdown",
+    "id": "f15b183247ae09d4",
+    "text": "- Child: [[John Browning]]"
+   },
+   "after": "64ca48c23558262d",
+   "date": 1165827143004
+  },
+  {
+   "type": "add",
+   "id": "47e3ff60e7e2f3db",
+   "item": {
+    "type": "markdown",
+    "id": "47e3ff60e7e2f3db",
+    "text": "This Francis Browning is the Ancestor of Barack Obama through his son John Browning"
+   },
+   "after": "f15b183247ae09d4",
+   "date": 1165827143005
+  }
+ ]
+}

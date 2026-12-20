@@ -1,0 +1,150 @@
+{
+ "title": "DeepBlue",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "659ca8112f4f2ac8",
+   "text": "A highly parallel computer developed by IBM to play chess."
+  },
+  {
+   "type": "markdown",
+   "id": "0c61f3bad625c6ba",
+   "text": "(See KasparovVsDeeperBlue ISBN:0713483229)"
+  },
+  {
+   "type": "markdown",
+   "id": "72a71bab6acec844",
+   "text": "It uses essentially a brute force algorithm."
+  },
+  {
+   "type": "markdown",
+   "id": "74dc25c4fb9f4c29",
+   "text": "It produces moves as good or better than a grand master."
+  },
+  {
+   "type": "markdown",
+   "id": "943c9a25546ff063",
+   "text": "An interesting challenge is how to extend that power to make explanations for its choices of moves that are intelligible to a human.  How does one post process such a deep-tree analysis into a summary that is concise and understandable, the way first class chess game annotations do?"
+  },
+  {
+   "type": "markdown",
+   "id": "7e1120bbf829aa4d",
+   "text": "- Nice expert system. But it doesn't learn, does it?"
+  },
+  {
+   "type": "markdown",
+   "id": "09ce1b55c53d4e14",
+   "text": "- Chess Analysis just tell you why that move is good. It doesn't mean that it is focused on winning necessarily. Just a Communal Acquired Knowledge, isn't it? You could attach a general comment to that line of code/tree choice. That would then make it the same thing then, wouldn't it? --StarPilot"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DeepBlue",
+    "story": []
+   },
+   "date": 1151876425000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "659ca8112f4f2ac8",
+   "item": {
+    "type": "markdown",
+    "id": "659ca8112f4f2ac8",
+    "text": "A highly parallel computer developed by IBM to play chess."
+   },
+   "date": 1151876425001
+  },
+  {
+   "type": "add",
+   "id": "0c61f3bad625c6ba",
+   "item": {
+    "type": "markdown",
+    "id": "0c61f3bad625c6ba",
+    "text": "(See KasparovVsDeeperBlue ISBN:0713483229)"
+   },
+   "after": "659ca8112f4f2ac8",
+   "date": 1151876425002
+  },
+  {
+   "type": "add",
+   "id": "72a71bab6acec844",
+   "item": {
+    "type": "markdown",
+    "id": "72a71bab6acec844",
+    "text": "It uses essentially a brute force algorithm."
+   },
+   "after": "0c61f3bad625c6ba",
+   "date": 1151876425003
+  },
+  {
+   "type": "add",
+   "id": "74dc25c4fb9f4c29",
+   "item": {
+    "type": "markdown",
+    "id": "74dc25c4fb9f4c29",
+    "text": "It produces moves as good or better than a grand master."
+   },
+   "after": "72a71bab6acec844",
+   "date": 1151876425004
+  },
+  {
+   "type": "add",
+   "id": "943c9a25546ff063",
+   "item": {
+    "type": "markdown",
+    "id": "943c9a25546ff063",
+    "text": "An interesting challenge is how to extend that power to make explanations for its choices of moves that are intelligible to a human.  How does one post process such a deep-tree analysis into a summary that is concise and understandable, the way first class chess game annotations do?"
+   },
+   "after": "74dc25c4fb9f4c29",
+   "date": 1151876425005
+  },
+  {
+   "type": "add",
+   "id": "7e1120bbf829aa4d",
+   "item": {
+    "type": "markdown",
+    "id": "7e1120bbf829aa4d",
+    "text": "> Nice expert system. But it doesn't learn, does it?  "
+   },
+   "after": "943c9a25546ff063",
+   "date": 1151876425006
+  },
+  {
+   "type": "add",
+   "id": "09ce1b55c53d4e14",
+   "item": {
+    "type": "markdown",
+    "id": "09ce1b55c53d4e14",
+    "text": "> Chess Analysis just tell you why that move is good. It doesn't mean that it is focused on winning necessarily. Just a Communal Acquired Knowledge, isn't it? You could attach a general comment to that line of code/tree choice. That would then make it the same thing then, wouldn't it? --StarPilot  "
+   },
+   "after": "7e1120bbf829aa4d",
+   "date": 1151876425007
+  },
+  {
+   "type": "edit",
+   "id": "7e1120bbf829aa4d",
+   "item": {
+    "type": "markdown",
+    "id": "7e1120bbf829aa4d",
+    "text": "- Nice expert system. But it doesn't learn, does it?"
+   },
+   "date": 1153867180000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "09ce1b55c53d4e14",
+   "item": {
+    "type": "markdown",
+    "id": "09ce1b55c53d4e14",
+    "text": "- Chess Analysis just tell you why that move is good. It doesn't mean that it is focused on winning necessarily. Just a Communal Acquired Knowledge, isn't it? You could attach a general comment to that line of code/tree choice. That would then make it the same thing then, wouldn't it? --StarPilot"
+   },
+   "date": 1153867180001
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "title": "MonoTheistic",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "771dbba34ea72375",
+   "text": "[[MonoTheistic]] religions are religions that have only one god."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "MonoTheistic",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "771dbba34ea72375",
+   "item": {
+    "type": "markdown",
+    "id": "771dbba34ea72375",
+    "text": "[[MonoTheistic]] religions are religions that have only one god."
+   },
+   "date": 1151876435001
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "title": "StatisticalThinking",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "52d2f4550be1d4ff",
+   "text": "All scientific results are statistical.  If you drop something 100 time and it falls, you can predict it will fall the 101st time.  There is no certainty that it will never fall up."
+  },
+  {
+   "type": "markdown",
+   "id": "d160bfcdf80da80b",
+   "text": "The rainfall in cities around the world has a strong statistically significant corrolation with the number of letters in the name of the city."
+  },
+  {
+   "type": "markdown",
+   "id": "a9b0b493198c4750",
+   "text": "A corrolation does not mean there is a relationship.  If an experiment has never been replicated, a statistically significant result is hardly significant at all."
+  },
+  {
+   "type": "markdown",
+   "id": "702b7e93f66bc55b",
+   "text": "If the results match the experimenters hypothosis, you should be warey, even honest experimenters often unconsciously skew the experiment toward their beliefs.  If the result is other than the hypothosis one must be equally warey.  Like the rain fall and city name length, if you look long enough you will find something that accidentally corrolaretes with something else."
+  },
+  {
+   "type": "markdown",
+   "id": "1d94881d39c4bd9d",
+   "text": "Even when experiments have been replicated, with large numbers of trials we must be very carefull to differenciate between statistically significance to 6% or 12% that might imply some relationship to corrolations of 90 to 100% that imply a direct relationship."
+  },
+  {
+   "type": "markdown",
+   "id": "75dd414ddc9d2d0c",
+   "text": "Statistics are not that difficult to interpret.  But common interpretation has nothing to do with the facts."
+  },
+  {
+   "type": "markdown",
+   "id": "659d68436070cb42",
+   "text": "For very popular views, like the ill effects of second hand smoke, they throw out the text book, (well almost) and suddenly 2 or 3 percent corrolation is considered statistically significant in spite of highly questionable data."
+  },
+  {
+   "type": "markdown",
+   "id": "cb7ba466e0afd3d6",
+   "text": "And views that are abhorred, like [[SkinnersLaw]] applied to humans, which represents good science showing direct relationships in replicated studies are maligned as treating people as numbers and not valid."
+  },
+  {
+   "type": "markdown",
+   "id": "200fbee973e9cb40",
+   "text": "It is true that the average person does not, has not, and will not ever exist.  Nobody has 2.7 children, we are all individuals and should be treated as such.  But when we collectively make decisions that will effect civilization we are responsible for the predictable effects of our actions whether we like the prediction or not."
+  },
+  {
+   "type": "markdown",
+   "id": "a16be157ddbee036",
+   "text": "See [[SocialContract]], [[CooperativeDiversity]], [[GoodAndEvil]], [[ClassicalLogic]]"
+  },
+  {
+   "type": "markdown",
+   "id": "e0bdf9bb121ccbac",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "cc8ded83344dd604",
+   "text": "Gaelaleo, the father of experimental science, fudged his results to get the answer he expected.  I suppose I can't fault him too much, his reasoning was objective and impeccable, objects in a vacuum must fall at the same rate.  He only faked his results to convince those that would not consider his idea asserting that Aristotle could not be wrong."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "StatisticalThinking",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "52d2f4550be1d4ff",
+   "item": {
+    "type": "markdown",
+    "id": "52d2f4550be1d4ff",
+    "text": "All scientific results are statistical.  If you drop something 100 time and it falls, you can predict it will fall the 101st time.  There is no certainty that it will never fall up."
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "d160bfcdf80da80b",
+   "item": {
+    "type": "markdown",
+    "id": "d160bfcdf80da80b",
+    "text": "The rainfall in cities around the world has a strong statistically significant corrolation with the number of letters in the name of the city."
+   },
+   "after": "52d2f4550be1d4ff",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "a9b0b493198c4750",
+   "item": {
+    "type": "markdown",
+    "id": "a9b0b493198c4750",
+    "text": "A corrolation does not mean there is a relationship.  If an experiment has never been replicated, a statistically significant result is hardly significant at all."
+   },
+   "after": "d160bfcdf80da80b",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "702b7e93f66bc55b",
+   "item": {
+    "type": "markdown",
+    "id": "702b7e93f66bc55b",
+    "text": "If the results match the experimenters hypothosis, you should be warey, even honest experimenters often unconsciously skew the experiment toward their beliefs.  If the result is other than the hypothosis one must be equally warey.  Like the rain fall and city name length, if you look long enough you will find something that accidentally corrolaretes with something else."
+   },
+   "after": "a9b0b493198c4750",
+   "date": 1151876441004
+  },
+  {
+   "type": "add",
+   "id": "1d94881d39c4bd9d",
+   "item": {
+    "type": "markdown",
+    "id": "1d94881d39c4bd9d",
+    "text": "Even when experiments have been replicated, with large numbers of trials we must be very carefull to differenciate between statistically significance to 6% or 12% that might imply some relationship to corrolations of 90 to 100% that imply a direct relationship."
+   },
+   "after": "702b7e93f66bc55b",
+   "date": 1151876441005
+  },
+  {
+   "type": "add",
+   "id": "75dd414ddc9d2d0c",
+   "item": {
+    "type": "markdown",
+    "id": "75dd414ddc9d2d0c",
+    "text": "Statistics are not that difficult to interpret.  But common interpretation has nothing to do with the facts."
+   },
+   "after": "1d94881d39c4bd9d",
+   "date": 1151876441006
+  },
+  {
+   "type": "add",
+   "id": "659d68436070cb42",
+   "item": {
+    "type": "markdown",
+    "id": "659d68436070cb42",
+    "text": "For very popular views, like the ill effects of second hand smoke, they throw out the text book, (well almost) and suddenly 2 or 3 percent corrolation is considered statistically significant in spite of highly questionable data."
+   },
+   "after": "75dd414ddc9d2d0c",
+   "date": 1151876441007
+  },
+  {
+   "type": "add",
+   "id": "cb7ba466e0afd3d6",
+   "item": {
+    "type": "markdown",
+    "id": "cb7ba466e0afd3d6",
+    "text": "And views that are abhorred, like [[SkinnersLaw]] applied to humans, which represents good science showing direct relationships in replicated studies are maligned as treating people as numbers and not valid."
+   },
+   "after": "659d68436070cb42",
+   "date": 1151876441008
+  },
+  {
+   "type": "add",
+   "id": "200fbee973e9cb40",
+   "item": {
+    "type": "markdown",
+    "id": "200fbee973e9cb40",
+    "text": "It is true that the average person does not, has not, and will not ever exist.  Nobody has 2.7 children, we are all individuals and should be treated as such.  But when we collectively make decisions that will effect civilization we are responsible for the predictable effects of our actions whether we like the prediction or not."
+   },
+   "after": "cb7ba466e0afd3d6",
+   "date": 1151876441009
+  },
+  {
+   "type": "add",
+   "id": "a16be157ddbee036",
+   "item": {
+    "type": "markdown",
+    "id": "a16be157ddbee036",
+    "text": "See [[SocialContract]], [[CooperativeDiversity]], [[GoodAndEvil]], [[ClassicalLogic]]"
+   },
+   "after": "200fbee973e9cb40",
+   "date": 1151876441010
+  },
+  {
+   "type": "add",
+   "id": "e0bdf9bb121ccbac",
+   "item": {
+    "type": "markdown",
+    "id": "e0bdf9bb121ccbac",
+    "text": "---"
+   },
+   "after": "a16be157ddbee036",
+   "date": 1151876441011
+  },
+  {
+   "type": "add",
+   "id": "cc8ded83344dd604",
+   "item": {
+    "type": "markdown",
+    "id": "cc8ded83344dd604",
+    "text": "Gaelaleo, the father of experimental science, fudged his results to get the answer he expected.  I suppose I can't fault him too much, his reasoning was objective and impeccable, objects in a vacuum must fall at the same rate.  He only faked his results to convince those that would not consider his idea asserting that Aristotle could not be wrong."
+   },
+   "after": "e0bdf9bb121ccbac",
+   "date": 1151876441012
+  }
+ ]
+}

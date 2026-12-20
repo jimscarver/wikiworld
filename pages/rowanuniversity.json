@@ -1,0 +1,32 @@
+{
+ "title": "RowanUniversity",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "234a9d91b8281063",
+   "text": "Rowan University is just a place where we're supposed to learn...but end up just sharing networked music and putz around..."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "RowanUniversity",
+    "story": []
+   },
+   "date": 1151876439000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "234a9d91b8281063",
+   "item": {
+    "type": "markdown",
+    "id": "234a9d91b8281063",
+    "text": "Rowan University is just a place where we're supposed to learn...but end up just sharing networked music and putz around..."
+   },
+   "date": 1151876439001
+  }
+ ]
+}

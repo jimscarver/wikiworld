@@ -1,0 +1,113 @@
+{
+ "title": "DearDiary.2003-11-20",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "dc2eaea9a000015b",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "22d5225ad8ce748f",
+   "text": "New type of Meson found and confirmed. Not explain by standard modelling. At this time, physicists are having to guess that it is made of 2 quarks and 2 anti-quarks. Story found here: [http://news.bbc.co.uk/2/hi/science/nature/3277579.stm http://news.bbc.co.uk/2/hi/science/nature/3277579.stm]"
+  },
+  {
+   "type": "markdown",
+   "id": "2078248d3c351622",
+   "text": "On the Reach Out and Touch a Star front: We are getting closer and closer to seeing private space transportation services. [[SpaceShipOne]], an X-Prize entry, completed its fifth powerless flight. Link: [http://www.space.com/businesstechnology/technology/rutan*update*031120.html http://www.space.com/businesstechnology/technology/rutan*update*031120.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "01f83c9fdd3b2229",
+   "text": "Also, Europe Space Agency thinks China is reliable enough to trust to with teaming up and launching satellites. Link: [http://www.space.com/missionlaunches/china*doublestar*031120.html http://www.space.com/missionlaunches/china*doublestar*031120.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "7968570b6d728762",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "8ceee104e1a551fe",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2003-11-20",
+    "story": []
+   },
+   "date": 1151876424000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "dc2eaea9a000015b",
+   "item": {
+    "type": "markdown",
+    "id": "dc2eaea9a000015b",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876424001
+  },
+  {
+   "type": "add",
+   "id": "22d5225ad8ce748f",
+   "item": {
+    "type": "markdown",
+    "id": "22d5225ad8ce748f",
+    "text": "New type of Meson found and confirmed. Not explain by standard modelling. At this time, physicists are having to guess that it is made of 2 quarks and 2 anti-quarks. Story found here: [http://news.bbc.co.uk/2/hi/science/nature/3277579.stm http://news.bbc.co.uk/2/hi/science/nature/3277579.stm]"
+   },
+   "after": "dc2eaea9a000015b",
+   "date": 1151876424002
+  },
+  {
+   "type": "add",
+   "id": "2078248d3c351622",
+   "item": {
+    "type": "markdown",
+    "id": "2078248d3c351622",
+    "text": "On the Reach Out and Touch a Star front: We are getting closer and closer to seeing private space transportation services. [[SpaceShipOne]], an X-Prize entry, completed its fifth powerless flight. Link: [http://www.space.com/businesstechnology/technology/rutan*update*031120.html http://www.space.com/businesstechnology/technology/rutan*update*031120.html]"
+   },
+   "after": "22d5225ad8ce748f",
+   "date": 1151876424003
+  },
+  {
+   "type": "add",
+   "id": "01f83c9fdd3b2229",
+   "item": {
+    "type": "markdown",
+    "id": "01f83c9fdd3b2229",
+    "text": "Also, Europe Space Agency thinks China is reliable enough to trust to with teaming up and launching satellites. Link: [http://www.space.com/missionlaunches/china*doublestar*031120.html http://www.space.com/missionlaunches/china*doublestar*031120.html]"
+   },
+   "after": "2078248d3c351622",
+   "date": 1151876424004
+  },
+  {
+   "type": "add",
+   "id": "7968570b6d728762",
+   "item": {
+    "type": "markdown",
+    "id": "7968570b6d728762",
+    "text": "---StarPilot"
+   },
+   "after": "01f83c9fdd3b2229",
+   "date": 1151876424005
+  },
+  {
+   "type": "add",
+   "id": "8ceee104e1a551fe",
+   "item": {
+    "type": "markdown",
+    "id": "8ceee104e1a551fe",
+    "text": "Categories: DearDiary"
+   },
+   "after": "7968570b6d728762",
+   "date": 1151973779000,
+   "author": "KenSchry"
+  }
+ ]
+}

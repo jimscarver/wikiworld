@@ -1,0 +1,272 @@
+{
+ "title": "TheLogicIsWrong",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ef1741df616d52a9",
+   "text": "Ok, Human conditioning is both a disease and a blessing."
+  },
+  {
+   "type": "markdown",
+   "id": "e732bc491b39ff30",
+   "text": "Number one. Dummying down the creative thinker."
+  },
+  {
+   "type": "markdown",
+   "id": "60e5c45c1e5bd7d2",
+   "text": "If Einstein, Newton, Edison and a few other great minds were labeled ADD or dyslexic, Why do we try to fix the so called learning disabled mind of today.  We try to fix what may not be broken. Instead of learning about how great mind work, it must be more logical and profitable to shut down that mind. We try to educate every one to be at the same level. But at what cost.  I think we lose something in a wheel of mediocrity. We make every one condition to think the same way. But maybe WE want everyone to think the same way. Its easier to use marketing techniques to condition those who think alike. I might be rambling now. But I don't see any other logic."
+  },
+  {
+   "type": "markdown",
+   "id": "24fe4b9fe8ca9763",
+   "text": "I see a bottom line of money to be made, drugs and therapy to be sold, and another cog in the wheel to be conditioned as a testimonial marketing agent for the process to start all over again."
+  },
+  {
+   "type": "markdown",
+   "id": "d75d7f35134fc532",
+   "text": "When every one is conditioned to thinks the same way, it does not leave much room for change."
+  },
+  {
+   "type": "markdown",
+   "id": "f63f6f2490d0fa33",
+   "text": "    - I see you mistake the secondary influence as the primary cause. The primary influence why people want to fix the non-conformists is not for profit... it's out of love and protectiveness of the child. Parents want to protect their children, and want them to be normal. Being normal is protection in itself. By not standing out against the crowd, the child has an easier path to social acceptance, and therefore happiness. This primary behavior and influence, a parent's instinct and desire to protect their child and make their life easier, is then predacated on by those hawking the drugs and the therapies and what not. Keep in mind, not all the hucksters are doing so just to make a buck. Some at least believe that they are helping out children to live better, happier lives. (Which again derives out of the protective instincts of parenting.) ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "42d20c75f2d2d307",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4039b78862701f53",
+   "text": "Number two. Food Food every where."
+  },
+  {
+   "type": "markdown",
+   "id": "f0c598d96de1f896",
+   "text": "I have more food that grows wild in my back yard then I could ever eat. That's if I ever would eat it. That's if any one would ever eat it. We as humans are conditioned to pay lots of money to cut our lawns, and kill our edible weeds. Then we drive to the grocery store to buy something that was grown half way around the world, where DDT and other pesticide restrictions do not exist. Where is the logic in any of this. How is it that the humane condition can be so removed from food. You may laugh at me, but I work for the Department of Humane Services, and WE give OUR money away to support this MediaHypedMarketingSytem."
+  },
+  {
+   "type": "markdown",
+   "id": "da347744dd5405f8",
+   "text": "I am not saying that the poor should eat weeds.  There is a diversity of food every where, but not a drop of it in expensive manicured lawns. WE are conditioned to pay for our grass and the poor."
+  },
+  {
+   "type": "markdown",
+   "id": "8f7170ce5e6482c6",
+   "text": "    - You are overlooking a few factors:\n1. Room to grow food - the average urbanite doesn't have the room to grow their own food. Many suburbanite do not have the land available to grow a sufficent variety of food.\n1. Work - It requires a lot of work to look after a garden or a few fields. That time spent working is time away from other things. Like a salaried job that lets you buy food, and still leave enough to pay for rent/mortgage and buy you and your family a few toys."
+  },
+  {
+   "type": "markdown",
+   "id": "35d249983dffe7cf",
+   "text": "    - Just thought these points needed pointing out. ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "35d9b9cd56e44259",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "29ca2933d30c458e",
+   "text": "Number three.  The liberal media paradox"
+  },
+  {
+   "type": "markdown",
+   "id": "6e33baee521c12f4",
+   "text": "The media has been criticized for being liberal. I disagree. The media has to be run by a board of directors who are conservative. Here is the logic. Commercials. You will hear liberals complain about commercials, and conservative complain about the shows. Who pays for the shows? HAH. I will agree that the media has a liberal front end. But the back end is not. The front end people do the selling. They are good at that job. The back end people make the decisions about making money. They are good at doing that job as well as being covered by the front end. Commercials are geared at selling to any one. Children and to the lower income group are the larger market of TV watchers. Violence is another key point. If TV is so liberal, why violence? If you know you are marketing to a group of consumers who spend money like kids and lower income people, then the logic would follow that the board must be conservative."
+  },
+  {
+   "type": "markdown",
+   "id": "f82ab3db1db48a77",
+   "text": "Thus the basis for the liberal/conservative paradox. The logic works. And WE as humans are all taken for a joy ride."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "TheLogicIsWrong",
+    "story": []
+   },
+   "date": 1151876442000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ef1741df616d52a9",
+   "item": {
+    "type": "markdown",
+    "id": "ef1741df616d52a9",
+    "text": "Ok, Human conditioning is both a disease and a blessing."
+   },
+   "date": 1151876442001
+  },
+  {
+   "type": "add",
+   "id": "e732bc491b39ff30",
+   "item": {
+    "type": "markdown",
+    "id": "e732bc491b39ff30",
+    "text": "Number one. Dummying down the creative thinker."
+   },
+   "after": "ef1741df616d52a9",
+   "date": 1151876442002
+  },
+  {
+   "type": "add",
+   "id": "60e5c45c1e5bd7d2",
+   "item": {
+    "type": "markdown",
+    "id": "60e5c45c1e5bd7d2",
+    "text": "If Einstein, Newton, Edison and a few other great minds were labeled ADD or dyslexic, Why do we try to fix the so called learning disabled mind of today.  We try to fix what may not be broken. Instead of learning about how great mind work, it must be more logical and profitable to shut down that mind. We try to educate every one to be at the same level. But at what cost.  I think we lose something in a wheel of mediocrity. We make every one condition to think the same way. But maybe WE want everyone to think the same way. Its easier to use marketing techniques to condition those who think alike. I might be rambling now. But I don't see any other logic."
+   },
+   "after": "e732bc491b39ff30",
+   "date": 1151876442003
+  },
+  {
+   "type": "add",
+   "id": "24fe4b9fe8ca9763",
+   "item": {
+    "type": "markdown",
+    "id": "24fe4b9fe8ca9763",
+    "text": "I see a bottom line of money to be made, drugs and therapy to be sold, and another cog in the wheel to be conditioned as a testimonial marketing agent for the process to start all over again."
+   },
+   "after": "60e5c45c1e5bd7d2",
+   "date": 1151876442004
+  },
+  {
+   "type": "add",
+   "id": "d75d7f35134fc532",
+   "item": {
+    "type": "markdown",
+    "id": "d75d7f35134fc532",
+    "text": "When every one is conditioned to thinks the same way, it does not leave much room for change."
+   },
+   "after": "24fe4b9fe8ca9763",
+   "date": 1151876442005
+  },
+  {
+   "type": "add",
+   "id": "f63f6f2490d0fa33",
+   "item": {
+    "type": "markdown",
+    "id": "f63f6f2490d0fa33",
+    "text": "    - I see you mistake the secondary influence as the primary cause. The primary influence why people want to fix the non-conformists is not for profit... it's out of love and protectiveness of the child. Parents want to protect their children, and want them to be normal. Being normal is protection in itself. By not standing out against the crowd, the child has an easier path to social acceptance, and therefore happiness. This primary behavior and influence, a parent's instinct and desire to protect their child and make their life easier, is then predacated on by those hawking the drugs and the therapies and what not. Keep in mind, not all the hucksters are doing so just to make a buck. Some at least believe that they are helping out children to live better, happier lives. (Which again derives out of the protective instincts of parenting.) ---StarPilot"
+   },
+   "after": "d75d7f35134fc532",
+   "date": 1151876442006
+  },
+  {
+   "type": "add",
+   "id": "42d20c75f2d2d307",
+   "item": {
+    "type": "markdown",
+    "id": "42d20c75f2d2d307",
+    "text": "---"
+   },
+   "after": "f63f6f2490d0fa33",
+   "date": 1151876442007
+  },
+  {
+   "type": "add",
+   "id": "4039b78862701f53",
+   "item": {
+    "type": "markdown",
+    "id": "4039b78862701f53",
+    "text": "Number two. Food Food every where."
+   },
+   "after": "42d20c75f2d2d307",
+   "date": 1151876442008
+  },
+  {
+   "type": "add",
+   "id": "f0c598d96de1f896",
+   "item": {
+    "type": "markdown",
+    "id": "f0c598d96de1f896",
+    "text": "I have more food that grows wild in my back yard then I could ever eat. That's if I ever would eat it. That's if any one would ever eat it. We as humans are conditioned to pay lots of money to cut our lawns, and kill our edible weeds. Then we drive to the grocery store to buy something that was grown half way around the world, where DDT and other pesticide restrictions do not exist. Where is the logic in any of this. How is it that the humane condition can be so removed from food. You may laugh at me, but I work for the Department of Humane Services, and WE give OUR money away to support this MediaHypedMarketingSytem."
+   },
+   "after": "4039b78862701f53",
+   "date": 1151876442009
+  },
+  {
+   "type": "add",
+   "id": "da347744dd5405f8",
+   "item": {
+    "type": "markdown",
+    "id": "da347744dd5405f8",
+    "text": "I am not saying that the poor should eat weeds.  There is a diversity of food every where, but not a drop of it in expensive manicured lawns. WE are conditioned to pay for our grass and the poor."
+   },
+   "after": "f0c598d96de1f896",
+   "date": 1151876442010
+  },
+  {
+   "type": "add",
+   "id": "8f7170ce5e6482c6",
+   "item": {
+    "type": "markdown",
+    "id": "8f7170ce5e6482c6",
+    "text": "    - You are overlooking a few factors:\n1. Room to grow food - the average urbanite doesn't have the room to grow their own food. Many suburbanite do not have the land available to grow a sufficent variety of food.\n1. Work - It requires a lot of work to look after a garden or a few fields. That time spent working is time away from other things. Like a salaried job that lets you buy food, and still leave enough to pay for rent/mortgage and buy you and your family a few toys."
+   },
+   "after": "da347744dd5405f8",
+   "date": 1151876442011
+  },
+  {
+   "type": "add",
+   "id": "35d249983dffe7cf",
+   "item": {
+    "type": "markdown",
+    "id": "35d249983dffe7cf",
+    "text": "    - Just thought these points needed pointing out. ---StarPilot"
+   },
+   "after": "8f7170ce5e6482c6",
+   "date": 1151876442012
+  },
+  {
+   "type": "add",
+   "id": "35d9b9cd56e44259",
+   "item": {
+    "type": "markdown",
+    "id": "35d9b9cd56e44259",
+    "text": "---"
+   },
+   "after": "35d249983dffe7cf",
+   "date": 1151876442013
+  },
+  {
+   "type": "add",
+   "id": "29ca2933d30c458e",
+   "item": {
+    "type": "markdown",
+    "id": "29ca2933d30c458e",
+    "text": "Number three.  The liberal media paradox"
+   },
+   "after": "35d9b9cd56e44259",
+   "date": 1151876442014
+  },
+  {
+   "type": "add",
+   "id": "6e33baee521c12f4",
+   "item": {
+    "type": "markdown",
+    "id": "6e33baee521c12f4",
+    "text": "The media has been criticized for being liberal. I disagree. The media has to be run by a board of directors who are conservative. Here is the logic. Commercials. You will hear liberals complain about commercials, and conservative complain about the shows. Who pays for the shows? HAH. I will agree that the media has a liberal front end. But the back end is not. The front end people do the selling. They are good at that job. The back end people make the decisions about making money. They are good at doing that job as well as being covered by the front end. Commercials are geared at selling to any one. Children and to the lower income group are the larger market of TV watchers. Violence is another key point. If TV is so liberal, why violence? If you know you are marketing to a group of consumers who spend money like kids and lower income people, then the logic would follow that the board must be conservative."
+   },
+   "after": "29ca2933d30c458e",
+   "date": 1151876442015
+  },
+  {
+   "type": "add",
+   "id": "f82ab3db1db48a77",
+   "item": {
+    "type": "markdown",
+    "id": "f82ab3db1db48a77",
+    "text": "Thus the basis for the liberal/conservative paradox. The logic works. And WE as humans are all taken for a joy ride."
+   },
+   "after": "6e33baee521c12f4",
+   "date": 1151876442016
+  }
+ ]
+}

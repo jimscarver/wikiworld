@@ -1,0 +1,288 @@
+{
+ "title": "VivaLaRevolution",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ef452773e00f352b",
+   "text": "[[SovereignIndividuals]] have the right to rebel against any government that violates their basic human rights."
+  },
+  {
+   "type": "markdown",
+   "id": "416ed2b74f8329dc",
+   "text": "WE do not subscribe to war as a reasonable means of resolving dispute.  The pen IS mightier than the sword in a civilized world."
+  },
+  {
+   "type": "markdown",
+   "id": "1261f7e1faf5b14b",
+   "text": "WE do see non-cooperation as the duty of a citizen when is comes to government violation of our [[SocialContract]]."
+  },
+  {
+   "type": "markdown",
+   "id": "be4674b958da6b1d",
+   "text": "WE seek not to be subscribed into battle nor have war brought to our homes.  To this end, we support all international efforts to make war fruitless."
+  },
+  {
+   "type": "markdown",
+   "id": "ac11420e5c574a5f",
+   "text": "WE will die if need be to preserve our freedom but make every effort to see that no one is slain when ever possible."
+  },
+  {
+   "type": "markdown",
+   "id": "ed5e2f9e72dcd1e3",
+   "text": "-- Citizens of [[AnewGo]]:"
+  },
+  {
+   "type": "markdown",
+   "id": "e99e685885dcc21e",
+   "text": "[[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "4e16dd07b82babd4",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "6a9cdc597033ba3a",
+   "text": "Pardon me. Ken, those \"We\" are not of the [[WE]]. It is a smaller group, not the entire [[CollectiveIntelligence]] of Humanity. Jim is making as statement on what he believes in, and is encouraging others to pledge the same thing. But I do not believe he is making a claim on the current state of what all Humanity believes."
+  },
+  {
+   "type": "markdown",
+   "id": "3305a96db06763db",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8006377f5267acd7",
+   "text": "Pardon me. Star, [[WE]] are the emerging collective intelligence, not the lies we thought were true.  I was hesitant to use WE as the case that these are more intelligent than alternative views has not been made.  They seem intelligent to Kenny and myself anyway so I made them WE again.  Perhaps you can reword them to make mesh better with your views of what the more intelligent approach is, or vioce your specific objections."
+  },
+  {
+   "type": "markdown",
+   "id": "34a4a9ad91ccae36",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "9b454b33dd453580",
+   "text": "Jim, from the reading of this page, I took it that your \"WE\" was not the [[WE]] of the total [[CollectiveIntelligence]]. It was the smaller \"WE\" that you spoke about on [[War]], in stating what you found acceptable and reasonable, and what you and those you would call friend, do not. A different SocialCollective then the all inclusive of the [[WE]]. Unless I misunderstand what the [[WE]] is, and not what you (and sometimes I) would like to make it?"
+  },
+  {
+   "type": "markdown",
+   "id": "c75e6bd5c91237c9",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "da216c6f07985e92",
+   "text": "I am talking specifically about the [[CollectiveIntelligence]] [[WE]] who apply object criteia  to develope group problem solutions that are at least as good as the best individual solution, not the lowest common denominator *we* acting out collective stupidity."
+  },
+  {
+   "type": "markdown",
+   "id": "e148640778f35a8e",
+   "text": "> Ah==== Now I see! So sometimes when you say [[WE]], you mean all of the HumanCollective, and other times, you mean the smaller groups that you join or form to discuss matters in. That's very distinct groups. The HumanCollective is always the [[CollectiveStupidity]]. And that is what I tend to bring up and stick your logical proprositions on... how to get the [[CollectiveStupidity]] to buy into your ideals or proprosals. ---StarPilot  "
+  },
+  {
+   "type": "markdown",
+   "id": "0e7f4fcc861ad318",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "VivaLaRevolution",
+    "story": []
+   },
+   "date": 1151876444000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "ef452773e00f352b",
+   "item": {
+    "type": "markdown",
+    "id": "ef452773e00f352b",
+    "text": "[[SovereignIndividuals]] have the right to rebel against any government that violates their basic human rights."
+   },
+   "date": 1151876444001
+  },
+  {
+   "type": "add",
+   "id": "416ed2b74f8329dc",
+   "item": {
+    "type": "markdown",
+    "id": "416ed2b74f8329dc",
+    "text": "WE do not subscribe to war as a reasonable means of resolving dispute.  The pen IS mightier than the sword in a civilized world."
+   },
+   "after": "ef452773e00f352b",
+   "date": 1151876444002
+  },
+  {
+   "type": "add",
+   "id": "1261f7e1faf5b14b",
+   "item": {
+    "type": "markdown",
+    "id": "1261f7e1faf5b14b",
+    "text": "WE do see non-cooperation as the duty of a citizen when is comes to government violation of our [[SocialContract]]."
+   },
+   "after": "416ed2b74f8329dc",
+   "date": 1151876444003
+  },
+  {
+   "type": "add",
+   "id": "be4674b958da6b1d",
+   "item": {
+    "type": "markdown",
+    "id": "be4674b958da6b1d",
+    "text": "WE seek not to be subscribed into battle nor have war brought to our homes.  To this end, we support all international efforts to make war fruitless."
+   },
+   "after": "1261f7e1faf5b14b",
+   "date": 1151876444004
+  },
+  {
+   "type": "add",
+   "id": "ac11420e5c574a5f",
+   "item": {
+    "type": "markdown",
+    "id": "ac11420e5c574a5f",
+    "text": "WE will die if need be to preserve our freedom but make every effort to see that no one is slain when ever possible."
+   },
+   "after": "be4674b958da6b1d",
+   "date": 1151876444005
+  },
+  {
+   "type": "add",
+   "id": "ed5e2f9e72dcd1e3",
+   "item": {
+    "type": "markdown",
+    "id": "ed5e2f9e72dcd1e3",
+    "text": "-- Citizens of [[AnewGo]]:"
+   },
+   "after": "ac11420e5c574a5f",
+   "date": 1151876444006
+  },
+  {
+   "type": "add",
+   "id": "e99e685885dcc21e",
+   "item": {
+    "type": "markdown",
+    "id": "e99e685885dcc21e",
+    "text": "[[JimScarver]]"
+   },
+   "after": "ed5e2f9e72dcd1e3",
+   "date": 1151876444007
+  },
+  {
+   "type": "add",
+   "id": "4e16dd07b82babd4",
+   "item": {
+    "type": "markdown",
+    "id": "4e16dd07b82babd4",
+    "text": "---"
+   },
+   "after": "e99e685885dcc21e",
+   "date": 1151876444008
+  },
+  {
+   "type": "add",
+   "id": "6a9cdc597033ba3a",
+   "item": {
+    "type": "markdown",
+    "id": "6a9cdc597033ba3a",
+    "text": "Pardon me. Ken, those \"We\" are not of the [[WE]]. It is a smaller group, not the entire [[CollectiveIntelligence]] of Humanity. Jim is making as statement on what he believes in, and is encouraging others to pledge the same thing. But I do not believe he is making a claim on the current state of what all Humanity believes."
+   },
+   "after": "4e16dd07b82babd4",
+   "date": 1151876444009
+  },
+  {
+   "type": "add",
+   "id": "3305a96db06763db",
+   "item": {
+    "type": "markdown",
+    "id": "3305a96db06763db",
+    "text": "---"
+   },
+   "after": "6a9cdc597033ba3a",
+   "date": 1151876444010
+  },
+  {
+   "type": "add",
+   "id": "8006377f5267acd7",
+   "item": {
+    "type": "markdown",
+    "id": "8006377f5267acd7",
+    "text": "Pardon me. Star, [[WE]] are the emerging collective intelligence, not the lies we thought were true.  I was hesitant to use WE as the case that these are more intelligent than alternative views has not been made.  They seem intelligent to Kenny and myself anyway so I made them WE again.  Perhaps you can reword them to make mesh better with your views of what the more intelligent approach is, or vioce your specific objections."
+   },
+   "after": "3305a96db06763db",
+   "date": 1151876444011
+  },
+  {
+   "type": "add",
+   "id": "34a4a9ad91ccae36",
+   "item": {
+    "type": "markdown",
+    "id": "34a4a9ad91ccae36",
+    "text": "---"
+   },
+   "after": "8006377f5267acd7",
+   "date": 1151876444012
+  },
+  {
+   "type": "add",
+   "id": "9b454b33dd453580",
+   "item": {
+    "type": "markdown",
+    "id": "9b454b33dd453580",
+    "text": "Jim, from the reading of this page, I took it that your \"WE\" was not the [[WE]] of the total [[CollectiveIntelligence]]. It was the smaller \"WE\" that you spoke about on [[War]], in stating what you found acceptable and reasonable, and what you and those you would call friend, do not. A different SocialCollective then the all inclusive of the [[WE]]. Unless I misunderstand what the [[WE]] is, and not what you (and sometimes I) would like to make it?"
+   },
+   "after": "34a4a9ad91ccae36",
+   "date": 1151876444013
+  },
+  {
+   "type": "add",
+   "id": "c75e6bd5c91237c9",
+   "item": {
+    "type": "markdown",
+    "id": "c75e6bd5c91237c9",
+    "text": "---"
+   },
+   "after": "9b454b33dd453580",
+   "date": 1151876444014
+  },
+  {
+   "type": "add",
+   "id": "da216c6f07985e92",
+   "item": {
+    "type": "markdown",
+    "id": "da216c6f07985e92",
+    "text": "I am talking specifically about the [[CollectiveIntelligence]] [[WE]] who apply object criteia  to develope group problem solutions that are at least as good as the best individual solution, not the lowest common denominator *we* acting out collective stupidity."
+   },
+   "after": "c75e6bd5c91237c9",
+   "date": 1151876444015
+  },
+  {
+   "type": "add",
+   "id": "e148640778f35a8e",
+   "item": {
+    "type": "markdown",
+    "id": "e148640778f35a8e",
+    "text": "> Ah==== Now I see! So sometimes when you say [[WE]], you mean all of the HumanCollective, and other times, you mean the smaller groups that you join or form to discuss matters in. That's very distinct groups. The HumanCollective is always the [[CollectiveStupidity]]. And that is what I tend to bring up and stick your logical proprositions on... how to get the [[CollectiveStupidity]] to buy into your ideals or proprosals. ---StarPilot  "
+   },
+   "after": "da216c6f07985e92",
+   "date": 1151876444016
+  },
+  {
+   "type": "add",
+   "id": "0e7f4fcc861ad318",
+   "item": {
+    "type": "markdown",
+    "id": "0e7f4fcc861ad318",
+    "text": "## =="
+   },
+   "after": "e148640778f35a8e",
+   "date": 1151876444017
+  }
+ ]
+}

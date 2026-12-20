@@ -1,0 +1,113 @@
+{
+ "title": "DearDiary.2004-07-22",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "77d8705d6c7c4b2b",
+   "text": "[[DearDiary]],"
+  },
+  {
+   "type": "markdown",
+   "id": "052d6868ba82764c",
+   "text": "I'm a grandpa again, my fourth grandson, Aidan Sean O Connel, born 2:55 AM this morning, 8lb 15oz., 20 inches.  Mike and Amy are recovering well."
+  },
+  {
+   "type": "markdown",
+   "id": "a2a6acdd5d453271",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/Aidan_sleeping.jpg http://synergy.xanthusinc.com/~jim/images/Aidan_sleeping.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "08f464ab98ed78f1",
+   "text": "[http://synergy.xanthusinc.com/~jim/images/Amy*and*Aidan.jpg http://synergy.xanthusinc.com/~jim/images/Amy*and*Aidan.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "94bf32563ddf00e9",
+   "text": "--JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "02175c374377e877",
+   "text": "Categories: DearDiary"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DearDiary.2004-07-22",
+    "story": []
+   },
+   "date": 1151876424000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "77d8705d6c7c4b2b",
+   "item": {
+    "type": "markdown",
+    "id": "77d8705d6c7c4b2b",
+    "text": "[[DearDiary]],"
+   },
+   "date": 1151876424001
+  },
+  {
+   "type": "add",
+   "id": "052d6868ba82764c",
+   "item": {
+    "type": "markdown",
+    "id": "052d6868ba82764c",
+    "text": "I'm a grandpa again, my fourth grandson, Aidan Sean O Connel, born 2:55 AM this morning, 8lb 15oz., 20 inches.  Mike and Amy are recovering well."
+   },
+   "after": "77d8705d6c7c4b2b",
+   "date": 1151876424002
+  },
+  {
+   "type": "add",
+   "id": "a2a6acdd5d453271",
+   "item": {
+    "type": "markdown",
+    "id": "a2a6acdd5d453271",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/Aidan_sleeping.jpg http://synergy.xanthusinc.com/~jim/images/Aidan_sleeping.jpg]"
+   },
+   "after": "052d6868ba82764c",
+   "date": 1151876424003
+  },
+  {
+   "type": "add",
+   "id": "08f464ab98ed78f1",
+   "item": {
+    "type": "markdown",
+    "id": "08f464ab98ed78f1",
+    "text": "[http://synergy.xanthusinc.com/~jim/images/Amy*and*Aidan.jpg http://synergy.xanthusinc.com/~jim/images/Amy*and*Aidan.jpg]"
+   },
+   "after": "a2a6acdd5d453271",
+   "date": 1151876424004
+  },
+  {
+   "type": "add",
+   "id": "94bf32563ddf00e9",
+   "item": {
+    "type": "markdown",
+    "id": "94bf32563ddf00e9",
+    "text": "--JimScarver"
+   },
+   "after": "08f464ab98ed78f1",
+   "date": 1151876424005
+  },
+  {
+   "type": "add",
+   "id": "02175c374377e877",
+   "item": {
+    "type": "markdown",
+    "id": "02175c374377e877",
+    "text": "Categories: DearDiary"
+   },
+   "after": "94bf32563ddf00e9",
+   "date": 1151974467000,
+   "author": "KenSchry"
+  }
+ ]
+}

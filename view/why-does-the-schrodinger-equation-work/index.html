@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Why does the Schrodinger equation work? — WikiWorld</title>
+    <meta name="description" content="&quot;patrick&quot; wrote in message news: ... hello, Why does the Schrodinger equation work? The only clue from QM books is that solutions to it are plane waves...these being de Broglie…" />
+    <link rel="canonical" href="https://wikiworld.com/view/why-does-the-schrodinger-equation-work/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/why-does-the-schrodinger-equation-work.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>Why does the Schrodinger equation work?</h1>
+      <article class="article"><p>"patrick" <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#110;&#101;&#116;&#119;&#111;&#114;&#107;&#111;&#110;&#101;&#64;&#101;&#105;&#114;&#99;&#111;&#109;&#46;&#110;&#101;&#116;">&#110;&#101;&#116;&#119;&#111;&#114;&#107;&#111;&#110;&#101;&#64;&#101;&#105;&#114;&#99;&#111;&#109;&#46;&#110;&#101;&#116;</a> wrote in message news:<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#83;&#52;&#100;&#86;&#57;&#46;&#51;&#48;&#53;&#57;&#36;&#86;&#54;&#46;&#52;&#56;&#52;&#49;&#64;&#110;&#101;&#119;&#115;&#46;&#105;&#110;&#100;&#105;&#103;&#111;&#46;&#105;&#101;">&#83;&#52;&#100;&#86;&#57;&#46;&#51;&#48;&#53;&#57;&#36;&#86;&#54;&#46;&#52;&#56;&#52;&#49;&#64;&#110;&#101;&#119;&#115;&#46;&#105;&#110;&#100;&#105;&#103;&#111;&#46;&#105;&#101;</a>...<br> &gt; hello,<br> &gt;<br> &gt;    Why does the Schrodinger equation work?<br> &gt; The only clue from QM books is that solutions to it are plane waves...these<br> &gt; being de Broglie matter waves. There are other diff equations whose<br> &gt; solutions are plane waves.<br></p>
+<p>Interesting question.</p>
+<p>Something interesting to consider.</p>
+<p>You probably heard of the continuity equation.</p>
+<p>d/dx( v * p ) +  d/dt( p ) = 0</p>
+<p>where p is probability at each instant of time.</p>
+<p>and v is the velocity of probability current.</p>
+<p>Suppose, v is contant.</p>
+<p>A continuity converses total p . i,e if int_(x=-infty,x=infty) p(x) dx = 1, it will remain 1, at each instant of time.</p>
+<p>Now, suppose, p randomly happens to be, at instant time t=0,</p>
+<p>p(0) = a_0 cos( k * x)</p>
+<p>it will stay in this wave shape forever.</p>
+<p>consider p = a_0 cos( k*x - wt + theta)</p>
+<p>d/dx( v cos( k * x  - wt + theta ) ) + d/dt( cos( k * x - wt  + theta)) = 0</p>
+<p>v * k (-sin (k * x - wt +theta) ) - w ( - sin(k *x - wt + theta) ) =0</p>
+<p>v *k = w</p>
+<p>So, if a wave magically happened to start with the form</p>
+<p>p = a_0 cos( k * x + theta )</p>
+<p>it will stay in that shape forever.</p>
+<p>[side note: There are problems with this approach, because cos(x) is not normalizable.]</p>
+<p>Even more interesting is an interesting property of fourier transforms.</p>
+<p>Almost any physically possible function can be decomposed into a bunch of sinusoid.</p>
+<p>So, if  p  starts with</p>
+<p>p = sum_n a_n cos( k_n * x + theta)</p>
+<p>it will stays as</p>
+<p>p = sum_n a_n cos( k_n * x + theta + k_n * v * t)</p>
+<p>forever.</p>
+<p>So, even if the phenomenon did not magically start as a wave, it will evolve like one ,which is all and all a curious property of the continuity equation.</p>
+<blockquote>
+<p><br> &gt; One would imagine some simple physical model is the basis of the plane<br> &gt; waves.<br> &gt; It is strange no such model has been found.(The various interterpretations<br> &gt; dont seem to give any simple practical model.)<br> &gt;<br> &gt; The obvious question: the Bohr model is simple. It is too near to being<br> &gt; correct to be<br> &gt; pure coincidence. Why that coincidence.?<br> &gt;<br> &gt; patrick<br></p>
+</blockquote>
+<hr />
+<p>It turns out that the Schrodinger equation emerges from random population sampling, like when you sample 100 people out of 1000, find one with a desease, and assume there will be 10 in the total population.</p>
+<p>Too bad I can't finds the reference to the proof.  The article was discussed somewhere on yahoo i believe last year.  This was an important finding.  -- <a class="internal" href="/view/jimscarver/" data-slug="jimscarver">JimScarver</a></p></article><footer class="page-foot"><p>2 revisions, 2006, by Admin, KenSchry.</p><p class="meta"><a href="/why-does-the-schrodinger-equation-work.json">Page JSON</a> · <a href="/#/why-does-the-schrodinger-equation-work">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20Why%20does%20the%20Schrodinger%20equation%20work%3F">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

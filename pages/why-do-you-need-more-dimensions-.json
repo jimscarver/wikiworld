@@ -1,0 +1,1088 @@
+{
+ "title": "Why do you need more dimensions ?",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "79505e0cf14f82f2",
+   "text": ">Hi all,<br> >I have done extensive research on meta physics... and couldn't find<br> >any single reason to support the existence of extra dimension... Its<br> >totally an absured concept given by some stupids...<br> >Its an advice not to think abt dimensions.... be happy with the<br> >dimensions given to u by GOD( the only 3 dimension and not even the<br> >fourth time dimension)<br> >i dont know why some ppl are trying to make the nature complex...<br>"
+  },
+  {
+   "type": "markdown",
+   "id": "c164a4bcb81f06c7",
+   "text": "First of all, science is not constructing nature, it's about <i>explaining and predicting</i> nature. And when ordinary explanations fail, you need to invent better ones that give more accurate predictions."
+  },
+  {
+   "type": "markdown",
+   "id": "81b488119f395585",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "922f6d89becbc349",
+   "text": "multi dimensional analysis seems non-intuitive, if you seperate the math from what a dimension is or means."
+  },
+  {
+   "type": "markdown",
+   "id": "3c2e446e1869b613",
+   "text": "A concept of dimension is related to the concept of orthogonality or independence."
+  },
+  {
+   "type": "markdown",
+   "id": "ad690794b3e21d38",
+   "text": "Orthogonality means that the dot product of one dimension with another dimensions yeilds 0"
+  },
+  {
+   "type": "markdown",
+   "id": "5b41dfbf7842c77d",
+   "text": "that is"
+  },
+  {
+   "type": "markdown",
+   "id": "755108fa208dacdb",
+   "text": "x_hat_i dot x_har_j = Delta_ij"
+  },
+  {
+   "type": "markdown",
+   "id": "00e9fe04cba1bb93",
+   "text": "where Delta_ij is 1 if and only if i=j and 0, if otherwise."
+  },
+  {
+   "type": "markdown",
+   "id": "ea344022700753a2",
+   "text": "The concept of multi dimensional analysis, also has influence from notion of independent variables."
+  },
+  {
+   "type": "markdown",
+   "id": "514bda9ac562df29",
+   "text": "For example,"
+  },
+  {
+   "type": "markdown",
+   "id": "6e705efe670705bd",
+   "text": "Let's take a store like sears and TV sales."
+  },
+  {
+   "type": "markdown",
+   "id": "b98c28210f698bef",
+   "text": "The sales,on a single day, may be related to"
+  },
+  {
+   "type": "markdown",
+   "id": "52fbbc55a14f3afa",
+   "text": "the average number of people entering the store [  N]<br> the average salary of money they each get paid [ S ]<br> the average number of TVs on displays[ T ]<br> the month of purchase [ M]<br> the average price of TV [ pTV ]<br>"
+  },
+  {
+   "type": "markdown",
+   "id": "5384c4debe1ce8b4",
+   "text": "We can assume that these events are independent. For example, independence in this context means, that number of people entering the store does not depend on the month they enter. Ofcourse, you may realize that people do a lot more shopping during holiday seasons that they do other times of the year. For now, we will ignore this effect."
+  },
+  {
+   "type": "markdown",
+   "id": "517e23b949a3d7cf",
+   "text": "Statiscally, independence means 1 thing. No correlation"
+  },
+  {
+   "type": "markdown",
+   "id": "2703761314327726",
+   "text": "E[ ( N- <N>) ( M - <M> ) ]   = 0"
+  },
+  {
+   "type": "markdown",
+   "id": "69aefaae1d1e94f6",
+   "text": "I shall come back to it expression later and how it is useful in orthogonality analysis or multi dimension analysis."
+  },
+  {
+   "type": "markdown",
+   "id": "089dcdbb377c304a",
+   "text": "Now,the plot of the sales function SALES( N, S, T, M , pTV)  requires a multi dimensonal graph (6-dimensonal) . However, it does not mean that the SALES function is non-intuitive concept."
+  },
+  {
+   "type": "markdown",
+   "id": "25e1be9b90c8e00e",
+   "text": "Now, in mathematical analysis,"
+  },
+  {
+   "type": "markdown",
+   "id": "530df1de5418665c",
+   "text": "If you studied dot products in your vector algebra class"
+  },
+  {
+   "type": "markdown",
+   "id": "af21c4c338d75dd6",
+   "text": "a dot b = |a||b| cos (\\theta)"
+  },
+  {
+   "type": "markdown",
+   "id": "0f1fe77e930b2f9a",
+   "text": "\\theta is angle between the 2 vectors. Now if  theta = 90 degrees,"
+  },
+  {
+   "type": "markdown",
+   "id": "3641155cf12cc34d",
+   "text": "a dot b = 0"
+  },
+  {
+   "type": "markdown",
+   "id": "17130448fc43c572",
+   "text": "In a way, 2 vectors are orthogonal. Also note that dot of a vector purely along x-axis with a vector purely along y-axis is 0."
+  },
+  {
+   "type": "markdown",
+   "id": "c1e7b9d0bcfa6717",
+   "text": "Now, we can extend this concept to functions. Two real functions a(x), b(x) are orthogonal if"
+  },
+  {
+   "type": "markdown",
+   "id": "ea8405a85dd9637c",
+   "text": "integrate_[x=-infty, infty]  a(x) b(x) dx = \\Delta_ab"
+  },
+  {
+   "type": "markdown",
+   "id": "799d0fedc4357110",
+   "text": "That means that, it is just simlar to saying that the functions are at 90 degrees to each other."
+  },
+  {
+   "type": "markdown",
+   "id": "fdf118261e375bea",
+   "text": "Moreover, we also require"
+  },
+  {
+   "type": "markdown",
+   "id": "c4b9a40c9a013c58",
+   "text": "integrate_[x=infty, infty] a(x) dx = 0"
+  },
+  {
+   "type": "markdown",
+   "id": "85f0e40f5ea11e1f",
+   "text": "and"
+  },
+  {
+   "type": "markdown",
+   "id": "54a5cde3c60cc7a1",
+   "text": "integrate_[x=infty, infty] b(x) dx = 0"
+  },
+  {
+   "type": "markdown",
+   "id": "1ff0727ea34de9ca",
+   "text": "So, There is no net energy inside them."
+  },
+  {
+   "type": "markdown",
+   "id": "556f5a66599f0409",
+   "text": "However,"
+  },
+  {
+   "type": "markdown",
+   "id": "0226c9096fc9ca8b",
+   "text": "integrate_[x=-infty, infty] a(x)^2 dx = 1"
+  },
+  {
+   "type": "markdown",
+   "id": "c3a697634c849352",
+   "text": "This follow from"
+  },
+  {
+   "type": "markdown",
+   "id": "d4a27a5305dd4db4",
+   "text": "integrate_[x=-infty, infty]  a(x) b(x) dx = \\Delta_ab"
+  },
+  {
+   "type": "markdown",
+   "id": "1cae4d3700fb6620",
+   "text": "We can treat the series of functions a(x), b(x), c(x), which statisfy the above conditions as dimensions."
+  },
+  {
+   "type": "markdown",
+   "id": "07cd8737b0ca0a6f",
+   "text": "Now let's look at our expression"
+  },
+  {
+   "type": "markdown",
+   "id": "dbf43365b34c5d9e",
+   "text": "E[ ( N- <N>) ( M - <M> ) ]   = E[ N * M ] - E[N]E[M]"
+  },
+  {
+   "type": "markdown",
+   "id": "8579089e9fe591e0",
+   "text": "You must notice something interesting there. If N and M are othorgonal,"
+  },
+  {
+   "type": "markdown",
+   "id": "95395157d5621960",
+   "text": "that means that"
+  },
+  {
+   "type": "markdown",
+   "id": "a380e2c75f97a014",
+   "text": "integrate_[x=-infty, infty]  N(x) M(x) dx = 0"
+  },
+  {
+   "type": "markdown",
+   "id": "75619908c8a57cdf",
+   "text": "E[N] = 0, E[M] =0  since"
+  },
+  {
+   "type": "markdown",
+   "id": "45917c7eb16b6a31",
+   "text": "integrate_[x=infty, infty] N(x) dx = 0"
+  },
+  {
+   "type": "markdown",
+   "id": "c064a5c213a61e8b",
+   "text": "Here, x is supposedly a variable that influences both N and M. It could even be N or M."
+  },
+  {
+   "type": "markdown",
+   "id": "10d24090b474d3fe",
+   "text": "So, that means, that if N is orthogonal to M, N is not correlated to M and so, N and M are independent, and can change without influencing each other."
+  },
+  {
+   "type": "markdown",
+   "id": "5c631ae12894ce0b",
+   "text": "The concept of a mutli dimensonal the sales function SALES( N, S, T, M , pTV)  is not counter-intuitive. It is definitely not possible, in our 3d world to plot this functions. That does not make it unreal or ridiculous."
+  },
+  {
+   "type": "markdown",
+   "id": "47c4382b0b7df587",
+   "text": "Moreover, you need to realize that if the SALES function is only of  3 variables for example, of"
+  },
+  {
+   "type": "markdown",
+   "id": "730affa1059a709e",
+   "text": "the average number of people entering the store [  N] the average salary of money they each get paid [ S ] the average number of TVs on displays[ T ]"
+  },
+  {
+   "type": "markdown",
+   "id": "5756e8b4d3978bf8",
+   "text": "The SALES functions may be compromizing some details and parts of it may appear to be random because the other variables are not accounted for as observable effects correctly."
+  },
+  {
+   "type": "markdown",
+   "id": "33f073c56b59768b",
+   "text": "Similarly, when physicists talk about more than 3 dimensional space, they are talking about more than 3 othogonal dimensions that each satisfy the dot product requirment"
+  },
+  {
+   "type": "markdown",
+   "id": "c05d23314f3bcfe3",
+   "text": "x_i dot x_j = Delta_ij"
+  },
+  {
+   "type": "markdown",
+   "id": "73b0ed479b741496",
+   "text": "There is no restriction on the number of x_i, as along as they satisfy the above condition. From a mathematical stand point, multi dimensional analysis, is very real, and is in fact, already has many practical applications. For example, consider the problem of optimal packaging. My math prof told me that there are hunderds of factors that can influence the arrangement of spaces taken by boxes."
+  },
+  {
+   "type": "markdown",
+   "id": "6d9119933a064fce",
+   "text": "-suresh"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Why do you need more dimensions ?",
+    "story": []
+   },
+   "date": 1151876446000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "79505e0cf14f82f2",
+   "item": {
+    "type": "markdown",
+    "id": "79505e0cf14f82f2",
+    "text": ">Hi all, >I have done extensive research on meta physics... and couldn't find >any single reason to support the existence of extra dimension... Its >totally an absured concept given by some stupids... >Its an advice not to think abt dimensions.... be happy with the >dimensions given to u by GOD( the only 3 dimension and not even the >fourth time dimension) >i dont know why some ppl are trying to make the nature complex..."
+   },
+   "date": 1151876446001
+  },
+  {
+   "type": "add",
+   "id": "c164a4bcb81f06c7",
+   "item": {
+    "type": "markdown",
+    "id": "c164a4bcb81f06c7",
+    "text": "First of all, science is not constructing nature, it's about **explaining and predicting** nature. And when ordinary explanations fail, u need to invent better ones that give more accurate predictions."
+   },
+   "after": "79505e0cf14f82f2",
+   "date": 1151876446002
+  },
+  {
+   "type": "add",
+   "id": "81b488119f395585",
+   "item": {
+    "type": "markdown",
+    "id": "81b488119f395585",
+    "text": "---"
+   },
+   "after": "c164a4bcb81f06c7",
+   "date": 1151876446003
+  },
+  {
+   "type": "add",
+   "id": "922f6d89becbc349",
+   "item": {
+    "type": "markdown",
+    "id": "922f6d89becbc349",
+    "text": "multi dimensional analysis seems non-intuitive, if u seperate the math from what a dimension is or means."
+   },
+   "after": "81b488119f395585",
+   "date": 1151876446004
+  },
+  {
+   "type": "add",
+   "id": "3c2e446e1869b613",
+   "item": {
+    "type": "markdown",
+    "id": "3c2e446e1869b613",
+    "text": "A concept of dimension is related to the concept of orthogonality or independence."
+   },
+   "after": "922f6d89becbc349",
+   "date": 1151876446005
+  },
+  {
+   "type": "add",
+   "id": "ad690794b3e21d38",
+   "item": {
+    "type": "markdown",
+    "id": "ad690794b3e21d38",
+    "text": "Orthogonality means that the dot product of one dimension with another dimensions yeilds 0"
+   },
+   "after": "3c2e446e1869b613",
+   "date": 1151876446006
+  },
+  {
+   "type": "add",
+   "id": "5b41dfbf7842c77d",
+   "item": {
+    "type": "markdown",
+    "id": "5b41dfbf7842c77d",
+    "text": "that is"
+   },
+   "after": "ad690794b3e21d38",
+   "date": 1151876446007
+  },
+  {
+   "type": "add",
+   "id": "755108fa208dacdb",
+   "item": {
+    "type": "markdown",
+    "id": "755108fa208dacdb",
+    "text": "x*hat*i dot x*har*j = Delta_ij"
+   },
+   "after": "5b41dfbf7842c77d",
+   "date": 1151876446008
+  },
+  {
+   "type": "add",
+   "id": "00e9fe04cba1bb93",
+   "item": {
+    "type": "markdown",
+    "id": "00e9fe04cba1bb93",
+    "text": "where Delta_ij is 1 if and only if i=j and 0, if otherwise."
+   },
+   "after": "755108fa208dacdb",
+   "date": 1151876446009
+  },
+  {
+   "type": "add",
+   "id": "ea344022700753a2",
+   "item": {
+    "type": "markdown",
+    "id": "ea344022700753a2",
+    "text": "The concept of multi dimensional analysis, also has influence from notion of independent variables."
+   },
+   "after": "00e9fe04cba1bb93",
+   "date": 1151876446010
+  },
+  {
+   "type": "add",
+   "id": "514bda9ac562df29",
+   "item": {
+    "type": "markdown",
+    "id": "514bda9ac562df29",
+    "text": "For example,"
+   },
+   "after": "ea344022700753a2",
+   "date": 1151876446011
+  },
+  {
+   "type": "add",
+   "id": "6e705efe670705bd",
+   "item": {
+    "type": "markdown",
+    "id": "6e705efe670705bd",
+    "text": "Let's take a store like sears and TV sales."
+   },
+   "after": "514bda9ac562df29",
+   "date": 1151876446012
+  },
+  {
+   "type": "add",
+   "id": "b98c28210f698bef",
+   "item": {
+    "type": "markdown",
+    "id": "b98c28210f698bef",
+    "text": "The sales,on a single day, may be related to"
+   },
+   "after": "6e705efe670705bd",
+   "date": 1151876446013
+  },
+  {
+   "type": "add",
+   "id": "52fbbc55a14f3afa",
+   "item": {
+    "type": "markdown",
+    "id": "52fbbc55a14f3afa",
+    "text": "the average number of people entering the store N the average salary of money they each get paid S the average number of TVs on displaysT the month of purchase M the average price of TV PTV"
+   },
+   "after": "b98c28210f698bef",
+   "date": 1151876446014
+  },
+  {
+   "type": "add",
+   "id": "5384c4debe1ce8b4",
+   "item": {
+    "type": "markdown",
+    "id": "5384c4debe1ce8b4",
+    "text": "We can assume that these events are independent. For example, independence in this context means, that number of people entering the store does not depend on the month they enter. Ofcourse, you may realize that people do a lot more shopping during holiday seasons that they do other times of the year. For now, we will ignore this effect."
+   },
+   "after": "52fbbc55a14f3afa",
+   "date": 1151876446015
+  },
+  {
+   "type": "add",
+   "id": "517e23b949a3d7cf",
+   "item": {
+    "type": "markdown",
+    "id": "517e23b949a3d7cf",
+    "text": "Statiscally, independence means 1 thing. No correlation"
+   },
+   "after": "5384c4debe1ce8b4",
+   "date": 1151876446016
+  },
+  {
+   "type": "add",
+   "id": "2703761314327726",
+   "item": {
+    "type": "markdown",
+    "id": "2703761314327726",
+    "text": "E( N- <N>) ( M - <M> )   = 0"
+   },
+   "after": "517e23b949a3d7cf",
+   "date": 1151876446017
+  },
+  {
+   "type": "add",
+   "id": "69aefaae1d1e94f6",
+   "item": {
+    "type": "markdown",
+    "id": "69aefaae1d1e94f6",
+    "text": "I shall come back to it expression later and how it is useful in orthogonality analysis or multi dimension analysis."
+   },
+   "after": "2703761314327726",
+   "date": 1151876446018
+  },
+  {
+   "type": "add",
+   "id": "089dcdbb377c304a",
+   "item": {
+    "type": "markdown",
+    "id": "089dcdbb377c304a",
+    "text": "Now,the plot of the sales function SALES( N, S, T, M , pTV)  requires a multi dimensonal graph (6-dimensonal) . However, it does not mean that the SALES function is non-intuitive concept."
+   },
+   "after": "69aefaae1d1e94f6",
+   "date": 1151876446019
+  },
+  {
+   "type": "add",
+   "id": "25e1be9b90c8e00e",
+   "item": {
+    "type": "markdown",
+    "id": "25e1be9b90c8e00e",
+    "text": "Now, in mathematical analysis,"
+   },
+   "after": "089dcdbb377c304a",
+   "date": 1151876446020
+  },
+  {
+   "type": "add",
+   "id": "530df1de5418665c",
+   "item": {
+    "type": "markdown",
+    "id": "530df1de5418665c",
+    "text": "If you studied dot products in your vector algebra class"
+   },
+   "after": "25e1be9b90c8e00e",
+   "date": 1151876446021
+  },
+  {
+   "type": "add",
+   "id": "af21c4c338d75dd6",
+   "item": {
+    "type": "markdown",
+    "id": "af21c4c338d75dd6",
+    "text": "a dot b = ||a|||b|| cos (\theta)"
+   },
+   "after": "530df1de5418665c",
+   "date": 1151876446022
+  },
+  {
+   "type": "add",
+   "id": "0f1fe77e930b2f9a",
+   "item": {
+    "type": "markdown",
+    "id": "0f1fe77e930b2f9a",
+    "text": "heta is angle between the 2 vectors. Now if  theta = 90 degrees,"
+   },
+   "after": "af21c4c338d75dd6",
+   "date": 1151876446023
+  },
+  {
+   "type": "add",
+   "id": "3641155cf12cc34d",
+   "item": {
+    "type": "markdown",
+    "id": "3641155cf12cc34d",
+    "text": "a dot b = 0"
+   },
+   "after": "0f1fe77e930b2f9a",
+   "date": 1151876446024
+  },
+  {
+   "type": "add",
+   "id": "17130448fc43c572",
+   "item": {
+    "type": "markdown",
+    "id": "17130448fc43c572",
+    "text": "In a way, 2 vectors are orthogonal. Also note that dot of a vector purely along x-axis with a vector purely along y-axis is 0."
+   },
+   "after": "3641155cf12cc34d",
+   "date": 1151876446025
+  },
+  {
+   "type": "add",
+   "id": "c1e7b9d0bcfa6717",
+   "item": {
+    "type": "markdown",
+    "id": "c1e7b9d0bcfa6717",
+    "text": "Now, we can extend this concept to functions. Two real functions a(x), b(x) are orthogonal if"
+   },
+   "after": "17130448fc43c572",
+   "date": 1151876446026
+  },
+  {
+   "type": "add",
+   "id": "ea8405a85dd9637c",
+   "item": {
+    "type": "markdown",
+    "id": "ea8405a85dd9637c",
+    "text": "integrate*X<code>-infty, infty  a(x) b(x) dx </code> Delta*ab"
+   },
+   "after": "c1e7b9d0bcfa6717",
+   "date": 1151876446027
+  },
+  {
+   "type": "add",
+   "id": "799d0fedc4357110",
+   "item": {
+    "type": "markdown",
+    "id": "799d0fedc4357110",
+    "text": "That means that, it is just simlar to saying that the functions are at 90 degrees to each other."
+   },
+   "after": "ea8405a85dd9637c",
+   "date": 1151876446028
+  },
+  {
+   "type": "add",
+   "id": "fdf118261e375bea",
+   "item": {
+    "type": "markdown",
+    "id": "fdf118261e375bea",
+    "text": "Moreover, we also require"
+   },
+   "after": "799d0fedc4357110",
+   "date": 1151876446029
+  },
+  {
+   "type": "add",
+   "id": "c4b9a40c9a013c58",
+   "item": {
+    "type": "markdown",
+    "id": "c4b9a40c9a013c58",
+    "text": "integrate_X<code>infty, infty a(x) dx </code> 0"
+   },
+   "after": "fdf118261e375bea",
+   "date": 1151876446030
+  },
+  {
+   "type": "add",
+   "id": "85f0e40f5ea11e1f",
+   "item": {
+    "type": "markdown",
+    "id": "85f0e40f5ea11e1f",
+    "text": "and"
+   },
+   "after": "c4b9a40c9a013c58",
+   "date": 1151876446031
+  },
+  {
+   "type": "add",
+   "id": "54a5cde3c60cc7a1",
+   "item": {
+    "type": "markdown",
+    "id": "54a5cde3c60cc7a1",
+    "text": "integrate_X<code>infty, infty b(x) dx </code> 0"
+   },
+   "after": "85f0e40f5ea11e1f",
+   "date": 1151876446032
+  },
+  {
+   "type": "add",
+   "id": "1ff0727ea34de9ca",
+   "item": {
+    "type": "markdown",
+    "id": "1ff0727ea34de9ca",
+    "text": "So, There is no net energy inside them."
+   },
+   "after": "54a5cde3c60cc7a1",
+   "date": 1151876446033
+  },
+  {
+   "type": "add",
+   "id": "556f5a66599f0409",
+   "item": {
+    "type": "markdown",
+    "id": "556f5a66599f0409",
+    "text": "However,"
+   },
+   "after": "1ff0727ea34de9ca",
+   "date": 1151876446034
+  },
+  {
+   "type": "add",
+   "id": "0226c9096fc9ca8b",
+   "item": {
+    "type": "markdown",
+    "id": "0226c9096fc9ca8b",
+    "text": "integrate_X<code>-infty, infty a(x)^2 dx </code> 1"
+   },
+   "after": "556f5a66599f0409",
+   "date": 1151876446035
+  },
+  {
+   "type": "add",
+   "id": "c3a697634c849352",
+   "item": {
+    "type": "markdown",
+    "id": "c3a697634c849352",
+    "text": "This follow from"
+   },
+   "after": "0226c9096fc9ca8b",
+   "date": 1151876446036
+  },
+  {
+   "type": "add",
+   "id": "d4a27a5305dd4db4",
+   "item": {
+    "type": "markdown",
+    "id": "d4a27a5305dd4db4",
+    "text": "integrate*X<code>-infty, infty  a(x) b(x) dx </code> Delta*ab"
+   },
+   "after": "c3a697634c849352",
+   "date": 1151876446037
+  },
+  {
+   "type": "add",
+   "id": "1cae4d3700fb6620",
+   "item": {
+    "type": "markdown",
+    "id": "1cae4d3700fb6620",
+    "text": "We can treat the series of functions a(x), b(x), c(x), which statisfy the above conditions as dimensions."
+   },
+   "after": "d4a27a5305dd4db4",
+   "date": 1151876446038
+  },
+  {
+   "type": "add",
+   "id": "07cd8737b0ca0a6f",
+   "item": {
+    "type": "markdown",
+    "id": "07cd8737b0ca0a6f",
+    "text": "Now let's look at our expression"
+   },
+   "after": "1cae4d3700fb6620",
+   "date": 1151876446039
+  },
+  {
+   "type": "add",
+   "id": "dbf43365b34c5d9e",
+   "item": {
+    "type": "markdown",
+    "id": "dbf43365b34c5d9e",
+    "text": "E( N- <N>) ( M - <M> )   = EN * M - ENEM"
+   },
+   "after": "07cd8737b0ca0a6f",
+   "date": 1151876446040
+  },
+  {
+   "type": "add",
+   "id": "8579089e9fe591e0",
+   "item": {
+    "type": "markdown",
+    "id": "8579089e9fe591e0",
+    "text": "You must notice something interesting there. If N and M are othorgonal,"
+   },
+   "after": "dbf43365b34c5d9e",
+   "date": 1151876446041
+  },
+  {
+   "type": "add",
+   "id": "95395157d5621960",
+   "item": {
+    "type": "markdown",
+    "id": "95395157d5621960",
+    "text": "that means that"
+   },
+   "after": "8579089e9fe591e0",
+   "date": 1151876446042
+  },
+  {
+   "type": "add",
+   "id": "a380e2c75f97a014",
+   "item": {
+    "type": "markdown",
+    "id": "a380e2c75f97a014",
+    "text": "integrate_X<code>-infty, infty  N(x) M(x) dx </code> 0"
+   },
+   "after": "95395157d5621960",
+   "date": 1151876446043
+  },
+  {
+   "type": "add",
+   "id": "75619908c8a57cdf",
+   "item": {
+    "type": "markdown",
+    "id": "75619908c8a57cdf",
+    "text": "EN <code> 0, EM </code>0  since"
+   },
+   "after": "a380e2c75f97a014",
+   "date": 1151876446044
+  },
+  {
+   "type": "add",
+   "id": "45917c7eb16b6a31",
+   "item": {
+    "type": "markdown",
+    "id": "45917c7eb16b6a31",
+    "text": "integrate_X<code>infty, infty N(x) dx </code> 0"
+   },
+   "after": "75619908c8a57cdf",
+   "date": 1151876446045
+  },
+  {
+   "type": "add",
+   "id": "c064a5c213a61e8b",
+   "item": {
+    "type": "markdown",
+    "id": "c064a5c213a61e8b",
+    "text": "Here, x is supposedly a variable that influences both N and M. It could even be N or M."
+   },
+   "after": "45917c7eb16b6a31",
+   "date": 1151876446046
+  },
+  {
+   "type": "add",
+   "id": "10d24090b474d3fe",
+   "item": {
+    "type": "markdown",
+    "id": "10d24090b474d3fe",
+    "text": "So, that means, that if N is orthogonal to M, N is not correlated to M and so, N and M are independent, and can change without influencing each other."
+   },
+   "after": "c064a5c213a61e8b",
+   "date": 1151876446047
+  },
+  {
+   "type": "add",
+   "id": "5c631ae12894ce0b",
+   "item": {
+    "type": "markdown",
+    "id": "5c631ae12894ce0b",
+    "text": "The concept of a mutli dimensonal the sales function SALES( N, S, T, M , pTV)  is not counter-intuitive. It is definitely not possible, in our 3d world to plot this functions. That does not make it unreal or ridiculous."
+   },
+   "after": "10d24090b474d3fe",
+   "date": 1151876446048
+  },
+  {
+   "type": "add",
+   "id": "47c4382b0b7df587",
+   "item": {
+    "type": "markdown",
+    "id": "47c4382b0b7df587",
+    "text": "Moreover, you need to realize that if the SALES function is only of  3 variables for example, of"
+   },
+   "after": "5c631ae12894ce0b",
+   "date": 1151876446049
+  },
+  {
+   "type": "add",
+   "id": "730affa1059a709e",
+   "item": {
+    "type": "markdown",
+    "id": "730affa1059a709e",
+    "text": "the average number of people entering the store N the average salary of money they each get paid S the average number of TVs on displaysT"
+   },
+   "after": "47c4382b0b7df587",
+   "date": 1151876446050
+  },
+  {
+   "type": "add",
+   "id": "5756e8b4d3978bf8",
+   "item": {
+    "type": "markdown",
+    "id": "5756e8b4d3978bf8",
+    "text": "The SALES functions may be compromizing some details and parts of it may appear to be random because the other variables are not accounted for as observable effects correctly."
+   },
+   "after": "730affa1059a709e",
+   "date": 1151876446051
+  },
+  {
+   "type": "add",
+   "id": "33f073c56b59768b",
+   "item": {
+    "type": "markdown",
+    "id": "33f073c56b59768b",
+    "text": "Similarly, when physicists talk about more than 3 dimensional space, they are talking about more than 3 othogonal dimensions that each satisfy the dot product requirment"
+   },
+   "after": "5756e8b4d3978bf8",
+   "date": 1151876446052
+  },
+  {
+   "type": "add",
+   "id": "c05d23314f3bcfe3",
+   "item": {
+    "type": "markdown",
+    "id": "c05d23314f3bcfe3",
+    "text": "x*i dot x*j = Delta_ij"
+   },
+   "after": "33f073c56b59768b",
+   "date": 1151876446053
+  },
+  {
+   "type": "add",
+   "id": "73b0ed479b741496",
+   "item": {
+    "type": "markdown",
+    "id": "73b0ed479b741496",
+    "text": "There is no restriction on the number of x_i, as along as they satisfy the above condition. From a mathematical stand point, multi dimensional analysis, is very real, and is in fact, already has many practical applications. For example, consider the problem of optimal packaging. My math prof told me that there are hunderds of factors that can influence the arrangement of spaces taken by boxes."
+   },
+   "after": "c05d23314f3bcfe3",
+   "date": 1151876446054
+  },
+  {
+   "type": "add",
+   "id": "6d9119933a064fce",
+   "item": {
+    "type": "markdown",
+    "id": "6d9119933a064fce",
+    "text": "-suresh"
+   },
+   "after": "73b0ed479b741496",
+   "date": 1151876446055
+  },
+  {
+   "type": "edit",
+   "id": "79505e0cf14f82f2",
+   "item": {
+    "type": "markdown",
+    "id": "79505e0cf14f82f2",
+    "text": ">Hi all,<br> >I have done extensive research on meta physics... and couldn't find<br> >any single reason to support the existence of extra dimension... Its<br> >totally an absured concept given by some stupids...<br> >Its an advice not to think abt dimensions.... be happy with the<br> >dimensions given to u by GOD( the only 3 dimension and not even the<br> >fourth time dimension)<br> >i dont know why some ppl are trying to make the nature complex...<br>"
+   },
+   "date": 1154655158000,
+   "author": "KenSchry",
+   "summary": "restoring page not originally converted"
+  },
+  {
+   "type": "edit",
+   "id": "c164a4bcb81f06c7",
+   "item": {
+    "type": "markdown",
+    "id": "c164a4bcb81f06c7",
+    "text": "First of all, science is not constructing nature, it's about <i>explaining and predicting</i> nature. And when ordinary explanations fail, you need to invent better ones that give more accurate predictions."
+   },
+   "date": 1154655158001
+  },
+  {
+   "type": "edit",
+   "id": "922f6d89becbc349",
+   "item": {
+    "type": "markdown",
+    "id": "922f6d89becbc349",
+    "text": "multi dimensional analysis seems non-intuitive, if you seperate the math from what a dimension is or means."
+   },
+   "date": 1154655158002
+  },
+  {
+   "type": "edit",
+   "id": "755108fa208dacdb",
+   "item": {
+    "type": "markdown",
+    "id": "755108fa208dacdb",
+    "text": "x_hat_i dot x_har_j = Delta_ij"
+   },
+   "date": 1154655158003
+  },
+  {
+   "type": "edit",
+   "id": "52fbbc55a14f3afa",
+   "item": {
+    "type": "markdown",
+    "id": "52fbbc55a14f3afa",
+    "text": "the average number of people entering the store [  N]<br> the average salary of money they each get paid [ S ]<br> the average number of TVs on displays[ T ]<br> the month of purchase [ M]<br> the average price of TV [ pTV ]<br>"
+   },
+   "date": 1154655158004
+  },
+  {
+   "type": "edit",
+   "id": "2703761314327726",
+   "item": {
+    "type": "markdown",
+    "id": "2703761314327726",
+    "text": "E[ ( N- <N>) ( M - <M> ) ]   = 0"
+   },
+   "date": 1154655158005
+  },
+  {
+   "type": "edit",
+   "id": "af21c4c338d75dd6",
+   "item": {
+    "type": "markdown",
+    "id": "af21c4c338d75dd6",
+    "text": "a dot b = |a||b| cos (\\theta)"
+   },
+   "date": 1154655158006
+  },
+  {
+   "type": "edit",
+   "id": "0f1fe77e930b2f9a",
+   "item": {
+    "type": "markdown",
+    "id": "0f1fe77e930b2f9a",
+    "text": "\\theta is angle between the 2 vectors. Now if  theta = 90 degrees,"
+   },
+   "date": 1154655158007
+  },
+  {
+   "type": "edit",
+   "id": "ea8405a85dd9637c",
+   "item": {
+    "type": "markdown",
+    "id": "ea8405a85dd9637c",
+    "text": "integrate_[x=-infty, infty]  a(x) b(x) dx = \\Delta_ab"
+   },
+   "date": 1154655158008
+  },
+  {
+   "type": "edit",
+   "id": "c4b9a40c9a013c58",
+   "item": {
+    "type": "markdown",
+    "id": "c4b9a40c9a013c58",
+    "text": "integrate_[x=infty, infty] a(x) dx = 0"
+   },
+   "date": 1154655158009
+  },
+  {
+   "type": "edit",
+   "id": "54a5cde3c60cc7a1",
+   "item": {
+    "type": "markdown",
+    "id": "54a5cde3c60cc7a1",
+    "text": "integrate_[x=infty, infty] b(x) dx = 0"
+   },
+   "date": 1154655158010
+  },
+  {
+   "type": "edit",
+   "id": "0226c9096fc9ca8b",
+   "item": {
+    "type": "markdown",
+    "id": "0226c9096fc9ca8b",
+    "text": "integrate_[x=-infty, infty] a(x)^2 dx = 1"
+   },
+   "date": 1154655158011
+  },
+  {
+   "type": "edit",
+   "id": "d4a27a5305dd4db4",
+   "item": {
+    "type": "markdown",
+    "id": "d4a27a5305dd4db4",
+    "text": "integrate_[x=-infty, infty]  a(x) b(x) dx = \\Delta_ab"
+   },
+   "date": 1154655158012
+  },
+  {
+   "type": "edit",
+   "id": "dbf43365b34c5d9e",
+   "item": {
+    "type": "markdown",
+    "id": "dbf43365b34c5d9e",
+    "text": "E[ ( N- <N>) ( M - <M> ) ]   = E[ N * M ] - E[N]E[M]"
+   },
+   "date": 1154655158013
+  },
+  {
+   "type": "edit",
+   "id": "a380e2c75f97a014",
+   "item": {
+    "type": "markdown",
+    "id": "a380e2c75f97a014",
+    "text": "integrate_[x=-infty, infty]  N(x) M(x) dx = 0"
+   },
+   "date": 1154655158014
+  },
+  {
+   "type": "edit",
+   "id": "75619908c8a57cdf",
+   "item": {
+    "type": "markdown",
+    "id": "75619908c8a57cdf",
+    "text": "E[N] = 0, E[M] =0  since"
+   },
+   "date": 1154655158015
+  },
+  {
+   "type": "edit",
+   "id": "45917c7eb16b6a31",
+   "item": {
+    "type": "markdown",
+    "id": "45917c7eb16b6a31",
+    "text": "integrate_[x=infty, infty] N(x) dx = 0"
+   },
+   "date": 1154655158016
+  },
+  {
+   "type": "edit",
+   "id": "730affa1059a709e",
+   "item": {
+    "type": "markdown",
+    "id": "730affa1059a709e",
+    "text": "the average number of people entering the store [  N] the average salary of money they each get paid [ S ] the average number of TVs on displays[ T ]"
+   },
+   "date": 1154655158017
+  },
+  {
+   "type": "edit",
+   "id": "c05d23314f3bcfe3",
+   "item": {
+    "type": "markdown",
+    "id": "c05d23314f3bcfe3",
+    "text": "x_i dot x_j = Delta_ij"
+   },
+   "date": 1154655158018
+  }
+ ]
+}

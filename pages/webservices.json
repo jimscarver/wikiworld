@@ -1,0 +1,112 @@
+{
+ "title": "WebServices",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "6ff9f08812f9eb67",
+   "text": "The [http://www.w3.org/DesignIssues/Architecture.html http://www.w3.org/DesignIssues/Architecture.html] World Wide Web Architecture provides the substrate for [[CollaborativeWebObjects]] and the integration of human and machine capabilities to maximize the actualization of individual human potential."
+  },
+  {
+   "type": "markdown",
+   "id": "b8c540fcd6e412f7",
+   "text": "See also [http://Xanthus.net/WebServices http://Xanthus.net/WebServices] (HTML) [http://www.xanthus.net/WebServices/WebObjectArchitecture.ppt http://www.xanthus.net/WebServices/WebObjectArchitecture.ppt] (Powerpoint)"
+  },
+  {
+   "type": "markdown",
+   "id": "80bb5672821ecde1",
+   "text": "While Web Services (HTTP, rest, soap, wsdl) manifest human or machine processes, emerging work flow standards integrate them and the [[SemanticWeb]] gives them meaning."
+  },
+  {
+   "type": "markdown",
+   "id": "57fccf72d70daf39",
+   "text": "See also [http://xml.coverpages.org/wf-xml.html http://xml.coverpages.org/wf-xml.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "8968d15bac8fa5e3",
+   "text": "W3C, OAGI, BizTalk, RosettaNet, CommerceNet, OASIS, OBI, ebXML, are XML standards bodies."
+  },
+  {
+   "type": "markdown",
+   "id": "8324096327236b95",
+   "text": "Keywords: workflow, collaboration, XML, standards, wf-XML, biztalk, wsfl"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WebServices",
+    "story": []
+   },
+   "date": 1151876445000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "6ff9f08812f9eb67",
+   "item": {
+    "type": "markdown",
+    "id": "6ff9f08812f9eb67",
+    "text": "The [http://www.w3.org/DesignIssues/Architecture.html http://www.w3.org/DesignIssues/Architecture.html] World Wide Web Architecture provides the substrate for [[CollaborativeWebObjects]] and the integration of human and machine capabilities to maximize the actualization of individual human potential."
+   },
+   "date": 1151876445001
+  },
+  {
+   "type": "add",
+   "id": "b8c540fcd6e412f7",
+   "item": {
+    "type": "markdown",
+    "id": "b8c540fcd6e412f7",
+    "text": "See also [http://Xanthus.net/WebServices http://Xanthus.net/WebServices] (HTML) [http://www.xanthus.net/WebServices/WebObjectArchitecture.ppt http://www.xanthus.net/WebServices/WebObjectArchitecture.ppt] (Powerpoint)"
+   },
+   "after": "6ff9f08812f9eb67",
+   "date": 1151876445002
+  },
+  {
+   "type": "add",
+   "id": "80bb5672821ecde1",
+   "item": {
+    "type": "markdown",
+    "id": "80bb5672821ecde1",
+    "text": "While Web Services (HTTP, rest, soap, wsdl) manifest human or machine processes, emerging work flow standards integrate them and the [[SemanticWeb]] gives them meaning."
+   },
+   "after": "b8c540fcd6e412f7",
+   "date": 1151876445003
+  },
+  {
+   "type": "add",
+   "id": "57fccf72d70daf39",
+   "item": {
+    "type": "markdown",
+    "id": "57fccf72d70daf39",
+    "text": "See also [http://xml.coverpages.org/wf-xml.html http://xml.coverpages.org/wf-xml.html]"
+   },
+   "after": "80bb5672821ecde1",
+   "date": 1151876445004
+  },
+  {
+   "type": "add",
+   "id": "8968d15bac8fa5e3",
+   "item": {
+    "type": "markdown",
+    "id": "8968d15bac8fa5e3",
+    "text": "W3C, OAGI, BizTalk, RosettaNet, CommerceNet, OASIS, OBI, ebXML, are XML standards bodies."
+   },
+   "after": "57fccf72d70daf39",
+   "date": 1151876445005
+  },
+  {
+   "type": "add",
+   "id": "8324096327236b95",
+   "item": {
+    "type": "markdown",
+    "id": "8324096327236b95",
+    "text": "Keywords: workflow, collaboration, XML, standards, wf-XML, biztalk, wsfl"
+   },
+   "after": "8968d15bac8fa5e3",
+   "date": 1151876445006
+  }
+ ]
+}

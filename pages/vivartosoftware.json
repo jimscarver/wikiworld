@@ -1,0 +1,224 @@
+{
+ "title": "VivartoSoftware",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "5070a11e7349093b",
+   "text": "Vivarto is open-source collaboration software that is a framework for bottom-up generation, discussion, and voting on proposals."
+  },
+  {
+   "type": "markdown",
+   "id": "e2578ad77d7bbd69",
+   "text": "It supports a delegated voting scheme, where you can delegate your votes for specific subject matter categories to someone else whom you think agrees with you and who has more time to think about certain issues."
+  },
+  {
+   "type": "markdown",
+   "id": "cc61f50a439b5c86",
+   "text": "I think it's awesome, and I propose we adopt it for [[AnewGo]]."
+  },
+  {
+   "type": "markdown",
+   "id": "e522503452cae8f1",
+   "text": "Demo here:"
+  },
+  {
+   "type": "markdown",
+   "id": "793da521455e4049",
+   "text": "[http://www.vivarto.com/NetConference/eng/index.htm http://www.vivarto.com/NetConference/eng/index.htm]"
+  },
+  {
+   "type": "markdown",
+   "id": "4447cad1d02cf4ab",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "9e97834f5a2ae680",
+   "text": "Nice find.  They sure seem to be on the right track.  It also seems to be vaporware, however."
+  },
+  {
+   "type": "markdown",
+   "id": "191a6f586c246f0f",
+   "text": "eh? you can download the GPLd source here:"
+  },
+  {
+   "type": "markdown",
+   "id": "1799bdab18c22399",
+   "text": "[http://www.vivarto.com/licences/system.html http://www.vivarto.com/licences/system.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "90f67ceb9486b143",
+   "text": "I haven't installed it myself, though"
+  },
+  {
+   "type": "markdown",
+   "id": "51b7a602a9a720cf",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "002401b93a5f658d",
+   "text": "It looks like an implementation of a simplified \"Robert's Rules\" that i was looking for, but looks difficult to install. What do you think Jim? -Phil"
+  },
+  {
+   "type": "markdown",
+   "id": "c77810d0fdac6b84",
+   "text": "---"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "VivartoSoftware",
+    "story": []
+   },
+   "date": 1151876444000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "5070a11e7349093b",
+   "item": {
+    "type": "markdown",
+    "id": "5070a11e7349093b",
+    "text": "Vivarto is open-source collaboration software that is a framework for bottom-up generation, discussion, and voting on proposals."
+   },
+   "date": 1151876444001
+  },
+  {
+   "type": "add",
+   "id": "e2578ad77d7bbd69",
+   "item": {
+    "type": "markdown",
+    "id": "e2578ad77d7bbd69",
+    "text": "It supports a delegated voting scheme, where you can delegate your votes for specific subject matter categories to someone else whom you think agrees with you and who has more time to think about certain issues."
+   },
+   "after": "5070a11e7349093b",
+   "date": 1151876444002
+  },
+  {
+   "type": "add",
+   "id": "cc61f50a439b5c86",
+   "item": {
+    "type": "markdown",
+    "id": "cc61f50a439b5c86",
+    "text": "I think it's awesome, and I propose we adopt it for [[AnewGo]]."
+   },
+   "after": "e2578ad77d7bbd69",
+   "date": 1151876444003
+  },
+  {
+   "type": "add",
+   "id": "e522503452cae8f1",
+   "item": {
+    "type": "markdown",
+    "id": "e522503452cae8f1",
+    "text": "Demo here:"
+   },
+   "after": "cc61f50a439b5c86",
+   "date": 1151876444004
+  },
+  {
+   "type": "add",
+   "id": "793da521455e4049",
+   "item": {
+    "type": "markdown",
+    "id": "793da521455e4049",
+    "text": "[http://www.vivarto.com/NetConference/eng/index.htm http://www.vivarto.com/NetConference/eng/index.htm]"
+   },
+   "after": "e522503452cae8f1",
+   "date": 1151876444005
+  },
+  {
+   "type": "add",
+   "id": "4447cad1d02cf4ab",
+   "item": {
+    "type": "markdown",
+    "id": "4447cad1d02cf4ab",
+    "text": "---"
+   },
+   "after": "793da521455e4049",
+   "date": 1151876444006
+  },
+  {
+   "type": "add",
+   "id": "9e97834f5a2ae680",
+   "item": {
+    "type": "markdown",
+    "id": "9e97834f5a2ae680",
+    "text": "Nice find.  They sure seem to be on the right track.  It also seems to be vaporware, however."
+   },
+   "after": "4447cad1d02cf4ab",
+   "date": 1151876444007
+  },
+  {
+   "type": "add",
+   "id": "191a6f586c246f0f",
+   "item": {
+    "type": "markdown",
+    "id": "191a6f586c246f0f",
+    "text": "eh? you can download the GPLd source here:"
+   },
+   "after": "9e97834f5a2ae680",
+   "date": 1151876444008
+  },
+  {
+   "type": "add",
+   "id": "1799bdab18c22399",
+   "item": {
+    "type": "markdown",
+    "id": "1799bdab18c22399",
+    "text": "[http://www.vivarto.com/licences/system.html http://www.vivarto.com/licences/system.html]"
+   },
+   "after": "191a6f586c246f0f",
+   "date": 1151876444009
+  },
+  {
+   "type": "add",
+   "id": "90f67ceb9486b143",
+   "item": {
+    "type": "markdown",
+    "id": "90f67ceb9486b143",
+    "text": "I haven't installed it myself, though"
+   },
+   "after": "1799bdab18c22399",
+   "date": 1151876444010
+  },
+  {
+   "type": "add",
+   "id": "51b7a602a9a720cf",
+   "item": {
+    "type": "markdown",
+    "id": "51b7a602a9a720cf",
+    "text": "---"
+   },
+   "after": "90f67ceb9486b143",
+   "date": 1151876444011
+  },
+  {
+   "type": "add",
+   "id": "002401b93a5f658d",
+   "item": {
+    "type": "markdown",
+    "id": "002401b93a5f658d",
+    "text": "It looks like an implementation of a simplified \"Robert's Rules\" that i was looking for, but looks difficult to install. What do you think Jim? -Phil"
+   },
+   "after": "51b7a602a9a720cf",
+   "date": 1151876444012
+  },
+  {
+   "type": "add",
+   "id": "c77810d0fdac6b84",
+   "item": {
+    "type": "markdown",
+    "id": "c77810d0fdac6b84",
+    "text": "---"
+   },
+   "after": "002401b93a5f658d",
+   "date": 1151876444013
+  }
+ ]
+}

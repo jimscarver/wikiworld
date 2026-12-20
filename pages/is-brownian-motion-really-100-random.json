@@ -1,0 +1,508 @@
+{
+ "title": "Is Brownian motion really 100% random?",
+ "story": [
+  {
+   "type": "code",
+   "id": "2c50bb07993cd2f8",
+   "text": "cobaltfjord@aol.com (CobaltFjord) wrote in message news:<b21nju$t59$1@panther.uwo.ca>...\n> High entropy randomness is not the same kind of\n> randomness as QM randomness, right?  What is\n> the difference?\n>"
+  },
+  {
+   "type": "markdown",
+   "id": "963c374d2247fd34",
+   "text": "I will respond in the order of importance"
+  },
+  {
+   "type": "markdown",
+   "id": "05f4304a4194e585",
+   "text": "No.  Classical randomness is not the same as quantum randomness."
+  },
+  {
+   "type": "markdown",
+   "id": "c049bece4ac8c45a",
+   "text": "Roughly speaking, classical randomness is a way to account for the unknown  input variables."
+  },
+  {
+   "type": "markdown",
+   "id": "94b8f430e1e2e9a0",
+   "text": "For example, classically,  you are 100% allowed to keep track of the particles in a gas.  It's just it is easier to deal with them if you catagorize them random."
+  },
+  {
+   "type": "markdown",
+   "id": "7779552fea67b0f8",
+   "text": "For example, think of rolling a ball down the valley. Classically, the more and more you can account for every ups and downs and friction of the cliff, you may be able to predict the 'exact' position where the ball is going to fall."
+  },
+  {
+   "type": "markdown",
+   "id": "1289c582af59668c",
+   "text": "On the other hand, you can choose a model of the valley by choosing a probabilitistic model of the distribution of the bumps. From that model, you will be to calculate, the average position where the ball stops and the probability that it lands x distance away from that average position."
+  },
+  {
+   "type": "markdown",
+   "id": "8ad56336b0757813",
+   "text": "On the other hand, quantum mechanically, no matter, how hard you try, you will never know all properties of the particle exactly. This knowledge is forbidden by the uncertainty principle. In a way, even though you may be able to build powerful instruments or powerful computational devices, you will never know what will 'exactly' happen in the next instant."
+  },
+  {
+   "type": "code",
+   "id": "b66129be4e05f312",
+   "text": "> Couldn't we predict motion of a single molecule over\n> some arbitrarily small distance, over some arbitrarily\n> small time period?"
+  },
+  {
+   "type": "markdown",
+   "id": "86c130c1cef91d8f",
+   "text": "Within the classical paradigm, this is possible. However,  quantum mechanics tells you this cannot be done."
+  },
+  {
+   "type": "code",
+   "id": "e3ba65d8850ae1d8",
+   "text": "> Do molecules in Brownian Motion take a 100% random\n> walk, or is their motion just causal, but unpredictable,\n> deterministic chaos?"
+  },
+  {
+   "type": "markdown",
+   "id": "d6b5e63b05c07b72",
+   "text": "Chaos is a good word to describe it. Deterministic systems can also behave compeletely chaotically."
+  },
+  {
+   "type": "markdown",
+   "id": "703426d513236a3c",
+   "text": "An example is Windows 98. Since Windows 98 runs a computer, the flow of the program is determinstic. However, it does 'randomly' crash from time to time for 'unknown' reasons. It is possible, that with enough variables, you can figure out when it is going to crash. However, it is easier to model it as a random system ;-)"
+  },
+  {
+   "type": "code",
+   "id": "1ce13d2b48361d3d",
+   "text": ">\n> Don't molecules in a liquid or a gas move as a result\n> of the forces they encounter?  Or do they move, as if\n> Newton's First and Second Laws of Motion did not exist?\n> Are Newton's First and Second laws of motion refuted\n> by the laws of thermodynamics?"
+  },
+  {
+   "type": "markdown",
+   "id": "b6aa2fb2b14294ff",
+   "text": "[http://scienceworld.wolfram.com/physics/BrownianMotion.html http://scienceworld.wolfram.com/physics/BrownianMotion.html]"
+  },
+  {
+   "type": "code",
+   "id": "781c60c395b53d3e",
+   "text": "> Obviously, Newton's\n> Laws refer to single bodies, and thermodynamics refers\n> to a very large number of bodies, but doesn't there\n> need to be any consistency between the two?\n>"
+  },
+  {
+   "type": "markdown",
+   "id": "22625e142c0529af",
+   "text": "They are not inconsistant, as far as i know and have come to know. For example, think of the following relation."
+  },
+  {
+   "type": "markdown",
+   "id": "bd53935bfe5298c4",
+   "text": "1/2 m <v>^2 = 1/2 kT"
+  },
+  {
+   "type": "code",
+   "id": "2db1cc9936e7f832",
+   "text": ">\n> George Gamow wrote that liquid and gas molecules do,\n> in effect, take a random walk and that we can calculate\n> the probability of all the air in any room suddenly gathering\n> to some random place in the room, in some arbitrarily\n> small volume. Do air molecules move contrary to\n> Newton's First and Second Laws of Motion, ignoring\n> the repellent electrical forces of their atomic shells?\n> What am I missing?\n>"
+  },
+  {
+   "type": "markdown",
+   "id": "a37bfee1e3374585",
+   "text": "Not really, George Gamow, carefully chose his words. Remember that he tell that you can calculate the **probability** that all air molecules suddenly gather in arbitarily small volume."
+  },
+  {
+   "type": "markdown",
+   "id": "360ff325194f3160",
+   "text": "To translate his statement (into some else's statement), giving 1000 monkeys, a 1000 typewriters, for a 1000 000 000 years, there is probability that one of those monkey will have typed 'to be or not to be'."
+  },
+  {
+   "type": "code",
+   "id": "fa833ac6a15f5f47",
+   "text": "> Is it theoretically possible for all the matter and\n> energy in the universe to suddenly gather into\n> some arbitrarily small volume?  If air molecules\n> can overcome the repellent electrical forces\n> of their atomic shells without any external force\n> being applied, can't matter and energy overcome\n> the forces that hold things together?"
+  },
+  {
+   "type": "markdown",
+   "id": "3ccc09e924a235c7",
+   "text": "Keyword is 'possible'."
+  },
+  {
+   "type": "code",
+   "id": "539a7664650a209e",
+   "text": "> In fact,\n> if I am not mistaken, I think Roger Penrose makes\n> this claim.  It seems he looks at matter and\n> energy in the universe as being completely\n> determined by the laws of chance, that all the\n> energy and matter could suddenly find itself in\n> the same place, and produce a big bang, this\n> possibility occupying a certain position in some\n> probabilistic phase space.\n>\n>"
+  },
+  {
+   "type": "markdown",
+   "id": "21da19ee8f3e7599",
+   "text": "-suresh"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Is Brownian motion really 100% random?",
+    "story": []
+   },
+   "date": 1151876430000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "2c50bb07993cd2f8",
+   "item": {
+    "type": "markdown",
+    "id": "2c50bb07993cd2f8",
+    "text": "cobaltfjord@aol.com (CobaltFjord) wrote in message news:<b21nju$t59$1@panther.uwo.ca>..."
+   },
+   "date": 1151876430001
+  },
+  {
+   "type": "add",
+   "id": "963c374d2247fd34",
+   "item": {
+    "type": "markdown",
+    "id": "963c374d2247fd34",
+    "text": "I will respond in the order of importance > High entropy randomness is not the same kind of > randomness as QM randomness, right?  What is > the difference? > No.  Classical randomness is not the same as quantum randomness."
+   },
+   "after": "2c50bb07993cd2f8",
+   "date": 1151876430002
+  },
+  {
+   "type": "add",
+   "id": "c049bece4ac8c45a",
+   "item": {
+    "type": "markdown",
+    "id": "c049bece4ac8c45a",
+    "text": "Roughly speaking, classical randomness is a way to account for the unknown  input variables."
+   },
+   "after": "963c374d2247fd34",
+   "date": 1151876430003
+  },
+  {
+   "type": "add",
+   "id": "94b8f430e1e2e9a0",
+   "item": {
+    "type": "markdown",
+    "id": "94b8f430e1e2e9a0",
+    "text": "For example, classically,  you are 100% allowed to keep track of the particles in a gas.  It's just it is easier to deal with them if you catagorize them random."
+   },
+   "after": "c049bece4ac8c45a",
+   "date": 1151876430004
+  },
+  {
+   "type": "add",
+   "id": "7779552fea67b0f8",
+   "item": {
+    "type": "markdown",
+    "id": "7779552fea67b0f8",
+    "text": "For example, think of rolling a ball down the valley. Classically, the more and more you can account for every ups and downs and friction of the cliff, you may be able to predict the 'exact' position where the ball is going to fall."
+   },
+   "after": "94b8f430e1e2e9a0",
+   "date": 1151876430005
+  },
+  {
+   "type": "add",
+   "id": "1289c582af59668c",
+   "item": {
+    "type": "markdown",
+    "id": "1289c582af59668c",
+    "text": "On the other hand, you can choose a model of the valley by choosing a probabilitistic model of the distribution of the bumps. From that model, you will be to calculate, the average position where the ball stops and the probability that it lands x distance away from that average position."
+   },
+   "after": "7779552fea67b0f8",
+   "date": 1151876430006
+  },
+  {
+   "type": "add",
+   "id": "8ad56336b0757813",
+   "item": {
+    "type": "markdown",
+    "id": "8ad56336b0757813",
+    "text": "On the other hand, quantum mechanically, no matter, how hard you try, you will never know all properties of the particle exactly. This knowledge is forbidden by the uncertainty principle. In a way, even though you may be able to build powerful instruments or powerful computational devices, you will never know what will 'exactly' happen in the next instant."
+   },
+   "after": "1289c582af59668c",
+   "date": 1151876430007
+  },
+  {
+   "type": "add",
+   "id": "b66129be4e05f312",
+   "item": {
+    "type": "markdown",
+    "id": "b66129be4e05f312",
+    "text": "> Couldn't we predict motion of a single molecule over > some arbitrarily small distance, over some arbitrarily > small time period? Within the classical paradigm, this is possible. However,  quantum mechanics tells you this cannot be done."
+   },
+   "after": "8ad56336b0757813",
+   "date": 1151876430008
+  },
+  {
+   "type": "add",
+   "id": "86c130c1cef91d8f",
+   "item": {
+    "type": "markdown",
+    "id": "86c130c1cef91d8f",
+    "text": "> Do molecules in Brownian Motion take a 100% random > walk, or is their motion just causal, but unpredictable, > deterministic chaos? Chaos is a good word to describe it. Deterministic systems can also behave compeletely chaotically."
+   },
+   "after": "b66129be4e05f312",
+   "date": 1151876430009
+  },
+  {
+   "type": "add",
+   "id": "703426d513236a3c",
+   "item": {
+    "type": "markdown",
+    "id": "703426d513236a3c",
+    "text": "An example is Windows 98. Since Windows 98 runs a computer, the flow of the program is determinstic. However, it does 'randomly' crash from time to time for 'unknown' reasons. It is possible, that with enough variables, you can figure out when it is going to crash. However, it is easier to model it as a random system ;-)"
+   },
+   "after": "86c130c1cef91d8f",
+   "date": 1151876430010
+  },
+  {
+   "type": "add",
+   "id": "1ce13d2b48361d3d",
+   "item": {
+    "type": "markdown",
+    "id": "1ce13d2b48361d3d",
+    "text": "> > Don't molecules in a liquid or a gas move as a result > of the forces they encounter?  Or do they move, as if > Newton's First and Second Laws of Motion did not exist? > Are Newton's First and Second laws of motion refuted > by the laws of thermodynamics?"
+   },
+   "after": "703426d513236a3c",
+   "date": 1151876430011
+  },
+  {
+   "type": "add",
+   "id": "b6aa2fb2b14294ff",
+   "item": {
+    "type": "markdown",
+    "id": "b6aa2fb2b14294ff",
+    "text": "[http://scienceworld.wolfram.com/physics/BrownianMotion.html http://scienceworld.wolfram.com/physics/BrownianMotion.html]"
+   },
+   "after": "1ce13d2b48361d3d",
+   "date": 1151876430012
+  },
+  {
+   "type": "add",
+   "id": "781c60c395b53d3e",
+   "item": {
+    "type": "markdown",
+    "id": "781c60c395b53d3e",
+    "text": "> Obviously, Newton's > Laws refer to single bodies, and thermodynamics refers > to a very large number of bodies, but doesn't there > need to be any consistency between the two? >"
+   },
+   "after": "b6aa2fb2b14294ff",
+   "date": 1151876430013
+  },
+  {
+   "type": "add",
+   "id": "22625e142c0529af",
+   "item": {
+    "type": "markdown",
+    "id": "22625e142c0529af",
+    "text": "They are not inconsistant, as far as i know and have come to know. For example, think of the following relation."
+   },
+   "after": "781c60c395b53d3e",
+   "date": 1151876430014
+  },
+  {
+   "type": "add",
+   "id": "bd53935bfe5298c4",
+   "item": {
+    "type": "markdown",
+    "id": "bd53935bfe5298c4",
+    "text": "1/2 m <v>^2 = 1/2 kT"
+   },
+   "after": "22625e142c0529af",
+   "date": 1151876430015
+  },
+  {
+   "type": "add",
+   "id": "2db1cc9936e7f832",
+   "item": {
+    "type": "markdown",
+    "id": "2db1cc9936e7f832",
+    "text": "> > George Gamow wrote that liquid and gas molecules do, > in effect, take a random walk and that we can calculate > the probability of all the air in any room suddenly gathering > to some random place in the room, in some arbitrarily > small volume. Do air molecules move contrary to > Newton's First and Second Laws of Motion, ignoring > the repellent electrical forces of their atomic shells? > What am I missing? > Not really, George Gamow, carefully chose his words. Remember that he tell that you can calculate the ***probability*** that all air molecules suddenly gather in arbitarily small volume."
+   },
+   "after": "bd53935bfe5298c4",
+   "date": 1151876430016
+  },
+  {
+   "type": "add",
+   "id": "360ff325194f3160",
+   "item": {
+    "type": "markdown",
+    "id": "360ff325194f3160",
+    "text": "To translate his statement (into some else's statement), giving 1000 monkeys, a 1000 typewriters, for a 1000 000 000 years, there is probability that one of those monkey will have typed 'to be or not to be'."
+   },
+   "after": "2db1cc9936e7f832",
+   "date": 1151876430017
+  },
+  {
+   "type": "add",
+   "id": "fa833ac6a15f5f47",
+   "item": {
+    "type": "markdown",
+    "id": "fa833ac6a15f5f47",
+    "text": "> Is it theoretically possible for all the matter and > energy in the universe to suddenly gather into > some arbitrarily small volume?  If air molecules > can overcome the repellent electrical forces > of their atomic shells without any external force > being applied, can't matter and energy overcome > the forces that hold things together?"
+   },
+   "after": "360ff325194f3160",
+   "date": 1151876430018
+  },
+  {
+   "type": "add",
+   "id": "3ccc09e924a235c7",
+   "item": {
+    "type": "markdown",
+    "id": "3ccc09e924a235c7",
+    "text": "Keyword is 'possible'."
+   },
+   "after": "fa833ac6a15f5f47",
+   "date": 1151876430019
+  },
+  {
+   "type": "add",
+   "id": "539a7664650a209e",
+   "item": {
+    "type": "markdown",
+    "id": "539a7664650a209e",
+    "text": "> In fact, > if I am not mistaken, I think Roger Penrose makes > this claim.  It seems he looks at matter and > energy in the universe as being completely > determined by the laws of chance, that all the > energy and matter could suddenly find itself in > the same place, and produce a big bang, this > possibility occupying a certain position in some > probabilistic phase space. > > -suresh"
+   },
+   "after": "3ccc09e924a235c7",
+   "date": 1151876430020
+  },
+  {
+   "type": "edit",
+   "id": "2c50bb07993cd2f8",
+   "item": {
+    "type": "code",
+    "id": "2c50bb07993cd2f8",
+    "text": "cobaltfjord@aol.com (CobaltFjord) wrote in message news:<b21nju$t59$1@panther.uwo.ca>...\n> High entropy randomness is not the same kind of\n> randomness as QM randomness, right?  What is\n> the difference?\n>"
+   },
+   "date": 1157377842000,
+   "author": "KenSchry",
+   "summary": "restoring page not converted in original port"
+  },
+  {
+   "type": "edit",
+   "id": "963c374d2247fd34",
+   "item": {
+    "type": "markdown",
+    "id": "963c374d2247fd34",
+    "text": "I will respond in the order of importance"
+   },
+   "date": 1157377842001
+  },
+  {
+   "type": "add",
+   "id": "05f4304a4194e585",
+   "item": {
+    "type": "markdown",
+    "id": "05f4304a4194e585",
+    "text": "No.  Classical randomness is not the same as quantum randomness."
+   },
+   "after": "963c374d2247fd34",
+   "date": 1157377842002
+  },
+  {
+   "type": "edit",
+   "id": "b66129be4e05f312",
+   "item": {
+    "type": "code",
+    "id": "b66129be4e05f312",
+    "text": "> Couldn't we predict motion of a single molecule over\n> some arbitrarily small distance, over some arbitrarily\n> small time period?"
+   },
+   "date": 1157377842003
+  },
+  {
+   "type": "edit",
+   "id": "86c130c1cef91d8f",
+   "item": {
+    "type": "markdown",
+    "id": "86c130c1cef91d8f",
+    "text": "Within the classical paradigm, this is possible. However,  quantum mechanics tells you this cannot be done."
+   },
+   "date": 1157377842004
+  },
+  {
+   "type": "add",
+   "id": "e3ba65d8850ae1d8",
+   "item": {
+    "type": "code",
+    "id": "e3ba65d8850ae1d8",
+    "text": "> Do molecules in Brownian Motion take a 100% random\n> walk, or is their motion just causal, but unpredictable,\n> deterministic chaos?"
+   },
+   "after": "86c130c1cef91d8f",
+   "date": 1157377842005
+  },
+  {
+   "type": "add",
+   "id": "d6b5e63b05c07b72",
+   "item": {
+    "type": "markdown",
+    "id": "d6b5e63b05c07b72",
+    "text": "Chaos is a good word to describe it. Deterministic systems can also behave compeletely chaotically."
+   },
+   "after": "e3ba65d8850ae1d8",
+   "date": 1157377842006
+  },
+  {
+   "type": "edit",
+   "id": "1ce13d2b48361d3d",
+   "item": {
+    "type": "code",
+    "id": "1ce13d2b48361d3d",
+    "text": ">\n> Don't molecules in a liquid or a gas move as a result\n> of the forces they encounter?  Or do they move, as if\n> Newton's First and Second Laws of Motion did not exist?\n> Are Newton's First and Second laws of motion refuted\n> by the laws of thermodynamics?"
+   },
+   "date": 1157377842007
+  },
+  {
+   "type": "edit",
+   "id": "781c60c395b53d3e",
+   "item": {
+    "type": "code",
+    "id": "781c60c395b53d3e",
+    "text": "> Obviously, Newton's\n> Laws refer to single bodies, and thermodynamics refers\n> to a very large number of bodies, but doesn't there\n> need to be any consistency between the two?\n>"
+   },
+   "date": 1157377842008
+  },
+  {
+   "type": "edit",
+   "id": "2db1cc9936e7f832",
+   "item": {
+    "type": "code",
+    "id": "2db1cc9936e7f832",
+    "text": ">\n> George Gamow wrote that liquid and gas molecules do,\n> in effect, take a random walk and that we can calculate\n> the probability of all the air in any room suddenly gathering\n> to some random place in the room, in some arbitrarily\n> small volume. Do air molecules move contrary to\n> Newton's First and Second Laws of Motion, ignoring\n> the repellent electrical forces of their atomic shells?\n> What am I missing?\n>"
+   },
+   "date": 1157377842009
+  },
+  {
+   "type": "add",
+   "id": "a37bfee1e3374585",
+   "item": {
+    "type": "markdown",
+    "id": "a37bfee1e3374585",
+    "text": "Not really, George Gamow, carefully chose his words. Remember that he tell that you can calculate the **probability** that all air molecules suddenly gather in arbitarily small volume."
+   },
+   "after": "2db1cc9936e7f832",
+   "date": 1157377842010
+  },
+  {
+   "type": "edit",
+   "id": "fa833ac6a15f5f47",
+   "item": {
+    "type": "code",
+    "id": "fa833ac6a15f5f47",
+    "text": "> Is it theoretically possible for all the matter and\n> energy in the universe to suddenly gather into\n> some arbitrarily small volume?  If air molecules\n> can overcome the repellent electrical forces\n> of their atomic shells without any external force\n> being applied, can't matter and energy overcome\n> the forces that hold things together?"
+   },
+   "date": 1157377842011
+  },
+  {
+   "type": "edit",
+   "id": "539a7664650a209e",
+   "item": {
+    "type": "code",
+    "id": "539a7664650a209e",
+    "text": "> In fact,\n> if I am not mistaken, I think Roger Penrose makes\n> this claim.  It seems he looks at matter and\n> energy in the universe as being completely\n> determined by the laws of chance, that all the\n> energy and matter could suddenly find itself in\n> the same place, and produce a big bang, this\n> possibility occupying a certain position in some\n> probabilistic phase space.\n>\n>"
+   },
+   "date": 1157377842012
+  },
+  {
+   "type": "add",
+   "id": "21da19ee8f3e7599",
+   "item": {
+    "type": "markdown",
+    "id": "21da19ee8f3e7599",
+    "text": "-suresh"
+   },
+   "after": "539a7664650a209e",
+   "date": 1157377842013
+  }
+ ]
+}

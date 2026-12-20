@@ -1,0 +1,80 @@
+{
+ "title": "AnewGoPacifica",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0e2d0b795e4d62ee",
+   "text": "[[AnewGoPacifica]] is a Pacifist Distrubited Nation State built along similar lines as [[AnewGo]]"
+  },
+  {
+   "type": "markdown",
+   "id": "76e5169a418d0071",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "3cb8de47a83fe46e",
+   "text": "State? Party? Same thing in the Virtual Worlds. :-) Cheers and good luck==== ---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "8bdd884b58f3ac76",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnewGoPacifica",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0e2d0b795e4d62ee",
+   "item": {
+    "type": "markdown",
+    "id": "0e2d0b795e4d62ee",
+    "text": "[[AnewGoPacifica]] is a Pacifist Distrubited Nation State built along similar lines as [[AnewGo]]"
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "76e5169a418d0071",
+   "item": {
+    "type": "markdown",
+    "id": "76e5169a418d0071",
+    "text": "---"
+   },
+   "after": "0e2d0b795e4d62ee",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "3cb8de47a83fe46e",
+   "item": {
+    "type": "markdown",
+    "id": "3cb8de47a83fe46e",
+    "text": "State? Party? Same thing in the Virtual Worlds. :-) Cheers and good luck==== ---StarPilot"
+   },
+   "after": "76e5169a418d0071",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "8bdd884b58f3ac76",
+   "item": {
+    "type": "markdown",
+    "id": "8bdd884b58f3ac76",
+    "text": "## =="
+   },
+   "after": "3cb8de47a83fe46e",
+   "date": 1151876419004
+  }
+ ]
+}

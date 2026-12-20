@@ -1,0 +1,81 @@
+{
+ "title": "Talk:CanerOnoglu",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b17ab5d28984ea0e",
+   "text": "Alle van Meeteren 06:54, 7 July 2006 (EDT)"
+  },
+  {
+   "type": "markdown",
+   "id": "fccb7aedc17f7849",
+   "text": "## Not currently active"
+  },
+  {
+   "type": "markdown",
+   "id": "853114abcf5eaf43",
+   "text": "[[CanerOnoglu]] is not currently an active member of [[WikiWorld]]. However, as you can see, his old user page had sparked a debate on the nature of society."
+  },
+  {
+   "type": "markdown",
+   "id": "4b5d4ae2a1c18c5c",
+   "text": "--StarPilot 15:59, 11 July 2006 (EDT)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Talk:CanerOnoglu",
+    "story": []
+   },
+   "date": 1152269690000,
+   "author": "Alle van Meeteren"
+  },
+  {
+   "type": "add",
+   "id": "b17ab5d28984ea0e",
+   "item": {
+    "type": "markdown",
+    "id": "b17ab5d28984ea0e",
+    "text": "Alle van Meeteren 06:54, 7 July 2006 (EDT)"
+   },
+   "date": 1152269690001
+  },
+  {
+   "type": "add",
+   "id": "fccb7aedc17f7849",
+   "item": {
+    "type": "markdown",
+    "id": "fccb7aedc17f7849",
+    "text": "## Not currently active"
+   },
+   "after": "b17ab5d28984ea0e",
+   "date": 1152647987000,
+   "author": "StarPilot",
+   "summary": "Not currently active"
+  },
+  {
+   "type": "add",
+   "id": "853114abcf5eaf43",
+   "item": {
+    "type": "markdown",
+    "id": "853114abcf5eaf43",
+    "text": "[[CanerOnoglu]] is not currently an active member of [[WikiWorld]]. However, as you can see, his old user page had sparked a debate on the nature of society."
+   },
+   "after": "fccb7aedc17f7849",
+   "date": 1152647987001
+  },
+  {
+   "type": "add",
+   "id": "4b5d4ae2a1c18c5c",
+   "item": {
+    "type": "markdown",
+    "id": "4b5d4ae2a1c18c5c",
+    "text": "--StarPilot 15:59, 11 July 2006 (EDT)"
+   },
+   "after": "853114abcf5eaf43",
+   "date": 1152647987002
+  }
+ ]
+}

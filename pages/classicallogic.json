@@ -1,0 +1,128 @@
+{
+ "title": "ClassicalLogic",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8c2827e13b1c6f41",
+   "text": "Classical, or Platonic logic is based on the law of the excluded middle.  A proposition may be true or false, there is no third alternative."
+  },
+  {
+   "type": "markdown",
+   "id": "cf454b4fe8f3241c",
+   "text": "This allows proof by induction, if a proposition is not true, than it must be false."
+  },
+  {
+   "type": "markdown",
+   "id": "18b3a1252f96ac88",
+   "text": "Godel's theorem, however, has shown that not all propositions are answerable.  No system of platonic logic can be both complete and consistent."
+  },
+  {
+   "type": "markdown",
+   "id": "ae8bd385f2afc175",
+   "text": "This countradicts the law of the excluded middle as it indroduces a third alternative, a proposition can be true, false or unaswerable.  And since we cannot have systems that are both complete and consistent, we have no hope of finding absolute truth using Platonic logic."
+  },
+  {
+   "type": "markdown",
+   "id": "8737114283b90d48",
+   "text": "The defeat of absolute truth has led science away from rationalism toward experimentalism.  This generally is good.  But has allowed modern philosophy to fail to deal with the ramifications of the failure of Platonic reasoning and incorporate them into the ScientificMethod.  This has resulted in the inability to distinguish objective results from pseudo science and turned science into a popularity contest."
+  },
+  {
+   "type": "markdown",
+   "id": "8f096f2cf27b983c",
+   "text": "Scientists must regain their role as crusaders for [[Truth]] by accepting the limitations of Platonic reasoning and restore objectivity to science by redefining truth relative to logical perspective."
+  },
+  {
+   "type": "markdown",
+   "id": "b0042b9badee23cf",
+   "text": "1. Any scientific statement must define the logical context or observational window.\n1. Any proof by induction must first prove decidability.\n1. The axioms of Platonic truth are arbitrary.  Alternative axioms regarding the nature of truth such as [[QuantumLogic]] must be considered equivalently.  We must discover, not dictate the nature of [[Truth]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ClassicalLogic",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8c2827e13b1c6f41",
+   "item": {
+    "type": "markdown",
+    "id": "8c2827e13b1c6f41",
+    "text": "Classical, or Platonic logic is based on the law of the excluded middle.  A proposition may be true or false, there is no third alternative."
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "cf454b4fe8f3241c",
+   "item": {
+    "type": "markdown",
+    "id": "cf454b4fe8f3241c",
+    "text": "This allows proof by induction, if a proposition is not true, than it must be false."
+   },
+   "after": "8c2827e13b1c6f41",
+   "date": 1151876421002
+  },
+  {
+   "type": "add",
+   "id": "18b3a1252f96ac88",
+   "item": {
+    "type": "markdown",
+    "id": "18b3a1252f96ac88",
+    "text": "Godel's theorem, however, has shown that not all propositions are answerable.  No system of platonic logic can be both complete and consistent."
+   },
+   "after": "cf454b4fe8f3241c",
+   "date": 1151876421003
+  },
+  {
+   "type": "add",
+   "id": "ae8bd385f2afc175",
+   "item": {
+    "type": "markdown",
+    "id": "ae8bd385f2afc175",
+    "text": "This countradicts the law of the excluded middle as it indroduces a third alternative, a proposition can be true, false or unaswerable.  And since we cannot have systems that are both complete and consistent, we have no hope of finding absolute truth using Platonic logic."
+   },
+   "after": "18b3a1252f96ac88",
+   "date": 1151876421004
+  },
+  {
+   "type": "add",
+   "id": "8737114283b90d48",
+   "item": {
+    "type": "markdown",
+    "id": "8737114283b90d48",
+    "text": "The defeat of absolute truth has led science away from rationalism toward experimentalism.  This generally is good.  But has allowed modern philosophy to fail to deal with the ramifications of the failure of Platonic reasoning and incorporate them into the ScientificMethod.  This has resulted in the inability to distinguish objective results from pseudo science and turned science into a popularity contest."
+   },
+   "after": "ae8bd385f2afc175",
+   "date": 1151876421005
+  },
+  {
+   "type": "add",
+   "id": "8f096f2cf27b983c",
+   "item": {
+    "type": "markdown",
+    "id": "8f096f2cf27b983c",
+    "text": "Scientists must regain their role as crusaders for [[Truth]] by accepting the limitations of Platonic reasoning and restore objectivity to science by redefining truth relative to logical perspective."
+   },
+   "after": "8737114283b90d48",
+   "date": 1151876421006
+  },
+  {
+   "type": "add",
+   "id": "b0042b9badee23cf",
+   "item": {
+    "type": "markdown",
+    "id": "b0042b9badee23cf",
+    "text": "1. Any scientific statement must define the logical context or observational window.\n1. Any proof by induction must first prove decidability.\n1. The axioms of Platonic truth are arbitrary.  Alternative axioms regarding the nature of truth such as [[QuantumLogic]] must be considered equivalently.  We must discover, not dictate the nature of [[Truth]]."
+   },
+   "after": "8f096f2cf27b983c",
+   "date": 1151876421007
+  }
+ ]
+}

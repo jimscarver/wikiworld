@@ -1,0 +1,32 @@
+{
+ "title": "InCrudiBull",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "768f3adaffe6bbf5",
+   "text": "[[InCrudiBull]] is who i am and who i was born as. i am very happy and excited to be a part of [[WikiWiki]] and i must personally thank the Whitescarvers for being such wonderfull Thanksgiving hosts, even though i'm not part of the family :)"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "InCrudiBull",
+    "story": []
+   },
+   "date": 1151876429000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "768f3adaffe6bbf5",
+   "item": {
+    "type": "markdown",
+    "id": "768f3adaffe6bbf5",
+    "text": "[[InCrudiBull]] is who i am and who i was born as. i am very happy and excited to be a part of [[WikiWiki]] and i must personally thank the Whitescarvers for being such wonderfull Thanksgiving hosts, even though i'm not part of the family :)"
+   },
+   "date": 1151876429001
+  }
+ ]
+}

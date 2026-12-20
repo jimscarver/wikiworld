@@ -1,0 +1,163 @@
+{
+ "title": "CategoryAnewGoProposedAct",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0e815be6ec1d413f",
+   "text": "A Category listing all the currently proposed [[AnewGoAct]]s."
+  },
+  {
+   "type": "markdown",
+   "id": "bc8864cce5b9b8e2",
+   "text": "The following pages are in this category: <br> <?plugin BackLinks page=Pagename noheader=1?>"
+  },
+  {
+   "type": "markdown",
+   "id": "ded2ff475f3b53d2",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "8bb8f82277dd6ed9",
+   "text": "[[CategoryCategory]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "CategoryAnewGoProposedAct",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0e815be6ec1d413f",
+   "item": {
+    "type": "markdown",
+    "id": "0e815be6ec1d413f",
+    "text": "A Category listing all the currently proposed [[AnewGoAct]]s."
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "c947a7a6469fac8c",
+   "item": {
+    "type": "markdown",
+    "id": "c947a7a6469fac8c",
+    "text": "The following pages are in this category: <?plugin BackLinks page<code>Pagename noheader</code>1?>"
+   },
+   "after": "0e815be6ec1d413f",
+   "date": 1151876421002
+  },
+  {
+   "type": "add",
+   "id": "77fe891ddfdf2b69",
+   "item": {
+    "type": "markdown",
+    "id": "77fe891ddfdf2b69",
+    "text": "---"
+   },
+   "after": "c947a7a6469fac8c",
+   "date": 1151876421003
+  },
+  {
+   "type": "add",
+   "id": "7be6eec9593785c3",
+   "item": {
+    "type": "markdown",
+    "id": "7be6eec9593785c3",
+    "text": "[[CategoryCategory]]"
+   },
+   "after": "77fe891ddfdf2b69",
+   "date": 1151876421004
+  },
+  {
+   "type": "edit",
+   "id": "c947a7a6469fac8c",
+   "item": {
+    "type": "markdown",
+    "id": "c947a7a6469fac8c",
+    "text": "The following pages are in this category: <br> <?plugin BackLinks page=Pagename noheader=1?>"
+   },
+   "date": 1153867363000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "0e815be6ec1d413f",
+   "item": {
+    "type": "markdown",
+    "id": "0e815be6ec1d413f",
+    "text": "This site is gay. Go to [http://wikipedia.org http://wikipedia.org] for the real site."
+   },
+   "date": 1160669405000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "c947a7a6469fac8c",
+   "date": 1160669405001
+  },
+  {
+   "type": "remove",
+   "id": "77fe891ddfdf2b69",
+   "date": 1160669405002
+  },
+  {
+   "type": "remove",
+   "id": "7be6eec9593785c3",
+   "date": 1160669405003
+  },
+  {
+   "type": "edit",
+   "id": "0e815be6ec1d413f",
+   "item": {
+    "type": "markdown",
+    "id": "0e815be6ec1d413f",
+    "text": "A Category listing all the currently proposed [[AnewGoAct]]s."
+   },
+   "date": 1160690460000,
+   "author": "JimScarver",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:StarPilot|StarPilot]]"
+  },
+  {
+   "type": "add",
+   "id": "bc8864cce5b9b8e2",
+   "item": {
+    "type": "markdown",
+    "id": "bc8864cce5b9b8e2",
+    "text": "The following pages are in this category: <br> <?plugin BackLinks page=Pagename noheader=1?>"
+   },
+   "after": "0e815be6ec1d413f",
+   "date": 1160690460001
+  },
+  {
+   "type": "add",
+   "id": "ded2ff475f3b53d2",
+   "item": {
+    "type": "markdown",
+    "id": "ded2ff475f3b53d2",
+    "text": "---"
+   },
+   "after": "bc8864cce5b9b8e2",
+   "date": 1160690460002
+  },
+  {
+   "type": "add",
+   "id": "8bb8f82277dd6ed9",
+   "item": {
+    "type": "markdown",
+    "id": "8bb8f82277dd6ed9",
+    "text": "[[CategoryCategory]]"
+   },
+   "after": "ded2ff475f3b53d2",
+   "date": 1160690460003
+  }
+ ]
+}

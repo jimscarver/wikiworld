@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WikiWorld</title>
+    <meta
+      name="description"
+      content="WikiWorld (2002–2020), Jim Whitescarver's community wiki, restored as a Federated Wiki with its full edit history."
+    />
+    <link rel="canonical" href="https://wikiworld.com/" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fcfbf7;
+        --fg: #1c1b18;
+        --muted: #5d5a52;
+        --rule: #d9d4c8;
+        --accent: #7a4a1f;
+        --card: #fffdf8;
+        --measure: 52rem;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #151513;
+          --fg: #f4f1e8;
+          --muted: #b9b4a8;
+          --rule: #3a3833;
+          --accent: #e0b07a;
+          --card: #1d1c19;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 1.06rem/1.7 Georgia, "Times New Roman", serif;
+      }
+      a { color: var(--accent); text-underline-offset: 0.15em; }
+      .skip {
+        position: absolute;
+        left: -999px;
+        top: 0;
+        background: var(--accent);
+        color: var(--bg);
+        padding: 0.6rem 1rem;
+        z-index: 10;
+      }
+      .skip:focus { left: 0.6rem; top: 0.6rem; }
+      .top {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+        padding: 1.1rem 1.4rem;
+        border-bottom: 1px solid var(--rule);
+        background: var(--card);
+      }
+      .brand {
+        font: 600 1.05rem/1.2 ui-sans-serif, system-ui, sans-serif;
+        letter-spacing: 0.02em;
+        text-decoration: none;
+        color: var(--fg);
+      }
+      .brand span { color: var(--accent); }
+      .top-links {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        font: 500 0.86rem/1.4 ui-sans-serif, system-ui, sans-serif;
+      }
+      .top-links a { color: var(--muted); text-decoration: none; }
+      .top-links a:hover { color: var(--accent); text-decoration: underline; }
+      .nav-toggle {
+        display: none;
+        font: 600 0.82rem/1.4 ui-sans-serif, system-ui, sans-serif;
+        background: transparent;
+        color: var(--accent);
+        border: 1px solid var(--rule);
+        padding: 0.35rem 0.65rem;
+        cursor: pointer;
+      }
+      .search {
+        margin: 0 0 1.4rem;
+        padding: 0 0 1.1rem;
+        border-bottom: 1px solid var(--rule);
+      }
+      .search label {
+        display: block;
+        margin: 0 0 0.4rem;
+        font: 600 0.72rem/1.3 ui-sans-serif, system-ui, sans-serif;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .search-box { position: relative; }
+      .search input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.55rem 2rem 0.55rem 0.65rem;
+        border: 1px solid var(--rule);
+        border-radius: 3px;
+        background: var(--card);
+        color: var(--fg);
+        font: 0.94rem/1.4 ui-sans-serif, system-ui, sans-serif;
+        outline: none;
+      }
+      .search input:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 18%, transparent);
+      }
+      .search input::-webkit-search-cancel-button { display: none; }
+      .search-clear {
+        position: absolute;
+        top: 50%;
+        right: 0.3rem;
+        transform: translateY(-50%);
+        border: 0;
+        background: transparent;
+        color: var(--muted);
+        font-size: 1.15rem;
+        line-height: 1;
+        padding: 0.2rem 0.35rem;
+        cursor: pointer;
+      }
+      .search-clear:hover { color: var(--fg); }
+      .search-status {
+        min-height: 1.1rem;
+        margin: 0.4rem 0 0;
+        color: var(--muted);
+        font: 0.78rem/1.4 ui-sans-serif, system-ui, sans-serif;
+      }
+      .search-results {
+        max-height: 55vh;
+        overflow: auto;
+        margin-top: 0.45rem;
+        border: 1px solid var(--rule);
+        border-radius: 3px;
+        background: var(--card);
+      }
+      .search-nav-empty {
+        margin: 0.4rem 0 0;
+        color: var(--muted);
+        font: 0.84rem/1.45 ui-sans-serif, system-ui, sans-serif;
+      }
+      .search-result {
+        display: block;
+        padding: 0.6rem 0.65rem;
+        border-bottom: 1px solid var(--rule);
+        text-decoration: none;
+        color: var(--fg);
+      }
+      .search-result:last-child { border-bottom: 0; }
+      .search-result:hover,
+      .search-result:focus {
+        background: color-mix(in srgb, var(--accent) 8%, var(--card));
+        outline: none;
+      }
+      .search-result-title {
+        display: block;
+        font: 600 0.9rem/1.3 ui-sans-serif, system-ui, sans-serif;
+      }
+      .search-result-group {
+        display: block;
+        margin-top: 0.12rem;
+        color: var(--muted);
+        font: 0.7rem/1.3 ui-sans-serif, system-ui, sans-serif;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .search-snippet {
+        display: block;
+        margin-top: 0.3rem;
+        color: var(--muted);
+        font: 0.82rem/1.45 ui-sans-serif, system-ui, sans-serif;
+      }
+      .search-snippet mark {
+        background: color-mix(in srgb, var(--accent) 22%, transparent);
+        color: var(--fg);
+        padding: 0 0.08em;
+      }
+      .shell {
+        display: grid;
+        grid-template-columns: 15.5rem minmax(0, 1fr);
+        gap: 0;
+        max-width: 78rem;
+        margin: 0 auto;
+      }
+      .side {
+        padding: 1.5rem 1.1rem 3rem 1.4rem;
+        border-right: 1px solid var(--rule);
+      }
+      .side section { margin: 0 0 1.4rem; }
+      .side h2 {
+        margin: 0 0 0.4rem;
+        font: 600 0.72rem/1.3 ui-sans-serif, system-ui, sans-serif;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .side ul { list-style: none; margin: 0; padding: 0; }
+      .side li { margin: 0.18rem 0; }
+      .side a {
+        display: block;
+        padding: 0.18rem 0.35rem;
+        border-radius: 3px;
+        color: var(--fg);
+        text-decoration: none;
+        font-size: 0.94rem;
+        line-height: 1.4;
+      }
+      .side a:hover { background: var(--card); color: var(--accent); }
+      .side a[aria-current="page"] {
+        background: var(--card);
+        color: var(--accent);
+        font-weight: 600;
+      }
+      .side-note {
+        margin-top: 1.8rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--rule);
+        color: var(--muted);
+        font-size: 0.84rem;
+        line-height: 1.5;
+      }
+      .side-note p { margin: 0 0 0.6rem; }
+      main {
+        min-width: 0;
+        padding: 1.5rem 2rem 4rem;
+        max-width: var(--measure);
+      }
+      .crumbs {
+        margin: 0 0 1.2rem;
+        font: 500 0.8rem/1.4 ui-sans-serif, system-ui, sans-serif;
+        color: var(--muted);
+      }
+      h1 {
+        margin: 0 0 1.4rem;
+        font-size: clamp(2rem, 5vw, 2.9rem);
+        line-height: 1.08;
+        font-weight: 600;
+      }
+      .article h2, .article h3, .article h4 {
+        margin: 2.4rem 0 0.6rem;
+        line-height: 1.25;
+        font-weight: 600;
+      }
+      .article h2 { font-size: 1.5rem; }
+      .article h3 { font-size: 1.28rem; }
+      .article p { margin: 0 0 1.05rem; }
+      .article ul, .article ol { margin: 0 0 1.2rem; padding-left: 1.35rem; }
+      .article li { margin: 0.4rem 0; }
+      .article blockquote {
+        margin: 1.4rem 0;
+        padding: 0.2rem 1rem;
+        border-left: 3px solid var(--accent);
+        color: var(--muted);
+      }
+      .article code {
+        font: 0.88em/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+        overflow-wrap: anywhere;
+      }
+      .article pre {
+        overflow-x: auto;
+        padding: 0.9rem 1rem;
+        background: var(--card);
+        border: 1px solid var(--rule);
+      }
+      .article hr { border: 0; border-top: 1px solid var(--rule); margin: 2.2rem 0; }
+      .wiki-figure { margin: 2rem 0; }
+      .wiki-figure img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid var(--rule);
+      }
+      .wiki-figure figcaption {
+        margin-top: 0.4rem;
+        color: var(--muted);
+        font: 0.84rem/1.4 ui-sans-serif, system-ui, sans-serif;
+      }
+      .page-foot {
+        margin-top: 3rem;
+        padding-top: 1.1rem;
+        border-top: 1px solid var(--rule);
+        color: var(--muted);
+        font: 0.86rem/1.55 ui-sans-serif, system-ui, sans-serif;
+      }
+      .page-foot p { margin: 0 0 0.5rem; }
+      .page-foot code { font-size: 0.86em; overflow-wrap: anywhere; }
+      .principle {
+        padding-left: 0.8rem;
+        border-left: 3px solid var(--accent);
+        color: var(--fg);
+        font-style: italic;
+      }
+      .issues a { font-weight: 600; }
+      .footer-links { font-size: 0.84rem; }
+      .anchor { font-size: 0.88rem; color: var(--fg); }
+      .anchor code { font-size: 0.84em; }
+      .error {
+        padding: 1rem 1.1rem;
+        border: 1px solid var(--rule);
+        border-left: 4px solid var(--accent);
+        background: var(--card);
+      }
+      @media (max-width: 860px) {
+        .shell { display: block; }
+        .side { border-right: 0; border-bottom: 1px solid var(--rule); padding: 0.8rem 1.4rem 1.2rem; }
+        .nav-toggle { display: inline-block; }
+        .side nav { display: none; }
+        body.nav-open .side nav { display: block; }
+        main { padding: 1.2rem 1.25rem 3rem; }
+      }
+      @media print {
+        .top, .side, .page-foot { display: none; }
+        .shell { display: block; }
+        main { max-width: none; padding: 0; }
+        body { background: #fff; color: #000; font-size: 11pt; }
+        a { color: #000; }
+      }
+      .article, #nav a, .search-results a { overflow-wrap: anywhere; }
+      .article .missing { color: var(--muted); }
+      .article .history { color: var(--muted); font-size: 0.86rem; margin-top: 2rem; }
+      .article table { border-collapse: collapse; margin: 1rem 0 1.4rem; font-size: 0.95rem; }
+      .article th, .article td { border: 1px solid var(--rule); padding: 0.35rem 0.55rem; vertical-align: top; }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="#/welcome-visitors">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Pages</button>
+        <a href="/view/">All pages</a>
+        <a href="#/homepage">HomePage</a>
+        <a href="https://jimscarver.com/">jimscarver.com</a>
+      </nav>
+    </header>
+    <div class="shell">
+      <aside class="side">
+        <form class="search" id="search-form" role="search">
+          <label for="search-input">Search pages</label>
+          <div class="search-box">
+            <input
+              id="search-input"
+              type="search"
+              name="q"
+              placeholder="Title or text…"
+              autocomplete="off"
+              spellcheck="false"
+              aria-controls="search-results"
+              aria-expanded="false"
+            />
+            <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>×</button>
+          </div>
+          <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+          <div class="search-results" id="search-results" hidden></div>
+        </form>
+        <nav id="nav" aria-label="Wiki pages"></nav>
+        <div class="side-note">
+          <p>WikiWorld, 2002–2020, as a static Federated Wiki. Each page keeps its edit history as its fedWiki journal.</p>
+          <p><a href="/system/sitemap.json">system/sitemap.json</a></p>
+        </div>
+      </aside>
+      <main id="main">
+        <p class="crumbs"><span>Wiki</span> / <span id="crumb">Reading…</span></p>
+        <h1 id="title">Reading…</h1>
+        <div id="article" class="article" aria-live="polite"></div>
+        <footer class="page-foot">
+          <p class="issues">
+            Page issue:
+            <a id="issue-add" href="https://github.com/jimscarver/wikiworld/issues/new">Add issue</a>
+            ·
+            <a id="issue-update" href="https://github.com/jimscarver/wikiworld/issues">Update issue</a>
+          </p>
+          <p class="footer-links">
+            <a id="view" href="/view/welcome-visitors/">Standard FedWiki view</a>
+            · <a id="json" href="/welcome-visitors.json">Page JSON</a>
+            · <a href="/view/">All pages</a>
+          </p>
+          <p>
+            Import the whole site in a quantum-os room:
+            <code>/wiki import-site https://wikiworld.com/system/sitemap.json</code>
+          </p>
+        </footer>
+      </main>
+    </div>
+    <script>
+      (() => {
+        const state = { sitemap: [], byTitle: new Map(), bySlug: new Map(), anchor: null, search: [], nav: null };
+        const $ = (s) => document.querySelector(s);
+
+        const esc = (s) =>
+          String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+        function renderNav(nav) {
+          state.nav = nav;
+          const groups = nav?.groups?.length
+            ? nav.groups
+            : [...new Set(state.sitemap.map((e) => e.group || "Pages"))].map((g) => ({
+                title: g,
+                slugs: state.sitemap.filter((e) => (e.group || "Pages") === g).map((e) => e.slug),
+              }));
+          $("#nav").innerHTML = groups
+            .map((g) => {
+              const items = g.slugs
+                .map((slug) => {
+                  const e = state.bySlug.get(slug);
+                  return e
+                    ? `<li><a href="#/${encodeURIComponent(slug)}" data-slug="${esc(slug)}">${esc(e.title)}</a></li>`
+                    : "";
+                })
+                .join("");
+              return `<section><h2>${esc(g.title)}</h2><ul>${items}</ul></section>`;
+            })
+            .join("");
+        }
+
+        const SEARCH_LIMIT = 12;
+
+        function searchSnippet(text, terms) {
+          const source = String(text || "").replace(/\s+/g, " ").trim();
+          if (!source) return "";
+          const lower = source.toLowerCase();
+          let hit = -1;
+          for (const term of terms) {
+            const at = lower.indexOf(term);
+            if (at >= 0 && (hit < 0 || at < hit)) hit = at;
+          }
+          let start = Math.max(0, hit >= 0 ? hit - 70 : 0);
+          let end = Math.min(source.length, start + 220);
+          if (start > 0) {
+            const space = source.indexOf(" ", start);
+            if (space >= 0 && space < start + 30) start = space + 1;
+          }
+          if (end < source.length) {
+            const space = source.lastIndexOf(" ", end);
+            if (space > start) end = space;
+          }
+          let snippet = source.slice(start, end).trim();
+          if (start > 0) snippet = `… ${snippet}`;
+          if (end < source.length) snippet = `${snippet} …`;
+          return snippet;
+        }
+
+        function searchMarked(text, terms) {
+          let html = esc(text);
+          for (const term of terms) {
+            const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            if (!escaped) continue;
+            html = html.replace(new RegExp(`(${escaped})`, "gi"), "<mark>$1</mark>");
+          }
+          return html;
+        }
+
+        function closeSearchResults() {
+          const results = $("#search-results");
+          const input = $("#search-input");
+          if (results) results.hidden = true;
+          if (input) input.setAttribute("aria-expanded", "false");
+        }
+
+        function renderSearchNav(hits, query) {
+          const nav = $("#nav");
+          if (!nav) return;
+          if (!query) {
+            renderNav(state.nav);
+            return;
+          }
+          if (!hits.length) {
+            nav.innerHTML = `<p class="search-nav-empty">No pages match “${esc(query)}”.</p>`;
+            return;
+          }
+          const items = hits
+            .map(
+              ({ page }) =>
+                `<li><a href="#/${encodeURIComponent(page.slug)}" data-slug="${esc(page.slug)}">${esc(page.title)}</a></li>`,
+            )
+            .join("");
+          nav.innerHTML = `<section class="search-matches"><h2>Matches</h2><ul>${items}</ul></section>`;
+        }
+
+        function renderSearch() {
+          const input = $("#search-input");
+          const results = $("#search-results");
+          const status = $("#search-status");
+          const clear = $("#search-clear");
+          if (!input || !results || !status || !clear) return;
+          const query = input.value.trim();
+          clear.hidden = !query;
+          if (!query) {
+            results.innerHTML = "";
+            results.hidden = true;
+            status.textContent = "";
+            input.setAttribute("aria-expanded", "false");
+            renderSearchNav([], "");
+            return;
+          }
+          const terms = query.toLowerCase().split(/\s+/).filter(Boolean).slice(0, 8);
+          const hits = [];
+          for (const page of state.search) {
+            const title = String(page.title || "");
+            const synopsis = String(page.synopsis || "");
+            const body = String(page.text || "");
+            const haystack = `${title} ${synopsis} ${body}`.toLowerCase();
+            if (!terms.every((term) => haystack.includes(term))) continue;
+            let score = 0;
+            for (const term of terms) {
+              if (title.toLowerCase().includes(term)) score += 20;
+              else if (synopsis.toLowerCase().includes(term)) score += 8;
+              else score += 1;
+            }
+            hits.push({ page, score, snippet: searchSnippet(body || synopsis, terms) });
+          }
+          hits.sort((a, b) => b.score - a.score || a.page.title.localeCompare(b.page.title));
+          renderSearchNav(hits, query);
+          const shown = hits.slice(0, SEARCH_LIMIT);
+          if (!shown.length) {
+            results.innerHTML = "";
+            results.hidden = true;
+            status.textContent = `No pages match “${query}”.`;
+            input.setAttribute("aria-expanded", "false");
+            return;
+          }
+          status.textContent = `${hits.length} page${hits.length === 1 ? "" : "s"} for “${query}”`;
+          results.innerHTML = shown
+            .map(
+              ({ page, snippet }) =>
+                `<a class="search-result" href="#/${encodeURIComponent(page.slug)}" data-search-slug="${esc(page.slug)}">` +
+                `<span class="search-result-title">${searchMarked(page.title, terms)}</span>` +
+                `<span class="search-result-group">${esc(page.group || "Page")}</span>` +
+                `<span class="search-snippet">${searchMarked(snippet || page.synopsis || "", terms)}</span>` +
+                `</a>`,
+            )
+            .join("");
+          results.hidden = false;
+          input.setAttribute("aria-expanded", "true");
+        }
+
+        function bindSearch() {
+          const form = $("#search-form");
+          const input = $("#search-input");
+          const results = $("#search-results");
+          const clear = $("#search-clear");
+          if (!form || !input || !results || !clear) return;
+          input.addEventListener("input", renderSearch);
+          input.addEventListener("search", renderSearch);
+          input.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+              input.value = "";
+              renderSearch();
+              input.blur();
+            } else if (event.key === "ArrowDown") {
+              const first = results.querySelector("a[data-search-slug]");
+              if (first) {
+                event.preventDefault();
+                first.focus();
+              }
+            } else if (event.key === "Enter") {
+              event.preventDefault();
+              renderSearch();
+            }
+          });
+          clear.addEventListener("click", () => {
+            input.value = "";
+            renderSearch();
+            input.focus();
+          });
+          form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            renderSearch();
+          });
+          results.addEventListener("click", (event) => {
+            if (event.target.closest("a[data-search-slug]")) closeSearchResults();
+          });
+          results.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+              input.focus();
+              input.value = "";
+              renderSearch();
+            }
+          });
+        }
+
+        function currentSlug() {
+          const m = location.hash.match(/^#\/(.+)$/);
+          return m ? decodeURIComponent(m[1]) : "welcome-visitors";
+        }
+
+        function renderAnchor(entry) {
+          const line = $("#anchor");
+          if (!line) return;
+          const a = state.anchor;
+          if (!a) {
+            line.textContent = "No on-chain anchor is published yet.";
+            return;
+          }
+          const page = a.pages?.[entry.slug];
+          if (!page) {
+            line.innerHTML = `This page is not in the current <a href="/anchors/">on-chain anchor</a>.`;
+            return;
+          }
+          const block = a.blockNumber ?? "pending";
+          const short = esc(String(a.deployId || "").slice(0, 18)) + "…";
+          line.innerHTML =
+            `Anchored on ${esc(a.chain || "rholo")} at block ${esc(block)} · ` +
+            `deploy <code>${short}</code> · <a href="/anchors/">verify</a>`;
+        }
+
+        async function route() {
+          const slug = currentSlug();
+          const entry = state.bySlug.get(slug) || state.sitemap[0];
+          if (!entry) {
+            $("#title").textContent = "No pages yet";
+            $("#article").innerHTML = '<p class="error">The sitemap is empty. Run <code>tools/build_site.py</code>.</p>';
+            return;
+          }
+          if (location.hash !== `#/${entry.slug}`) history.replaceState(null, "", `#/${entry.slug}`);
+          document.title = `${entry.title} — WikiWorld`;
+          $("#title").textContent = entry.title;
+          $("#crumb").textContent = entry.title;
+          renderAnchor(entry);
+          const encoded = encodeURIComponent(entry.slug);
+          const viewUrl = `https://wikiworld.com/view/${encoded}/`;
+          const jsonUrl = `https://wikiworld.com/${encoded}.json`;
+          $("#json").href = `/${encoded}.json`;
+          $("#view").href = `/view/${encoded}/`;
+          document.querySelector('link[rel="canonical"]').href = viewUrl;
+          const issueTitle = `Wiki: ${entry.title}`;
+          const issueBody = `Page: ${entry.title}\nView: ${viewUrl}\nJSON: ${jsonUrl}\n\nWhat should change?\n`;
+          $("#issue-add").href =
+            `https://github.com/jimscarver/wikiworld/issues/new?title=` +
+            encodeURIComponent(issueTitle) +
+            `&body=` +
+            encodeURIComponent(issueBody);
+          $("#issue-update").href =
+            `https://github.com/jimscarver/wikiworld/issues?q=` +
+            encodeURIComponent(`is:issue "${entry.title}"`);
+          $("#article").innerHTML = "<p>Reading…</p>";
+          document.querySelectorAll("#nav a[data-slug]").forEach((a) => {
+            if (a.dataset.slug === entry.slug) a.setAttribute("aria-current", "page");
+            else a.removeAttribute("aria-current");
+          });
+          try {
+            const res = await fetch(`/wiki/render/${encodeURIComponent(entry.slug)}.html`, { cache: "no-cache" });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            $("#article").innerHTML = await res.text();
+          } catch (e) {
+            $("#article").innerHTML = `<div class="error"><p>Could not read <code>${esc(entry.slug)}.json</code>: ${esc(e.message)}.</p><p><a href="/${encodeURIComponent(entry.slug)}.json">Open the JSON directly</a>.</p></div>`;
+          }
+          document.body.classList.remove("nav-open");
+          document.querySelector(".nav-toggle")?.setAttribute("aria-expanded", "false");
+          window.scrollTo(0, 0);
+        }
+
+        async function boot() {
+          const [sitemap, nav, anchor, searchIndex] = await Promise.all([
+            fetch("/system/sitemap.json", { cache: "no-cache" }).then((r) => {
+              if (!r.ok) throw new Error(`sitemap HTTP ${r.status}`);
+              return r.json();
+            }),
+            fetch("/wiki/nav.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+            Promise.resolve(null),
+            fetch("/wiki/search.json", { cache: "no-cache" })
+              .then((r) => (r.ok ? r.json() : []))
+              .catch(() => []),
+          ]);
+          state.sitemap = sitemap;
+          state.anchor = anchor;
+          state.bySlug = new Map(sitemap.map((e) => [e.slug, e]));
+          state.byTitle = new Map(sitemap.map((e) => [e.title, e.slug]));
+          state.search = Array.isArray(searchIndex) && searchIndex.length
+            ? searchIndex
+            : sitemap.map((e) => ({ ...e, group: e.group || "Page", text: "" }));
+          renderNav(nav);
+          bindSearch();
+          renderSearch();
+          document.querySelector(".nav-toggle")?.addEventListener("click", (e) => {
+            const open = document.body.classList.toggle("nav-open");
+            e.currentTarget.setAttribute("aria-expanded", String(open));
+          });
+          window.addEventListener("hashchange", route);
+          route();
+        }
+
+        boot().catch((e) => {
+          $("#title").textContent = "The wiki could not load";
+          $("#article").innerHTML = `<div class="error"><p>${esc(e.message)}</p><p>Check <a href="/system/sitemap.json">system/sitemap.json</a>.</p></div>`;
+        });
+      })();
+    </script>
+  </body>
+</html>

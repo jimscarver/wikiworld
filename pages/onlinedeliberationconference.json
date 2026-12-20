@@ -1,0 +1,272 @@
+{
+ "title": "OnlineDeliberationConference",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "29e4d619382da896",
+   "text": "I think this conference will be of interest to all [[AnewGo]] folks -- amongst all the conference go-ers, how many groups will be able to say, \"**'** IS online deliberation====\". I'll be there. If enough of us go, we should think about submitting a workshop proposal."
+  },
+  {
+   "type": "markdown",
+   "id": "167298647ae6d09d",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "d7cda8bd1dcb1f5d",
+   "text": "-- [[BayleShanks]]"
+  },
+  {
+   "type": "markdown",
+   "id": "cb33a8f03085ffb5",
+   "text": "=== 2nd Conference on Online Deliberation: Design, Research, and Practice"
+  },
+  {
+   "type": "markdown",
+   "id": "83670d225f177fc7",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "cedd595c93d5289b",
+   "text": "=== (DIAC 2005)"
+  },
+  {
+   "type": "markdown",
+   "id": "8b177ae781cebe81",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "45285dc643f31c74",
+   "text": "==== May 20-22, Stanford University, California"
+  },
+  {
+   "type": "markdown",
+   "id": "519c29f4ae6900a8",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "575641a0809525bb",
+   "text": "[http://www.online-deliberation.net http://www.online-deliberation.net]"
+  },
+  {
+   "type": "markdown",
+   "id": "a4248775b41db325",
+   "text": "Here, \"deliberation\" means reasoned discussion or formal debate. See [http://www.online-deliberation.net/conf2005/overview.php http://www.online-deliberation.net/conf2005/overview.php]  on the conference website for a more in-depth exposition on exactly which topics are on-topic."
+  },
+  {
+   "type": "markdown",
+   "id": "2f68c4e3519fee2f",
+   "text": "They are soliciting submissions of papers, demo proposals, and workshop proposals until March 15."
+  },
+  {
+   "type": "markdown",
+   "id": "b3ac5ddf2906fbdb",
+   "text": "This conference is a follow-up to \"Developing and Using Online Tools for Deliberative Democracy\", a two-day seminar which was held at Carnegie Mellon University in June, 2003. Here's three people's notes from the 2003 conference: [http://rescomp.stanford.edu/~bshanks/cmu.pl/StartingPoint http://rescomp.stanford.edu/~bshanks/cmu.pl/StartingPoint] . The flavor at that conference was academic/sociological and also e-democracy/activist. Although \"democracy\" is not in the title of this year's conference, I expect that the organizers will be most interested in projects and research related to:"
+  },
+  {
+   "type": "markdown",
+   "id": "8675a4e19e2f5b65",
+   "text": "- enhancing democracy,\n- discussing politics, or\n- assisting civil society groups to get more organized."
+  },
+  {
+   "type": "markdown",
+   "id": "f0ce91deec8a2a7f",
+   "text": "A maximum of 300 people will be allowed to attend the conference. So register now===="
+  },
+  {
+   "type": "markdown",
+   "id": "fe7472a386483c26",
+   "text": "## =="
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "OnlineDeliberationConference",
+    "story": []
+   },
+   "date": 1151876436000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "29e4d619382da896",
+   "item": {
+    "type": "markdown",
+    "id": "29e4d619382da896",
+    "text": "I think this conference will be of interest to all [[AnewGo]] folks -- amongst all the conference go-ers, how many groups will be able to say, \"**'** IS online deliberation====\". I'll be there. If enough of us go, we should think about submitting a workshop proposal."
+   },
+   "date": 1151876436001
+  },
+  {
+   "type": "add",
+   "id": "167298647ae6d09d",
+   "item": {
+    "type": "markdown",
+    "id": "167298647ae6d09d",
+    "text": "## =="
+   },
+   "after": "29e4d619382da896",
+   "date": 1151876436002
+  },
+  {
+   "type": "add",
+   "id": "d7cda8bd1dcb1f5d",
+   "item": {
+    "type": "markdown",
+    "id": "d7cda8bd1dcb1f5d",
+    "text": "-- [[BayleShanks]]"
+   },
+   "after": "167298647ae6d09d",
+   "date": 1151876436003
+  },
+  {
+   "type": "add",
+   "id": "cb33a8f03085ffb5",
+   "item": {
+    "type": "markdown",
+    "id": "cb33a8f03085ffb5",
+    "text": "=== 2nd Conference on Online Deliberation: Design, Research, and Practice"
+   },
+   "after": "d7cda8bd1dcb1f5d",
+   "date": 1151876436004
+  },
+  {
+   "type": "add",
+   "id": "83670d225f177fc7",
+   "item": {
+    "type": "markdown",
+    "id": "83670d225f177fc7",
+    "text": "## ="
+   },
+   "after": "cb33a8f03085ffb5",
+   "date": 1151876436005
+  },
+  {
+   "type": "add",
+   "id": "cedd595c93d5289b",
+   "item": {
+    "type": "markdown",
+    "id": "cedd595c93d5289b",
+    "text": "=== (DIAC 2005)"
+   },
+   "after": "83670d225f177fc7",
+   "date": 1151876436006
+  },
+  {
+   "type": "add",
+   "id": "8b177ae781cebe81",
+   "item": {
+    "type": "markdown",
+    "id": "8b177ae781cebe81",
+    "text": "## ="
+   },
+   "after": "cedd595c93d5289b",
+   "date": 1151876436007
+  },
+  {
+   "type": "add",
+   "id": "45285dc643f31c74",
+   "item": {
+    "type": "markdown",
+    "id": "45285dc643f31c74",
+    "text": "==== May 20-22, Stanford University, California"
+   },
+   "after": "8b177ae781cebe81",
+   "date": 1151876436008
+  },
+  {
+   "type": "add",
+   "id": "519c29f4ae6900a8",
+   "item": {
+    "type": "markdown",
+    "id": "519c29f4ae6900a8",
+    "text": "## =="
+   },
+   "after": "45285dc643f31c74",
+   "date": 1151876436009
+  },
+  {
+   "type": "add",
+   "id": "575641a0809525bb",
+   "item": {
+    "type": "markdown",
+    "id": "575641a0809525bb",
+    "text": "[http://www.online-deliberation.net http://www.online-deliberation.net]"
+   },
+   "after": "519c29f4ae6900a8",
+   "date": 1151876436010
+  },
+  {
+   "type": "add",
+   "id": "a4248775b41db325",
+   "item": {
+    "type": "markdown",
+    "id": "a4248775b41db325",
+    "text": "Here, \"deliberation\" means reasoned discussion or formal debate. See [http://www.online-deliberation.net/conf2005/overview.php http://www.online-deliberation.net/conf2005/overview.php]  on the conference website for a more in-depth exposition on exactly which topics are on-topic."
+   },
+   "after": "575641a0809525bb",
+   "date": 1151876436011
+  },
+  {
+   "type": "add",
+   "id": "2f68c4e3519fee2f",
+   "item": {
+    "type": "markdown",
+    "id": "2f68c4e3519fee2f",
+    "text": "They are soliciting submissions of papers, demo proposals, and workshop proposals until March 15."
+   },
+   "after": "a4248775b41db325",
+   "date": 1151876436012
+  },
+  {
+   "type": "add",
+   "id": "b3ac5ddf2906fbdb",
+   "item": {
+    "type": "markdown",
+    "id": "b3ac5ddf2906fbdb",
+    "text": "This conference is a follow-up to \"Developing and Using Online Tools for Deliberative Democracy\", a two-day seminar which was held at Carnegie Mellon University in June, 2003. Here's three people's notes from the 2003 conference: [http://rescomp.stanford.edu/~bshanks/cmu.pl/StartingPoint http://rescomp.stanford.edu/~bshanks/cmu.pl/StartingPoint] . The flavor at that conference was academic/sociological and also e-democracy/activist. Although \"democracy\" is not in the title of this year's conference, I expect that the organizers will be most interested in projects and research related to:"
+   },
+   "after": "2f68c4e3519fee2f",
+   "date": 1151876436013
+  },
+  {
+   "type": "add",
+   "id": "8675a4e19e2f5b65",
+   "item": {
+    "type": "markdown",
+    "id": "8675a4e19e2f5b65",
+    "text": "- enhancing democracy,\n- discussing politics, or\n- assisting civil society groups to get more organized."
+   },
+   "after": "b3ac5ddf2906fbdb",
+   "date": 1151876436014
+  },
+  {
+   "type": "add",
+   "id": "f0ce91deec8a2a7f",
+   "item": {
+    "type": "markdown",
+    "id": "f0ce91deec8a2a7f",
+    "text": "A maximum of 300 people will be allowed to attend the conference. So register now===="
+   },
+   "after": "8675a4e19e2f5b65",
+   "date": 1151876436015
+  },
+  {
+   "type": "add",
+   "id": "fe7472a386483c26",
+   "item": {
+    "type": "markdown",
+    "id": "fe7472a386483c26",
+    "text": "## =="
+   },
+   "after": "f0ce91deec8a2a7f",
+   "date": 1151876436016
+  }
+ ]
+}

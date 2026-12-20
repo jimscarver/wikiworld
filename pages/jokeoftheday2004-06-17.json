@@ -1,0 +1,432 @@
+{
+ "title": "JokeOfTheDay.2004-06-17",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "aba6c68928624de6",
+   "text": "[[JokeOfTheDay]]"
+  },
+  {
+   "type": "markdown",
+   "id": "249dbc7c24f467f7",
+   "text": "HOW TO SPEAK ABOUT WOMEN AND BE POLITICALLY CORRECT: (new 2004 version)"
+  },
+  {
+   "type": "markdown",
+   "id": "8ca4cdfd96ec7d4d",
+   "text": "1. She is not a BABE or a CHICK - She is a BREASTED AMERICAN."
+  },
+  {
+   "type": "markdown",
+   "id": "2992119a1bf80891",
+   "text": "2. She is not a SCREAMER or MOANER - She is VOCALLY APPRECIATIVE."
+  },
+  {
+   "type": "markdown",
+   "id": "965a7f3c92f50156",
+   "text": "3. She is not EASY - She is HORIZONTALLY ACCESSIBLE."
+  },
+  {
+   "type": "markdown",
+   "id": "371654cd395866ef",
+   "text": "4. She is not DUMB - She is a DETOUR OFF THE INFORMATION SUPERHIGHWAY."
+  },
+  {
+   "type": "markdown",
+   "id": "21beb723e9be421d",
+   "text": "5. She has not BEEN AROUND - She is a PREVIOUSLY ENJOYED COMPANION."
+  },
+  {
+   "type": "markdown",
+   "id": "d8ed5f6b78258ef8",
+   "text": "6. She is not an AIRHEAD - She is REALITY IMPAIRED."
+  },
+  {
+   "type": "markdown",
+   "id": "0a242203d7f81cd3",
+   "text": "7. She does not get DRUNK or TIPSY - She gets CHEMICALLY INCONVENIENCED."
+  },
+  {
+   "type": "markdown",
+   "id": "11180105f5e003d6",
+   "text": "8. She does not have BREAST IMPLANTS - She is MEDICALLY ENHANCED."
+  },
+  {
+   "type": "markdown",
+   "id": "467447a656169bee",
+   "text": "9. She does not NAG YOU - She becomes VERBALLY REPETITIVE."
+  },
+  {
+   "type": "markdown",
+   "id": "027458b3172b1062",
+   "text": "10.She is not a SLUT - She is SEXUALLY EXTROVERTED."
+  },
+  {
+   "type": "markdown",
+   "id": "2649f9525d6cc0ee",
+   "text": "11.She does not have MAJOR LEAGUE HOOTERS - She is PECTORALLY SUPERIOR."
+  },
+  {
+   "type": "markdown",
+   "id": "7c9761c24997d948",
+   "text": "12. She is not a TWO-BIT WHORE - She is a LOW COST PROVIDER."
+  },
+  {
+   "type": "markdown",
+   "id": "49bcc534961fe387",
+   "text": "HOW TO SPEAK ABOUT MEN AND BE POLITICALLY CORRECT:"
+  },
+  {
+   "type": "markdown",
+   "id": "ddd1c99085ea755e",
+   "text": "1. He does not have a BEER GUT - He has developed a LIQUID GRAIN STORAGE FACILITY."
+  },
+  {
+   "type": "markdown",
+   "id": "91f86b0aa1dbef16",
+   "text": "2. He is not a BAD DANCER - He is OVERLY CAUCASIAN."
+  },
+  {
+   "type": "markdown",
+   "id": "7ccedf36a52b8d2e",
+   "text": "3. He does not GET LOST ALL THE TIME - He INVESTIGATES ALTERNATIVE DESTINATIONS."
+  },
+  {
+   "type": "markdown",
+   "id": "58c72a92942917b5",
+   "text": "4. He is not BALDING - He is in FOLLICLE REGRESSION."
+  },
+  {
+   "type": "markdown",
+   "id": "a2e22df2feeeed88",
+   "text": "5. He is not a CRADLE ROBBER - He prefers GENERATIONALLY DIFFERENTIAL RELATIONSHIPS"
+  },
+  {
+   "type": "markdown",
+   "id": "49c1dd75fc9b2eff",
+   "text": "6. He does not get FALLING-DOWN DRUNK -He becomes ACCIDENTALLY HORIZONTAL."
+  },
+  {
+   "type": "markdown",
+   "id": "d3ef5bc7040e85d7",
+   "text": "7. He does not act like a TOTAL ASS - He develops a case of RECTAL-CRANIAL INVERSION."
+  },
+  {
+   "type": "markdown",
+   "id": "a7e9e68c343c8cdc",
+   "text": "8. He is not a MALE CHAUVINIST PIG - He has SWINE EMPATHY."
+  },
+  {
+   "type": "markdown",
+   "id": "617d6239a0fc6c66",
+   "text": "9. He is not afraid of COMMITMENT - He is MONOGAMOUSLY CHALLENGED"
+  },
+  {
+   "type": "markdown",
+   "id": "5def4bbc57699eb9",
+   "text": "10. He is not HORNY - He is SEXUALLY FOCUSED."
+  },
+  {
+   "type": "markdown",
+   "id": "e66d42ffdc4791b7",
+   "text": "11. It's not his crack you see hanging out of his pants....It is MALE CLEAVAGE"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JokeOfTheDay.2004-06-17",
+    "story": []
+   },
+   "date": 1151876432000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "aba6c68928624de6",
+   "item": {
+    "type": "markdown",
+    "id": "aba6c68928624de6",
+    "text": "[[JokeOfTheDay]]"
+   },
+   "date": 1151876432001
+  },
+  {
+   "type": "add",
+   "id": "249dbc7c24f467f7",
+   "item": {
+    "type": "markdown",
+    "id": "249dbc7c24f467f7",
+    "text": "HOW TO SPEAK ABOUT WOMEN AND BE POLITICALLY CORRECT: (new 2004 version)"
+   },
+   "after": "aba6c68928624de6",
+   "date": 1151876432002
+  },
+  {
+   "type": "add",
+   "id": "8ca4cdfd96ec7d4d",
+   "item": {
+    "type": "markdown",
+    "id": "8ca4cdfd96ec7d4d",
+    "text": "1. She is not a BABE or a CHICK - She is a BREASTED AMERICAN."
+   },
+   "after": "249dbc7c24f467f7",
+   "date": 1151876432003
+  },
+  {
+   "type": "add",
+   "id": "2992119a1bf80891",
+   "item": {
+    "type": "markdown",
+    "id": "2992119a1bf80891",
+    "text": "2. She is not a SCREAMER or MOANER - She is VOCALLY APPRECIATIVE."
+   },
+   "after": "8ca4cdfd96ec7d4d",
+   "date": 1151876432004
+  },
+  {
+   "type": "add",
+   "id": "965a7f3c92f50156",
+   "item": {
+    "type": "markdown",
+    "id": "965a7f3c92f50156",
+    "text": "3. She is not EASY - She is HORIZONTALLY ACCESSIBLE."
+   },
+   "after": "2992119a1bf80891",
+   "date": 1151876432005
+  },
+  {
+   "type": "add",
+   "id": "371654cd395866ef",
+   "item": {
+    "type": "markdown",
+    "id": "371654cd395866ef",
+    "text": "4. She is not DUMB - She is a DETOUR OFF THE INFORMATION SUPERHIGHWAY."
+   },
+   "after": "965a7f3c92f50156",
+   "date": 1151876432006
+  },
+  {
+   "type": "add",
+   "id": "21beb723e9be421d",
+   "item": {
+    "type": "markdown",
+    "id": "21beb723e9be421d",
+    "text": "5. She has not BEEN AROUND - She is a PREVIOUSLY ENJOYED COMPANION."
+   },
+   "after": "371654cd395866ef",
+   "date": 1151876432007
+  },
+  {
+   "type": "add",
+   "id": "d8ed5f6b78258ef8",
+   "item": {
+    "type": "markdown",
+    "id": "d8ed5f6b78258ef8",
+    "text": "6. She is not an AIRHEAD - She is REALITY IMPAIRED."
+   },
+   "after": "21beb723e9be421d",
+   "date": 1151876432008
+  },
+  {
+   "type": "add",
+   "id": "0a242203d7f81cd3",
+   "item": {
+    "type": "markdown",
+    "id": "0a242203d7f81cd3",
+    "text": "7. She does not get DRUNK or TIPSY - She gets CHEMICALLY INCONVENIENCED."
+   },
+   "after": "d8ed5f6b78258ef8",
+   "date": 1151876432009
+  },
+  {
+   "type": "add",
+   "id": "11180105f5e003d6",
+   "item": {
+    "type": "markdown",
+    "id": "11180105f5e003d6",
+    "text": "8. She does not have BREAST IMPLANTS - She is MEDICALLY ENHANCED."
+   },
+   "after": "0a242203d7f81cd3",
+   "date": 1151876432010
+  },
+  {
+   "type": "add",
+   "id": "467447a656169bee",
+   "item": {
+    "type": "markdown",
+    "id": "467447a656169bee",
+    "text": "9. She does not NAG YOU - She becomes VERBALLY REPETITIVE."
+   },
+   "after": "11180105f5e003d6",
+   "date": 1151876432011
+  },
+  {
+   "type": "add",
+   "id": "027458b3172b1062",
+   "item": {
+    "type": "markdown",
+    "id": "027458b3172b1062",
+    "text": "10.She is not a SLUT - She is SEXUALLY EXTROVERTED."
+   },
+   "after": "467447a656169bee",
+   "date": 1151876432012
+  },
+  {
+   "type": "add",
+   "id": "2649f9525d6cc0ee",
+   "item": {
+    "type": "markdown",
+    "id": "2649f9525d6cc0ee",
+    "text": "11.She does not have MAJOR LEAGUE HOOTERS - She is PECTORALLY SUPERIOR."
+   },
+   "after": "027458b3172b1062",
+   "date": 1151876432013
+  },
+  {
+   "type": "add",
+   "id": "7c9761c24997d948",
+   "item": {
+    "type": "markdown",
+    "id": "7c9761c24997d948",
+    "text": "12. She is not a TWO-BIT WHORE - She is a LOW COST PROVIDER."
+   },
+   "after": "2649f9525d6cc0ee",
+   "date": 1151876432014
+  },
+  {
+   "type": "add",
+   "id": "49bcc534961fe387",
+   "item": {
+    "type": "markdown",
+    "id": "49bcc534961fe387",
+    "text": "HOW TO SPEAK ABOUT MEN AND BE POLITICALLY CORRECT:"
+   },
+   "after": "7c9761c24997d948",
+   "date": 1151876432015
+  },
+  {
+   "type": "add",
+   "id": "ddd1c99085ea755e",
+   "item": {
+    "type": "markdown",
+    "id": "ddd1c99085ea755e",
+    "text": "1. He does not have a BEER GUT - He has developed a LIQUID GRAIN STORAGE FACILITY."
+   },
+   "after": "49bcc534961fe387",
+   "date": 1151876432016
+  },
+  {
+   "type": "add",
+   "id": "91f86b0aa1dbef16",
+   "item": {
+    "type": "markdown",
+    "id": "91f86b0aa1dbef16",
+    "text": "2. He is not a BAD DANCER - He is OVERLY CAUCASIAN."
+   },
+   "after": "ddd1c99085ea755e",
+   "date": 1151876432017
+  },
+  {
+   "type": "add",
+   "id": "7ccedf36a52b8d2e",
+   "item": {
+    "type": "markdown",
+    "id": "7ccedf36a52b8d2e",
+    "text": "3. He does not GET LOST ALL THE TIME - He INVESTIGATES ALTERNATIVE DESTINATIONS."
+   },
+   "after": "91f86b0aa1dbef16",
+   "date": 1151876432018
+  },
+  {
+   "type": "add",
+   "id": "58c72a92942917b5",
+   "item": {
+    "type": "markdown",
+    "id": "58c72a92942917b5",
+    "text": "4. He is not BALDING - He is in FOLLICLE REGRESSION."
+   },
+   "after": "7ccedf36a52b8d2e",
+   "date": 1151876432019
+  },
+  {
+   "type": "add",
+   "id": "a2e22df2feeeed88",
+   "item": {
+    "type": "markdown",
+    "id": "a2e22df2feeeed88",
+    "text": "5. He is not a CRADLE ROBBER - He prefers GENERATIONALLY DIFFERENTIAL RELATIONSHIPS"
+   },
+   "after": "58c72a92942917b5",
+   "date": 1151876432020
+  },
+  {
+   "type": "add",
+   "id": "49c1dd75fc9b2eff",
+   "item": {
+    "type": "markdown",
+    "id": "49c1dd75fc9b2eff",
+    "text": "6. He does not get FALLING-DOWN DRUNK -He becomes ACCIDENTALLY HORIZONTAL."
+   },
+   "after": "a2e22df2feeeed88",
+   "date": 1151876432021
+  },
+  {
+   "type": "add",
+   "id": "d3ef5bc7040e85d7",
+   "item": {
+    "type": "markdown",
+    "id": "d3ef5bc7040e85d7",
+    "text": "7. He does not act like a TOTAL ASS - He develops a case of RECTAL-CRANIAL INVERSION."
+   },
+   "after": "49c1dd75fc9b2eff",
+   "date": 1151876432022
+  },
+  {
+   "type": "add",
+   "id": "a7e9e68c343c8cdc",
+   "item": {
+    "type": "markdown",
+    "id": "a7e9e68c343c8cdc",
+    "text": "8. He is not a MALE CHAUVINIST PIG - He has SWINE EMPATHY."
+   },
+   "after": "d3ef5bc7040e85d7",
+   "date": 1151876432023
+  },
+  {
+   "type": "add",
+   "id": "617d6239a0fc6c66",
+   "item": {
+    "type": "markdown",
+    "id": "617d6239a0fc6c66",
+    "text": "9. He is not afraid of COMMITMENT - He is MONOGAMOUSLY CHALLENGED"
+   },
+   "after": "a7e9e68c343c8cdc",
+   "date": 1151876432024
+  },
+  {
+   "type": "add",
+   "id": "5def4bbc57699eb9",
+   "item": {
+    "type": "markdown",
+    "id": "5def4bbc57699eb9",
+    "text": "10. He is not HORNY - He is SEXUALLY FOCUSED."
+   },
+   "after": "617d6239a0fc6c66",
+   "date": 1151876432025
+  },
+  {
+   "type": "add",
+   "id": "e66d42ffdc4791b7",
+   "item": {
+    "type": "markdown",
+    "id": "e66d42ffdc4791b7",
+    "text": "11. It's not his crack you see hanging out of his pants....It is MALE CLEAVAGE"
+   },
+   "after": "5def4bbc57699eb9",
+   "date": 1151876432026
+  }
+ ]
+}

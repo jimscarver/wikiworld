@@ -1,0 +1,440 @@
+{
+ "title": "JohnScarver",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "80e1d37a3226baf0",
+   "text": "[[StopSpamNow]] -Peace at last with new spam filters."
+  },
+  {
+   "type": "markdown",
+   "id": "63c3c66b2016074d",
+   "text": "WirelessNow -Wires are obsolete."
+  },
+  {
+   "type": "markdown",
+   "id": "54379b442d9559fd",
+   "text": "HumaneInterfaceRevolution -Key boards and Monitors are obsolete."
+  },
+  {
+   "type": "markdown",
+   "id": "32c51cf27839d13f",
+   "text": "CollectiveConscious -Dose not exist, but it really does, and you cant prove it by its own logic, because the proof hides recursively."
+  },
+  {
+   "type": "markdown",
+   "id": "b70976fab0f2c721",
+   "text": "[[RecursiveReasoning]] - The solutions lie with in the problems properties of creation. How was the problem created in the first place. Well maybe there never was a problem."
+  },
+  {
+   "type": "markdown",
+   "id": "65a348f2d8149d4a",
+   "text": "[[TheLogicIsWrong]] - Why do we live in such ill-logic."
+  },
+  {
+   "type": "markdown",
+   "id": "b219a5fd49f492fd",
+   "text": "My \"Free\" Ware"
+  },
+  {
+   "type": "markdown",
+   "id": "35fca746a546146a",
+   "text": "The cannot live without freeware. *These have saved my ass.*"
+  },
+  {
+   "type": "markdown",
+   "id": "28a9529724a0e6be",
+   "text": "> * ZoneAlarm - [http://www.zonelabs.com/ http://www.zonelabs.com/]  \n> * Sypbot search and destroy - [http://www.safer-networking.org/ http://www.safer-networking.org/] - not so stable on W2k but it works.  \n> * AntiVir 6 - [http://www.free-av.com/ http://www.free-av.com/] - anti virus that is free free free.  \n> * Odi's DOS tools for long file names [http://www.odi.ch/prog/lfn/index.php http://www.odi.ch/prog/lfn/index.php]  "
+  },
+  {
+   "type": "markdown",
+   "id": "e46b6bf2139472ac",
+   "text": "The very cool and free"
+  },
+  {
+   "type": "markdown",
+   "id": "35db47c7c2ddb8cc",
+   "text": "> * cutePDF - www.acrosoftware.com - a PDF writer that uses and includes ghostscript Acrobat readable.  \n> * Irfanview - www.irfanview.com - Has command line switches. It can hide in batch mode.  "
+  },
+  {
+   "type": "markdown",
+   "id": "587846beed93137a",
+   "text": "Other sites that can save your ass."
+  },
+  {
+   "type": "code",
+   "id": "3eb56edad66abf6a",
+   "text": "   * www.bootdisk.com\n   * www.startdisk.com\n   * www.nu2.nu"
+  },
+  {
+   "type": "markdown",
+   "id": "08634ddee039d898",
+   "text": "Also, don't forget www.simtel.com but it throws popups at you now."
+  },
+  {
+   "type": "markdown",
+   "id": "38281854ef29b0e8",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "ae994d591bb7c4d4",
+   "text": "In [[DiscussCandidatesMore]] you said it extremely well. Thanks.  I stopped the spam on [[XanthusInc]] tonight.  Awesome...."
+  },
+  {
+   "type": "markdown",
+   "id": "ff89f98df2d5b9b6",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "3cd66d6ba3c2ee33",
+   "text": "HowToBecomePresident - Tell every one what they want to hear."
+  },
+  {
+   "type": "markdown",
+   "id": "e80677fb17030187",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "effb8f49242b9ed3",
+   "text": "[[MailVsEmail]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "JohnScarver",
+    "story": []
+   },
+   "date": 1151876431000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "80e1d37a3226baf0",
+   "item": {
+    "type": "markdown",
+    "id": "80e1d37a3226baf0",
+    "text": "[[StopSpamNow]] -Peace at last with new spam filters."
+   },
+   "date": 1151876431001
+  },
+  {
+   "type": "add",
+   "id": "63c3c66b2016074d",
+   "item": {
+    "type": "markdown",
+    "id": "63c3c66b2016074d",
+    "text": "WirelessNow? -Wires are obsolete."
+   },
+   "after": "80e1d37a3226baf0",
+   "date": 1151876431002
+  },
+  {
+   "type": "add",
+   "id": "54379b442d9559fd",
+   "item": {
+    "type": "markdown",
+    "id": "54379b442d9559fd",
+    "text": "HumaneInterfaceRevolution? -Key boards and Monitors are obsolete."
+   },
+   "after": "63c3c66b2016074d",
+   "date": 1151876431003
+  },
+  {
+   "type": "add",
+   "id": "32c51cf27839d13f",
+   "item": {
+    "type": "markdown",
+    "id": "32c51cf27839d13f",
+    "text": "CollectiveConscious? -Dose not exist, but it really does, and you cant prove it by its own logic, because the proof hides recursively."
+   },
+   "after": "54379b442d9559fd",
+   "date": 1151876431004
+  },
+  {
+   "type": "add",
+   "id": "b70976fab0f2c721",
+   "item": {
+    "type": "markdown",
+    "id": "b70976fab0f2c721",
+    "text": "[[RecursiveReasoning]] - The solutions lie with in the problems properties of creation. How was the problem created in the first place. Well maybe there never was a problem."
+   },
+   "after": "32c51cf27839d13f",
+   "date": 1151876431005
+  },
+  {
+   "type": "add",
+   "id": "65a348f2d8149d4a",
+   "item": {
+    "type": "markdown",
+    "id": "65a348f2d8149d4a",
+    "text": "[[TheLogicIsWrong]] - Why do we live in such ill-logic."
+   },
+   "after": "b70976fab0f2c721",
+   "date": 1151876431006
+  },
+  {
+   "type": "add",
+   "id": "b219a5fd49f492fd",
+   "item": {
+    "type": "markdown",
+    "id": "b219a5fd49f492fd",
+    "text": "My \"Free\" Ware"
+   },
+   "after": "65a348f2d8149d4a",
+   "date": 1151876431007
+  },
+  {
+   "type": "add",
+   "id": "35fca746a546146a",
+   "item": {
+    "type": "markdown",
+    "id": "35fca746a546146a",
+    "text": "The cannot live without freeware==== These have saved my ass."
+   },
+   "after": "b219a5fd49f492fd",
+   "date": 1151876431008
+  },
+  {
+   "type": "add",
+   "id": "28a9529724a0e6be",
+   "item": {
+    "type": "markdown",
+    "id": "28a9529724a0e6be",
+    "text": "## =="
+   },
+   "after": "35fca746a546146a",
+   "date": 1151876431009
+  },
+  {
+   "type": "add",
+   "id": "e46b6bf2139472ac",
+   "item": {
+    "type": "markdown",
+    "id": "e46b6bf2139472ac",
+    "text": "> * ZoneAlarm? - www.zonelabs.com  \n> * Sypbot search and destroy - www.safer-networking.org - not so stable on W2k but it works.  \n> * AntiVir? 6 - www.free-av.com - anti virus that is free free free.  \n> * Odi's DOS tools for long file names www.odi.ch/prog/lfn/index.php  "
+   },
+   "after": "28a9529724a0e6be",
+   "date": 1151876431010
+  },
+  {
+   "type": "add",
+   "id": "7d30200b3528e267",
+   "item": {
+    "type": "markdown",
+    "id": "7d30200b3528e267",
+    "text": "The very cool and free===="
+   },
+   "after": "e46b6bf2139472ac",
+   "date": 1151876431011
+  },
+  {
+   "type": "add",
+   "id": "348173e9b9dacdee",
+   "item": {
+    "type": "markdown",
+    "id": "348173e9b9dacdee",
+    "text": "## =="
+   },
+   "after": "7d30200b3528e267",
+   "date": 1151876431012
+  },
+  {
+   "type": "add",
+   "id": "35db47c7c2ddb8cc",
+   "item": {
+    "type": "markdown",
+    "id": "35db47c7c2ddb8cc",
+    "text": "> * cutePDF - www.acrosoftware.com - a PDF writer that uses and includes ghostscript Acrobat readable.  \n> * Irfanview - www.irfanview.com - Has command line switches. It can hide in batch mode.  "
+   },
+   "after": "348173e9b9dacdee",
+   "date": 1151876431013
+  },
+  {
+   "type": "add",
+   "id": "587846beed93137a",
+   "item": {
+    "type": "markdown",
+    "id": "587846beed93137a",
+    "text": "Other sites that can save your ass."
+   },
+   "after": "35db47c7c2ddb8cc",
+   "date": 1151876431014
+  },
+  {
+   "type": "add",
+   "id": "3eb56edad66abf6a",
+   "item": {
+    "type": "code",
+    "id": "3eb56edad66abf6a",
+    "text": "   * www.bootdisk.com\n   * www.startdisk.com\n   * www.nu2.nu"
+   },
+   "after": "587846beed93137a",
+   "date": 1151876431015
+  },
+  {
+   "type": "add",
+   "id": "08634ddee039d898",
+   "item": {
+    "type": "markdown",
+    "id": "08634ddee039d898",
+    "text": "Also, don't forget www.simtel.com but it throws popups at you now."
+   },
+   "after": "3eb56edad66abf6a",
+   "date": 1151876431016
+  },
+  {
+   "type": "add",
+   "id": "38281854ef29b0e8",
+   "item": {
+    "type": "markdown",
+    "id": "38281854ef29b0e8",
+    "text": "---"
+   },
+   "after": "08634ddee039d898",
+   "date": 1151876431017
+  },
+  {
+   "type": "add",
+   "id": "ae994d591bb7c4d4",
+   "item": {
+    "type": "markdown",
+    "id": "ae994d591bb7c4d4",
+    "text": "In [[DiscussCandidatesMore]] you said it extreemely well/  Thanks.  I stopped the spam on [[XanthusInc]] tonight.  Awesome...."
+   },
+   "after": "38281854ef29b0e8",
+   "date": 1151876431018
+  },
+  {
+   "type": "add",
+   "id": "ff89f98df2d5b9b6",
+   "item": {
+    "type": "markdown",
+    "id": "ff89f98df2d5b9b6",
+    "text": "---"
+   },
+   "after": "ae994d591bb7c4d4",
+   "date": 1151876431019
+  },
+  {
+   "type": "add",
+   "id": "3cd66d6ba3c2ee33",
+   "item": {
+    "type": "markdown",
+    "id": "3cd66d6ba3c2ee33",
+    "text": "HowToBecomePresident - Tell every one what they want to hear."
+   },
+   "after": "ff89f98df2d5b9b6",
+   "date": 1151876431020
+  },
+  {
+   "type": "add",
+   "id": "e80677fb17030187",
+   "item": {
+    "type": "markdown",
+    "id": "e80677fb17030187",
+    "text": "---"
+   },
+   "after": "3cd66d6ba3c2ee33",
+   "date": 1151876431021
+  },
+  {
+   "type": "add",
+   "id": "effb8f49242b9ed3",
+   "item": {
+    "type": "markdown",
+    "id": "effb8f49242b9ed3",
+    "text": "[[MailVsEmail]]"
+   },
+   "after": "e80677fb17030187",
+   "date": 1151876431022
+  },
+  {
+   "type": "edit",
+   "id": "63c3c66b2016074d",
+   "item": {
+    "type": "markdown",
+    "id": "63c3c66b2016074d",
+    "text": "WirelessNow -Wires are obsolete."
+   },
+   "date": 1152126606000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "54379b442d9559fd",
+   "item": {
+    "type": "markdown",
+    "id": "54379b442d9559fd",
+    "text": "HumaneInterfaceRevolution -Key boards and Monitors are obsolete."
+   },
+   "date": 1152126606001
+  },
+  {
+   "type": "edit",
+   "id": "32c51cf27839d13f",
+   "item": {
+    "type": "markdown",
+    "id": "32c51cf27839d13f",
+    "text": "CollectiveConscious -Dose not exist, but it really does, and you cant prove it by its own logic, because the proof hides recursively."
+   },
+   "date": 1152126606002
+  },
+  {
+   "type": "edit",
+   "id": "35fca746a546146a",
+   "item": {
+    "type": "markdown",
+    "id": "35fca746a546146a",
+    "text": "The cannot live without freeware. *These have saved my ass.*"
+   },
+   "date": 1152126606003
+  },
+  {
+   "type": "edit",
+   "id": "28a9529724a0e6be",
+   "item": {
+    "type": "markdown",
+    "id": "28a9529724a0e6be",
+    "text": "> * ZoneAlarm - [http://www.zonelabs.com/ http://www.zonelabs.com/]  \n> * Sypbot search and destroy - [http://www.safer-networking.org/ http://www.safer-networking.org/] - not so stable on W2k but it works.  \n> * AntiVir 6 - [http://www.free-av.com/ http://www.free-av.com/] - anti virus that is free free free.  \n> * Odi's DOS tools for long file names [http://www.odi.ch/prog/lfn/index.php http://www.odi.ch/prog/lfn/index.php]  "
+   },
+   "date": 1152126606004
+  },
+  {
+   "type": "edit",
+   "id": "e46b6bf2139472ac",
+   "item": {
+    "type": "markdown",
+    "id": "e46b6bf2139472ac",
+    "text": "The very cool and free"
+   },
+   "date": 1152126606005
+  },
+  {
+   "type": "remove",
+   "id": "7d30200b3528e267",
+   "date": 1152126606006
+  },
+  {
+   "type": "remove",
+   "id": "348173e9b9dacdee",
+   "date": 1152126606007
+  },
+  {
+   "type": "edit",
+   "id": "ae994d591bb7c4d4",
+   "item": {
+    "type": "markdown",
+    "id": "ae994d591bb7c4d4",
+    "text": "In [[DiscussCandidatesMore]] you said it extremely well. Thanks.  I stopped the spam on [[XanthusInc]] tonight.  Awesome...."
+   },
+   "date": 1152126606008
+  }
+ ]
+}

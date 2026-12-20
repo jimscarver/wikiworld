@@ -1,0 +1,288 @@
+{
+ "title": "SpamBlock",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "15eb2f2e581cccc8",
+   "text": "Spam Block is part one of an all out war against spam.  Each day I have been collecting over 8000 spam messages received by [[XanthusInc]] computers and dynamically blocked about 1500 individual IP addresses which they came from."
+  },
+  {
+   "type": "markdown",
+   "id": "c73baf3b6025289d",
+   "text": "\"Spam my once, shame on you====  Spam me twice, shame on me!"
+  },
+  {
+   "type": "markdown",
+   "id": "6d977780fa271c20",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "177d9755bab41174",
+   "text": "In 6 days I identified 9068 IP addresses sending spam and blocked them all.  I also blocked the 214 IP groups which sent us spam from 3 or more addressees, this is over 50,000 more IP address blocked."
+  },
+  {
+   "type": "markdown",
+   "id": "d2f2467eab9b434b",
+   "text": "Are you in a spammer group?  If we receive spam from 3 out of 256 of your internet protocol group, we block the group."
+  },
+  {
+   "type": "markdown",
+   "id": "35e4e613c690b012",
+   "text": "If anti-spam policies are not enforsed in your IP group, three strikes you're out===="
+  },
+  {
+   "type": "markdown",
+   "id": "9e9f8e3f37d746fb",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "5ee391fe895d6f0c",
+   "text": "Now after a month, I have processed over 176,000 spams from about 50,000 unique IP addresses.  I am blocking over 2,000 groups and 20,000 individual IP addresses blocking a total of more than 500,000 internet addresses."
+  },
+  {
+   "type": "markdown",
+   "id": "6f79e2e5cd776b4b",
+   "text": "I created a facility on Xanthus.Net where any email user can save messages in an IMAP folder called [[SpamBlock]] and within minutes the sending host will be blocked.  This benefits ALL the users on Xanthus.Net and anyone taking advantage of our blacklist to reduce spam.  Please be careful that only emails you are certain are spam are saved in your [[SpamBlock]] folder.  If you are receiving email forwarded from a different email account, not on Xanthus.Net, do not save spams to that account in [[SpamBlock]] or you will block your email forwarding."
+  },
+  {
+   "type": "markdown",
+   "id": "eaf994ed8a95df43",
+   "text": "For detailed spam incident information see [http://Xanthus.Net/spam.cgi http://Xanthus.Net/spam.cgi]"
+  },
+  {
+   "type": "markdown",
+   "id": "5c4f77076e376ea1",
+   "text": "The next phase of my anti-spam crusade is to automatically report offending IP addresses to their internet service providers.  ISP's hate to be blocked, most have anti-spam policies.  Reporting the spammers immediately will help reputable ISPs police their networks.  Those who are not reputable can remain blocked."
+  },
+  {
+   "type": "markdown",
+   "id": "f9a4cecf93b12e40",
+   "text": "Some legitimate users may get blocked due to the zero tolerance for spam policy when spammers use legitimate internet providers.  To minimize this we will forgive IP addressees and groups after one week for the first offense."
+  },
+  {
+   "type": "markdown",
+   "id": "3b17fad7cf292d0d",
+   "text": "If any Xanthus customer gets a complaint that email is not reaching us from a valid source please send us their IP address.  If you cannot email a Xanthus hosted domain use the ‘contact us’ form at [http://xanthus.net http://xanthus.net] . To verify you have been blocked or if you do not know your IP address you can find out at [http://Xanthus.Net/spam.cgi http://Xanthus.Net/spam.cgi] as well."
+  },
+  {
+   "type": "markdown",
+   "id": "5eebc3851c85bda1",
+   "text": "If you are blocked and are not a spammer, it may be that you are infected with an email worm that makes your computer a tranmitter of of spam and worms.  You can check with [http://housecall.trendmicro.com/ http://housecall.trendmicro.com/] to see if you are infected and then get the cleaner you need from [http://securityresponse.symantec.com/avcenter/tools.list.html http://securityresponse.symantec.com/avcenter/tools.list.html]"
+  },
+  {
+   "type": "markdown",
+   "id": "3d5879e8400f1d35",
+   "text": "If you are not infected then it may be a neighbor or other user of your internet provider who just happened to use the same IP address.  It is against the policy of most internet providers to send spam.  We can help your internet provider locate the offenders."
+  },
+  {
+   "type": "markdown",
+   "id": "b90a4f4bd292f1a5",
+   "text": "--JimScarver"
+  },
+  {
+   "type": "markdown",
+   "id": "a31143653154ae7a",
+   "text": "See [[StopSpamNow]], [[BoycottSpam]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SpamBlock",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "15eb2f2e581cccc8",
+   "item": {
+    "type": "markdown",
+    "id": "15eb2f2e581cccc8",
+    "text": "Spam Block is part one of an all out war against spam.  Each day I have been collecting over 8000 spam messages received by [[XanthusInc]] computers and dynamically blocked about 1500 individual IP addresses which they came from."
+   },
+   "date": 1151876441001
+  },
+  {
+   "type": "add",
+   "id": "c73baf3b6025289d",
+   "item": {
+    "type": "markdown",
+    "id": "c73baf3b6025289d",
+    "text": "\"Spam my once, shame on you====  Spam me twice, shame on me!"
+   },
+   "after": "15eb2f2e581cccc8",
+   "date": 1151876441002
+  },
+  {
+   "type": "add",
+   "id": "6d977780fa271c20",
+   "item": {
+    "type": "markdown",
+    "id": "6d977780fa271c20",
+    "text": "## =="
+   },
+   "after": "c73baf3b6025289d",
+   "date": 1151876441003
+  },
+  {
+   "type": "add",
+   "id": "177d9755bab41174",
+   "item": {
+    "type": "markdown",
+    "id": "177d9755bab41174",
+    "text": "In 6 days I identified 9068 IP addresses sending spam and blocked them all.  I also blocked the 214 IP groups which sent us spam from 3 or more addressees, this is over 50,000 more IP address blocked."
+   },
+   "after": "6d977780fa271c20",
+   "date": 1151876441004
+  },
+  {
+   "type": "add",
+   "id": "d2f2467eab9b434b",
+   "item": {
+    "type": "markdown",
+    "id": "d2f2467eab9b434b",
+    "text": "Are you in a spammer group?  If we receive spam from 3 out of 256 of your internet protocol group, we block the group."
+   },
+   "after": "177d9755bab41174",
+   "date": 1151876441005
+  },
+  {
+   "type": "add",
+   "id": "35e4e613c690b012",
+   "item": {
+    "type": "markdown",
+    "id": "35e4e613c690b012",
+    "text": "If anti-spam policies are not enforsed in your IP group, three strikes you're out===="
+   },
+   "after": "d2f2467eab9b434b",
+   "date": 1151876441006
+  },
+  {
+   "type": "add",
+   "id": "9e9f8e3f37d746fb",
+   "item": {
+    "type": "markdown",
+    "id": "9e9f8e3f37d746fb",
+    "text": "## =="
+   },
+   "after": "35e4e613c690b012",
+   "date": 1151876441007
+  },
+  {
+   "type": "add",
+   "id": "5ee391fe895d6f0c",
+   "item": {
+    "type": "markdown",
+    "id": "5ee391fe895d6f0c",
+    "text": "Now after a month, I have processed over 176,000 spams from about 50,000 unique IP addresses.  I am blocking over 2,000 groups and 20,000 individual IP addresses blocking a total of more than 500,000 internet addresses."
+   },
+   "after": "9e9f8e3f37d746fb",
+   "date": 1151876441008
+  },
+  {
+   "type": "add",
+   "id": "6f79e2e5cd776b4b",
+   "item": {
+    "type": "markdown",
+    "id": "6f79e2e5cd776b4b",
+    "text": "I created a facility on Xanthus.Net where any email user can save messages in an IMAP folder called [[SpamBlock]] and within minutes the sending host will be blocked.  This benefits ALL the users on Xanthus.Net and anyone taking advantage of our blacklist to reduce spam.  Please be careful that only emails you are certain are spam are saved in your [[SpamBlock]] folder.  If you are receiving email forwarded from a different email account, not on Xanthus.Net, do not save spams to that account in [[SpamBlock]] or you will block your email forwarding."
+   },
+   "after": "5ee391fe895d6f0c",
+   "date": 1151876441009
+  },
+  {
+   "type": "add",
+   "id": "eaf994ed8a95df43",
+   "item": {
+    "type": "markdown",
+    "id": "eaf994ed8a95df43",
+    "text": "For detailed spam incident information see [http://Xanthus.Net/spam.cgi http://Xanthus.Net/spam.cgi]"
+   },
+   "after": "6f79e2e5cd776b4b",
+   "date": 1151876441010
+  },
+  {
+   "type": "add",
+   "id": "5c4f77076e376ea1",
+   "item": {
+    "type": "markdown",
+    "id": "5c4f77076e376ea1",
+    "text": "The next phase of my anti-spam crusade is to automatically report offending IP addresses to their internet service providers.  ISP's hate to be blocked, most have anti-spam policies.  Reporting the spammers immediately will help reputable ISPs police their networks.  Those who are not reputable can remain blocked."
+   },
+   "after": "eaf994ed8a95df43",
+   "date": 1151876441011
+  },
+  {
+   "type": "add",
+   "id": "f9a4cecf93b12e40",
+   "item": {
+    "type": "markdown",
+    "id": "f9a4cecf93b12e40",
+    "text": "Some legitimate users may get blocked due to the zero tolerance for spam policy when spammers use legitimate internet providers.  To minimize this we will forgive IP addressees and groups after one week for the first offense."
+   },
+   "after": "5c4f77076e376ea1",
+   "date": 1151876441012
+  },
+  {
+   "type": "add",
+   "id": "3b17fad7cf292d0d",
+   "item": {
+    "type": "markdown",
+    "id": "3b17fad7cf292d0d",
+    "text": "If any Xanthus customer gets a complaint that email is not reaching us from a valid source please send us their IP address.  If you cannot email a Xanthus hosted domain use the ‘contact us’ form at [http://xanthus.net http://xanthus.net] . To verify you have been blocked or if you do not know your IP address you can find out at [http://Xanthus.Net/spam.cgi http://Xanthus.Net/spam.cgi] as well."
+   },
+   "after": "f9a4cecf93b12e40",
+   "date": 1151876441013
+  },
+  {
+   "type": "add",
+   "id": "5eebc3851c85bda1",
+   "item": {
+    "type": "markdown",
+    "id": "5eebc3851c85bda1",
+    "text": "If you are blocked and are not a spammer, it may be that you are infected with an email worm that makes your computer a tranmitter of of spam and worms.  You can check with [http://housecall.trendmicro.com/ http://housecall.trendmicro.com/] to see if you are infected and then get the cleaner you need from [http://securityresponse.symantec.com/avcenter/tools.list.html http://securityresponse.symantec.com/avcenter/tools.list.html]"
+   },
+   "after": "3b17fad7cf292d0d",
+   "date": 1151876441014
+  },
+  {
+   "type": "add",
+   "id": "3d5879e8400f1d35",
+   "item": {
+    "type": "markdown",
+    "id": "3d5879e8400f1d35",
+    "text": "If you are not infected then it may be a neighbor or other user of your internet provider who just happened to use the same IP address.  It is against the policy of most internet providers to send spam.  We can help your internet provider locate the offenders."
+   },
+   "after": "5eebc3851c85bda1",
+   "date": 1151876441015
+  },
+  {
+   "type": "add",
+   "id": "b90a4f4bd292f1a5",
+   "item": {
+    "type": "markdown",
+    "id": "b90a4f4bd292f1a5",
+    "text": "--JimScarver"
+   },
+   "after": "3d5879e8400f1d35",
+   "date": 1151876441016
+  },
+  {
+   "type": "add",
+   "id": "a31143653154ae7a",
+   "item": {
+    "type": "markdown",
+    "id": "a31143653154ae7a",
+    "text": "See [[StopSpamNow]], [[BoycottSpam]]"
+   },
+   "after": "b90a4f4bd292f1a5",
+   "date": 1151876441017
+  }
+ ]
+}

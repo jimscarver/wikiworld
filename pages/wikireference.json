@@ -1,0 +1,144 @@
+{
+ "title": "WikiReference",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "4d2691f701e1af58",
+   "text": "Wiki references include * WikiWords - page names * URLs - e.g. [http://xanthus.net/nuke/payform.php?paytype=xan http://xanthus.net/nuke/payform.php?paytype=xan] :) * bracketed link page name or URL * tuples with a display, or anchor value, virticle bar and link"
+  },
+  {
+   "type": "markdown",
+   "id": "0ed47878c193282b",
+   "text": "In [[ObjectWiki]] WE are connecting information objects with link classification in triplets"
+  },
+  {
+   "type": "markdown",
+   "id": "baf871f5791fdeee",
+   "text": "- a beginning bracket [\n- a anchor expression\n- a vertical bar ||\n- a link address\n- a vertical bar ||\n- link parameters\n- end bracket ]"
+  },
+  {
+   "type": "markdown",
+   "id": "296757af5894b43b",
+   "text": "In class definitions we can omit the exterior brackets for readability and end with a period."
+  },
+  {
+   "type": "markdown",
+   "id": "e077c85b6c635341",
+   "text": "attrLabel: link context and display information || object address query information || link attributes."
+  },
+  {
+   "type": "markdown",
+   "id": "36395322f86f8dd0",
+   "text": "All [[ObjectWiki]] statements are in effect references to the desired atrribute or effect."
+  },
+  {
+   "type": "markdown",
+   "id": "e7cfe27ac54d2eea",
+   "text": "Attributes are set in the link context, the page/object being addressed, the objects inherited class attributres, and the link attributes from the usage."
+  },
+  {
+   "type": "markdown",
+   "id": "fe67bc613841de58",
+   "text": "Pages and atributes on pages as well as links in [[ObjectWiki]] are equivalent to object instances.  Link state is persistant for as long as it is addressable in some NameContext."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiReference",
+    "story": []
+   },
+   "date": 1151876447000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "4d2691f701e1af58",
+   "item": {
+    "type": "markdown",
+    "id": "4d2691f701e1af58",
+    "text": "Wiki references include * WikiWords - page names * URLs - e.g. [http://xanthus.net/nuke/payform.php?paytype=xan http://xanthus.net/nuke/payform.php?paytype=xan] :) * bracketed link page name or URL * tuples with a display, or anchor value, virticle bar and link"
+   },
+   "date": 1151876447001
+  },
+  {
+   "type": "add",
+   "id": "0ed47878c193282b",
+   "item": {
+    "type": "markdown",
+    "id": "0ed47878c193282b",
+    "text": "In [[ObjectWiki]] WE are connecting information objects with link classification in triplets"
+   },
+   "after": "4d2691f701e1af58",
+   "date": 1151876447002
+  },
+  {
+   "type": "add",
+   "id": "baf871f5791fdeee",
+   "item": {
+    "type": "markdown",
+    "id": "baf871f5791fdeee",
+    "text": "- a beginning bracket [\n- a anchor expression\n- a vertical bar ||\n- a link address\n- a vertical bar ||\n- link parameters\n- end bracket ]"
+   },
+   "after": "0ed47878c193282b",
+   "date": 1151876447003
+  },
+  {
+   "type": "add",
+   "id": "296757af5894b43b",
+   "item": {
+    "type": "markdown",
+    "id": "296757af5894b43b",
+    "text": "In class definitions we can omit the exterior brackets for readability and end with a period."
+   },
+   "after": "baf871f5791fdeee",
+   "date": 1151876447004
+  },
+  {
+   "type": "add",
+   "id": "e077c85b6c635341",
+   "item": {
+    "type": "markdown",
+    "id": "e077c85b6c635341",
+    "text": "attrLabel: link context and display information || object address query information || link attributes."
+   },
+   "after": "296757af5894b43b",
+   "date": 1151876447005
+  },
+  {
+   "type": "add",
+   "id": "36395322f86f8dd0",
+   "item": {
+    "type": "markdown",
+    "id": "36395322f86f8dd0",
+    "text": "All [[ObjectWiki]] statements are in effect references to the desired atrribute or effect."
+   },
+   "after": "e077c85b6c635341",
+   "date": 1151876447006
+  },
+  {
+   "type": "add",
+   "id": "e7cfe27ac54d2eea",
+   "item": {
+    "type": "markdown",
+    "id": "e7cfe27ac54d2eea",
+    "text": "Attributes are set in the link context, the page/object being addressed, the objects inherited class attributres, and the link attributes from the usage."
+   },
+   "after": "36395322f86f8dd0",
+   "date": 1151876447007
+  },
+  {
+   "type": "add",
+   "id": "fe67bc613841de58",
+   "item": {
+    "type": "markdown",
+    "id": "fe67bc613841de58",
+    "text": "Pages and atributes on pages as well as links in [[ObjectWiki]] are equivalent to object instances.  Link state is persistant for as long as it is addressable in some NameContext."
+   },
+   "after": "e7cfe27ac54d2eea",
+   "date": 1151876447008
+  }
+ ]
+}

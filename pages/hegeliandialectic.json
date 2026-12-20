@@ -1,0 +1,48 @@
+{
+ "title": "HegelianDialectic",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9ef3dbb75fd519dd",
+   "text": "Synthesis in the Hegelian Dialectic is the process whereby we have to go to a higher level and transcend the polarities. It was Hegel's view that all things unfold in a continuing evolutionary process whereby each idea or quality (the thesis) inevitably brings forth its opposite (the antithesis). From that interaction, a third state emerges in which the opposites are integrated, overcome, and fulfilled in a richer and higher synthesis. This synthesis then becomes the basis for another dialectical process of opposition and synthesis. Hegel believed that the creative stress of opposing positions was essential for developing higher states of consciousness. In the moment of synthesis, the opposites are both preserved and transcended, negated and fulfilled."
+  },
+  {
+   "type": "markdown",
+   "id": "51cf0e0f018fbc3b",
+   "text": "Source:  Spiritual Politics by Corinne McLaughlin and Gordon Davidson, (Ballantine Books, New York, 1994) as quoted at [http://www.womensgroup.org/998NEWLT.html http://www.womensgroup.org/998NEWLT.html]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "HegelianDialectic",
+    "story": []
+   },
+   "date": 1151876428000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "9ef3dbb75fd519dd",
+   "item": {
+    "type": "markdown",
+    "id": "9ef3dbb75fd519dd",
+    "text": "Synthesis in the Hegelian Dialectic is the process whereby we have to go to a higher level and transcend the polarities. It was Hegel's view that all things unfold in a continuing evolutionary process whereby each idea or quality (the thesis) inevitably brings forth its opposite (the antithesis). From that interaction, a third state emerges in which the opposites are integrated, overcome, and fulfilled in a richer and higher synthesis. This synthesis then becomes the basis for another dialectical process of opposition and synthesis. Hegel believed that the creative stress of opposing positions was essential for developing higher states of consciousness. In the moment of synthesis, the opposites are both preserved and transcended, negated and fulfilled."
+   },
+   "date": 1151876428001
+  },
+  {
+   "type": "add",
+   "id": "51cf0e0f018fbc3b",
+   "item": {
+    "type": "markdown",
+    "id": "51cf0e0f018fbc3b",
+    "text": "Source:  Spiritual Politics by Corinne McLaughlin and Gordon Davidson, (Ballantine Books, New York, 1994) as quoted at [http://www.womensgroup.org/998NEWLT.html http://www.womensgroup.org/998NEWLT.html]"
+   },
+   "after": "9ef3dbb75fd519dd",
+   "date": 1151876428002
+  }
+ ]
+}

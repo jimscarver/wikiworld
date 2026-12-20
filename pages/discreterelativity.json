@@ -1,0 +1,756 @@
+{
+ "title": "DiscreteRelativity",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "57aaf55658ee2f67",
+   "text": "#### Spacetime metrics, the shape of spacetime."
+  },
+  {
+   "type": "markdown",
+   "id": "552713bba1555d7e",
+   "text": "Basically the spacetime metrics allow the calculation of distances in a coordinate system.  They tell us about the \"shape\" of the space."
+  },
+  {
+   "type": "markdown",
+   "id": "e233d83460e2a5e9",
+   "text": "In Classical Mechanics the metric is Euclidean, 3D flat/square/constant, d=sqrt(x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>)"
+  },
+  {
+   "type": "markdown",
+   "id": "ba4052a872f4fed3",
+   "text": "In Special Relativity the metric is flat/hyperbolic/Minkowski, 4D, dependent on relative velocity , d=sqrt(c<sup>2</sup>*t<sup>2</sup> - x<sup>2</sup> - y<sup>2</sup> - z<sup>2</sup>)"
+  },
+  {
+   "type": "markdown",
+   "id": "5eadc532f82ecd6e",
+   "text": "In GR the metric is Riemann, curved dependent on mass density, Differential Geometry tells how a given spacetime metric is related to the curvature of that spacetime.  Basically, the curvature involves second-order derivatives of the metric.  The Einstein Equation tells us how to calculate the spacetime curvature given the distribution of energy. In the end we have a set of second-order nonlinear partial differential equations for the spacetime metric. Once we solve those equations, we know how to measure distances in our spacetime.  This is different from the other metrics in that given a fixed mass for the universe all parallel lines eventually meet and you have a closed finite spacetime.  Non accelerating masses always travel in straight lines in this spacetime.  To understand the path of a falling object in the normal sense we must map it back to the flat spacetime of SR."
+  },
+  {
+   "type": "markdown",
+   "id": "fae74c164eb60168",
+   "text": "We should expect relativity to fail on both micro and macro quantum scales due to quantum discreteness.  High energy discriminates time and space only down to the Plank time and Planck length.  A small integer values of Plack time and distance relativity can only be discrete, these continuous values predicted cannot be manifest.  Lower energy discriminates vaster distances. The size of the spacetime interval manifest by the energy of a single Plank action is effectively the size of our universe.  Small integer , n multiples of the Plank action discriminate this distance by 2<sup>n</sup> manifesting quantum discreteness on the galactic scale in addition to the micro scale."
+  },
+  {
+   "type": "markdown",
+   "id": "394357e8dd6cca85",
+   "text": "Relativity does not fail in concept, that which is relative is still relative, but numerically it must fail.  Its equations are continuous but the universe is discrete and composed of directed orderings of discrete change rates."
+  },
+  {
+   "type": "markdown",
+   "id": "48d545a9df5922d4",
+   "text": "In Discrete Relativity we have local contractions (vacuum energy sinks, cold masses) defining a dynamic spacetime equivalent to GR, plus we have local expansions (energy sources), manifesting opposite curvatures or a positive cosmological constant which is not really constant and may be directional.   It accounts for all acceleration, not just that due to gravity."
+  },
+  {
+   "type": "markdown",
+   "id": "dfb0ac88f0a2a2b5",
+   "text": "#### The Information System Model"
+  },
+  {
+   "type": "markdown",
+   "id": "e36f27f5fee3533b",
+   "text": "The objective information model assumes only that the universe is one of the countable logical systems as defined by Turing.  Just as we can enumerate all concievable mathimatical systems as the countable axioms of predicate calculus, we can enumerate all concievable logical systems.  If the universe is in that set, then it is comprehensible.  If it is not, study of it would be fruitless and thus far measurement has not contradicted the assumption that the universe is logical dispite the [[MythOfUncertainty]]."
+  },
+  {
+   "type": "markdown",
+   "id": "4a76dce7df1a5fb0",
+   "text": "We include the set of all communicating participants (senders and receivers of effects/signals) and consider the information theoretical possibilities for effects received to reveal the state of the sender, the local resulting state change of the participant, and subsequent emission comprising an information system."
+  },
+  {
+   "type": "markdown",
+   "id": "ded12c346ca38f77",
+   "text": "We find that the system exhibits universal computing by equivalence to nand-delay networks.  The quantum logical clockwork may be viewed as general purpose computation.  This does not preclude the physical model of interacting differences, instead it provides a framework for modeling it.  Everything is combined into a single mechanism of alternating differences which manifest energy as timespace intervals in units of Plank actions."
+  },
+  {
+   "type": "markdown",
+   "id": "13ea7efe41154483",
+   "text": "Quantum Mecxhanics is VERY close to the right answer, and the experimental facts of quantum mecanics can complete the model.  But we cannot embellish nature with information not manifest by quantum interactions and be true to the information model.  We do NOT embrace any of the various intepretations of quantum mechanics, just the measureable physical results it predicts."
+  },
+  {
+   "type": "markdown",
+   "id": "60603f78d0642f70",
+   "text": "The elemental information model only admits the existence of what may be measured.  It does not presume the fundamental existence of fields or any other magical influences at a distance.  Nor does it presuppose a continuuum or the existence of entities with particle or wave nature."
+  },
+  {
+   "type": "markdown",
+   "id": "7e40dd76bc83d7c8",
+   "text": "#### The Discrete Relativity Model"
+  },
+  {
+   "type": "markdown",
+   "id": "f66e05a1ed390954",
+   "text": "In quantum theory the entire universe represents a single state space.  In relativity, state, as defined by momentum and position is relative, not absolute. In Discrete Relativity there exists a [[RelativeStateSpace]] for each participant in the [[InformationUniverse]]."
+  },
+  {
+   "type": "markdown",
+   "id": "c2a7269c51bf503a",
+   "text": "To understand the information of relativity, consider a simple thought experiment...."
+  },
+  {
+   "type": "markdown",
+   "id": "5774567fbbb557bc",
+   "text": "Suppose I pass you at half the speed of light (proper velocity) just as some light source flashes as it passes us both at some arbitrary speed."
+  },
+  {
+   "type": "markdown",
+   "id": "d4e1b2dd8aba8a79",
+   "text": "We presume, based on experimental results that the speed that the light flash travels is relatively constant and independent of any of our motion."
+  },
+  {
+   "type": "markdown",
+   "id": "ba871fa873298449",
+   "text": "By your clock, after one year, your buddy, at rest with respect to you, one light year away, receives the light.  (fact)"
+  },
+  {
+   "type": "markdown",
+   "id": "f579bf297f776c24",
+   "text": "But my buddy, at rest with respect to me, who passes your buddy at that instant and sees the light at the same time is only half a light year ahead of me as I am now half way between you and your buddy (fact)"
+  },
+  {
+   "type": "markdown",
+   "id": "778d1990677f2249",
+   "text": "How can it be that light speed is constant but the light traveled only half as far for me as it did for you in the same time interval????"
+  },
+  {
+   "type": "markdown",
+   "id": "dab7a140f58cdce3",
+   "text": "It is impossible.  Either, experiment is wrong, and light speed is not constant and independent of the motion of the source, or the time interval is not the same."
+  },
+  {
+   "type": "markdown",
+   "id": "d05db0dbd9966442",
+   "text": "Either my light, or my clock must be slow. (fact)"
+  },
+  {
+   "type": "markdown",
+   "id": "3b3d977deb788d7c",
+   "text": "Conversely I can consider myself and my buddy still, and you and your buddy traveling at half the speed of light in the other direction. There is no authority to say which one of us is really moving.  By my clock, in half a year the light reaches the spot where our buddies cross.  But how could it travel a light year between you and your buddy in only half a year?  The only options are that the light is traveling twice as fast for you as it is for me or your clock must be running twice as fast as mine."
+  },
+  {
+   "type": "markdown",
+   "id": "c7589352fe3a9885",
+   "text": "Experiment shows that the time interval is indeed not the same and confirms that light speed appears constant in any inertial frame to a good approximation. (fact)"
+  },
+  {
+   "type": "markdown",
+   "id": "d9451f00ee6f018f",
+   "text": "There is no alternative.  If light speed is constant, time must be relative to motion.  There is no other logical solution and experimental results confirm both to a reasonable precision."
+  },
+  {
+   "type": "markdown",
+   "id": "7c99021dc9b9cf3b",
+   "text": "The remainder of special relativity is just a methodology to account for this fact in a covariant manner.  It does as much, or more, to obfuscate the simple truth as it fudges reality to make everything come out right.  It models the perceived distortions rather than the absolute reality.  But mathematically it cannot be very wrong.  There is no other means to reconcile constant light speed and relative motion except by relative time, which is,  thankfully, confirmed by measurement."
+  },
+  {
+   "type": "markdown",
+   "id": "0dac74718d3b1df6",
+   "text": "Thus the assumption that light speed is independent of source motion is sufficient to justify the relative nature of time, and as a consequence, all the predictions of special relativity.   It does not however justify all the misconceptions that special relativity seems to attract such as absolute mass increaces or length contractions etc."
+  },
+  {
+   "type": "markdown",
+   "id": "1f5dcbf063aabc1d",
+   "text": "The meaning of this, may be simply that all clocks are independent and the notion of absolute time is simply wrong.  In discrete relativity we see how the tic tock of quantum interactions manifests time in this manner.  Special relativity is not right all the time, but it is generally an excellent approximation."
+  },
+  {
+   "type": "markdown",
+   "id": "df7c765f31a11e74",
+   "text": "The ordinary events defining space and time are photons, or exchanges of momentum between electrons which have only two witnesses the sender and receiver of the photon. The energy exchange is always in an integer number of Plank actions. The energy of the participating electrons is due to relative motion.  Each observer agrees that the photon traveled at the speed of light from the high energy electron to the low energy electron.  But they may disagree on which electron had the higher energy, since the energy is determined by their relative motion. When they disagree on which electron had the higher energy they must also disagree on which way the photon went.  This makes the absolute path of the photon indeterminant in time. This effect can account for the relative nature of time."
+  },
+  {
+   "type": "markdown",
+   "id": "4351394f0449a6c9",
+   "text": "In the macrocosm we all agree which way the photon went except at extremely high velocities, so we find the relative nature of time surprising.  However measurement contradicts absolute time and the nature of the privative events that compose our world, I contend, seems to provide the reason."
+  },
+  {
+   "type": "markdown",
+   "id": "c24c44a8594765ee",
+   "text": "Local orderings of actions manifest time but the primal constitute of energy is the action, Plank's action to be specific.  Actions and lossless reactions unceasingly according to perspective.  Actions across space need not be ordered in time except according to perspective..  It is not time or space or energy alone which is manifest by Planck actions, as these things are never manifest independently and manifest as all that is manifest is relative momentums and positions."
+  },
+  {
+   "type": "markdown",
+   "id": "c261dbf6ae6a5ca0",
+   "text": "In the elemental information model energy is composed of frequencies of reversing differences.  Differences reversing across time constitute masses, by m<code>e/c^2.  Differences reversing across space free energy manifesting space, by x</code>h*c/e at time independence intervals t<code>1/f</code>x/c."
+  },
+  {
+   "type": "markdown",
+   "id": "4fec337e3d2daa4a",
+   "text": "A reversal may be a propagation across space, or a reflection manifesting position, depending on relative motion due to discrete effects. A clock is a tic toc, left right reflection. But moving rapidly relatively can lose lefts or rights, leaving only tics and no tocs, where nothing happens without a tic toc."
+  },
+  {
+   "type": "markdown",
+   "id": "f48fe1de11e823dd",
+   "text": "At .5c relative velocity there is an octave change in the relative rate of reversals or frequency by the Doppler shift.  This is a doubling effect.  Proper time is sqrt(2) as half the events are doubled.  At .75c relative speed proper time is half the rest frame as all rest frame events are doubled.  doubled events, tic without tocs or tocs without tics.  This is a simple way to view the origin of the Lorenz factor in a discrete world."
+  },
+  {
+   "type": "markdown",
+   "id": "ec44924ae6912028",
+   "text": "The vacuum is the manifestation of occupied quantum states of low momentums. The vacuum manifests orderings of velocity changes, from which is projected our notions of velocities and positions which are illusional images in that they possess an existence which is relative, not absolute. They are merely a holographic projection, a second order discrete integral, of that which exists absolutely.  As the zero point vacuum energy uniformly occupies lower momentum quantum states independent of relative motion, it has a nearly constant effect, manifesting the relative nature of motion. Only the changes in, or differences of differences are actually manifest where relative truth is a manifestation of perspective without independent manifestation."
+  },
+  {
+   "type": "markdown",
+   "id": "7ae86e19e26bda8f",
+   "text": "Inertial Mass is manifest by the momentum exchanges associated with the velocity changes in the vacuum, both at the zero point and by those which are independently measurable."
+  },
+  {
+   "type": "markdown",
+   "id": "b3a943d454bfed06",
+   "text": "See [[WhitescarverModel]] [[QuantumRelativity]]  [[QuantumInterference]] [[QuantumTunneling]] [[QuantumEntanglement]] [[RelativeStateSpace]] [[MythOfTheContinuum]] [[MythOfUncertainty]] [[TheCaseOfTheElectronCollision]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "DiscreteRelativity",
+    "story": []
+   },
+   "date": 1151876426000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "57aaf55658ee2f67",
+   "item": {
+    "type": "markdown",
+    "id": "57aaf55658ee2f67",
+    "text": "====Spacetime metrics, the shape of spacetime."
+   },
+   "date": 1151876426001
+  },
+  {
+   "type": "add",
+   "id": "0f9c59709a210540",
+   "item": {
+    "type": "markdown",
+    "id": "0f9c59709a210540",
+    "text": "## =="
+   },
+   "after": "57aaf55658ee2f67",
+   "date": 1151876426002
+  },
+  {
+   "type": "add",
+   "id": "552713bba1555d7e",
+   "item": {
+    "type": "markdown",
+    "id": "552713bba1555d7e",
+    "text": "Basically the spacetime metrics allow the calculation of distances in a coordinate system.  They tell us about the \"shape\" of the space."
+   },
+   "after": "0f9c59709a210540",
+   "date": 1151876426003
+  },
+  {
+   "type": "add",
+   "id": "e233d83460e2a5e9",
+   "item": {
+    "type": "markdown",
+    "id": "e233d83460e2a5e9",
+    "text": "In Classical Mechanics the metric is Euclidean, 3D flat/square/constant, d=sqrt(x2+y2+z2)"
+   },
+   "after": "552713bba1555d7e",
+   "date": 1151876426004
+  },
+  {
+   "type": "add",
+   "id": "ba4052a872f4fed3",
+   "item": {
+    "type": "markdown",
+    "id": "ba4052a872f4fed3",
+    "text": "In Special Relativity the metric is flat/hyperbolic/Minkowski, 4D, dependent on relative velocity , d=sqrt(c2*t2 - x2 - y2 - z2)"
+   },
+   "after": "e233d83460e2a5e9",
+   "date": 1151876426005
+  },
+  {
+   "type": "add",
+   "id": "5eadc532f82ecd6e",
+   "item": {
+    "type": "markdown",
+    "id": "5eadc532f82ecd6e",
+    "text": "In GR the metric is Riemann, curved dependent on mass density, Differential Geometry tells how a given spacetime metric is related to the curvature of that spacetime.  Basically, the curvature involves second-order derivatives of the metric.  The Einstein Equation tells us how to calculate the spacetime curvature given the distribution of energy. In the end we have a set of second-order nonlinear partial differential equations for the spacetime metric. Once we solve those equations, we know how to measure distances in our spacetime.  This is different from the other metrics in that given a fixed mass for the universe all parallel lines eventually meet and you have a closed finite spacetime.  Non accelerating masses always travel in straight lines in this spacetime.  To understand the path of a falling object in the normal sense we must map it back to the flat spacetime of SR."
+   },
+   "after": "ba4052a872f4fed3",
+   "date": 1151876426006
+  },
+  {
+   "type": "add",
+   "id": "fae74c164eb60168",
+   "item": {
+    "type": "markdown",
+    "id": "fae74c164eb60168",
+    "text": "We should expect relativity to fail on both micro and macro quantum scales due to quantum discreteness.  High energy discriminates time and space only down to the Plank time and Planck length.  A small integer values of Plack time and distance relativity can only be discrete, these continuous values predicted cannot be manifest.  Lower energy discriminates vaster distances. The size of the spacetime interval manifest by the energy of a single Plank action is effectively the size of our universe.  Small integer , n multiples of the Plank action discriminate this distance by 2^n manifesting quantum discreteness on the galactic scale in addition to the micro scale."
+   },
+   "after": "5eadc532f82ecd6e",
+   "date": 1151876426007
+  },
+  {
+   "type": "add",
+   "id": "394357e8dd6cca85",
+   "item": {
+    "type": "markdown",
+    "id": "394357e8dd6cca85",
+    "text": "Relativity does not fail in concept, that which is relative is still relative, but numerically it must fail.  Its equations are continuous but the universe is discrete and composed of directed orderings of discrete change rates."
+   },
+   "after": "fae74c164eb60168",
+   "date": 1151876426008
+  },
+  {
+   "type": "add",
+   "id": "48d545a9df5922d4",
+   "item": {
+    "type": "markdown",
+    "id": "48d545a9df5922d4",
+    "text": "In Discrete Relativity we have local contractions (vacuum energy sinks, cold masses) defining a dynamic spacetime equivalent to GR, plus we have local expansions (energy sources), manifesting opposite curvatures or a positive cosmological constant which is not really constant and may be directional.   It accounts for all acceleration, not just that due to gravity."
+   },
+   "after": "394357e8dd6cca85",
+   "date": 1151876426009
+  },
+  {
+   "type": "add",
+   "id": "dfb0ac88f0a2a2b5",
+   "item": {
+    "type": "markdown",
+    "id": "dfb0ac88f0a2a2b5",
+    "text": "==== The Information System Model"
+   },
+   "after": "48d545a9df5922d4",
+   "date": 1151876426010
+  },
+  {
+   "type": "add",
+   "id": "7c62ab729bc47720",
+   "item": {
+    "type": "markdown",
+    "id": "7c62ab729bc47720",
+    "text": "## =="
+   },
+   "after": "dfb0ac88f0a2a2b5",
+   "date": 1151876426011
+  },
+  {
+   "type": "add",
+   "id": "e36f27f5fee3533b",
+   "item": {
+    "type": "markdown",
+    "id": "e36f27f5fee3533b",
+    "text": "The objective information model assumes only that the universe is one of the countable logical systems as defined by Turing.  Just as we can enumerate all concievable mathimatical systems as the countable axioms of predicate calculus, we can enumerate all concievable logical systems.  If the universe is in that set, then it is comprehensible.  If it is not, study of it would be fruitless and thus far measurement has not contradicted the assumption that the universe is logical dispite the [[MythOfUncertainty]]."
+   },
+   "after": "7c62ab729bc47720",
+   "date": 1151876426012
+  },
+  {
+   "type": "add",
+   "id": "4a76dce7df1a5fb0",
+   "item": {
+    "type": "markdown",
+    "id": "4a76dce7df1a5fb0",
+    "text": "We include the set of all communicating participants (senders and receivers of effects/signals) and consider the information theoretical possibilities for effects received to reveal the state of the sender, the local resulting state change of the participant, and subsequent emission comprising an information system."
+   },
+   "after": "e36f27f5fee3533b",
+   "date": 1151876426013
+  },
+  {
+   "type": "add",
+   "id": "ded12c346ca38f77",
+   "item": {
+    "type": "markdown",
+    "id": "ded12c346ca38f77",
+    "text": "We find that the system exhibits universal computing by equivalence to nand-delay networks.  The quantum logical clockwork may be viewed as general purpose computation.  This does not preclude the physical model of interacting differences, instead it provides a framework for modeling it.  Everything is combined into a single mechanism of alternating differences which manifest energy as timespace intervals in units of Plank actions."
+   },
+   "after": "4a76dce7df1a5fb0",
+   "date": 1151876426014
+  },
+  {
+   "type": "add",
+   "id": "13ea7efe41154483",
+   "item": {
+    "type": "markdown",
+    "id": "13ea7efe41154483",
+    "text": "Quantum Mecxhanics is VERY close to the right answer, and the experimental facts of quantum mecanics can complete the model.  But we cannot embellish nature with information not manifest by quantum interactions and be true to the information model.  We do NOT embrace any of the various intepretations of quantum mechanics, just the measureable physical results it predicts."
+   },
+   "after": "ded12c346ca38f77",
+   "date": 1151876426015
+  },
+  {
+   "type": "add",
+   "id": "60603f78d0642f70",
+   "item": {
+    "type": "markdown",
+    "id": "60603f78d0642f70",
+    "text": "The elemental information model only admits the existence of what may be measured.  It does not presume the fundamental existence of fields or any other magical influences at a distance.  Nor does it presuppose a continuuum or the existence of entities with particle or wave nature."
+   },
+   "after": "13ea7efe41154483",
+   "date": 1151876426016
+  },
+  {
+   "type": "add",
+   "id": "7e40dd76bc83d7c8",
+   "item": {
+    "type": "markdown",
+    "id": "7e40dd76bc83d7c8",
+    "text": "====The Discrete Relativity Model"
+   },
+   "after": "60603f78d0642f70",
+   "date": 1151876426017
+  },
+  {
+   "type": "add",
+   "id": "e57d87d8907af5c7",
+   "item": {
+    "type": "markdown",
+    "id": "e57d87d8907af5c7",
+    "text": "## =="
+   },
+   "after": "7e40dd76bc83d7c8",
+   "date": 1151876426018
+  },
+  {
+   "type": "add",
+   "id": "f66e05a1ed390954",
+   "item": {
+    "type": "markdown",
+    "id": "f66e05a1ed390954",
+    "text": "In quantum theory the entire universe represents a single state space.  In relativity, state, as defined by momentum and position is relative, not absolute. In Discrete Relativity there exists a [[RelativeStateSpace]] for each participant in the [[InformationUniverse]]."
+   },
+   "after": "e57d87d8907af5c7",
+   "date": 1151876426019
+  },
+  {
+   "type": "add",
+   "id": "c2a7269c51bf503a",
+   "item": {
+    "type": "markdown",
+    "id": "c2a7269c51bf503a",
+    "text": "To understand the information of relativity, consider a simple thought experiment...."
+   },
+   "after": "f66e05a1ed390954",
+   "date": 1151876426020
+  },
+  {
+   "type": "add",
+   "id": "5774567fbbb557bc",
+   "item": {
+    "type": "markdown",
+    "id": "5774567fbbb557bc",
+    "text": "Suppose I pass you at half the speed of light (proper velocity) just as some light source flashes as it passes us both at some arbitrary speed."
+   },
+   "after": "c2a7269c51bf503a",
+   "date": 1151876426021
+  },
+  {
+   "type": "add",
+   "id": "d4e1b2dd8aba8a79",
+   "item": {
+    "type": "markdown",
+    "id": "d4e1b2dd8aba8a79",
+    "text": "We presume, based on experimental results that the speed that the light flash travels is relatively constant and independent of any of our motion."
+   },
+   "after": "5774567fbbb557bc",
+   "date": 1151876426022
+  },
+  {
+   "type": "add",
+   "id": "ba871fa873298449",
+   "item": {
+    "type": "markdown",
+    "id": "ba871fa873298449",
+    "text": "By your clock, after one year, your buddy, at rest with respect to you, one light year away, receives the light.  (fact)"
+   },
+   "after": "d4e1b2dd8aba8a79",
+   "date": 1151876426023
+  },
+  {
+   "type": "add",
+   "id": "f579bf297f776c24",
+   "item": {
+    "type": "markdown",
+    "id": "f579bf297f776c24",
+    "text": "But my buddy, at rest with respect to me, who passes your buddy at that instant and sees the light at the same time is only half a light year ahead of me as I am now half way between you and your buddy (fact)"
+   },
+   "after": "ba871fa873298449",
+   "date": 1151876426024
+  },
+  {
+   "type": "add",
+   "id": "778d1990677f2249",
+   "item": {
+    "type": "markdown",
+    "id": "778d1990677f2249",
+    "text": "How can it be that light speed is constant but the light traveled only half as far for me as it did for you in the same time interval????"
+   },
+   "after": "f579bf297f776c24",
+   "date": 1151876426025
+  },
+  {
+   "type": "add",
+   "id": "dab7a140f58cdce3",
+   "item": {
+    "type": "markdown",
+    "id": "dab7a140f58cdce3",
+    "text": "It is impossible.  Either, experiment is wrong, and light speed is not constant and independent of the motion of the source, or the time interval is not the same."
+   },
+   "after": "778d1990677f2249",
+   "date": 1151876426026
+  },
+  {
+   "type": "add",
+   "id": "d05db0dbd9966442",
+   "item": {
+    "type": "markdown",
+    "id": "d05db0dbd9966442",
+    "text": "Either my light, or my clock must be slow. (fact)"
+   },
+   "after": "dab7a140f58cdce3",
+   "date": 1151876426027
+  },
+  {
+   "type": "add",
+   "id": "3b3d977deb788d7c",
+   "item": {
+    "type": "markdown",
+    "id": "3b3d977deb788d7c",
+    "text": "Conversely I can consider myself and my buddy still, and you and your buddy traveling at half the speed of light in the other direction. There is no authority to say which one of us is really moving.  By my clock, in half a year the light reaches the spot where our buddies cross.  But how could it travel a light year between you and your buddy in only half a year?  The only options are that the light is traveling twice as fast for you as it is for me or your clock must be running twice as fast as mine."
+   },
+   "after": "d05db0dbd9966442",
+   "date": 1151876426028
+  },
+  {
+   "type": "add",
+   "id": "c7589352fe3a9885",
+   "item": {
+    "type": "markdown",
+    "id": "c7589352fe3a9885",
+    "text": "Experiment shows that the time interval is indeed not the same and confirms that light speed appears constant in any inertial frame to a good approximation. (fact)"
+   },
+   "after": "3b3d977deb788d7c",
+   "date": 1151876426029
+  },
+  {
+   "type": "add",
+   "id": "d9451f00ee6f018f",
+   "item": {
+    "type": "markdown",
+    "id": "d9451f00ee6f018f",
+    "text": "There is no alternative.  If light speed is constant, time must be relative to motion.  There is no other logical solution and experimental results confirm both to a reasonable precision."
+   },
+   "after": "c7589352fe3a9885",
+   "date": 1151876426030
+  },
+  {
+   "type": "add",
+   "id": "7c99021dc9b9cf3b",
+   "item": {
+    "type": "markdown",
+    "id": "7c99021dc9b9cf3b",
+    "text": "The remainder of special relativity is just a methodology to account for this fact in a covariant manner.  It does as much, or more, to obfuscate the simple truth as it fudges reality to make everything come out right.  It models the perceived distortions rather than the absolute reality.  But mathematically it cannot be very wrong.  There is no other means to reconcile constant light speed and relative motion except by relative time, which is,  thankfully, confirmed by measurement."
+   },
+   "after": "d9451f00ee6f018f",
+   "date": 1151876426031
+  },
+  {
+   "type": "add",
+   "id": "0dac74718d3b1df6",
+   "item": {
+    "type": "markdown",
+    "id": "0dac74718d3b1df6",
+    "text": "Thus the assumption that light speed is independent of source motion is sufficient to justify the relative nature of time, and as a consequence, all the predictions of special relativity.   It does not however justify all the misconceptions that special relativity seems to attract such as absolute mass increaces or length contractions etc."
+   },
+   "after": "7c99021dc9b9cf3b",
+   "date": 1151876426032
+  },
+  {
+   "type": "add",
+   "id": "1f5dcbf063aabc1d",
+   "item": {
+    "type": "markdown",
+    "id": "1f5dcbf063aabc1d",
+    "text": "The meaning of this, may be simply that all clocks are independent and the notion of absolute time is simply wrong.  In discrete relativity we see how the tic tock of quantum interactions manifests time in this manner.  Special relativity is not right all the time, but it is generally an excellent approximation."
+   },
+   "after": "0dac74718d3b1df6",
+   "date": 1151876426033
+  },
+  {
+   "type": "add",
+   "id": "df7c765f31a11e74",
+   "item": {
+    "type": "markdown",
+    "id": "df7c765f31a11e74",
+    "text": "The ordinary events defining space and time are photons, or exchanges of momentum between electrons which have only two witnesses the sender and receiver of the photon. The energy exchange is always in an integer number of Plank actions. The energy of the participating electrons is due to relative motion.  Each observer agrees that the photon traveled at the speed of light from the high energy electron to the low energy electron.  But they may disagree on which electron had the higher energy, since the energy is determined by their relative motion. When they disagree on which electron had the higher energy they must also disagree on which way the photon went.  This makes the absolute path of the photon indeterminant in time. This effect can account for the relative nature of time."
+   },
+   "after": "1f5dcbf063aabc1d",
+   "date": 1151876426034
+  },
+  {
+   "type": "add",
+   "id": "4351394f0449a6c9",
+   "item": {
+    "type": "markdown",
+    "id": "4351394f0449a6c9",
+    "text": "In the macrocosm we all agree which way the photon went except at extremely high velocities, so we find the relative nature of time surprising.  However measurement contradicts absolute time and the nature of the privative events that compose our world, I contend, seems to provide the reason."
+   },
+   "after": "df7c765f31a11e74",
+   "date": 1151876426035
+  },
+  {
+   "type": "add",
+   "id": "c24c44a8594765ee",
+   "item": {
+    "type": "markdown",
+    "id": "c24c44a8594765ee",
+    "text": "Local orderings of actions manifest time but the primal constitute of energy is the action, Plank's action to be specific.  Actions and lossless reactions unceasingly according to perspective.  Actions across space need not be ordered in time except according to perspective..  It is not time or space or energy alone which is manifest by Planck actions, as these things are never manifest independently and manifest as all that is manifest is relative momentums and positions."
+   },
+   "after": "4351394f0449a6c9",
+   "date": 1151876426036
+  },
+  {
+   "type": "add",
+   "id": "c261dbf6ae6a5ca0",
+   "item": {
+    "type": "markdown",
+    "id": "c261dbf6ae6a5ca0",
+    "text": "In the elemental information model energy is composed of frequencies of reversing differences.  Differences reversing across time constitute masses, by m<code>e/c^2.  Differences reversing across space free energy manifesting space, by x</code>h*c/e at time independence intervals t<code>1/f</code>x/c."
+   },
+   "after": "c24c44a8594765ee",
+   "date": 1151876426037
+  },
+  {
+   "type": "add",
+   "id": "4fec337e3d2daa4a",
+   "item": {
+    "type": "markdown",
+    "id": "4fec337e3d2daa4a",
+    "text": "A reversal may be a propagation across space, or a reflection manifesting position, depending on relative motion due to discrete effects. A clock is a tic toc, left right reflection. But moving rapidly relatively can lose lefts or rights, leaving only tics and no tocs, where nothing happens without a tic toc."
+   },
+   "after": "c261dbf6ae6a5ca0",
+   "date": 1151876426038
+  },
+  {
+   "type": "add",
+   "id": "f48fe1de11e823dd",
+   "item": {
+    "type": "markdown",
+    "id": "f48fe1de11e823dd",
+    "text": "At .5c relative velocity there is an octave change in the relative rate of reversals or frequency by the Doppler shift.  This is a doubling effect.  Proper time is sqrt(2) as half the events are doubled.  At .75c relative speed proper time is half the rest frame as all rest frame events are doubled.  doubled events, tic without tocs or tocs without tics.  This is a simple way to view the origin of the Lorenz factor in a discrete world."
+   },
+   "after": "4fec337e3d2daa4a",
+   "date": 1151876426039
+  },
+  {
+   "type": "add",
+   "id": "ec44924ae6912028",
+   "item": {
+    "type": "markdown",
+    "id": "ec44924ae6912028",
+    "text": "The vacuum is the manifestation of occupied quantum states of low momentums. The vacuum manifests orderings of velocity changes, from which is projected our notions of velocities and positions which are illusional images in that they possess an existence which is relative, not absolute. They are merely a holographic projection, a second order discrete integral, of that which exists absolutely.  As the zero point vacuum energy uniformly occupies lower momentum quantum states independent of relative motion, it has a nearly constant effect, manifesting the relative nature of motion. Only the changes in, or differences of differences are actually manifest where relative truth is a manifestation of perspective without independent manifestation."
+   },
+   "after": "f48fe1de11e823dd",
+   "date": 1151876426040
+  },
+  {
+   "type": "add",
+   "id": "7ae86e19e26bda8f",
+   "item": {
+    "type": "markdown",
+    "id": "7ae86e19e26bda8f",
+    "text": "Inertial Mass is manifest by the momentum exchanges associated with the velocity changes in the vacuum, both at the zero point and by those which are independently measurable."
+   },
+   "after": "ec44924ae6912028",
+   "date": 1151876426041
+  },
+  {
+   "type": "add",
+   "id": "b3a943d454bfed06",
+   "item": {
+    "type": "markdown",
+    "id": "b3a943d454bfed06",
+    "text": "See [[WhitescarverModel]] [[QuantumRelativity]]  [[QuantumInterference]] [[QuantumTunneling]] [[QuantumEntanglement]] [[RelativeStateSpace]] [[MythOfTheContinuum]] [[MythOfUncertainty]] [[TheCaseOfTheElectronCollision]]"
+   },
+   "after": "7ae86e19e26bda8f",
+   "date": 1151876426042
+  },
+  {
+   "type": "edit",
+   "id": "e233d83460e2a5e9",
+   "item": {
+    "type": "markdown",
+    "id": "e233d83460e2a5e9",
+    "text": "In Classical Mechanics the metric is Euclidean, 3D flat/square/constant, d=sqrt(x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>)"
+   },
+   "date": 1170764323000,
+   "author": "74.12.183.138",
+   "summary": "/* Spacetime metrics, the shape of spacetime. */"
+  },
+  {
+   "type": "edit",
+   "id": "ba4052a872f4fed3",
+   "item": {
+    "type": "markdown",
+    "id": "ba4052a872f4fed3",
+    "text": "In Special Relativity the metric is flat/hyperbolic/Minkowski, 4D, dependent on relative velocity , d=sqrt(c<sup>2</sup>*t<sup>2</sup> - x<sup>2</sup> - y<sup>2</sup> - z<sup>2</sup>)"
+   },
+   "date": 1170764396000,
+   "author": "74.12.183.138",
+   "summary": "/* == */"
+  },
+  {
+   "type": "edit",
+   "id": "fae74c164eb60168",
+   "item": {
+    "type": "markdown",
+    "id": "fae74c164eb60168",
+    "text": "We should expect relativity to fail on both micro and macro quantum scales due to quantum discreteness.  High energy discriminates time and space only down to the Plank time and Planck length.  A small integer values of Plack time and distance relativity can only be discrete, these continuous values predicted cannot be manifest.  Lower energy discriminates vaster distances. The size of the spacetime interval manifest by the energy of a single Plank action is effectively the size of our universe.  Small integer , n multiples of the Plank action discriminate this distance by 2<sup>n</sup> manifesting quantum discreteness on the galactic scale in addition to the micro scale."
+   },
+   "date": 1170764519000,
+   "author": "74.12.183.138",
+   "summary": "/* == */"
+  },
+  {
+   "type": "edit",
+   "id": "57aaf55658ee2f67",
+   "item": {
+    "type": "markdown",
+    "id": "57aaf55658ee2f67",
+    "text": "#### Spacetime metrics, the shape of spacetime."
+   },
+   "date": 1171049058000,
+   "author": "JimScarver",
+   "summary": "fixed =="
+  },
+  {
+   "type": "remove",
+   "id": "0f9c59709a210540",
+   "date": 1171049058001
+  },
+  {
+   "type": "edit",
+   "id": "dfb0ac88f0a2a2b5",
+   "item": {
+    "type": "markdown",
+    "id": "dfb0ac88f0a2a2b5",
+    "text": "#### The Information System Model"
+   },
+   "date": 1171049058002
+  },
+  {
+   "type": "remove",
+   "id": "7c62ab729bc47720",
+   "date": 1171049058003
+  },
+  {
+   "type": "edit",
+   "id": "7e40dd76bc83d7c8",
+   "item": {
+    "type": "markdown",
+    "id": "7e40dd76bc83d7c8",
+    "text": "#### The Discrete Relativity Model"
+   },
+   "date": 1171049058004
+  },
+  {
+   "type": "remove",
+   "id": "e57d87d8907af5c7",
+   "date": 1171049058005
+  }
+ ]
+}

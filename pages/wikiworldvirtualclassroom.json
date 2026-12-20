@@ -1,0 +1,431 @@
+{
+ "title": "WikiWorldVirtualClassroom",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8d4c353556ea3d2f",
+   "text": "## [[WikiWorld]] [[VirtualClassroom]]"
+  },
+  {
+   "type": "markdown",
+   "id": "5c92179c440430c5",
+   "text": "Want to learn to Wiki here at [[WikiWorld]]? You are at the right place.  See [[VirtualClassroom]] for other topics and general Wiki classroom information."
+  },
+  {
+   "type": "markdown",
+   "id": "a74c0481b67c6b42",
+   "text": "[[WikiWiki]] is easy and fun."
+  },
+  {
+   "type": "markdown",
+   "id": "ae05a6d987704a5e",
+   "text": "- Hit the Edit button to edit any page.\n- Click the question mark on an undefine page ToDefineThePage.\n- Click the page title to see backlinks to any page.\n- Click the [[PhpWiki]] logo top right to return to the [[HomePage]] at any time."
+  },
+  {
+   "type": "markdown",
+   "id": "61a362933f6b1c5c",
+   "text": "For more information see: * [[HowToUseWiki]] * [[TextFormattingRules]] * PhpWikiDocumentation * [[WikiObjects]] format"
+  },
+  {
+   "type": "markdown",
+   "id": "c932825f38b89d71",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "fa1418dd5fc4eab0",
+   "text": "your question here...."
+  },
+  {
+   "type": "markdown",
+   "id": "5c5693ffb716abf6",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "73583f7f3f7e7684",
+   "text": "I needed a [[NewbieHelp]] or WikiNavigation to be findable in the search for this page. So I'm making them. I hope that's alright. ---StarPilot, who is still just flogging about blindly."
+  },
+  {
+   "type": "markdown",
+   "id": "4db40f788ed7bf1a",
+   "text": "Thanks! The [[NewbieHelp]] quick links are great, cool stuff. -- [[JimScarver]]"
+  },
+  {
+   "type": "markdown",
+   "id": "d6484ff191f5f216",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d20851645ef2e7ee",
+   "text": "Q: I saw manifestations like: \"http wiki implementations\", which were automatically(?) googled for.  how do I do that?  also, can I use [[InterWiki]] names? google:wiki implementations"
+  },
+  {
+   "type": "markdown",
+   "id": "b614726803e83afa",
+   "text": "A: Google:wiki implementations *Google needs brackets because it is not a [[WikiWord]] (Google only has one Capital).  see the [[InterWikiMap]] for all [[InterWiki]] connections with proper Capitalization.*"
+  },
+  {
+   "type": "markdown",
+   "id": "3de153c357032b27",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "6bc05cae3b2138cf",
+   "text": "Q: What was that magic used to auto-translate the [[Semitono]] music theory page from Italian to English?"
+  },
+  {
+   "type": "markdown",
+   "id": "db2ec72d5d7c657b",
+   "text": "A: [http://babelfish.altavista.com/ http://babelfish.altavista.com/]"
+  },
+  {
+   "type": "markdown",
+   "id": "6767c8c7a4efb3d9",
+   "text": "To read his item, translate my reply into italian, and get the link I used [http://babelfish.altavista.com http://babelfish.altavista.com] using CopyAndPaste from my browser.  To get the url of the translated page came from the frame address on bablfish."
+  },
+  {
+   "type": "markdown",
+   "id": "1c8d313a42db8402",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "4669a4ba05309b30",
+   "text": "Categories: VirtualClassroom"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiWorldVirtualClassroom",
+    "story": []
+   },
+   "date": 1151876447000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8d4c353556ea3d2f",
+   "item": {
+    "type": "markdown",
+    "id": "8d4c353556ea3d2f",
+    "text": "===WikiWorld [[VirtualClassroom]]"
+   },
+   "date": 1151876447001
+  },
+  {
+   "type": "add",
+   "id": "57bc1944138fcfe7",
+   "item": {
+    "type": "markdown",
+    "id": "57bc1944138fcfe7",
+    "text": "## ="
+   },
+   "after": "8d4c353556ea3d2f",
+   "date": 1151876447002
+  },
+  {
+   "type": "add",
+   "id": "5c92179c440430c5",
+   "item": {
+    "type": "markdown",
+    "id": "5c92179c440430c5",
+    "text": "Want to learn to Wiki here at [[WikiWorld]]? You are at the right place.  See [[VirtualClassroom]] for other topics and general Wiki classroom information."
+   },
+   "after": "57bc1944138fcfe7",
+   "date": 1151876447003
+  },
+  {
+   "type": "add",
+   "id": "a74c0481b67c6b42",
+   "item": {
+    "type": "markdown",
+    "id": "a74c0481b67c6b42",
+    "text": "[[WikiWiki]] is easy and fun."
+   },
+   "after": "5c92179c440430c5",
+   "date": 1151876447004
+  },
+  {
+   "type": "add",
+   "id": "ae05a6d987704a5e",
+   "item": {
+    "type": "markdown",
+    "id": "ae05a6d987704a5e",
+    "text": "- Hit the Edit button to edit any page.\n- Click the question mark on an undefine page ToDefineThePage.\n- Click the page title to see backlinks to any page.\n- Click the [[PhpWiki]] logo top right to return to the [[HomePage]] at any time."
+   },
+   "after": "a74c0481b67c6b42",
+   "date": 1151876447005
+  },
+  {
+   "type": "add",
+   "id": "61a362933f6b1c5c",
+   "item": {
+    "type": "markdown",
+    "id": "61a362933f6b1c5c",
+    "text": "For more information see: * [[HowToUseWiki]] * [[TextFormattingRules]] * PhpWikiDocumentation * [[WikiObjects]] format"
+   },
+   "after": "ae05a6d987704a5e",
+   "date": 1151876447006
+  },
+  {
+   "type": "add",
+   "id": "c932825f38b89d71",
+   "item": {
+    "type": "markdown",
+    "id": "c932825f38b89d71",
+    "text": "---"
+   },
+   "after": "61a362933f6b1c5c",
+   "date": 1151876447007
+  },
+  {
+   "type": "add",
+   "id": "fa1418dd5fc4eab0",
+   "item": {
+    "type": "markdown",
+    "id": "fa1418dd5fc4eab0",
+    "text": "your question here...."
+   },
+   "after": "c932825f38b89d71",
+   "date": 1151876447008
+  },
+  {
+   "type": "add",
+   "id": "5c5693ffb716abf6",
+   "item": {
+    "type": "markdown",
+    "id": "5c5693ffb716abf6",
+    "text": "---"
+   },
+   "after": "fa1418dd5fc4eab0",
+   "date": 1151876447009
+  },
+  {
+   "type": "add",
+   "id": "73583f7f3f7e7684",
+   "item": {
+    "type": "markdown",
+    "id": "73583f7f3f7e7684",
+    "text": "I needed a [[NewbieHelp]] or WikiNavigation to be findable in the search for this page. So I'm making them. I hope that's alright. ---StarPilot, who is still just flogging about blindly."
+   },
+   "after": "5c5693ffb716abf6",
+   "date": 1151876447010
+  },
+  {
+   "type": "add",
+   "id": "4db40f788ed7bf1a",
+   "item": {
+    "type": "markdown",
+    "id": "4db40f788ed7bf1a",
+    "text": "Thanks==== The [[NewbieHelp]] quick links are great, cool stuff. -- [[JimScarver]]"
+   },
+   "after": "73583f7f3f7e7684",
+   "date": 1151876447011
+  },
+  {
+   "type": "add",
+   "id": "f29fd4f5e7abdcc7",
+   "item": {
+    "type": "markdown",
+    "id": "f29fd4f5e7abdcc7",
+    "text": "## =="
+   },
+   "after": "4db40f788ed7bf1a",
+   "date": 1151876447012
+  },
+  {
+   "type": "add",
+   "id": "d6484ff191f5f216",
+   "item": {
+    "type": "markdown",
+    "id": "d6484ff191f5f216",
+    "text": "---"
+   },
+   "after": "f29fd4f5e7abdcc7",
+   "date": 1151876447013
+  },
+  {
+   "type": "add",
+   "id": "d20851645ef2e7ee",
+   "item": {
+    "type": "markdown",
+    "id": "d20851645ef2e7ee",
+    "text": "Q: I saw manifestations like: \"http wiki implementations\", which were automatically(?) googled for.  how do I do that?  also, can I use [[InterWiki]] names? google:wiki+implementations"
+   },
+   "after": "d6484ff191f5f216",
+   "date": 1151876447014
+  },
+  {
+   "type": "add",
+   "id": "b614726803e83afa",
+   "item": {
+    "type": "markdown",
+    "id": "b614726803e83afa",
+    "text": "A: Google:wiki+implementations *Google needs brackets because it is not a [[WikiWord]] (Google only has one Capital).  see the [[InterWikiMap]] for all [[InterWiki]] connections with proper Capitalization.*"
+   },
+   "after": "d20851645ef2e7ee",
+   "date": 1151876447015
+  },
+  {
+   "type": "add",
+   "id": "3de153c357032b27",
+   "item": {
+    "type": "markdown",
+    "id": "3de153c357032b27",
+    "text": "---"
+   },
+   "after": "b614726803e83afa",
+   "date": 1151876447016
+  },
+  {
+   "type": "add",
+   "id": "6bc05cae3b2138cf",
+   "item": {
+    "type": "markdown",
+    "id": "6bc05cae3b2138cf",
+    "text": "Q: What was that magic used to auto-translate the [[Semitono]] music theory page from Italian to English?"
+   },
+   "after": "3de153c357032b27",
+   "date": 1151876447017
+  },
+  {
+   "type": "add",
+   "id": "db2ec72d5d7c657b",
+   "item": {
+    "type": "markdown",
+    "id": "db2ec72d5d7c657b",
+    "text": "A: [http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FSemitono&lp</code>it_en&tt=url http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FSemitono&lp</code>it_en&tt=url] %%%The url is hidden in the link [http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FSemitono&lp</code>it_en&tt=url http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FSemitono&lp</code>it_en&tt=url] english"
+   },
+   "after": "6bc05cae3b2138cf",
+   "date": 1151876447018
+  },
+  {
+   "type": "add",
+   "id": "b233ca1a7094b25c",
+   "item": {
+    "type": "markdown",
+    "id": "b233ca1a7094b25c",
+    "text": "To display this page in [http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FWikiWorldVirtualClassroom&lp</code>en_es&tt=url http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FWikiWorldVirtualClassroom&lp</code>en_es&tt=url] spanish I would use [http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FWikiWorldVirtualClassroom&lp</code>en_es&tt=url http://babelfish.altavista.com/urltrurl?url<code>http%3A%2F%2Fwikiworld.com%2Fwiki%2Findex.php%2FWikiWorldVirtualClassroom&lp</code>en_es&tt=url]"
+   },
+   "after": "db2ec72d5d7c657b",
+   "date": 1151876447019
+  },
+  {
+   "type": "add",
+   "id": "6767c8c7a4efb3d9",
+   "item": {
+    "type": "markdown",
+    "id": "6767c8c7a4efb3d9",
+    "text": "To read his item, translate my reply into italian, and get the link I used [http://babelfish.altavista.com http://babelfish.altavista.com] using CopyAndPaste from my browser.  To get the url of the translated page came from the frame address on bablfish."
+   },
+   "after": "b233ca1a7094b25c",
+   "date": 1151876447020
+  },
+  {
+   "type": "add",
+   "id": "1c8d313a42db8402",
+   "item": {
+    "type": "markdown",
+    "id": "1c8d313a42db8402",
+    "text": "---"
+   },
+   "after": "6767c8c7a4efb3d9",
+   "date": 1151876447021
+  },
+  {
+   "type": "add",
+   "id": "4669a4ba05309b30",
+   "item": {
+    "type": "markdown",
+    "id": "4669a4ba05309b30",
+    "text": "[[CategoryVirtualClassroom]]"
+   },
+   "after": "1c8d313a42db8402",
+   "date": 1151876447022
+  },
+  {
+   "type": "edit",
+   "id": "8d4c353556ea3d2f",
+   "item": {
+    "type": "markdown",
+    "id": "8d4c353556ea3d2f",
+    "text": "## [[WikiWorld]] [[VirtualClassroom]]"
+   },
+   "date": 1152189248000,
+   "author": "KenSchry",
+   "summary": "fixing"
+  },
+  {
+   "type": "remove",
+   "id": "57bc1944138fcfe7",
+   "date": 1152189248001
+  },
+  {
+   "type": "edit",
+   "id": "4db40f788ed7bf1a",
+   "item": {
+    "type": "markdown",
+    "id": "4db40f788ed7bf1a",
+    "text": "Thanks! The [[NewbieHelp]] quick links are great, cool stuff. -- [[JimScarver]]"
+   },
+   "date": 1152189248002
+  },
+  {
+   "type": "remove",
+   "id": "f29fd4f5e7abdcc7",
+   "date": 1152189248003
+  },
+  {
+   "type": "edit",
+   "id": "db2ec72d5d7c657b",
+   "item": {
+    "type": "markdown",
+    "id": "db2ec72d5d7c657b",
+    "text": "A: [http://babelfish.altavista.com/ http://babelfish.altavista.com/]"
+   },
+   "date": 1152189248004
+  },
+  {
+   "type": "remove",
+   "id": "b233ca1a7094b25c",
+   "date": 1152189248005
+  },
+  {
+   "type": "edit",
+   "id": "4669a4ba05309b30",
+   "item": {
+    "type": "markdown",
+    "id": "4669a4ba05309b30",
+    "text": "Categories: VirtualClassroom"
+   },
+   "date": 1152189248006
+  },
+  {
+   "type": "edit",
+   "id": "d20851645ef2e7ee",
+   "item": {
+    "type": "markdown",
+    "id": "d20851645ef2e7ee",
+    "text": "Q: I saw manifestations like: \"http wiki implementations\", which were automatically(?) googled for.  how do I do that?  also, can I use [[InterWiki]] names? google:wiki implementations"
+   },
+   "date": 1176243583000,
+   "author": "200.238.102.170"
+  },
+  {
+   "type": "edit",
+   "id": "b614726803e83afa",
+   "item": {
+    "type": "markdown",
+    "id": "b614726803e83afa",
+    "text": "A: Google:wiki implementations *Google needs brackets because it is not a [[WikiWord]] (Google only has one Capital).  see the [[InterWikiMap]] for all [[InterWiki]] connections with proper Capitalization.*"
+   },
+   "date": 1176243583001
+  }
+ ]
+}

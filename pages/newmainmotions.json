@@ -1,0 +1,320 @@
+{
+ "title": "NewMainMotions",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "45afd7a684719488",
+   "text": "This page would be for suggesting new Main Motions to the Chair. The Chair will not normally consider Main Motions until *m* other people have seconded them. After a motion is seconded by *m* people, it is in a queue; the Chair will move the motions to the page [[CurrentMainMotions]] as spots on that page become available."
+  },
+  {
+   "type": "markdown",
+   "id": "d3f4b4cf067372cb",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "cc8530e37b9b03e1",
+   "text": "=== References"
+  },
+  {
+   "type": "markdown",
+   "id": "d6306f67f90e19a0",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "3ef02f7f56f569d7",
+   "text": "See [[RobertsRules]] article I, part I, section 4 | for more about main motions. Modifications: members may make as many motions as they wish simultaineously."
+  },
+  {
+   "type": "markdown",
+   "id": "7e92ccb57612e72a",
+   "text": "See [[RobertsRules]] article I, part I, section 4 | for more about seconding. Note that seconding *is* required here even though this is a Congress. Modifications: Not just one second is required, but rather *m* seconds are required. *m* is set by the Chair until the Congress passed a Resolution setting *m*."
+  },
+  {
+   "type": "markdown",
+   "id": "ae895a36341e6b8b",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "7968f4341cd70c6a",
+   "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+  },
+  {
+   "type": "markdown",
+   "id": "2fdd67ad303e4903",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "436ce68263ee4d26",
+   "text": "=== Discussion"
+  },
+  {
+   "type": "markdown",
+   "id": "8b759d325f49456e",
+   "text": "## ="
+  },
+  {
+   "type": "markdown",
+   "id": "79028308663b7ce5",
+   "text": "I don't see this as workable in the vision I have built of [[AnewGo]]. If [[AnewGo]] is [[ConsensusByDefault]], then just ONE person proposing something makes it Law, until someone else decides to Protest. That is in essence [[ConsensusByDefault]]. However, since people have to agree with the Proposal for it to be enforced, this yields two effective checks on the [[ConsensusByDefault]]."
+  },
+  {
+   "type": "markdown",
+   "id": "9b39295d2f9f2358",
+   "text": "For example, take a look at the [[AnewGoAct]] Date Standardization (found on [[AnewGoCongress]], I think). People that agree with it, will use that format. Those that don't, won't."
+  },
+  {
+   "type": "markdown",
+   "id": "6025e0a720f768bd",
+   "text": "People can enforce the Act (which has a simple majority of those that have bothered with it at this time) by editting all [[AnewGo]] pages with dates to the format. Those that don't want their dates in such a format can always edit the dates back."
+  },
+  {
+   "type": "markdown",
+   "id": "201c40bce4d647b2",
+   "text": "[[ConsensusByDefault]], by those concerned."
+  },
+  {
+   "type": "markdown",
+   "id": "5f792872ba7e51cc",
+   "text": "This will be the model that prevails until such a time that [[AnewGo]] formalises an AnewGoPoliceForce to enforce AnewGoActs that are 'in force'. (For more on the concept of [[PoliceForce]], see [[PoliceForce]]. :-D)"
+  },
+  {
+   "type": "markdown",
+   "id": "f831188228c81c5e",
+   "text": "Now, if this isn't the understanding or personal visions other have, I now relinquish this page to them to present their comments. ;-)"
+  },
+  {
+   "type": "markdown",
+   "id": "d00022e9d3c70df8",
+   "text": "---StarPilot"
+  },
+  {
+   "type": "markdown",
+   "id": "bb937867348b9bd9",
+   "text": "See my reply on [[ConsensusByDefault]] -- [[BayleShanks]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "NewMainMotions",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "45afd7a684719488",
+   "item": {
+    "type": "markdown",
+    "id": "45afd7a684719488",
+    "text": "This page would be for suggesting new Main Motions to the Chair. The Chair will not normally consider Main Motions until *m* other people have seconded them. After a motion is seconded by *m* people, it is in a queue; the Chair will move the motions to the page [[CurrentMainMotions]] as spots on that page become available."
+   },
+   "date": 1151876435001
+  },
+  {
+   "type": "add",
+   "id": "d3f4b4cf067372cb",
+   "item": {
+    "type": "markdown",
+    "id": "d3f4b4cf067372cb",
+    "text": "---"
+   },
+   "after": "45afd7a684719488",
+   "date": 1151876435002
+  },
+  {
+   "type": "add",
+   "id": "cc8530e37b9b03e1",
+   "item": {
+    "type": "markdown",
+    "id": "cc8530e37b9b03e1",
+    "text": "=== References"
+   },
+   "after": "d3f4b4cf067372cb",
+   "date": 1151876435003
+  },
+  {
+   "type": "add",
+   "id": "d6306f67f90e19a0",
+   "item": {
+    "type": "markdown",
+    "id": "d6306f67f90e19a0",
+    "text": "## ="
+   },
+   "after": "cc8530e37b9b03e1",
+   "date": 1151876435004
+  },
+  {
+   "type": "add",
+   "id": "3ef02f7f56f569d7",
+   "item": {
+    "type": "markdown",
+    "id": "3ef02f7f56f569d7",
+    "text": "See [[RobertsRules]] article I, part I, section 4 | for more about main motions. Modifications: members may make as many motions as they wish simultaineously."
+   },
+   "after": "d6306f67f90e19a0",
+   "date": 1151876435005
+  },
+  {
+   "type": "add",
+   "id": "7e92ccb57612e72a",
+   "item": {
+    "type": "markdown",
+    "id": "7e92ccb57612e72a",
+    "text": "See [[RobertsRules]] article I, part I, section 4 | for more about seconding. Note that seconding *is* required here even though this is a Congress. Modifications: Not just one second is required, but rather *m* seconds are required. *m* is set by the Chair until the Congress passed a Resolution setting *m*."
+   },
+   "after": "3ef02f7f56f569d7",
+   "date": 1151876435006
+  },
+  {
+   "type": "add",
+   "id": "ae895a36341e6b8b",
+   "item": {
+    "type": "markdown",
+    "id": "ae895a36341e6b8b",
+    "text": "---"
+   },
+   "after": "7e92ccb57612e72a",
+   "date": 1151876435007
+  },
+  {
+   "type": "add",
+   "id": "7968f4341cd70c6a",
+   "item": {
+    "type": "markdown",
+    "id": "7968f4341cd70c6a",
+    "text": "See [[CategoryCongressionalProcedure]]; this page is currently not \"in force\"."
+   },
+   "after": "ae895a36341e6b8b",
+   "date": 1151876435008
+  },
+  {
+   "type": "add",
+   "id": "2fdd67ad303e4903",
+   "item": {
+    "type": "markdown",
+    "id": "2fdd67ad303e4903",
+    "text": "---"
+   },
+   "after": "7968f4341cd70c6a",
+   "date": 1151876435009
+  },
+  {
+   "type": "add",
+   "id": "436ce68263ee4d26",
+   "item": {
+    "type": "markdown",
+    "id": "436ce68263ee4d26",
+    "text": "=== Discussion"
+   },
+   "after": "2fdd67ad303e4903",
+   "date": 1151876435010
+  },
+  {
+   "type": "add",
+   "id": "8b759d325f49456e",
+   "item": {
+    "type": "markdown",
+    "id": "8b759d325f49456e",
+    "text": "## ="
+   },
+   "after": "436ce68263ee4d26",
+   "date": 1151876435011
+  },
+  {
+   "type": "add",
+   "id": "79028308663b7ce5",
+   "item": {
+    "type": "markdown",
+    "id": "79028308663b7ce5",
+    "text": "I don't see this as workable in the vision I have built of [[AnewGo]]. If [[AnewGo]] is [[ConsensusByDefault]], then just ONE person proposing something makes it Law, until someone else decides to Protest. That is in essence [[ConsensusByDefault]]. However, since people have to agree with the Proposal for it to be enforced, this yields two effective checks on the [[ConsensusByDefault]]."
+   },
+   "after": "8b759d325f49456e",
+   "date": 1151876435012
+  },
+  {
+   "type": "add",
+   "id": "9b39295d2f9f2358",
+   "item": {
+    "type": "markdown",
+    "id": "9b39295d2f9f2358",
+    "text": "For example, take a look at the [[AnewGoAct]] Date Standardization (found on [[AnewGoCongress]], I think). People that agree with it, will use that format. Those that don't, won't."
+   },
+   "after": "79028308663b7ce5",
+   "date": 1151876435013
+  },
+  {
+   "type": "add",
+   "id": "6025e0a720f768bd",
+   "item": {
+    "type": "markdown",
+    "id": "6025e0a720f768bd",
+    "text": "People can enforce the Act (which has a simple majority of those that have bothered with it at this time) by editting all [[AnewGo]] pages with dates to the format. Those that don't want their dates in such a format can always edit the dates back."
+   },
+   "after": "9b39295d2f9f2358",
+   "date": 1151876435014
+  },
+  {
+   "type": "add",
+   "id": "201c40bce4d647b2",
+   "item": {
+    "type": "markdown",
+    "id": "201c40bce4d647b2",
+    "text": "[[ConsensusByDefault]], by those concerned."
+   },
+   "after": "6025e0a720f768bd",
+   "date": 1151876435015
+  },
+  {
+   "type": "add",
+   "id": "5f792872ba7e51cc",
+   "item": {
+    "type": "markdown",
+    "id": "5f792872ba7e51cc",
+    "text": "This will be the model that prevails until such a time that [[AnewGo]] formalises an AnewGoPoliceForce to enforce AnewGoActs that are 'in force'. (For more on the concept of [[PoliceForce]], see [[PoliceForce]]. :-D)"
+   },
+   "after": "201c40bce4d647b2",
+   "date": 1151876435016
+  },
+  {
+   "type": "add",
+   "id": "f831188228c81c5e",
+   "item": {
+    "type": "markdown",
+    "id": "f831188228c81c5e",
+    "text": "Now, if this isn't the understanding or personal visions other have, I now relinquish this page to them to present their comments. ;-)"
+   },
+   "after": "5f792872ba7e51cc",
+   "date": 1151876435017
+  },
+  {
+   "type": "add",
+   "id": "d00022e9d3c70df8",
+   "item": {
+    "type": "markdown",
+    "id": "d00022e9d3c70df8",
+    "text": "---StarPilot"
+   },
+   "after": "f831188228c81c5e",
+   "date": 1151876435018
+  },
+  {
+   "type": "add",
+   "id": "bb937867348b9bd9",
+   "item": {
+    "type": "markdown",
+    "id": "bb937867348b9bd9",
+    "text": "See my reply on [[ConsensusByDefault]] -- [[BayleShanks]]"
+   },
+   "after": "d00022e9d3c70df8",
+   "date": 1151876435019
+  }
+ ]
+}

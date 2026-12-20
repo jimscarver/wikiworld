@@ -1,0 +1,642 @@
+{
+ "title": "Why does the Schrodinger equation work?",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "55b96afab69fa8ab",
+   "text": "\"patrick\" <networkone@eircom.net> wrote in message news:<S4dV9.3059$V6.4841@news.indigo.ie>...<br> > hello,<br> ><br> >    Why does the Schrodinger equation work?<br> > The only clue from QM books is that solutions to it are plane waves...these<br> > being de Broglie matter waves. There are other diff equations whose<br> > solutions are plane waves.<br>"
+  },
+  {
+   "type": "markdown",
+   "id": "2cca9f74ea1d1100",
+   "text": "Interesting question."
+  },
+  {
+   "type": "markdown",
+   "id": "aa4a74964b6ed876",
+   "text": "Something interesting to consider."
+  },
+  {
+   "type": "markdown",
+   "id": "78efa0491ce49e76",
+   "text": "You probably heard of the continuity equation."
+  },
+  {
+   "type": "markdown",
+   "id": "5e2135555afca6f1",
+   "text": "d/dx( v * p ) +  d/dt( p ) = 0"
+  },
+  {
+   "type": "markdown",
+   "id": "5fce5071bf295bbe",
+   "text": "where p is probability at each instant of time."
+  },
+  {
+   "type": "markdown",
+   "id": "d7902b41d308aa9a",
+   "text": "and v is the velocity of probability current."
+  },
+  {
+   "type": "markdown",
+   "id": "77c665ad97b1880f",
+   "text": "Suppose, v is contant."
+  },
+  {
+   "type": "markdown",
+   "id": "1815ca1212272250",
+   "text": "A continuity converses total p . i,e if int_(x=-infty,x=infty) p(x) dx = 1, it will remain 1, at each instant of time."
+  },
+  {
+   "type": "markdown",
+   "id": "24fda4ffaa93f2a7",
+   "text": "Now, suppose, p randomly happens to be, at instant time t=0,"
+  },
+  {
+   "type": "markdown",
+   "id": "241d72ab33550790",
+   "text": "p(0) = a_0 cos( k * x)"
+  },
+  {
+   "type": "markdown",
+   "id": "7d900c401256bcfa",
+   "text": "it will stay in this wave shape forever."
+  },
+  {
+   "type": "markdown",
+   "id": "86f419c2dbe9d6bc",
+   "text": "consider p = a_0 cos( k*x - wt + theta)"
+  },
+  {
+   "type": "markdown",
+   "id": "368427a3bc4eb2c1",
+   "text": "d/dx( v cos( k * x  - wt + theta ) ) + d/dt( cos( k * x - wt  + theta)) = 0"
+  },
+  {
+   "type": "markdown",
+   "id": "0041fc47abb37afd",
+   "text": "v * k (-sin (k * x - wt +theta) ) - w ( - sin(k *x - wt + theta) ) =0"
+  },
+  {
+   "type": "markdown",
+   "id": "5b70016eab4dd5b2",
+   "text": "v *k = w"
+  },
+  {
+   "type": "markdown",
+   "id": "866b3d5604cf2348",
+   "text": "So, if a wave magically happened to start with the form"
+  },
+  {
+   "type": "markdown",
+   "id": "bded6fd7044080f6",
+   "text": "p = a_0 cos( k * x + theta )"
+  },
+  {
+   "type": "markdown",
+   "id": "6b1365a4aeda45d8",
+   "text": "it will stay in that shape forever."
+  },
+  {
+   "type": "markdown",
+   "id": "b689e2e44fffb934",
+   "text": "[side note: There are problems with this approach, because cos(x) is not normalizable.]"
+  },
+  {
+   "type": "markdown",
+   "id": "df934bb104bd3a36",
+   "text": "Even more interesting is an interesting property of fourier transforms."
+  },
+  {
+   "type": "markdown",
+   "id": "6a79ce368cacc0e8",
+   "text": "Almost any physically possible function can be decomposed into a bunch of sinusoid."
+  },
+  {
+   "type": "markdown",
+   "id": "bc6dcb2ebe9f3389",
+   "text": "So, if  p  starts with"
+  },
+  {
+   "type": "markdown",
+   "id": "38d6860e7042ddd1",
+   "text": "p = sum_n a_n cos( k_n * x + theta)"
+  },
+  {
+   "type": "markdown",
+   "id": "97a38795b4629401",
+   "text": "it will stays as"
+  },
+  {
+   "type": "markdown",
+   "id": "f68bebc99fd8fef1",
+   "text": "p = sum_n a_n cos( k_n * x + theta + k_n * v * t)"
+  },
+  {
+   "type": "markdown",
+   "id": "ed9c099b8c981ec3",
+   "text": "forever."
+  },
+  {
+   "type": "markdown",
+   "id": "6780d75ad3b6413a",
+   "text": "So, even if the phenomenon did not magically start as a wave, it will evolve like one ,which is all and all a curious property of the continuity equation."
+  },
+  {
+   "type": "markdown",
+   "id": "baa625f182cb53f5",
+   "text": "><br> > One would imagine some simple physical model is the basis of the plane<br> > waves.<br> > It is strange no such model has been found.(The various interterpretations<br> > dont seem to give any simple practical model.)<br> ><br> > The obvious question: the Bohr model is simple. It is too near to being<br> > correct to be<br> > pure coincidence. Why that coincidence.?<br> ><br> > patrick<br>"
+  },
+  {
+   "type": "markdown",
+   "id": "2808280588557a1f",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "578f9d07487c1504",
+   "text": "It turns out that the Schrodinger equation emerges from random population sampling, like when you sample 100 people out of 1000, find one with a desease, and assume there will be 10 in the total population."
+  },
+  {
+   "type": "markdown",
+   "id": "44d25fa882e10530",
+   "text": "Too bad I can't finds the reference to the proof.  The article was discussed somewhere on yahoo i believe last year.  This was an important finding.  -- [[JimScarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Why does the Schrodinger equation work?",
+    "story": []
+   },
+   "date": 1151876446000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "55b96afab69fa8ab",
+   "item": {
+    "type": "markdown",
+    "id": "55b96afab69fa8ab",
+    "text": "\"patrick\" <networkone@eircom.net> wrote in message news:<S4dV9.3059$V6.4841@news.indigo.ie>... > hello, > >    Why does the Schrodinger equation work? > The only clue from QM books is that solutions to it are plane waves...these > being de Broglie matter waves. There are other diff equations whose > solutions are plane waves."
+   },
+   "date": 1151876446001
+  },
+  {
+   "type": "add",
+   "id": "2cca9f74ea1d1100",
+   "item": {
+    "type": "markdown",
+    "id": "2cca9f74ea1d1100",
+    "text": "Interesting question."
+   },
+   "after": "55b96afab69fa8ab",
+   "date": 1151876446002
+  },
+  {
+   "type": "add",
+   "id": "aa4a74964b6ed876",
+   "item": {
+    "type": "markdown",
+    "id": "aa4a74964b6ed876",
+    "text": "Something interesting to consider."
+   },
+   "after": "2cca9f74ea1d1100",
+   "date": 1151876446003
+  },
+  {
+   "type": "add",
+   "id": "78efa0491ce49e76",
+   "item": {
+    "type": "markdown",
+    "id": "78efa0491ce49e76",
+    "text": "You probably heard of the continuity equation."
+   },
+   "after": "aa4a74964b6ed876",
+   "date": 1151876446004
+  },
+  {
+   "type": "add",
+   "id": "5e2135555afca6f1",
+   "item": {
+    "type": "markdown",
+    "id": "5e2135555afca6f1",
+    "text": "d/dx( v * p ) +  d/dt( p ) = 0"
+   },
+   "after": "78efa0491ce49e76",
+   "date": 1151876446005
+  },
+  {
+   "type": "add",
+   "id": "5fce5071bf295bbe",
+   "item": {
+    "type": "markdown",
+    "id": "5fce5071bf295bbe",
+    "text": "where p is probability at each instant of time."
+   },
+   "after": "5e2135555afca6f1",
+   "date": 1151876446006
+  },
+  {
+   "type": "add",
+   "id": "d7902b41d308aa9a",
+   "item": {
+    "type": "markdown",
+    "id": "d7902b41d308aa9a",
+    "text": "and v is the velocity of probability current."
+   },
+   "after": "5fce5071bf295bbe",
+   "date": 1151876446007
+  },
+  {
+   "type": "add",
+   "id": "77c665ad97b1880f",
+   "item": {
+    "type": "markdown",
+    "id": "77c665ad97b1880f",
+    "text": "Suppose, v is contant."
+   },
+   "after": "d7902b41d308aa9a",
+   "date": 1151876446008
+  },
+  {
+   "type": "add",
+   "id": "1815ca1212272250",
+   "item": {
+    "type": "markdown",
+    "id": "1815ca1212272250",
+    "text": "A continuity converses total p . i,e if int_(x<code>-infty,x</code>infty) p(x) dx = 1, it will remain 1, at each instant of time."
+   },
+   "after": "77c665ad97b1880f",
+   "date": 1151876446009
+  },
+  {
+   "type": "add",
+   "id": "24fda4ffaa93f2a7",
+   "item": {
+    "type": "markdown",
+    "id": "24fda4ffaa93f2a7",
+    "text": "Now, suppose, p randomly happens to be, at instant time t=0,"
+   },
+   "after": "1815ca1212272250",
+   "date": 1151876446010
+  },
+  {
+   "type": "add",
+   "id": "241d72ab33550790",
+   "item": {
+    "type": "markdown",
+    "id": "241d72ab33550790",
+    "text": "p(0) = a_0 cos( k * x)"
+   },
+   "after": "24fda4ffaa93f2a7",
+   "date": 1151876446011
+  },
+  {
+   "type": "add",
+   "id": "7d900c401256bcfa",
+   "item": {
+    "type": "markdown",
+    "id": "7d900c401256bcfa",
+    "text": "it will stay in this wave shape forever."
+   },
+   "after": "241d72ab33550790",
+   "date": 1151876446012
+  },
+  {
+   "type": "add",
+   "id": "86f419c2dbe9d6bc",
+   "item": {
+    "type": "markdown",
+    "id": "86f419c2dbe9d6bc",
+    "text": "consider p = a_0 cos( k*x - wt + theta)"
+   },
+   "after": "7d900c401256bcfa",
+   "date": 1151876446013
+  },
+  {
+   "type": "add",
+   "id": "368427a3bc4eb2c1",
+   "item": {
+    "type": "markdown",
+    "id": "368427a3bc4eb2c1",
+    "text": "> d/dx( v cos( k ** x  - wt + theta ) ) + d/dt( cos( k ** x - wt  +  "
+   },
+   "after": "86f419c2dbe9d6bc",
+   "date": 1151876446014
+  },
+  {
+   "type": "add",
+   "id": "0041fc47abb37afd",
+   "item": {
+    "type": "markdown",
+    "id": "0041fc47abb37afd",
+    "text": "theta)) = 0"
+   },
+   "after": "368427a3bc4eb2c1",
+   "date": 1151876446015
+  },
+  {
+   "type": "add",
+   "id": "5b70016eab4dd5b2",
+   "item": {
+    "type": "markdown",
+    "id": "5b70016eab4dd5b2",
+    "text": "> v ** k -sin (k ** x - wt +theta) - w - sin(k *x - wt + theta)  "
+   },
+   "after": "0041fc47abb37afd",
+   "date": 1151876446016
+  },
+  {
+   "type": "add",
+   "id": "ce4b5a122a6be961",
+   "item": {
+    "type": "markdown",
+    "id": "ce4b5a122a6be961",
+    "text": "=0 v *k = w"
+   },
+   "after": "5b70016eab4dd5b2",
+   "date": 1151876446017
+  },
+  {
+   "type": "add",
+   "id": "866b3d5604cf2348",
+   "item": {
+    "type": "markdown",
+    "id": "866b3d5604cf2348",
+    "text": "So, if a wave magically happened to start with the form"
+   },
+   "after": "ce4b5a122a6be961",
+   "date": 1151876446018
+  },
+  {
+   "type": "add",
+   "id": "bded6fd7044080f6",
+   "item": {
+    "type": "markdown",
+    "id": "bded6fd7044080f6",
+    "text": "p = a_0 cos( k * x + theta )"
+   },
+   "after": "866b3d5604cf2348",
+   "date": 1151876446019
+  },
+  {
+   "type": "add",
+   "id": "6b1365a4aeda45d8",
+   "item": {
+    "type": "markdown",
+    "id": "6b1365a4aeda45d8",
+    "text": "it will stay in that shape forever."
+   },
+   "after": "bded6fd7044080f6",
+   "date": 1151876446020
+  },
+  {
+   "type": "add",
+   "id": "b689e2e44fffb934",
+   "item": {
+    "type": "markdown",
+    "id": "b689e2e44fffb934",
+    "text": "[side note: There are problems with this approach, because cos(x) is not normalizable.]"
+   },
+   "after": "6b1365a4aeda45d8",
+   "date": 1151876446021
+  },
+  {
+   "type": "add",
+   "id": "df934bb104bd3a36",
+   "item": {
+    "type": "markdown",
+    "id": "df934bb104bd3a36",
+    "text": "Even more interesting is an interesting property of fourier transforms."
+   },
+   "after": "b689e2e44fffb934",
+   "date": 1151876446022
+  },
+  {
+   "type": "add",
+   "id": "6a79ce368cacc0e8",
+   "item": {
+    "type": "markdown",
+    "id": "6a79ce368cacc0e8",
+    "text": "Almost any physically possible function can be decomposed into a bunch of sinusoid."
+   },
+   "after": "df934bb104bd3a36",
+   "date": 1151876446023
+  },
+  {
+   "type": "add",
+   "id": "bc6dcb2ebe9f3389",
+   "item": {
+    "type": "markdown",
+    "id": "bc6dcb2ebe9f3389",
+    "text": "So, if  p  starts with"
+   },
+   "after": "6a79ce368cacc0e8",
+   "date": 1151876446024
+  },
+  {
+   "type": "add",
+   "id": "38d6860e7042ddd1",
+   "item": {
+    "type": "markdown",
+    "id": "38d6860e7042ddd1",
+    "text": "p = sum*n a*n cos( k_n * x + theta)"
+   },
+   "after": "bc6dcb2ebe9f3389",
+   "date": 1151876446025
+  },
+  {
+   "type": "add",
+   "id": "97a38795b4629401",
+   "item": {
+    "type": "markdown",
+    "id": "97a38795b4629401",
+    "text": "it will stays as"
+   },
+   "after": "38d6860e7042ddd1",
+   "date": 1151876446026
+  },
+  {
+   "type": "add",
+   "id": "f68bebc99fd8fef1",
+   "item": {
+    "type": "markdown",
+    "id": "f68bebc99fd8fef1",
+    "text": "p = sum*n a*n cos( k*n ** x + theta + k*n ** v * t)"
+   },
+   "after": "97a38795b4629401",
+   "date": 1151876446027
+  },
+  {
+   "type": "add",
+   "id": "ed9c099b8c981ec3",
+   "item": {
+    "type": "markdown",
+    "id": "ed9c099b8c981ec3",
+    "text": "forever."
+   },
+   "after": "f68bebc99fd8fef1",
+   "date": 1151876446028
+  },
+  {
+   "type": "add",
+   "id": "6780d75ad3b6413a",
+   "item": {
+    "type": "markdown",
+    "id": "6780d75ad3b6413a",
+    "text": "So, even if the phenomenon did not magically start as a wave, it will evolve like one ,which is all and all a curious property of the continuity equation."
+   },
+   "after": "ed9c099b8c981ec3",
+   "date": 1151876446029
+  },
+  {
+   "type": "add",
+   "id": "baa625f182cb53f5",
+   "item": {
+    "type": "markdown",
+    "id": "baa625f182cb53f5",
+    "text": "> > One would imagine some simple physical model is the basis of the plane > waves. > It is strange no such model has been found.(The various interterpretations > dont seem to give any simple practical model.) > > The obvious question: the Bohr model is simple. It is too near to being > correct to be > pure coincidence. Why that coincidence.? > > patrick"
+   },
+   "after": "6780d75ad3b6413a",
+   "date": 1151876446030
+  },
+  {
+   "type": "add",
+   "id": "2808280588557a1f",
+   "item": {
+    "type": "markdown",
+    "id": "2808280588557a1f",
+    "text": "---"
+   },
+   "after": "baa625f182cb53f5",
+   "date": 1151876446031
+  },
+  {
+   "type": "add",
+   "id": "578f9d07487c1504",
+   "item": {
+    "type": "markdown",
+    "id": "578f9d07487c1504",
+    "text": "It turns out that the Schrodinger equation emerges from random population sampling, like when you sample 100 people out of 1000, find one with a desease, and assume there will be 10 in the total population."
+   },
+   "after": "2808280588557a1f",
+   "date": 1151876446032
+  },
+  {
+   "type": "add",
+   "id": "44d25fa882e10530",
+   "item": {
+    "type": "markdown",
+    "id": "44d25fa882e10530",
+    "text": "Too bad I can't finds the reference to the proof.  The article was discussed somewhere on yahoo i believe last year.  This was an important finding.  -- [[JimScarver]]"
+   },
+   "after": "578f9d07487c1504",
+   "date": 1151876446033
+  },
+  {
+   "type": "add",
+   "id": "7319ae9abce75003",
+   "item": {
+    "type": "markdown",
+    "id": "7319ae9abce75003",
+    "text": "---"
+   },
+   "after": "44d25fa882e10530",
+   "date": 1151876446034
+  },
+  {
+   "type": "edit",
+   "id": "55b96afab69fa8ab",
+   "item": {
+    "type": "markdown",
+    "id": "55b96afab69fa8ab",
+    "text": "\"patrick\" <networkone@eircom.net> wrote in message news:<S4dV9.3059$V6.4841@news.indigo.ie>...<br> > hello,<br> ><br> >    Why does the Schrodinger equation work?<br> > The only clue from QM books is that solutions to it are plane waves...these<br> > being de Broglie matter waves. There are other diff equations whose<br> > solutions are plane waves.<br>"
+   },
+   "date": 1154654609000,
+   "author": "KenSchry",
+   "summary": "restoring page not originally converted"
+  },
+  {
+   "type": "edit",
+   "id": "1815ca1212272250",
+   "item": {
+    "type": "markdown",
+    "id": "1815ca1212272250",
+    "text": "A continuity converses total p . i,e if int_(x=-infty,x=infty) p(x) dx = 1, it will remain 1, at each instant of time."
+   },
+   "date": 1154654609001
+  },
+  {
+   "type": "edit",
+   "id": "368427a3bc4eb2c1",
+   "item": {
+    "type": "markdown",
+    "id": "368427a3bc4eb2c1",
+    "text": "d/dx( v cos( k * x  - wt + theta ) ) + d/dt( cos( k * x - wt  + theta)) = 0"
+   },
+   "date": 1154654609002
+  },
+  {
+   "type": "edit",
+   "id": "0041fc47abb37afd",
+   "item": {
+    "type": "markdown",
+    "id": "0041fc47abb37afd",
+    "text": "v * k (-sin (k * x - wt +theta) ) - w ( - sin(k *x - wt + theta) ) =0"
+   },
+   "date": 1154654609003
+  },
+  {
+   "type": "edit",
+   "id": "5b70016eab4dd5b2",
+   "item": {
+    "type": "markdown",
+    "id": "5b70016eab4dd5b2",
+    "text": "v *k = w"
+   },
+   "date": 1154654609004
+  },
+  {
+   "type": "remove",
+   "id": "ce4b5a122a6be961",
+   "date": 1154654609005
+  },
+  {
+   "type": "edit",
+   "id": "38d6860e7042ddd1",
+   "item": {
+    "type": "markdown",
+    "id": "38d6860e7042ddd1",
+    "text": "p = sum_n a_n cos( k_n * x + theta)"
+   },
+   "date": 1154654609006
+  },
+  {
+   "type": "edit",
+   "id": "f68bebc99fd8fef1",
+   "item": {
+    "type": "markdown",
+    "id": "f68bebc99fd8fef1",
+    "text": "p = sum_n a_n cos( k_n * x + theta + k_n * v * t)"
+   },
+   "date": 1154654609007
+  },
+  {
+   "type": "edit",
+   "id": "baa625f182cb53f5",
+   "item": {
+    "type": "markdown",
+    "id": "baa625f182cb53f5",
+    "text": "><br> > One would imagine some simple physical model is the basis of the plane<br> > waves.<br> > It is strange no such model has been found.(The various interterpretations<br> > dont seem to give any simple practical model.)<br> ><br> > The obvious question: the Bohr model is simple. It is too near to being<br> > correct to be<br> > pure coincidence. Why that coincidence.?<br> ><br> > patrick<br>"
+   },
+   "date": 1154654609008
+  },
+  {
+   "type": "remove",
+   "id": "7319ae9abce75003",
+   "date": 1154654609009
+  }
+ ]
+}

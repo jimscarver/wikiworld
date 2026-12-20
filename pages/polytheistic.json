@@ -1,0 +1,32 @@
+{
+ "title": "PolyTheistic",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "9bb0632a40f4ee11",
+   "text": "[[PolyTheistic]] religions are religions where there are multiple gods."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "PolyTheistic",
+    "story": []
+   },
+   "date": 1151876437000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "9bb0632a40f4ee11",
+   "item": {
+    "type": "markdown",
+    "id": "9bb0632a40f4ee11",
+    "text": "[[PolyTheistic]] religions are religions where there are multiple gods."
+   },
+   "date": 1151876437001
+  }
+ ]
+}

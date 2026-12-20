@@ -1,0 +1,80 @@
+{
+ "title": "AnimeWikiHeavenDowntown",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a6d367dbde3ada43",
+   "text": "Wandering downtown, you find that this place looks an exact replica of Newark, New Jersey. Wondering why, you ask a passing angel. He says that because most of the world might feel uncomfortable living in mansions, the built this section so the peple can live at home. You walk away."
+  },
+  {
+   "type": "markdown",
+   "id": "3b8c35a3791aa2e0",
+   "text": "You find that if you look down, you can see what the living on earth are doing."
+  },
+  {
+   "type": "markdown",
+   "id": "0dd62e659a3f9587",
+   "text": "You go to NJIT, EDC2, to look in on [[XanthusInc]]."
+  },
+  {
+   "type": "markdown",
+   "id": "4107aebd25cdc468",
+   "text": "[http://synergy.xanthusinc.com:8982/ http://synergy.xanthusinc.com:8982/] Take a peek...."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiHeavenDowntown",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "a6d367dbde3ada43",
+   "item": {
+    "type": "markdown",
+    "id": "a6d367dbde3ada43",
+    "text": "Wandering downtown, you find that this place looks an exact replica of Newark, New Jersey. Wondering why, you ask a passing angel. He says that because most of the world might feel uncomfortable living in mansions, the built this section so the peple can live at home. You walk away."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "3b8c35a3791aa2e0",
+   "item": {
+    "type": "markdown",
+    "id": "3b8c35a3791aa2e0",
+    "text": "You find that if you look down, you can see what the living on earth are doing."
+   },
+   "after": "a6d367dbde3ada43",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "0dd62e659a3f9587",
+   "item": {
+    "type": "markdown",
+    "id": "0dd62e659a3f9587",
+    "text": "You go to NJIT, EDC2, to look in on [[XanthusInc]]."
+   },
+   "after": "3b8c35a3791aa2e0",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "4107aebd25cdc468",
+   "item": {
+    "type": "markdown",
+    "id": "4107aebd25cdc468",
+    "text": "[http://synergy.xanthusinc.com:8982/ http://synergy.xanthusinc.com:8982/] Take a peek...."
+   },
+   "after": "0dd62e659a3f9587",
+   "date": 1151876419004
+  }
+ ]
+}

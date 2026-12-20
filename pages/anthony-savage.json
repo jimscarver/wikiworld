@@ -1,0 +1,80 @@
+{
+ "title": "Anthony Savage",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "bfa5de684f5c7e41",
+   "text": "Captain Anthony Savage, Esquire. -Justice and High Sheriff"
+  },
+  {
+   "type": "markdown",
+   "id": "32290ff2fe624197",
+   "text": "- Born: 1625 Gloucester County, Virginia\n- Died: 1695 Richmond County, Virginia"
+  },
+  {
+   "type": "markdown",
+   "id": "ee4849311e32f59b",
+   "text": "- Father: [[Ralph Savage]]"
+  },
+  {
+   "type": "markdown",
+   "id": "8369ce672cf8ac7f",
+   "text": "- Child: [[Dorothy Savage]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Anthony Savage",
+    "story": []
+   },
+   "date": 1151876420000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "bfa5de684f5c7e41",
+   "item": {
+    "type": "markdown",
+    "id": "bfa5de684f5c7e41",
+    "text": "Captain Anthony Savage, Esquire. -Justice and High Sheriff"
+   },
+   "date": 1151876420001
+  },
+  {
+   "type": "add",
+   "id": "32290ff2fe624197",
+   "item": {
+    "type": "markdown",
+    "id": "32290ff2fe624197",
+    "text": "- Born: 1625 Gloucester County, Virginia\n- Died: 1695 Richmond County, Virginia"
+   },
+   "after": "bfa5de684f5c7e41",
+   "date": 1151876420002
+  },
+  {
+   "type": "add",
+   "id": "ee4849311e32f59b",
+   "item": {
+    "type": "markdown",
+    "id": "ee4849311e32f59b",
+    "text": "- Father: [[Ralph Savage]]"
+   },
+   "after": "32290ff2fe624197",
+   "date": 1151876420003
+  },
+  {
+   "type": "add",
+   "id": "8369ce672cf8ac7f",
+   "item": {
+    "type": "markdown",
+    "id": "8369ce672cf8ac7f",
+    "text": "- Child: [[Dorothy Savage]]"
+   },
+   "after": "ee4849311e32f59b",
+   "date": 1151876420004
+  }
+ ]
+}

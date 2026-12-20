@@ -1,0 +1,296 @@
+{
+ "title": "WeGrok",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "a44f3e5d11946d35",
+   "text": "Its about time there is a search site that groks the web.  [http://www.grokker.com/ Grok This]"
+  },
+  {
+   "type": "markdown",
+   "id": "cf96571b1f03f73d",
+   "text": "As in, \"Hey Jim, take a minute and [http://www.grokker.com/applet.html?query=nanotubes grok nanotubes].\""
+  },
+  {
+   "type": "markdown",
+   "id": "783afd1769b91123",
+   "text": "Hopefully this will be added to our lexicon someday, along with tanstaafl and all those other Heinleinisms.  Then again..."
+  },
+  {
+   "type": "markdown",
+   "id": "e49e1d2de129c39e",
+   "text": "Grokker appears similar in concept to [http://www.kartoo.com/ kartoo].  And much faster."
+  },
+  {
+   "type": "markdown",
+   "id": "2ffeeedce07d2294",
+   "text": "## Add your grok links below."
+  },
+  {
+   "type": "markdown",
+   "id": "9afba580e26bb889",
+   "text": "- [http://www.grokker.com/applet.html?query=ehrenreich grok ehrenreich]\n- [http://live.grokker.com/grokker.html?query=%22Network%20Neutrality%22&Yahoo=true&numResults=250 grok \"network neutrality\"]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WeGrok",
+    "story": []
+   },
+   "date": 1015618217000,
+   "author": "Khem Caigan"
+  },
+  {
+   "type": "add",
+   "id": "a44f3e5d11946d35",
+   "item": {
+    "type": "markdown",
+    "id": "a44f3e5d11946d35",
+    "text": "Its about time there is a search site that groks the web.  [http://www.grokker.com/ Grok This]"
+   },
+   "date": 1015618217001
+  },
+  {
+   "type": "add",
+   "id": "cf96571b1f03f73d",
+   "item": {
+    "type": "markdown",
+    "id": "cf96571b1f03f73d",
+    "text": "As in, \"Hey Jim, take a minute and [http://www.grokker.com/applet.html?query=nanotubes grok nanotubes].\""
+   },
+   "after": "a44f3e5d11946d35",
+   "date": 1015618217002
+  },
+  {
+   "type": "add",
+   "id": "2ffeeedce07d2294",
+   "item": {
+    "type": "markdown",
+    "id": "2ffeeedce07d2294",
+    "text": "Hopefully this will be added to our lexicon someday, along with tanstaafl and all those other Heinleinisms.  Then again..."
+   },
+   "after": "cf96571b1f03f73d",
+   "date": 1015618217003
+  },
+  {
+   "type": "add",
+   "id": "9afba580e26bb889",
+   "item": {
+    "type": "markdown",
+    "id": "9afba580e26bb889",
+    "text": "Grokker appears similar in concept to [http://www.kartoo.com/ kartoo].  And much faster."
+   },
+   "after": "2ffeeedce07d2294",
+   "date": 1015618217004
+  },
+  {
+   "type": "add",
+   "id": "5d2e68ff48f2906c",
+   "item": {
+    "type": "markdown",
+    "id": "5d2e68ff48f2906c",
+    "text": "<<kartoo remains, while grokker is defunct>>"
+   },
+   "after": "9afba580e26bb889",
+   "date": 1015618217005
+  },
+  {
+   "type": "add",
+   "id": "2c5684a7beba4668",
+   "item": {
+    "type": "markdown",
+    "id": "2c5684a7beba4668",
+    "text": "## Add your grok links below."
+   },
+   "after": "5d2e68ff48f2906c",
+   "date": 1015618217006
+  },
+  {
+   "type": "add",
+   "id": "43869e672da4df7b",
+   "item": {
+    "type": "markdown",
+    "id": "43869e672da4df7b",
+    "text": "- [http://www.grokker.com/applet.html?query=ehrenreich grok ehrenreich]\n- [http://live.grokker.com/grokker.html?query=%22Network%20Neutrality%22&Yahoo=true&numResults=250 grok \"network neutrality\"]"
+   },
+   "after": "2c5684a7beba4668",
+   "date": 1015618217007
+  },
+  {
+   "type": "edit",
+   "id": "5d2e68ff48f2906c",
+   "item": {
+    "type": "markdown",
+    "id": "5d2e68ff48f2906c",
+    "text": "Note: kartoo remains, while grokker is defunct."
+   },
+   "date": 1015618256000,
+   "author": "Khem Caigan"
+  },
+  {
+   "type": "edit",
+   "id": "a44f3e5d11946d35",
+   "item": {
+    "type": "markdown",
+    "id": "a44f3e5d11946d35",
+    "text": "Its about time there is a search site that groks the web.  [http://www.grokker.com/applet.html?query=nanotubes http://www.grokker.com/applet.html?query=nanotubes] Grok This||[http://www.grokker.com/ http://www.grokker.com/]  As in, \"Hey Jim, take a minute and Grok nanotubes.\" Hopefully this will be added to our lexicon someday, along with tanstaafl and all those other Heinleinisms.  Then again..."
+   },
+   "date": 1151876445000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "edit",
+   "id": "cf96571b1f03f73d",
+   "item": {
+    "type": "markdown",
+    "id": "cf96571b1f03f73d",
+    "text": "Grokker appears similar in concept to [http://to http://to] www.kartoo.com/ kartoo.  And much faster."
+   },
+   "date": 1151876445001
+  },
+  {
+   "type": "edit",
+   "id": "2ffeeedce07d2294",
+   "item": {
+    "type": "markdown",
+    "id": "2ffeeedce07d2294",
+    "text": "====Add your grok links below."
+   },
+   "date": 1151876445002
+  },
+  {
+   "type": "edit",
+   "id": "9afba580e26bb889",
+   "item": {
+    "type": "markdown",
+    "id": "9afba580e26bb889",
+    "text": "## =="
+   },
+   "date": 1151876445003
+  },
+  {
+   "type": "edit",
+   "id": "5d2e68ff48f2906c",
+   "item": {
+    "type": "markdown",
+    "id": "5d2e68ff48f2906c",
+    "text": "- [http://www.grokker.com/applet.html?query=ehrenreich http://www.grokker.com/applet.html?query=ehrenreich] grok ehrenreich\n- [http://www.grokker.com/grokker.html?query<code>%22network%20neutrality%22&Yahoo</code>true&numResults=250 http://www.grokker.com/grokker.html?query<code>%22network%20neutrality%22&Yahoo</code>true&numResults=250] grok \"network neutrality\""
+   },
+   "date": 1151876445004
+  },
+  {
+   "type": "remove",
+   "id": "2c5684a7beba4668",
+   "date": 1151876445005
+  },
+  {
+   "type": "remove",
+   "id": "43869e672da4df7b",
+   "date": 1151876445006
+  },
+  {
+   "type": "edit",
+   "id": "a44f3e5d11946d35",
+   "item": {
+    "type": "markdown",
+    "id": "a44f3e5d11946d35",
+    "text": "Its about time there is a search site that groks the web.  [http://www.grokker.com/ Grok This]  As in, \"Hey Jim, take a minute and [http://www.grokker.com/applet.html?query=nanotubes grok nanotubes].\" Hopefully this will be added to our lexicon someday, along with tanstaafl and all those other Heinleinisms.  Then again..."
+   },
+   "date": 1153913243000,
+   "author": "KenSchry",
+   "summary": "formatting"
+  },
+  {
+   "type": "edit",
+   "id": "cf96571b1f03f73d",
+   "item": {
+    "type": "markdown",
+    "id": "cf96571b1f03f73d",
+    "text": "Grokker appears similar in concept to [http://to www.kartoo.com/ kartoo].  And much faster."
+   },
+   "date": 1153913243001
+  },
+  {
+   "type": "edit",
+   "id": "2ffeeedce07d2294",
+   "item": {
+    "type": "markdown",
+    "id": "2ffeeedce07d2294",
+    "text": "## Add your grok links below."
+   },
+   "date": 1153913243002
+  },
+  {
+   "type": "edit",
+   "id": "9afba580e26bb889",
+   "item": {
+    "type": "markdown",
+    "id": "9afba580e26bb889",
+    "text": "- [http://www.grokker.com/applet.html?query=ehrenreich grok ehrenreich]\n- [http://www.grokker.com/grokker.html?query<code>%22network%20neutrality%22&Yahoo</code>true&numResults=250 grok \"network neutrality\"]"
+   },
+   "date": 1153913243003
+  },
+  {
+   "type": "remove",
+   "id": "5d2e68ff48f2906c",
+   "date": 1153913243004
+  },
+  {
+   "type": "edit",
+   "id": "a44f3e5d11946d35",
+   "item": {
+    "type": "markdown",
+    "id": "a44f3e5d11946d35",
+    "text": "Its about time there is a search site that groks the web.  [http://www.grokker.com/ Grok This]"
+   },
+   "date": 1153913403000,
+   "author": "KenSchry",
+   "summary": "fixing"
+  },
+  {
+   "type": "edit",
+   "id": "cf96571b1f03f73d",
+   "item": {
+    "type": "markdown",
+    "id": "cf96571b1f03f73d",
+    "text": "As in, \"Hey Jim, take a minute and [http://www.grokker.com/applet.html?query=nanotubes grok nanotubes].\""
+   },
+   "date": 1153913403001
+  },
+  {
+   "type": "add",
+   "id": "783afd1769b91123",
+   "item": {
+    "type": "markdown",
+    "id": "783afd1769b91123",
+    "text": "Hopefully this will be added to our lexicon someday, along with tanstaafl and all those other Heinleinisms.  Then again..."
+   },
+   "after": "cf96571b1f03f73d",
+   "date": 1153913403002
+  },
+  {
+   "type": "add",
+   "id": "e49e1d2de129c39e",
+   "item": {
+    "type": "markdown",
+    "id": "e49e1d2de129c39e",
+    "text": "Grokker appears similar in concept to [http://www.kartoo.com/ kartoo].  And much faster."
+   },
+   "after": "783afd1769b91123",
+   "date": 1153913403003
+  },
+  {
+   "type": "edit",
+   "id": "9afba580e26bb889",
+   "item": {
+    "type": "markdown",
+    "id": "9afba580e26bb889",
+    "text": "- [http://www.grokker.com/applet.html?query=ehrenreich grok ehrenreich]\n- [http://live.grokker.com/grokker.html?query=%22Network%20Neutrality%22&Yahoo=true&numResults=250 grok \"network neutrality\"]"
+   },
+   "date": 1153913403004
+  }
+ ]
+}

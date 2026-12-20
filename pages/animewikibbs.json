@@ -1,0 +1,118 @@
+{
+ "title": "AnimeWikiBBS",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0cb06cffe11a7f89",
+   "text": "[[AnimeWiki]] is an experiment to show off to some people on a few old-style message boards. Wikis own! :)"
+  },
+  {
+   "type": "markdown",
+   "id": "f3913af1c8002f91",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "468c3188dc264874",
+   "text": "A couple of weeks back i put a whole bunch of new adventures on. If i ever get the chance I'll go back and finish it. Enjoy!"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiBBS",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0cb06cffe11a7f89",
+   "item": {
+    "type": "markdown",
+    "id": "0cb06cffe11a7f89",
+    "text": "[[AnimeWiki]] is an experiment to show off to some people on a few old-style message boards. Wikis own==== :)"
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "40035f9b915916c5",
+   "item": {
+    "type": "markdown",
+    "id": "40035f9b915916c5",
+    "text": "## =="
+   },
+   "after": "0cb06cffe11a7f89",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "f3913af1c8002f91",
+   "item": {
+    "type": "markdown",
+    "id": "f3913af1c8002f91",
+    "text": "---"
+   },
+   "after": "40035f9b915916c5",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "468c3188dc264874",
+   "item": {
+    "type": "markdown",
+    "id": "468c3188dc264874",
+    "text": "A couple of weeks back i put a whole bunch of new adventures on. If i ever get the chance I'll go back and finish it. Enjoy===="
+   },
+   "after": "f3913af1c8002f91",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "efe529abb7c9c930",
+   "item": {
+    "type": "markdown",
+    "id": "efe529abb7c9c930",
+    "text": "## =="
+   },
+   "after": "468c3188dc264874",
+   "date": 1151876419005
+  },
+  {
+   "type": "edit",
+   "id": "0cb06cffe11a7f89",
+   "item": {
+    "type": "markdown",
+    "id": "0cb06cffe11a7f89",
+    "text": "[[AnimeWiki]] is an experiment to show off to some people on a few old-style message boards. Wikis own! :)"
+   },
+   "date": 1153174701000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "remove",
+   "id": "40035f9b915916c5",
+   "date": 1153174701001
+  },
+  {
+   "type": "edit",
+   "id": "468c3188dc264874",
+   "item": {
+    "type": "markdown",
+    "id": "468c3188dc264874",
+    "text": "A couple of weeks back i put a whole bunch of new adventures on. If i ever get the chance I'll go back and finish it. Enjoy!"
+   },
+   "date": 1153174701002
+  },
+  {
+   "type": "remove",
+   "id": "efe529abb7c9c930",
+   "date": 1153174701003
+  }
+ ]
+}

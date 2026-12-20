@@ -1,0 +1,48 @@
+{
+ "title": "ThomasMalone",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8456fcab0d9e8464",
+   "text": "Malone is know primarily for his concept of the [[InformationLens]] and Object Lens which draw from his seminal work on semi-structured messages.  This concept is being applied to [[WikiObjects]]."
+  },
+  {
+   "type": "markdown",
+   "id": "bbbeda2cd6acd8ca",
+   "text": "1987 Malone, Thomas W., Grant, Kenneth R., Lai, Kum-Yew, Rao, Ramana, Rosenblitt, David, \"Semistructured Messages Are Suprisingly Useful for Computer-Supported Coordination,\" ACM Transactions on Office Information Systems, Vol. 5 No. 2, 1987 pp. 115-131."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "ThomasMalone",
+    "story": []
+   },
+   "date": 1151876443000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8456fcab0d9e8464",
+   "item": {
+    "type": "markdown",
+    "id": "8456fcab0d9e8464",
+    "text": "Malone is know primarily for his concept of the [[InformationLens]] and Object Lens which draw from his seminal work on semi-structured messages.  This concept is being applied to [[WikiObjects]]."
+   },
+   "date": 1151876443001
+  },
+  {
+   "type": "add",
+   "id": "bbbeda2cd6acd8ca",
+   "item": {
+    "type": "markdown",
+    "id": "bbbeda2cd6acd8ca",
+    "text": "1987 Malone, Thomas W., Grant, Kenneth R., Lai, Kum-Yew, Rao, Ramana, Rosenblitt, David, \"Semistructured Messages Are Suprisingly Useful for Computer-Supported Coordination,\" ACM Transactions on Office Information Systems, Vol. 5 No. 2, 1987 pp. 115-131."
+   },
+   "after": "8456fcab0d9e8464",
+   "date": 1151876443002
+  }
+ ]
+}

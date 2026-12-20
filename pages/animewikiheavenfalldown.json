@@ -1,0 +1,80 @@
+{
+ "title": "AnimeWikiHeavenFallDown",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "1f46a15e3a7750e0",
+   "text": "Even as a spirit in heaven you are still clumsy. Strolling along the streets in heaven, you fall in a construction hole where they're regrowing bits of cloud."
+  },
+  {
+   "type": "markdown",
+   "id": "ab6efebdad671eec",
+   "text": "You have now achieved a place in the AnimeWikiBookOfWorldRecords for being the clumsiest idiot alive and dead ;-)."
+  },
+  {
+   "type": "markdown",
+   "id": "23b83df1f2f609f6",
+   "text": "Because your already dead and did not take the risk of gambling for your soul, you are darned to heck."
+  },
+  {
+   "type": "markdown",
+   "id": "774560d4d776ede8",
+   "text": "|- |Await your sorting in Heck| ([[AnimeWikiX5Y5Z3]])||"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiHeavenFallDown",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "1f46a15e3a7750e0",
+   "item": {
+    "type": "markdown",
+    "id": "1f46a15e3a7750e0",
+    "text": "Even as a spirit in heaven you are still clumsy. Strolling along the streets in heaven, you fall in a construction hole where they're regrowing bits of cloud."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "ab6efebdad671eec",
+   "item": {
+    "type": "markdown",
+    "id": "ab6efebdad671eec",
+    "text": "You have now achieved a place in the AnimeWikiBookOfWorldRecords for being the clumsiest idiot alive and dead ;-)."
+   },
+   "after": "1f46a15e3a7750e0",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "23b83df1f2f609f6",
+   "item": {
+    "type": "markdown",
+    "id": "23b83df1f2f609f6",
+    "text": "Because your already dead and did not take the risk of gambling for your soul, you are darned to heck."
+   },
+   "after": "ab6efebdad671eec",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "774560d4d776ede8",
+   "item": {
+    "type": "markdown",
+    "id": "774560d4d776ede8",
+    "text": "|- |Await your sorting in Heck| ([[AnimeWikiX5Y5Z3]])||"
+   },
+   "after": "23b83df1f2f609f6",
+   "date": 1151876419004
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "title": "WikiWikiWord",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "55c1f7261e5f0be0",
+   "text": "Wiki words have more than one Capital Letter in one word, like [[WikiWikiWeb]]"
+  },
+  {
+   "type": "markdown",
+   "id": "46d2e86a0ef339f5",
+   "text": "See [[WikiWikiWeb]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "WikiWikiWord",
+    "story": []
+   },
+   "date": 1151876447000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "55c1f7261e5f0be0",
+   "item": {
+    "type": "markdown",
+    "id": "55c1f7261e5f0be0",
+    "text": "Wiki words have more than one Capital Letter in one word, like [[WikiWikiWeb]]"
+   },
+   "date": 1151876447001
+  },
+  {
+   "type": "add",
+   "id": "46d2e86a0ef339f5",
+   "item": {
+    "type": "markdown",
+    "id": "46d2e86a0ef339f5",
+    "text": "See [[WikiWikiWeb]]."
+   },
+   "after": "55c1f7261e5f0be0",
+   "date": 1151876447002
+  }
+ ]
+}

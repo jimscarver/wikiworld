@@ -1,0 +1,48 @@
+{
+ "title": "AnimeWikiJSParty",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "0e2e7c21a31fb097",
+   "text": "[[JimScarver]] offers to take you to a party with him."
+  },
+  {
+   "type": "markdown",
+   "id": "38bf104c1db0c65e",
+   "text": "Decline politely and go back||[[AnimeWikiX5Y5]] ([[AnimeWikiJSParty2]]) || Accept and go with him"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiJSParty",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "0e2e7c21a31fb097",
+   "item": {
+    "type": "markdown",
+    "id": "0e2e7c21a31fb097",
+    "text": "[[JimScarver]] offers to take you to a party with him."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "38bf104c1db0c65e",
+   "item": {
+    "type": "markdown",
+    "id": "38bf104c1db0c65e",
+    "text": "Decline politely and go back||[[AnimeWikiX5Y5]] ([[AnimeWikiJSParty2]]) || Accept and go with him"
+   },
+   "after": "0e2e7c21a31fb097",
+   "date": 1151876419002
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "title": "Deletion Requests",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "cf1e8144eeefb153",
+   "text": "## Instructions"
+  },
+  {
+   "type": "markdown",
+   "id": "b14f2f6a86215bb0",
+   "text": "Please list the pages you are requesting for deletion below in the format of..."
+  },
+  {
+   "type": "markdown",
+   "id": "acde2803b803692f",
+   "text": "**Page**: Page Name<br> **Reason**: Why?<br> ~~~~: Signature"
+  },
+  {
+   "type": "markdown",
+   "id": "c7eca940c28b49e9",
+   "text": "## Deletion Requests"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Deletion Requests",
+    "story": []
+   },
+   "date": 1152978453000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "add",
+   "id": "b14f2f6a86215bb0",
+   "item": {
+    "type": "markdown",
+    "id": "b14f2f6a86215bb0",
+    "text": "Please list the pages you are requesting for deletion below in the format of..."
+   },
+   "date": 1152978453001
+  },
+  {
+   "type": "add",
+   "id": "acde2803b803692f",
+   "item": {
+    "type": "markdown",
+    "id": "acde2803b803692f",
+    "text": "<b>Page: PageName<br> Reason: Why?<br> ~~~~</b>"
+   },
+   "after": "b14f2f6a86215bb0",
+   "date": 1152978453002
+  },
+  {
+   "type": "add",
+   "id": "c7eca940c28b49e9",
+   "item": {
+    "type": "markdown",
+    "id": "c7eca940c28b49e9",
+    "text": "---"
+   },
+   "after": "acde2803b803692f",
+   "date": 1152978453003
+  },
+  {
+   "type": "add",
+   "id": "f42c318c408d0c04",
+   "item": {
+    "type": "markdown",
+    "id": "f42c318c408d0c04",
+    "text": "Requested Pages:"
+   },
+   "after": "c7eca940c28b49e9",
+   "date": 1152978453004
+  },
+  {
+   "type": "add",
+   "id": "cf1e8144eeefb153",
+   "item": {
+    "type": "markdown",
+    "id": "cf1e8144eeefb153",
+    "text": "## Instructions"
+   },
+   "date": 1153163594000,
+   "author": "StarPilot",
+   "summary": "Sectionized"
+  },
+  {
+   "type": "edit",
+   "id": "acde2803b803692f",
+   "item": {
+    "type": "markdown",
+    "id": "acde2803b803692f",
+    "text": "**Page**: Page Name<br> **Reason**: Why?<br> ~~~~: Signature"
+   },
+   "date": 1153163594001
+  },
+  {
+   "type": "edit",
+   "id": "c7eca940c28b49e9",
+   "item": {
+    "type": "markdown",
+    "id": "c7eca940c28b49e9",
+    "text": "## Requested Pages"
+   },
+   "date": 1153163594002
+  },
+  {
+   "type": "remove",
+   "id": "f42c318c408d0c04",
+   "date": 1153163594003
+  },
+  {
+   "type": "add",
+   "id": "009ba37a416d1b1a",
+   "item": {
+    "type": "markdown",
+    "id": "009ba37a416d1b1a",
+    "text": "Page: ConcensusParty Reason: Not needed. It was a basic \"catch\" page for [[AnewGo]], but we caught all the badly spelled links and set them to the proper page. --StarPilot 17:54, 17 July 2006 (EDT)"
+   },
+   "after": "c7eca940c28b49e9",
+   "date": 1153173251000,
+   "author": "StarPilot",
+   "summary": "/* Requested Pages */ new requests"
+  },
+  {
+   "type": "add",
+   "id": "3f37c91c6b9aa4bc",
+   "item": {
+    "type": "markdown",
+    "id": "3f37c91c6b9aa4bc",
+    "text": "Page: Wrting On [[WikiWorld]] Reason: Not needed. It was a mispelled new article. it was moved to the correct spelling. Now the redirect exist, but no pages link to it (as they were fixed to link directly to the properly spelled page). --StarPilot 17:54, 17 July 2006 (EDT)"
+   },
+   "after": "009ba37a416d1b1a",
+   "date": 1153173251001
+  },
+  {
+   "type": "edit",
+   "id": "3f37c91c6b9aa4bc",
+   "item": {
+    "type": "markdown",
+    "id": "3f37c91c6b9aa4bc",
+    "text": "Page: Wrting on [[WikiWorld]] Reason: Not needed. It was a mispelled new article. it was moved to the correct spelling. Now the redirect exist, but no pages link to it (as they were fixed to link directly to the properly spelled page). --StarPilot 17:54, 17 July 2006 (EDT)"
+   },
+   "date": 1153173285000,
+   "author": "StarPilot",
+   "summary": "/* Requested Pages */ link fix"
+  },
+  {
+   "type": "edit",
+   "id": "c7eca940c28b49e9",
+   "item": {
+    "type": "markdown",
+    "id": "c7eca940c28b49e9",
+    "text": "## Deletion Requests"
+   },
+   "date": 1153173422000,
+   "author": "StarPilot",
+   "summary": "/* Requested Pages */ Format fix"
+  },
+  {
+   "type": "edit",
+   "id": "009ba37a416d1b1a",
+   "item": {
+    "type": "markdown",
+    "id": "009ba37a416d1b1a",
+    "text": "**ConcensusParty**\n**Reason: Not needed. It was a basic \"catch\" page for [[AnewGo]], but we caught all the badly spelled links and set them to the proper page.**\n> --StarPilot 17:54, 17 July 2006 (EDT)"
+   },
+   "date": 1153173422001
+  },
+  {
+   "type": "edit",
+   "id": "3f37c91c6b9aa4bc",
+   "item": {
+    "type": "markdown",
+    "id": "3f37c91c6b9aa4bc",
+    "text": "**Wrting on [[WikiWorld]]**\n**Reason: Not needed. It was a mispelled new article. it was moved to the correct spelling. Now the redirect exist, but no pages link to it (as they were fixed to link directly to the properly spelled page).**\n> --StarPilot 17:54, 17 July 2006 (EDT)"
+   },
+   "date": 1153173422002
+  },
+  {
+   "type": "remove",
+   "id": "009ba37a416d1b1a",
+   "date": 1153250300000,
+   "author": "StarPilot",
+   "summary": "/* Deletion Requests */ Removed deleted page"
+  },
+  {
+   "type": "remove",
+   "id": "3f37c91c6b9aa4bc",
+   "date": 1157307545000,
+   "author": "KenSchry",
+   "summary": "completed request"
+  }
+ ]
+}

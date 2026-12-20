@@ -1,0 +1,32 @@
+{
+ "title": "CmWiki",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "55df49de551a347f",
+   "text": "[[CmWiki]] is a wiki wiki web dedicated to open collaboration on topics of configuration Management - [http://www.cmwiki.com/ http://www.cmwiki.com/]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "CmWiki",
+    "story": []
+   },
+   "date": 1151876422000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "55df49de551a347f",
+   "item": {
+    "type": "markdown",
+    "id": "55df49de551a347f",
+    "text": "[[CmWiki]] is a wiki wiki web dedicated to open collaboration on topics of configuration Management - [http://www.cmwiki.com/ http://www.cmwiki.com/]"
+   },
+   "date": 1151876422001
+  }
+ ]
+}

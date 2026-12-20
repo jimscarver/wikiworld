@@ -1,0 +1,80 @@
+{
+ "title": "CategoryCategory",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "95afc0468ab42afb",
+   "text": "A category of all categories on this wiki."
+  },
+  {
+   "type": "markdown",
+   "id": "8b2f1c716f199900",
+   "text": "The following pages are in this category: <?plugin BackLinks page<code>Pagename noheader</code>1?>"
+  },
+  {
+   "type": "markdown",
+   "id": "3902c2c11d7b386e",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "0a608bd10a844e58",
+   "text": "See [[InterWiki]] on the use of Category:Category vs. [[CategoryCategory]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "CategoryCategory",
+    "story": []
+   },
+   "date": 1151876421000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "95afc0468ab42afb",
+   "item": {
+    "type": "markdown",
+    "id": "95afc0468ab42afb",
+    "text": "A category of all categories on this wiki."
+   },
+   "date": 1151876421001
+  },
+  {
+   "type": "add",
+   "id": "8b2f1c716f199900",
+   "item": {
+    "type": "markdown",
+    "id": "8b2f1c716f199900",
+    "text": "The following pages are in this category: <?plugin BackLinks page<code>Pagename noheader</code>1?>"
+   },
+   "after": "95afc0468ab42afb",
+   "date": 1151876421002
+  },
+  {
+   "type": "add",
+   "id": "3902c2c11d7b386e",
+   "item": {
+    "type": "markdown",
+    "id": "3902c2c11d7b386e",
+    "text": "---"
+   },
+   "after": "8b2f1c716f199900",
+   "date": 1151876421003
+  },
+  {
+   "type": "add",
+   "id": "0a608bd10a844e58",
+   "item": {
+    "type": "markdown",
+    "id": "0a608bd10a844e58",
+    "text": "See [[InterWiki]] on the use of Category:Category vs. [[CategoryCategory]]."
+   },
+   "after": "3902c2c11d7b386e",
+   "date": 1151876421004
+  }
+ ]
+}

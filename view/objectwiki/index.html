@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ObjectWiki — WikiWorld</title>
+    <meta name="description" content="This was envisioned when WikiWorld was running off of PhpWiki, though is interesting historically." />
+    <link rel="canonical" href="https://wikiworld.com/view/objectwiki/" />
+    <link rel="alternate" type="application/json" href="https://wikiworld.com/objectwiki.json" title="fedWiki JSON">
+    <link rel="stylesheet" href="/assets/wiki.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Wiki<span>World</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/#/homepage">HomePage</a>
+        <a href="/">Interactive reader</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>ObjectWiki</h1>
+      <article class="article"><h2><a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> is Obsolete.</h2>
+<p>This was envisioned when <a class="internal" href="/view/wikiworld/" data-slug="wikiworld">WikiWorld</a> was running off of <a class="internal" href="/view/phpwiki/" data-slug="phpwiki">PhpWiki</a>, though is interesting historically.</p>
+<p><a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> empowers <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a> to be <a class="internal" href="/view/collaborativewebobjects/" data-slug="collaborativewebobjects">CollaborativeWebObjects</a></p>
+<p>We need to look at the goals of Object Wiki before we can discuss intelligently the format of <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a>.</p>
+<p>We seek to do <a class="internal" href="/view/collaborativehypermedia/" data-slug="collaborativehypermedia">CollaborativeHypermedia</a> in the WikiWay.  Our design should be based on Wiki principles, making it better but not unnecesarily complex..  We want to improve it, not mess it up.</p>
+<ul>
+<li>It should be simple and self-organizing.   It will work cause it's WikiSimple.</li>
+</ul>
+<p><em>'</em> In order to share program safely they must be readable by non-programmers.  Their function should be self evident.  Using simple semi-structured text <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a> syntax and simple interfaces can enable this. (Comments can help, did I say that?) * It should build on the existing <a class="internal" href="/view/wikireference/" data-slug="wikireference">WikiReference</a> bracketed syntax. * Anyone should be able to do most anything by default. It should be WikiFree. * It should be unconstrained, i.e. WikiLoose. * It should be persistant and low entropy, WikiSafe</p>
+<p>See also: <a href="http://c2.com/cgi/wiki?WikiDesignPrinciples" target="_blank" rel="noopener nofollow">http://c2.com/cgi/wiki?WikiDesignPrinciples</a></p>
+<p>The syntax is being developed in: <a class="internal" href="/view/objectwikidesignlab/" data-slug="objectwikidesignlab">ObjectWikiDesignLab</a>, <a class="internal" href="/view/wikitalk/" data-slug="wikitalk">WikiTalk</a>, <a class="internal" href="/view/wikireference/" data-slug="wikireference">WikiReference</a>, <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a>, <a class="internal" href="/view/wikiobjectuses/" data-slug="wikiobjectuses">WikiObjectUses</a></p>
+<h2>What is <a class="internal" href="/view/collaborativehypermedia/" data-slug="collaborativehypermedia">CollaborativeHypermedia</a> Wiki style?</h2>
+<h2>What are objects?</h2>
+<ul>
+<li>Entities that answer questions about themselves.</li>
+<li>Entities that change state in a predictable way via defined behavior.</li>
+<li>Entities that inherit behavior such that only their unique attributes need be defined.</li>
+</ul>
+<h2>What are basic <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a>?</h2>
+<ul>
+<li>Text Values</li>
+</ul>
+<p>***  Pages ***  Page Elements * References ***  Links ***  other operations/attribute accesses * Lists * Members * Roles (list of permissions) * Permissions (list of operations/attributes) * Built in operations * Activities * Rules (based on Notation3?, a quick notation for jotting down or reading RDF semantic web information, and experimenting with more advanced sematic web features. <a href="http://www.w3.org/2000/10/swap/Primer" target="_blank" rel="noopener nofollow">http://www.w3.org/2000/10/swap/Primer</a> )</p>
+<p>What are Wiki Object Service Objects?</p>
+<ul>
+<li>Interfaces: templates that encourage consistant object language within <a class="internal" href="/view/objectwiki/" data-slug="objectwiki">ObjectWiki</a> and interface (via IDL in concept) to external services</li>
+<li>Rule Engine</li>
+<li>Name Server</li>
+<li>Object Broker</li>
+<li>Storage Broker</li>
+</ul>
+<h2>What is the Object Wiki bootstrap environment?</h2>
+<p>The idea is to add as little as possible to Wiki itself by gatewaying to external web services.  For performace reasons, some wikis may impliment common operation natively, but what we wish to standardize is the minimal capability needed to interface with http based services such as querystring gets and formdata posts as well as formal SOAP services, (see <a href="http://WebServices.org" target="_blank" rel="noopener nofollow">http://WebServices.org</a> and <a href="http://www.xmethods.com/" target="_blank" rel="noopener nofollow">http://www.xmethods.com/</a>).</p>
+<hr />
+<h2>SOAP expample:</h2>
+<p>In practice we would hide the parameterized XML code from classes users would see and only use XML in the base SOAP language classes.  Here we access the primative directly for demonstration purposes.  Braces {} are used where brackets belong due to a phpWiki bug.</p>
+<p>This uses the draft <a class="internal" href="/view/wikiobjects/" data-slug="wikiobjects">WikiObjects</a> 0.5 format.</p>
+<h2>stockQuoteIBM:</h2>
+<p>%%%class: BasicSOAP %%%request:</p>
+<p>&lt;SOAP-ENV:Envelope xmlns:SOAP-ENV<code>"http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi</code>"http://www.w3.org/1999/XMLSchema-instance" xmlns:xsd="http://www.w3.org/1999/XMLSchema"&gt; <SOAP-ENV:Body> &lt;ns1:getQuote xmlns:ns1<code>"urn:xmethods-delayed-quotes" SOAP-ENV:encodingStyle</code>"http://schemas.xmlsoap.org/soap/encoding/"&gt; <symbol xsi:type="xsd:string">IBM</symbol> </ns1:getQuote> </SOAP-ENV:Body> </SOAP-ENV:Envelope></p>
+<p>sample response:</p>
+<p>&lt;SOAP-ENV:Envelope xmlns:SOAP-ENV<code>"http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi</code>"http://www.w3.org/1999/XMLSchema-instance" xmlns:xsd="http://www.w3.org/1999/XMLSchema"&gt; <SOAP-ENV:Body> &lt;ns1:getQuoteResponse xmlns:ns1<code>"urn:xmethods-delayed-quotes" SOAP-ENV:encodingStyle</code>"http://schemas.xmlsoap.org/soap/encoding/"&gt; <return xsi:type="xsd:float">133.625</return> </ns1:getQuoteResponse> </SOAP-ENV:Body> </SOAP-ENV:Envelope></p>
+<p>use example:</p>
+<p>The current value of IBM stock is {{thisPage.stockQuoteIBM}.do}.return dollars per share.</p>
+<p>displayed sample result string:</p>
+<p>The current value of IBM stock is 133.625 dollars per share.</p>
+<p>use use and quoted attribute example: {thisPage."use example"}.fetch</p>
+<hr />
+<p>What are the ideal Hypermedia Object protocols for Wiki?</p>
+<p>By providing the power and leverage of an object system many different competing object protocols can be used by various groups.  Over time, the best of breed will shine and become standardized.  At this point we are primarily concernced with the bootstrap capabilities.  Then we can add category classes for organization and page classes for discussions, problems, projects, alternatives etc. as required for group processes.  Many of the higher level protocols we use will most likely be borrowed from other hypermedia environments, just accessed from the less formal Wiki environment where you don't need a PHD to use them.</p>
+<p>Thus the primary application (use cases) initially will be the actual construction of collaborative hypermedia capabilities, or basic <a class="internal" href="/view/groupware/" data-slug="groupware">GroupWare</a> of the system itself.  The wiki authoring environment will be harnessed to define and extend all our desired object classes.</p>
+<p>I will do an example WikiObjectClass and a derived JimScarverWikiObjectClass Wiki pages with some basic functionality (other than SOAP) to demonstrate how this all might work.  Hopefully that will answer many questions.</p>
+<p>See <a class="internal" href="/view/wikiobjectuses/" data-slug="wikiobjectuses">WikiObjectUses</a></p>
+<hr />
+<p>2003.1.8   DavidSiegel</p>
+<p>I must come back to this very soon.  Creating a system of collaboration that can be refined by the system itself has profound ramifications.  Somehow I want to be involved in making this happen.  How can I help?</p>
+<blockquote>
+<p><strong>Indeed, I am sad progress here has been slow.  EIES| (<a class="internal" href="/view/eies-legacy/" data-slug="eies-legacy">EIES Legacy</a>) was such a system and my destiny is to be part of building a next generation.  I think you know what is needed here and are capable of providing some organization, vision, obsession, other skills to be discovered.  Help me to help you help us.</strong> -- <a class="internal" href="/view/jimscarver/" data-slug="jimscarver">JimScarver</a> (strange I found your question as I very rarey list minor edits).</p>
+</blockquote>
+<p>Categories: TourOfWikiWorld</p></article><footer class="page-foot"><p>4 revisions, 2006, by Admin, KenSchry.</p><p class="meta"><a href="/objectwiki.json">Page JSON</a> · <a href="/#/objectwiki">Interactive reader</a> · <a href="https://github.com/jimscarver/wikiworld/issues/new?title=Wiki%3A%20ObjectWiki">Report an issue</a></p></footer>
+    </main>
+  </body>
+</html>

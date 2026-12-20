@@ -1,0 +1,256 @@
+{
+ "title": "MailBot",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "dfd817c9ab3e014e",
+   "text": "==== Manage anonomous wikiworld.com and anewgo.org email aliases"
+  },
+  {
+   "type": "markdown",
+   "id": "3f7e7c0d6747b686",
+   "text": "## =="
+  },
+  {
+   "type": "markdown",
+   "id": "7589c87512cd8c7e",
+   "text": "mailto:MailBot@Wikiworld.com or mailto:MailBot@[[AnewGo]].org"
+  },
+  {
+   "type": "markdown",
+   "id": "05e01fb52db53adb",
+   "text": "Enter a subject: *add alias **yourWikiName***"
+  },
+  {
+   "type": "markdown",
+   "id": "31d2155f61487b83",
+   "text": "and you will then get email addressed to yourWikiName@[[WikiWorld]].com privately forwarded to your real email address.  You will immediately get an email confirming your alias."
+  },
+  {
+   "type": "markdown",
+   "id": "49c7df3cdc4de2fe",
+   "text": "You can turn off any aliases you have added using the subject: *delete alias*"
+  },
+  {
+   "type": "markdown",
+   "id": "651114da426e7a4d",
+   "text": "or use this link Mailto:MailBot@Wikiworld.com?subject<code>delete alias or Mailto:MailBot@[[AnewGo]].com?subject</code>delete alias"
+  },
+  {
+   "type": "markdown",
+   "id": "f9b088d419df2175",
+   "text": "(all aliases you have added will be deleted, a final notification email is sent)"
+  },
+  {
+   "type": "markdown",
+   "id": "a441a42e48f21c2e",
+   "text": "If you steal someone elses alias they will be notified that it was taken by email."
+  },
+  {
+   "type": "markdown",
+   "id": "28db14a408afb994",
+   "text": "A list of taken aliases is at [http://WikiWorld.com/alias.cgi http://WikiWorld.com/alias.cgi] or [http://AnewGo.org/alias.cgi http://AnewGo.org/alias.cgi]"
+  },
+  {
+   "type": "markdown",
+   "id": "155a7a7cb61db39d",
+   "text": "Why did I bother?  Seemed like a good idea at the time, a step in delivering update notifications.... an [[ObjectWiki]] componant prototype."
+  },
+  {
+   "type": "markdown",
+   "id": "2dc6270151ba4b25",
+   "text": "What else might we ask our mailbot to do?"
+  },
+  {
+   "type": "markdown",
+   "id": "e312aa139f43cdf8",
+   "text": "Mailto:MailBot@Wikiworld.com?subject<code>add alias myWikiName or Mailto:MailBot@[[AnewGo]].org?subject</code>add alias myWikiName"
+  },
+  {
+   "type": "markdown",
+   "id": "654acc7ad0861718",
+   "text": "use your own wiki name, not \"myWikiName\""
+  },
+  {
+   "type": "markdown",
+   "id": "52ea66f17b9abf70",
+   "text": "Use Mailto:MailBot@Wikiworld.com?subject=SpamBlock alias myWikiName for an alias which ONLY gets spam.  The sending smtp server will be blocked. Be certain the account will receive no solicited email.  See [[SpamBlock]]."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "MailBot",
+    "story": []
+   },
+   "date": 1151876434000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "dfd817c9ab3e014e",
+   "item": {
+    "type": "markdown",
+    "id": "dfd817c9ab3e014e",
+    "text": "==== Manage anonomous wikiworld.com and anewgo.org email aliases"
+   },
+   "date": 1151876434001
+  },
+  {
+   "type": "add",
+   "id": "3f7e7c0d6747b686",
+   "item": {
+    "type": "markdown",
+    "id": "3f7e7c0d6747b686",
+    "text": "## =="
+   },
+   "after": "dfd817c9ab3e014e",
+   "date": 1151876434002
+  },
+  {
+   "type": "add",
+   "id": "7589c87512cd8c7e",
+   "item": {
+    "type": "markdown",
+    "id": "7589c87512cd8c7e",
+    "text": "mailto:MailBot@Wikiworld.com or mailto:MailBot@[[AnewGo]].org"
+   },
+   "after": "3f7e7c0d6747b686",
+   "date": 1151876434003
+  },
+  {
+   "type": "add",
+   "id": "05e01fb52db53adb",
+   "item": {
+    "type": "markdown",
+    "id": "05e01fb52db53adb",
+    "text": "Enter a subject: *add alias **yourWikiName***"
+   },
+   "after": "7589c87512cd8c7e",
+   "date": 1151876434004
+  },
+  {
+   "type": "add",
+   "id": "31d2155f61487b83",
+   "item": {
+    "type": "markdown",
+    "id": "31d2155f61487b83",
+    "text": "and you will then get email addressed to yourWikiName@[[WikiWorld]].com privately forwarded to your real email address.  You will immediately get an email confirming your alias."
+   },
+   "after": "05e01fb52db53adb",
+   "date": 1151876434005
+  },
+  {
+   "type": "add",
+   "id": "49c7df3cdc4de2fe",
+   "item": {
+    "type": "markdown",
+    "id": "49c7df3cdc4de2fe",
+    "text": "You can turn off any aliases you have added using the subject: *delete alias*"
+   },
+   "after": "31d2155f61487b83",
+   "date": 1151876434006
+  },
+  {
+   "type": "add",
+   "id": "651114da426e7a4d",
+   "item": {
+    "type": "markdown",
+    "id": "651114da426e7a4d",
+    "text": "or use this link Mailto:MailBot@Wikiworld.com?subject<code>delete alias or Mailto:MailBot@[[AnewGo]].com?subject</code>delete alias"
+   },
+   "after": "49c7df3cdc4de2fe",
+   "date": 1151876434007
+  },
+  {
+   "type": "add",
+   "id": "f9b088d419df2175",
+   "item": {
+    "type": "markdown",
+    "id": "f9b088d419df2175",
+    "text": "(all aliases you have added will be deleted, a final notification email is sent)"
+   },
+   "after": "651114da426e7a4d",
+   "date": 1151876434008
+  },
+  {
+   "type": "add",
+   "id": "a441a42e48f21c2e",
+   "item": {
+    "type": "markdown",
+    "id": "a441a42e48f21c2e",
+    "text": "If you steal someone elses alias they will be notified that it was taken by email."
+   },
+   "after": "f9b088d419df2175",
+   "date": 1151876434009
+  },
+  {
+   "type": "add",
+   "id": "28db14a408afb994",
+   "item": {
+    "type": "markdown",
+    "id": "28db14a408afb994",
+    "text": "A list of taken aliases is at [http://WikiWorld.com/alias.cgi http://WikiWorld.com/alias.cgi] or [http://AnewGo.org/alias.cgi http://AnewGo.org/alias.cgi]"
+   },
+   "after": "a441a42e48f21c2e",
+   "date": 1151876434010
+  },
+  {
+   "type": "add",
+   "id": "155a7a7cb61db39d",
+   "item": {
+    "type": "markdown",
+    "id": "155a7a7cb61db39d",
+    "text": "Why did I bother?  Seemed like a good idea at the time, a step in delivering update notifications.... an [[ObjectWiki]] componant prototype."
+   },
+   "after": "28db14a408afb994",
+   "date": 1151876434011
+  },
+  {
+   "type": "add",
+   "id": "2dc6270151ba4b25",
+   "item": {
+    "type": "markdown",
+    "id": "2dc6270151ba4b25",
+    "text": "What else might we ask our mailbot to do?"
+   },
+   "after": "155a7a7cb61db39d",
+   "date": 1151876434012
+  },
+  {
+   "type": "add",
+   "id": "e312aa139f43cdf8",
+   "item": {
+    "type": "markdown",
+    "id": "e312aa139f43cdf8",
+    "text": "Mailto:MailBot@Wikiworld.com?subject<code>add alias myWikiName or Mailto:MailBot@[[AnewGo]].org?subject</code>add alias myWikiName"
+   },
+   "after": "2dc6270151ba4b25",
+   "date": 1151876434013
+  },
+  {
+   "type": "add",
+   "id": "654acc7ad0861718",
+   "item": {
+    "type": "markdown",
+    "id": "654acc7ad0861718",
+    "text": "use your own wiki name, not \"myWikiName\""
+   },
+   "after": "e312aa139f43cdf8",
+   "date": 1151876434014
+  },
+  {
+   "type": "add",
+   "id": "52ea66f17b9abf70",
+   "item": {
+    "type": "markdown",
+    "id": "52ea66f17b9abf70",
+    "text": "Use Mailto:MailBot@Wikiworld.com?subject=SpamBlock alias myWikiName for an alias which ONLY gets spam.  The sending smtp server will be blocked. Be certain the account will receive no solicited email.  See [[SpamBlock]]."
+   },
+   "after": "654acc7ad0861718",
+   "date": 1151876434015
+  }
+ ]
+}

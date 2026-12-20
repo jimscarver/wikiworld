@@ -1,0 +1,413 @@
+{
+ "title": "AnimeWikiStart",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b3184e5a5b30d4b2",
+   "text": "## What is [[AnimeWiki]]?"
+  },
+  {
+   "type": "markdown",
+   "id": "d36f27587374bb34",
+   "text": "[[AnimeWiki]] is an experimental open-ended text adventure."
+  },
+  {
+   "type": "markdown",
+   "id": "531bf3a2aef49245",
+   "text": "**UPDATE: [[AnimeWiki]] was practically broken on [[PhpWiki]], and is in an even worse shape after the conversion. I had a gist of where I was, updating this three years ago, hopefully this will not become one of those \"great unfinished projects\". I'll try to rearrange a little bit at a time.**"
+  },
+  {
+   "type": "markdown",
+   "id": "44b3ed118abd099e",
+   "text": "## Goals"
+  },
+  {
+   "type": "markdown",
+   "id": "5844da80838265fd",
+   "text": "- User-friendly interface\n- Associative storyline\n- Have fun\n- Maintain an active plot in differing areas\n- Coordination with the least linearity as possible\n- Your goal here?"
+  },
+  {
+   "type": "markdown",
+   "id": "73635a7ea3bc4c9a",
+   "text": "## [[AnimeWiki]] [[ToDo]] Listing"
+  },
+  {
+   "type": "markdown",
+   "id": "13aa4bd4ab5fbbd2",
+   "text": "<tasks> [ ] Fix the broken [[AnimeWiki]] links [ ] Add to the open ended story [ ] Improve the linearity of the chosen path -OR- Improve the non-linearity of the chosen path. </tasks>"
+  },
+  {
+   "type": "markdown",
+   "id": "96bd0aa70ee3f6b5",
+   "text": "## Start Adventure"
+  },
+  {
+   "type": "markdown",
+   "id": "4d6ddd1ece89bfb0",
+   "text": "Ready? Start here ([[AnimeWiki]])"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AnimeWikiStart",
+    "story": []
+   },
+   "date": 1151876419000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "b2c9dc114c071999",
+   "item": {
+    "type": "markdown",
+    "id": "b2c9dc114c071999",
+    "text": "[[AnimeWiki]] is an experimental open-ended text adventure."
+   },
+   "date": 1151876419001
+  },
+  {
+   "type": "add",
+   "id": "1d052b1df2e3caeb",
+   "item": {
+    "type": "markdown",
+    "id": "1d052b1df2e3caeb",
+    "text": "**Goals:** *User-friendly interface *Associative storyline *Have fun *Maintain an active plot in differing areas *Coordination with the least linearity as possible *Your goal here?"
+   },
+   "after": "b2c9dc114c071999",
+   "date": 1151876419002
+  },
+  {
+   "type": "add",
+   "id": "0c0f244cb3484f73",
+   "item": {
+    "type": "markdown",
+    "id": "0c0f244cb3484f73",
+    "text": "**[[AnimeWiki]] To Do Listing:** *[[ToDo]]: Fix the broken [[AnimeWiki]] links *[[ToDo]]: Add to the open ended story *[[ToDo]]: Improve the linearity of the chosen path -OR- [[ToDo]]: Improve the non-linearity of the chosen path. *Your To Do here?"
+   },
+   "after": "1d052b1df2e3caeb",
+   "date": 1151876419003
+  },
+  {
+   "type": "add",
+   "id": "e29f80e83786a474",
+   "item": {
+    "type": "markdown",
+    "id": "e29f80e83786a474",
+    "text": "Much of the story is being re-written, so please jump in at a point and write your own path. Thank you===="
+   },
+   "after": "0c0f244cb3484f73",
+   "date": 1151876419004
+  },
+  {
+   "type": "add",
+   "id": "c603f8f550a24e1e",
+   "item": {
+    "type": "markdown",
+    "id": "c603f8f550a24e1e",
+    "text": "## =="
+   },
+   "after": "e29f80e83786a474",
+   "date": 1151876419005
+  },
+  {
+   "type": "add",
+   "id": "145383c900088096",
+   "item": {
+    "type": "markdown",
+    "id": "145383c900088096",
+    "text": "Ready? Start here| ([[AnimeWiki]])===="
+   },
+   "after": "c603f8f550a24e1e",
+   "date": 1151876419006
+  },
+  {
+   "type": "add",
+   "id": "fb6aed90061cbc7c",
+   "item": {
+    "type": "markdown",
+    "id": "fb6aed90061cbc7c",
+    "text": "## =="
+   },
+   "after": "145383c900088096",
+   "date": 1151876419007
+  },
+  {
+   "type": "add",
+   "id": "00b33043fb1a93a5",
+   "item": {
+    "type": "markdown",
+    "id": "00b33043fb1a93a5",
+    "text": "**UPDATE: [[AnimeWiki]] was practically broken on [[PhpWiki]], and is in an even worse shape after the conversion. I had a gist of where I was, updating this three years ago, hopefully this will not become one of those \"great unfinished projects\". I'll try to rearrange a little bit at a time.**"
+   },
+   "after": "b2c9dc114c071999",
+   "date": 1152069296000,
+   "author": "KenSchry"
+  },
+  {
+   "type": "edit",
+   "id": "e29f80e83786a474",
+   "item": {
+    "type": "markdown",
+    "id": "e29f80e83786a474",
+    "text": "Ready? Start here ([[AnimeWiki]])"
+   },
+   "date": 1152069296001
+  },
+  {
+   "type": "edit",
+   "id": "c603f8f550a24e1e",
+   "item": {
+    "type": "markdown",
+    "id": "c603f8f550a24e1e",
+    "text": "Categories: ToDo"
+   },
+   "date": 1152069296002
+  },
+  {
+   "type": "remove",
+   "id": "145383c900088096",
+   "date": 1152069296003
+  },
+  {
+   "type": "remove",
+   "id": "fb6aed90061cbc7c",
+   "date": 1152069296004
+  },
+  {
+   "type": "add",
+   "id": "b3184e5a5b30d4b2",
+   "item": {
+    "type": "markdown",
+    "id": "b3184e5a5b30d4b2",
+    "text": "## What is [[AnimeWiki]]?"
+   },
+   "date": 1152720628000,
+   "author": "StarPilot",
+   "summary": "Sectionized"
+  },
+  {
+   "type": "edit",
+   "id": "1d052b1df2e3caeb",
+   "item": {
+    "type": "markdown",
+    "id": "1d052b1df2e3caeb",
+    "text": "## Goals"
+   },
+   "date": 1152720628001
+  },
+  {
+   "type": "edit",
+   "id": "0c0f244cb3484f73",
+   "item": {
+    "type": "markdown",
+    "id": "0c0f244cb3484f73",
+    "text": "- User-friendly interface\n- Associative storyline\n- Have fun\n- Maintain an active plot in differing areas\n- Coordination with the least linearity as possible\n- Your goal here?"
+   },
+   "date": 1152720628002
+  },
+  {
+   "type": "add",
+   "id": "43a746619ac75a08",
+   "item": {
+    "type": "markdown",
+    "id": "43a746619ac75a08",
+    "text": "## [[AnimeWiki]] [[ToDo]] Listing"
+   },
+   "after": "0c0f244cb3484f73",
+   "date": 1152720628003
+  },
+  {
+   "type": "add",
+   "id": "e0ad86ed98b2d987",
+   "item": {
+    "type": "markdown",
+    "id": "e0ad86ed98b2d987",
+    "text": "- [[ToDo]]: Fix the broken [[AnimeWiki]] links\n- [[ToDo]]: Add to the open ended story\n- [[ToDo]]: Improve the linearity of the chosen path -OR- [[ToDo]]: Improve the non-linearity of the chosen path.\n- Your To Do here?"
+   },
+   "after": "43a746619ac75a08",
+   "date": 1152720628004
+  },
+  {
+   "type": "add",
+   "id": "ec48a5c153077ac9",
+   "item": {
+    "type": "markdown",
+    "id": "ec48a5c153077ac9",
+    "text": "## Start Adventure"
+   },
+   "after": "e0ad86ed98b2d987",
+   "date": 1152720628005
+  },
+  {
+   "type": "remove",
+   "id": "c603f8f550a24e1e",
+   "date": 1152720628006
+  },
+  {
+   "type": "edit",
+   "id": "e0ad86ed98b2d987",
+   "item": {
+    "type": "markdown",
+    "id": "e0ad86ed98b2d987",
+    "text": "<tasks> [ ] Fix the broken [[AnimeWiki]] links [ ] Add to the open ended story [ ] Improve the linearity of the chosen path -OR- Improve the non-linearity of the chosen path. </tasks>"
+   },
+   "date": 1154202521000,
+   "author": "KenSchry",
+   "summary": "ToDo"
+  },
+  {
+   "type": "edit",
+   "id": "b3184e5a5b30d4b2",
+   "item": {
+    "type": "markdown",
+    "id": "b3184e5a5b30d4b2",
+    "text": "ANIME FOR LIFE>"
+   },
+   "date": 1165428105000,
+   "author": "71.91.137.1"
+  },
+  {
+   "type": "remove",
+   "id": "b2c9dc114c071999",
+   "date": 1165428105001
+  },
+  {
+   "type": "remove",
+   "id": "00b33043fb1a93a5",
+   "date": 1165428105002
+  },
+  {
+   "type": "remove",
+   "id": "1d052b1df2e3caeb",
+   "date": 1165428105003
+  },
+  {
+   "type": "remove",
+   "id": "0c0f244cb3484f73",
+   "date": 1165428105004
+  },
+  {
+   "type": "remove",
+   "id": "43a746619ac75a08",
+   "date": 1165428105005
+  },
+  {
+   "type": "remove",
+   "id": "e0ad86ed98b2d987",
+   "date": 1165428105006
+  },
+  {
+   "type": "remove",
+   "id": "ec48a5c153077ac9",
+   "date": 1165428105007
+  },
+  {
+   "type": "remove",
+   "id": "e29f80e83786a474",
+   "date": 1165428105008
+  },
+  {
+   "type": "edit",
+   "id": "b3184e5a5b30d4b2",
+   "item": {
+    "type": "markdown",
+    "id": "b3184e5a5b30d4b2",
+    "text": "## What is [[AnimeWiki]]?"
+   },
+   "date": 1165455749000,
+   "author": "KenSchry",
+   "summary": "Reverted edits by [[Special:Contributions/71.91.137.1|71.91.137.1]] ([[User_talk:71.91.137.1|Talk]]); changed back to last version by [[User:KenSchry|KenSchry]]"
+  },
+  {
+   "type": "add",
+   "id": "d36f27587374bb34",
+   "item": {
+    "type": "markdown",
+    "id": "d36f27587374bb34",
+    "text": "[[AnimeWiki]] is an experimental open-ended text adventure."
+   },
+   "after": "b3184e5a5b30d4b2",
+   "date": 1165455749001
+  },
+  {
+   "type": "add",
+   "id": "531bf3a2aef49245",
+   "item": {
+    "type": "markdown",
+    "id": "531bf3a2aef49245",
+    "text": "**UPDATE: [[AnimeWiki]] was practically broken on [[PhpWiki]], and is in an even worse shape after the conversion. I had a gist of where I was, updating this three years ago, hopefully this will not become one of those \"great unfinished projects\". I'll try to rearrange a little bit at a time.**"
+   },
+   "after": "d36f27587374bb34",
+   "date": 1165455749002
+  },
+  {
+   "type": "add",
+   "id": "44b3ed118abd099e",
+   "item": {
+    "type": "markdown",
+    "id": "44b3ed118abd099e",
+    "text": "## Goals"
+   },
+   "after": "531bf3a2aef49245",
+   "date": 1165455749003
+  },
+  {
+   "type": "add",
+   "id": "5844da80838265fd",
+   "item": {
+    "type": "markdown",
+    "id": "5844da80838265fd",
+    "text": "- User-friendly interface\n- Associative storyline\n- Have fun\n- Maintain an active plot in differing areas\n- Coordination with the least linearity as possible\n- Your goal here?"
+   },
+   "after": "44b3ed118abd099e",
+   "date": 1165455749004
+  },
+  {
+   "type": "add",
+   "id": "73635a7ea3bc4c9a",
+   "item": {
+    "type": "markdown",
+    "id": "73635a7ea3bc4c9a",
+    "text": "## [[AnimeWiki]] [[ToDo]] Listing"
+   },
+   "after": "5844da80838265fd",
+   "date": 1165455749005
+  },
+  {
+   "type": "add",
+   "id": "13aa4bd4ab5fbbd2",
+   "item": {
+    "type": "markdown",
+    "id": "13aa4bd4ab5fbbd2",
+    "text": "<tasks> [ ] Fix the broken [[AnimeWiki]] links [ ] Add to the open ended story [ ] Improve the linearity of the chosen path -OR- Improve the non-linearity of the chosen path. </tasks>"
+   },
+   "after": "73635a7ea3bc4c9a",
+   "date": 1165455749006
+  },
+  {
+   "type": "add",
+   "id": "96bd0aa70ee3f6b5",
+   "item": {
+    "type": "markdown",
+    "id": "96bd0aa70ee3f6b5",
+    "text": "## Start Adventure"
+   },
+   "after": "13aa4bd4ab5fbbd2",
+   "date": 1165455749007
+  },
+  {
+   "type": "add",
+   "id": "4d6ddd1ece89bfb0",
+   "item": {
+    "type": "markdown",
+    "id": "4d6ddd1ece89bfb0",
+    "text": "Ready? Start here ([[AnimeWiki]])"
+   },
+   "after": "96bd0aa70ee3f6b5",
+   "date": 1165455749008
+  }
+ ]
+}

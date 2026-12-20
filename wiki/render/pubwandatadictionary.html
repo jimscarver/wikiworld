@@ -1,0 +1,86 @@
+<ul>
+<li><a class="internal" href="#/pubwandataentrylayer" data-slug="pubwandataentrylayer">PubWanDataEntryLayer</a></li>
+<li><a class="internal" href="#/pubwannormalizationlayer" data-slug="pubwannormalizationlayer">PubWanNormalizationLayer</a></li>
+<li><a class="internal" href="#/pubwanabstractionlayer" data-slug="pubwanabstractionlayer">PubWanAbstractionLayer</a></li>
+</ul>
+<p>I added <a class="internal" href="#/sandbox" data-slug="sandbox">SandBox</a>, the rest appeared magically.   See the latest,  <a href="http://www.xanthus.net/phpAdmin" target="_blank" rel="noopener nofollow">http://www.xanthus.net/phpAdmin</a> user <a class="internal" href="#/pubwan" data-slug="pubwan">PubWan</a> pswd <a class="internal" href="#/starlee" data-slug="starlee">StarLee</a>, select a table, Browse the data, create. -- <a class="internal" href="#/jimscarver" data-slug="jimscarver">JimScarver</a> Database <a class="internal" href="#/pubwan" data-slug="pubwan">PubWan</a></p>
+<pre> # phpMyAdmin MySQL-Dump # version 2.2.0 # <a href="http://phpwizard.net/phpMyAdmin/" target="_blank" rel="noopener nofollow">http://phpwizard.net/phpMyAdmin/</a> # <a href="http://phpmyadmin.sourceforge.net/" target="_blank" rel="noopener nofollow">http://phpmyadmin.sourceforge.net/</a> (download page) # # Host: localhost # Generation Time: December 29, 2002, 11:13 am # Server version: 3.23.40 # PHP Version: 4.1.2 # Database : `PubWan` # --------------------------------------------------------
+<ol>
+<li></li>
+<li>Table structure for table <code>SandBox</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE <a class="internal" href="#/sandbox" data-slug="sandbox">SandBox</a> ( who varchar(80) default NULL, what text, when timestamp(14) NOT NULL, where text, why text, how text, quantity int(11) NOT NULL default '1' ) TYPE<code>MyISAM COMMENT</code>'This is for playing with SQL'; # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>adjective</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE adjective ( key bigint(20) default NULL, adjective text ) TYPE=MyISAM; # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>brand</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE brand ( key bigint(20) default NULL, brand text ) TYPE=MyISAM; # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>noun</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE noun ( key bigint(20) default NULL, noun text ) TYPE=MyISAM; # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>package</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE package ( key bigint(20) default NULL, system tinyint(4) default NULL, upc1 bigint(20) default NULL, upc2 bigint(20) default NULL, check tinyint(4) default NULL, brand bigint(20) default NULL, noun bigint(20) default NULL, net_mass float default NULL ) TYPE=MyISAM; # --------------------------------------------------------</p>
+<ol>
+<li></li>
+<li>Table structure for table <code>package_adjective</code></li>
+<li></li>
+</ol>
+<p>CREATE TABLE package_adjective ( key bigint(20) default NULL, package bigint(20) default NULL, adjective bigint(20) default NULL ) TYPE=MyISAM;</p>
+<p></verbatim></p>
+<hr />
+<p>I| (<a class="internal" href="#/lorrainelee" data-slug="lorrainelee">LorraineLee</a>) admit to this outrage.  It was done in haste.</p>
+<p>I made the relationship between packages and adjectives many-to-many because I see "canned creamstyle yellow corn (maize)" as a subset of "creamstyle yellow corn", "canned yellow corn" and "canned creamstyle corn".  Likewise "creamstyle yellow corn" is a subset of "creamstyle corn" and "yellow corn".  There is also a need to encode knowledge like "corn" being a subset of "vegetable" (in at least some cultural senses) and "cereal" (in a more scientific sense).</p>
+<p>Two brand names in one cell suggests that also should be in a many-to-many relationship with packages.  Ideally we could catalog subsidiary relationships between brands, and mappings between brands and business entities.  This, of course would be every bit as tedioous as the original <a class="internal" href="#/pubwan" data-slug="pubwan">PubWan</a> objective of creating an informational lens to focus on the supply side of the consumer marketplace.  We wouldn't want to get bogged down in "database of everything" ambitions.</p>
+<p>Tabulating brands separately from (other) adjectives may be redundant, especially with the inclusion of &reg; symbols.</p>
+<p>At this stage of development, major restructuring should be done as freely as data addition.  Hopefully we can maintain some kind of audit trail, and an open conversation on experimentation, both before and after the fact.  For this <a class="internal" href="#/pubwanchat" data-slug="pubwanchat">PubwanChat</a> as suggested by StarPilot would be indispensable.</p>
+<p>I had some difficulty with the user interface, as well as the SQL dialect (I'm more familiaqr with Oracle&reg;).  I couldn't get in any requests for non nullability, primary key designation or indexing without error mensajes.  Rationalizing the layout, and adding population would seem a higher priority for now anyway. <strong>Hint: Be sure to select the right datatypes type first and insure that any  data in the table row is consistant with the options you are setting.</strong></p>
+<hr />
+<p>MOT, <a href="http://mot.sourceforge.net/" target="_blank" rel="noopener nofollow">http://mot.sourceforge.net/</a> seems like it might be good for <a class="internal" href="#/pubwan" data-slug="pubwan">PubWan</a>, I downloaded it, but it would not initialize properly.  If someone else thinks this would be helpfull and anyone wants to fight with it, i'll give them the password..... -- <a class="internal" href="#/jimscarver" data-slug="jimscarver">JimScarver</a></p>
+<hr />
+<p>Some idle speculations on pubwan data model.</p>
+<p>In general, I| would recommend using SI units for all weights and measures.  This is internally in pubwan base tables.  User interfaces must of course be adaptible to any system of units.  It would be awkward (in consumer math) to measure volume in cubic meters or time in seconds.</p>
+<p>pubwan data tables</p>
+<p><strong>package:key,upc,desc,net<em>mass,net</em>vol</strong></p>
+<p>Basically, a package is a gproduct equivalence class.  Industry uses the UPC as a unique indentifier of packages most of the time.  Pubwan should make note of UPC's, but should assign its own unique keys.  One challenge in implementing pubwan will be coordination of these between nodes of a distrubuted database.</p>
+<p><strong>desc:key,desc,gendesc</strong></p>
+<p>The desc field of a package object should refer to a very specific descriptor of the package.  The desc table is a sort of category tree.</p>
+<p><strong>catch:key,time,package,gross<em>mass,pkg</em>mass</strong></p>
+<p>This is for catch weighting.  Net_mass is (nominal net mass) is the same for all instances of the packages, whereas these will be multiple empirical observations.  For products sold by volume this will also give information about density, information not usually found on packages and that  can be useful for recipes and the like.</p>
+<p><strong>sale:key,time,volunteer,vendor,package,price</strong></p>
+<p><strong>business:key,name,addr,loc,parent</strong></p>
+<p><strong>addr:key,no,box,street,city,state,zip,country</strong></p>
+<p><strong>loc:key,lat,long</strong></p>
+<p>One of the most tedious (and certainly controversial) of pubwan development activities.  Manual data entry of receipts will probably be the usual method for populating this table early on.  Gathering information without buying will most certainly be challenged, probably on intellectual property grounds.</p>
+<p><strong>shoplist:key,volunteer,volunteerp,desc,budget,time</strong></p>
+<p><strong>volunteer:key,handle,handlep,name,namep,addr,addrp,loc,locp</strong></p>
+<p>These objects contain personal information about pubwan volunteers.  Following common lisp nomenclature convention, the suffix "p" indicates boolean data type.  Fields tagged "false" will not be made publically available by pubwan.</p>
+<p><strong>spring:key,volunteer,desc1,desc2,accel</strong></p>
+<p>This database is for spatial modeling projects, probably not of interest to pubwan in its infancy due to needs for large datasets and sophisticated algorithms.  Accel or d2r/dt2 would be negative for attraction and positive for repulsion.</p>
+<p><em>'package</em>dims:key,package,length,width,height_</p>
+<p><em>'package</em>temp:key,desc,temp_</p>
+<p>One spatial modeling project I hope will eventually be feasible is a "virtual store".  Picture a 3D CAD model of packages on shelves with a visual walkthrough.  The operative word is definitely virtual.  In the virtual world, things are possible that are not in meatspace, such as cans on shelves with the side with nutrition information and ingredients list facing forward, rather than  the side with the pretty pictures.  Imagine a shelf of soft drinks arranged by flavor instead of brand-family.  A precursor to this could be virtual store catalogs, which could be more or less simple SQL queries with little or no extra processing.</p>
+<p><em>'virtual</em>worker:key,volunteer,desc_</p>
+<p><strong>depreciation:key,volunteer,desc,life,salvage,method</strong></p>
+<p><strong>ndb:key,desc,ndb</strong></p>
+<p><strong>function:key,desc</strong></p>
+<p><em>'function</em>part:key,function,desc_</p>
+<p>pubwan output</p>
+<p>shopping list generator</p>
+<p>virtual store generator</p>
+<p>virtual business plan generator</p>
+<p class="history">1 revision, 2006, by Admin.</p>

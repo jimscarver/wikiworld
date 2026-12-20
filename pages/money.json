@@ -1,0 +1,160 @@
+{
+ "title": "Money",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "efde323fa717414a",
+   "text": "[[Money]] sucks. If there's really going to be [[AnewGo]] it's got to revise money into something that works. Here's a few ideas:"
+  },
+  {
+   "type": "markdown",
+   "id": "68677f321286fa73",
+   "text": "- [[ReallyFreeMarket]]\n- [[VotesNotTaxes]]\n- [[RecycleTheDough]]\n- [[AnewGoHours]]"
+  },
+  {
+   "type": "markdown",
+   "id": "3f3e2cf030fd9da1",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "884802151f6cbbea",
+   "text": "The idea was to utilize the basis of [[NewEconomy]], or chits, and merge it with [[AnewGo]] ideas. Also,  money is not evil. The system may be corrupt, the user of the currency may be bad, but can a piece of paper be evil?"
+  },
+  {
+   "type": "markdown",
+   "id": "3a67427bc12a2a9e",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "652c788fd3b3bcbe",
+   "text": "Shouldn't this page been called [[AnewGoMoney]]? We already have a general Money page... it's found under UltimateTool. Although in the future, this page would be the first place someone using this Wiki would go to discuss money in general, rather then [[AnewGoMoney]]."
+  },
+  {
+   "type": "markdown",
+   "id": "5440600a7d1c2883",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "d11d3227e1318879",
+   "text": "\"Once the money problem is clearly defined,  the need for local money is equally apparent, and since money is information, the design of good money leads inevitably to many moneys.\" [http://www.openmoney.org/ http://www.openmoney.org/]"
+  },
+  {
+   "type": "markdown",
+   "id": "6fe6d2a2b92ce135",
+   "text": "Good stuff mostly, it seems to skirt over the value retension problems a bit at times, but it is an interesting start.  The have the right answer, \"many moneys\" will conquer the supply problem, representing real [[FutureValue]] is the key to conqurer the inflation problem."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Money",
+    "story": []
+   },
+   "date": 1151876435000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "efde323fa717414a",
+   "item": {
+    "type": "markdown",
+    "id": "efde323fa717414a",
+    "text": "[[Money]] sucks. If there's really going to be [[AnewGo]] it's got to revise money into something that works. Here's a few ideas:"
+   },
+   "date": 1151876435001
+  },
+  {
+   "type": "add",
+   "id": "68677f321286fa73",
+   "item": {
+    "type": "markdown",
+    "id": "68677f321286fa73",
+    "text": "- [[ReallyFreeMarket]]\n- [[VotesNotTaxes]]\n- [[RecycleTheDough]]\n- [[AnewGoHours]]"
+   },
+   "after": "efde323fa717414a",
+   "date": 1151876435002
+  },
+  {
+   "type": "add",
+   "id": "3f3e2cf030fd9da1",
+   "item": {
+    "type": "markdown",
+    "id": "3f3e2cf030fd9da1",
+    "text": "---"
+   },
+   "after": "68677f321286fa73",
+   "date": 1151876435003
+  },
+  {
+   "type": "add",
+   "id": "884802151f6cbbea",
+   "item": {
+    "type": "markdown",
+    "id": "884802151f6cbbea",
+    "text": "The idea was to utilize the basis of [[NewEconomy]], or chits, and merge it with [[AnewGo]] ideas. Also,  money is not evil. The system may be corrupt, the user of the currency may be bad, but can a piece of paper be evil?"
+   },
+   "after": "3f3e2cf030fd9da1",
+   "date": 1151876435004
+  },
+  {
+   "type": "add",
+   "id": "3a67427bc12a2a9e",
+   "item": {
+    "type": "markdown",
+    "id": "3a67427bc12a2a9e",
+    "text": "---"
+   },
+   "after": "884802151f6cbbea",
+   "date": 1151876435005
+  },
+  {
+   "type": "add",
+   "id": "652c788fd3b3bcbe",
+   "item": {
+    "type": "markdown",
+    "id": "652c788fd3b3bcbe",
+    "text": "Shouldn't this page been called [[AnewGoMoney]]? We already have a general Money page... it's found under UltimateTool. Although in the future, this page would be the first place someone using this Wiki would go to discuss money in general, rather then [[AnewGoMoney]]."
+   },
+   "after": "3a67427bc12a2a9e",
+   "date": 1151876435006
+  },
+  {
+   "type": "add",
+   "id": "5440600a7d1c2883",
+   "item": {
+    "type": "markdown",
+    "id": "5440600a7d1c2883",
+    "text": "---"
+   },
+   "after": "652c788fd3b3bcbe",
+   "date": 1151876435007
+  },
+  {
+   "type": "add",
+   "id": "d11d3227e1318879",
+   "item": {
+    "type": "markdown",
+    "id": "d11d3227e1318879",
+    "text": "\"Once the money problem is clearly defined,  the need for local money is equally apparent, and since money is information, the design of good money leads inevitably to many moneys.\" [http://www.openmoney.org/ http://www.openmoney.org/]"
+   },
+   "after": "5440600a7d1c2883",
+   "date": 1151876435008
+  },
+  {
+   "type": "add",
+   "id": "6fe6d2a2b92ce135",
+   "item": {
+    "type": "markdown",
+    "id": "6fe6d2a2b92ce135",
+    "text": "Good stuff mostly, it seems to skirt over the value retension problems a bit at times, but it is an interesting start.  The have the right answer, \"many moneys\" will conquer the supply problem, representing real [[FutureValue]] is the key to conqurer the inflation problem."
+   },
+   "after": "d11d3227e1318879",
+   "date": 1151876435009
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "title": "SustainableFuture",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "8e8de5cfc7c423bd",
+   "text": "How can we actualize a sustainable future? * With a [[SocialContract]] and the [[DeclarationOfInterdependence]]. * Increased collaboration between nations in regards to knowledge. A [[CollectiveIntelligence]] is the first step. * Incorporating the above point, collaboration in regard to economic status. As of now, the system... nay, the world revolves around [[Money]]. Example: Instead of 15 car companies making bottom-line cars with higher costs to raise their profits, a OneWorldCompany could engineer features that until now, were only at the tips of our imaginations, for the least cost with the highest profits. * National Health care coverage. * A revision to, or replacement for the seemingly-defunct UnitedNations. * A revision to the AmericanPoliticalSystem. * [[SolarCellFarms]] * Your idea..."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "SustainableFuture",
+    "story": []
+   },
+   "date": 1151876441000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "8e8de5cfc7c423bd",
+   "item": {
+    "type": "markdown",
+    "id": "8e8de5cfc7c423bd",
+    "text": "How can we actualize a sustainable future? * With a [[SocialContract]] and the [[DeclarationOfInterdependence]]. * Increased collaboration between nations in regards to knowledge. A [[CollectiveIntelligence]] is the first step. * Incorporating the above point, collaboration in regard to economic status. As of now, the system... nay, the world revolves around [[Money]]. Example: Instead of 15 car companies making bottom-line cars with higher costs to raise their profits, a OneWorldCompany could engineer features that until now, were only at the tips of our imaginations, for the least cost with the highest profits. * National Health care coverage. * A revision to, or replacement for the seemingly-defunct UnitedNations. * A revision to the AmericanPoliticalSystem. * [[SolarCellFarms]] * Your idea..."
+   },
+   "date": 1151876441001
+  }
+ ]
+}

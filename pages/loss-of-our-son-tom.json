@@ -1,0 +1,220 @@
+{
+ "title": "Loss of our son Tom",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "3157688dd59e214e",
+   "text": "01/01/2009"
+  },
+  {
+   "type": "markdown",
+   "id": "9f98e28c4c1fb141",
+   "text": "[http://www.whitescarver.com/albums/tom/IM000178.thumb.jpg http://www.whitescarver.com/albums/tom/IM000178.thumb.jpg]"
+  },
+  {
+   "type": "markdown",
+   "id": "d3037adbb382fad7",
+   "text": "We had our Holiday family vacation at Adam's house in Jenson Beach FL Thanksgiving week.  Phyllis, Tom and I were on our way to Orlando to pick up a one-way rental to drive back to VA.  When we discovered a glitch in the reservation, Tom flew Phyl and I home Saturday night and said he would follow on Wednesday.  He stayed with friends in Osteen that night and again on Sunday.  He never woke up on Monday morning.  Tom apparently had a seriously critical coronary condition and died in his sleep.  We are waiting for a full report."
+  },
+  {
+   "type": "markdown",
+   "id": "4bcbacaaa1379f8a",
+   "text": "As sad as we are to loose him, we are thankful for the blessing of the last two years that he spent living with us here in Gainesville.  His daily goal was to make Phyllis laugh, and he never failed.  We had a second chance for a relationship with our son.  We called ourselves the FUN TEAM.  Thanksgiving vacation was a blast. [http://www.whitescarver.com/gallery/VACA1108 http://www.whitescarver.com/gallery/VACA1108]"
+  },
+  {
+   "type": "markdown",
+   "id": "2615eeb70ab262ed",
+   "text": "There was a brief viewing on Saturday in Florida for his friends and our old church family.  All announcing was word of mouth and FaceBook/MySpace.  People came out of the woodwork.  It was awesome."
+  },
+  {
+   "type": "markdown",
+   "id": "0b2cc7d1d142a53e",
+   "text": "Tommy had an impressive following of friends and business acquaintances here in Virginia.  We had a [[Party for Tom]] here on February 7th.  It was wonderful."
+  },
+  {
+   "type": "markdown",
+   "id": "eb590746c80211c0",
+   "text": "Our family is recovering slowly but surely as we get used to not having him around."
+  },
+  {
+   "type": "markdown",
+   "id": "981319ecfc0d8ed9",
+   "text": "Tom Pics:  [http://www.whitescarver.com/gallery/tom http://www.whitescarver.com/gallery/tom]"
+  },
+  {
+   "type": "markdown",
+   "id": "465a318a93e06297",
+   "text": "Tom's MySpace: [http://www.myspace.com/140563938 http://www.myspace.com/140563938]"
+  },
+  {
+   "type": "markdown",
+   "id": "0c57e916882baa5f",
+   "text": "Back to [[Tommy]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "Loss of our son Tom",
+    "story": []
+   },
+   "date": 1231044393000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "3157688dd59e214e",
+   "item": {
+    "type": "markdown",
+    "id": "3157688dd59e214e",
+    "text": "01/01/2009"
+   },
+   "date": 1231044393001
+  },
+  {
+   "type": "add",
+   "id": "d3037adbb382fad7",
+   "item": {
+    "type": "markdown",
+    "id": "d3037adbb382fad7",
+    "text": "We had our Holiday family vacation at Adam's house in Jenson Beach FL Thanksgiving week.  Phyllis, Tom and I were on our way to Orlando to pick up a one-way rental to drive back to VA.  When we discovered a glitch in the reservation, Tom flew Phyl and I home Saturday night and said he would follow on Wednesday.  He stayed with friends in Osteen that night and again on Sunday.  He never woke up on Monday morning.  Tom apparently had a seriously critical coronary condition and died in his sleep.  We are waiting for a full report."
+   },
+   "after": "3157688dd59e214e",
+   "date": 1231044393002
+  },
+  {
+   "type": "add",
+   "id": "4bcbacaaa1379f8a",
+   "item": {
+    "type": "markdown",
+    "id": "4bcbacaaa1379f8a",
+    "text": "As sad as we are to loose him, we are thankful for the blessing of the last two years that he spent living with us here in Gainesville.  His daily goal was to make Phyllis laugh, and he never failed.  We had a second chance for a relationship with our son.  We called ourselves the FUN TEAM.  Thanksgiving vacation was a blast. [http://www.whitescarver.com/gallery/VACA1108 http://www.whitescarver.com/gallery/VACA1108]"
+   },
+   "after": "d3037adbb382fad7",
+   "date": 1231044393003
+  },
+  {
+   "type": "add",
+   "id": "2615eeb70ab262ed",
+   "item": {
+    "type": "markdown",
+    "id": "2615eeb70ab262ed",
+    "text": "There was a brief viewing on Saturday in Florida for his friends and our old church family.  All announcing was word of mouth and FaceBook/MySpace.  People came out of the woodwork.  It was awesome."
+   },
+   "after": "4bcbacaaa1379f8a",
+   "date": 1231044393004
+  },
+  {
+   "type": "add",
+   "id": "0b2cc7d1d142a53e",
+   "item": {
+    "type": "markdown",
+    "id": "0b2cc7d1d142a53e",
+    "text": "Tommy had an impressive following of friends and business acquaintances here in Virginia.  We will have a party for him here sometime in late January."
+   },
+   "after": "2615eeb70ab262ed",
+   "date": 1231044393005
+  },
+  {
+   "type": "add",
+   "id": "eb590746c80211c0",
+   "item": {
+    "type": "markdown",
+    "id": "eb590746c80211c0",
+    "text": "Our family is recovering slowly but surely as we get used to not having him around."
+   },
+   "after": "0b2cc7d1d142a53e",
+   "date": 1231044393006
+  },
+  {
+   "type": "add",
+   "id": "981319ecfc0d8ed9",
+   "item": {
+    "type": "markdown",
+    "id": "981319ecfc0d8ed9",
+    "text": "[http://www.whitescarver.com/gallery/tom http://www.whitescarver.com/gallery/tom]"
+   },
+   "after": "eb590746c80211c0",
+   "date": 1231044393007
+  },
+  {
+   "type": "add",
+   "id": "0c57e916882baa5f",
+   "item": {
+    "type": "markdown",
+    "id": "0c57e916882baa5f",
+    "text": "Back to [[Tommy]]"
+   },
+   "after": "981319ecfc0d8ed9",
+   "date": 1231044393008
+  },
+  {
+   "type": "add",
+   "id": "9f98e28c4c1fb141",
+   "item": {
+    "type": "markdown",
+    "id": "9f98e28c4c1fb141",
+    "text": "[http://www.whitescarver.com/albums/tom/IM000178.thumb.jpg http://www.whitescarver.com/albums/tom/IM000178.thumb.jpg]"
+   },
+   "after": "3157688dd59e214e",
+   "date": 1231093845000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "981319ecfc0d8ed9",
+   "item": {
+    "type": "markdown",
+    "id": "981319ecfc0d8ed9",
+    "text": "Tom Pics:  [http://www.whitescarver.com/gallery/tom http://www.whitescarver.com/gallery/tom]"
+   },
+   "date": 1231098624000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "add",
+   "id": "465a318a93e06297",
+   "item": {
+    "type": "markdown",
+    "id": "465a318a93e06297",
+    "text": "Tom's MySpace: [http://www.myspace.com/140563938 http://www.myspace.com/140563938]"
+   },
+   "after": "981319ecfc0d8ed9",
+   "date": 1231098624001
+  },
+  {
+   "type": "edit",
+   "id": "0b2cc7d1d142a53e",
+   "item": {
+    "type": "markdown",
+    "id": "0b2cc7d1d142a53e",
+    "text": "Tommy had an impressive following of friends and business acquaintances here in Virginia.  We will have a party for him here on February 7th.  All are invited, email my for information."
+   },
+   "date": 1231643155000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "0b2cc7d1d142a53e",
+   "item": {
+    "type": "markdown",
+    "id": "0b2cc7d1d142a53e",
+    "text": "Tommy had an impressive following of friends and business acquaintances here in Virginia.  We will have a [[Party for Tom]] here on February 7th.  All are invited, email my for information."
+   },
+   "date": 1231644132000,
+   "author": "BillScarver"
+  },
+  {
+   "type": "edit",
+   "id": "0b2cc7d1d142a53e",
+   "item": {
+    "type": "markdown",
+    "id": "0b2cc7d1d142a53e",
+    "text": "Tommy had an impressive following of friends and business acquaintances here in Virginia.  We had a [[Party for Tom]] here on February 7th.  It was wonderful."
+   },
+   "date": 1234658008000,
+   "author": "BillScarver"
+  }
+ ]
+}

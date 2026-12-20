@@ -1,0 +1,176 @@
+{
+ "title": "AmericanVanguard",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "249f1d3031e56c1b",
+   "text": "## Our purpose"
+  },
+  {
+   "type": "markdown",
+   "id": "0872e0eee185061d",
+   "text": "We [[HumanBeing]]'s aim to ressurect the vision of Jefferson, Franklin, and all the great men who had a vision for america and build a great society together."
+  },
+  {
+   "type": "markdown",
+   "id": "b6431bd015d049d0",
+   "text": "The beginnings are at [http://AmericanVanguard.com http://AmericanVanguard.com]"
+  },
+  {
+   "type": "markdown",
+   "id": "c9d16830edb7c067",
+   "text": "Issues will include our [[SocialContract]] and the [[DeclarationOfInterdependence]]."
+  },
+  {
+   "type": "markdown",
+   "id": "1e7ac6f3ba5ff614",
+   "text": "## Internal Links"
+  },
+  {
+   "type": "markdown",
+   "id": "4d425c1b568feb07",
+   "text": "See also: [[LaborUnions]], [[StopWar]], [[UsAndThem]], [[CooperativeDiversity]], [[HomePage]], [[WorldGovernment]], [[UglyAmerican]], [[SpecialInterests]], [[Capitalism]], [[FreeEnterprise]], [[HumanRights]], [[AnewGo]]"
+  },
+  {
+   "type": "markdown",
+   "id": "ef6a00fb7e5e8c68",
+   "text": "## Outside Links"
+  },
+  {
+   "type": "markdown",
+   "id": "2f38bfc891786bff",
+   "text": "- [http://www.e-democracy.org/do/ http://www.e-democracy.org/do/]\n- [http://www.newamerica.net/ http://www.newamerica.net/]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AmericanVanguard",
+    "story": []
+   },
+   "date": 1151876417000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "249f1d3031e56c1b",
+   "item": {
+    "type": "markdown",
+    "id": "249f1d3031e56c1b",
+    "text": "We [[HumanBeing]]'s aim to ressurect the vision of Jefferson, Franklyn, and all the great men who had a vision for america and build a great society together."
+   },
+   "date": 1151876417001
+  },
+  {
+   "type": "add",
+   "id": "b6431bd015d049d0",
+   "item": {
+    "type": "markdown",
+    "id": "b6431bd015d049d0",
+    "text": "The beginnings are at [http://AmericanVanguard.com http://AmericanVanguard.com]"
+   },
+   "after": "249f1d3031e56c1b",
+   "date": 1151876417002
+  },
+  {
+   "type": "add",
+   "id": "c9d16830edb7c067",
+   "item": {
+    "type": "markdown",
+    "id": "c9d16830edb7c067",
+    "text": "Issues will include our [[SocialContract]] and the [[DeclarationOfInterdependence]]."
+   },
+   "after": "b6431bd015d049d0",
+   "date": 1151876417003
+  },
+  {
+   "type": "add",
+   "id": "1e7ac6f3ba5ff614",
+   "item": {
+    "type": "markdown",
+    "id": "1e7ac6f3ba5ff614",
+    "text": "See [[LaborUnions]], [[StopWar]], [[UsAndThem]], [[CooperativeDiversity]], [[HomePage]], [[WorldGovernment]], [[UglyAmerican]], [[SpecialInterests]], [[Capitalism]], [[FreeEnterprise]], [[HumanRights]], [[AnewGo]]"
+   },
+   "after": "c9d16830edb7c067",
+   "date": 1151876417004
+  },
+  {
+   "type": "add",
+   "id": "4d425c1b568feb07",
+   "item": {
+    "type": "markdown",
+    "id": "4d425c1b568feb07",
+    "text": "[http://www.e-democracy.org/do/ http://www.e-democracy.org/do/] %%%[http://www.newamerica.net/ http://www.newamerica.net/]"
+   },
+   "after": "1e7ac6f3ba5ff614",
+   "date": 1151876417005
+  },
+  {
+   "type": "edit",
+   "id": "249f1d3031e56c1b",
+   "item": {
+    "type": "markdown",
+    "id": "249f1d3031e56c1b",
+    "text": "## Our purpose"
+   },
+   "date": 1153518536000,
+   "author": "StarPilot",
+   "summary": "Format fix"
+  },
+  {
+   "type": "add",
+   "id": "0872e0eee185061d",
+   "item": {
+    "type": "markdown",
+    "id": "0872e0eee185061d",
+    "text": "We [[HumanBeing]]'s aim to ressurect the vision of Jefferson, Franklin, and all the great men who had a vision for america and build a great society together."
+   },
+   "after": "249f1d3031e56c1b",
+   "date": 1153518536001
+  },
+  {
+   "type": "edit",
+   "id": "1e7ac6f3ba5ff614",
+   "item": {
+    "type": "markdown",
+    "id": "1e7ac6f3ba5ff614",
+    "text": "## Internal Links"
+   },
+   "date": 1153518536002
+  },
+  {
+   "type": "edit",
+   "id": "4d425c1b568feb07",
+   "item": {
+    "type": "markdown",
+    "id": "4d425c1b568feb07",
+    "text": "See also: [[LaborUnions]], [[StopWar]], [[UsAndThem]], [[CooperativeDiversity]], [[HomePage]], [[WorldGovernment]], [[UglyAmerican]], [[SpecialInterests]], [[Capitalism]], [[FreeEnterprise]], [[HumanRights]], [[AnewGo]]"
+   },
+   "date": 1153518536003
+  },
+  {
+   "type": "add",
+   "id": "ef6a00fb7e5e8c68",
+   "item": {
+    "type": "markdown",
+    "id": "ef6a00fb7e5e8c68",
+    "text": "## Outside Links"
+   },
+   "after": "4d425c1b568feb07",
+   "date": 1153518536004
+  },
+  {
+   "type": "add",
+   "id": "2f38bfc891786bff",
+   "item": {
+    "type": "markdown",
+    "id": "2f38bfc891786bff",
+    "text": "- [http://www.e-democracy.org/do/ http://www.e-democracy.org/do/]\n- [http://www.newamerica.net/ http://www.newamerica.net/]"
+   },
+   "after": "ef6a00fb7e5e8c68",
+   "date": 1153518536005
+  }
+ ]
+}

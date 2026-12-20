@@ -1,0 +1,31 @@
+{
+ "title": "AdnaneFerdjioui",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "b479afff95955d32",
+   "text": "just testing the wiki idea ..."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "AdnaneFerdjioui",
+    "story": []
+   },
+   "date": 1162140598000,
+   "author": "82.101.133.164"
+  },
+  {
+   "type": "add",
+   "id": "b479afff95955d32",
+   "item": {
+    "type": "markdown",
+    "id": "b479afff95955d32",
+    "text": "just testing the wiki idea ..."
+   },
+   "date": 1162140598001
+  }
+ ]
+}

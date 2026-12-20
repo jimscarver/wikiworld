@@ -1,0 +1,97 @@
+{
+ "title": "MarsFrontier",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "f930acfb212acf5b",
+   "text": "The discovery of vast amounts of frozen water on, or in the ground actually, mars is really exciting.  It means that it is possible for mars to support human inhabitation."
+  },
+  {
+   "type": "markdown",
+   "id": "f69ac5f141374812",
+   "text": "Mars is very cold and its carbon dioxide atmosphere is thin.  The concept of [[SolarCellFarms]] is ideal for developing the vast amounts of power required for electrolosis of water to make oxygen to breath.  The heat of preduction can melt the water and keep us cozy.  Hydrogen and carbondyoxide can make heat and carbohydrates for sustainance.  Adding local mineral by products of silicon purification allows chemicals for agriculture and industry to be produced."
+  },
+  {
+   "type": "markdown",
+   "id": "a28176e88330afed",
+   "text": "Enhabitation would be in underground, and underground green houses, exploting the space evacuated by underground water mining by melting."
+  },
+  {
+   "type": "markdown",
+   "id": "5e178d692c8ad4eb",
+   "text": "---"
+  },
+  {
+   "type": "markdown",
+   "id": "a2cf4b596d4278f6",
+   "text": "I expected we would have colonies on mars [[InMyLifeTime]], still hope we do.  But humanity has largly abandonded the dream appearently since we are not doing it.  --[[JimScarver]]"
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "MarsFrontier",
+    "story": []
+   },
+   "date": 1151876434000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "f930acfb212acf5b",
+   "item": {
+    "type": "markdown",
+    "id": "f930acfb212acf5b",
+    "text": "The discovery of vast amounts of frozen water on, or in the ground actually, mars is really exciting.  It means that it is possible for mars to support human inhabitation."
+   },
+   "date": 1151876434001
+  },
+  {
+   "type": "add",
+   "id": "f69ac5f141374812",
+   "item": {
+    "type": "markdown",
+    "id": "f69ac5f141374812",
+    "text": "Mars is very cold and its carbon dioxide atmosphere is thin.  The concept of [[SolarCellFarms]] is ideal for developing the vast amounts of power required for electrolosis of water to make oxygen to breath.  The heat of preduction can melt the water and keep us cozy.  Hydrogen and carbondyoxide can make heat and carbohydrates for sustainance.  Adding local mineral by products of silicon purification allows chemicals for agriculture and industry to be produced."
+   },
+   "after": "f930acfb212acf5b",
+   "date": 1151876434002
+  },
+  {
+   "type": "add",
+   "id": "a28176e88330afed",
+   "item": {
+    "type": "markdown",
+    "id": "a28176e88330afed",
+    "text": "Enhabitation would be in underground, and underground green houses, exploting the space evacuated by underground water mining by melting."
+   },
+   "after": "f69ac5f141374812",
+   "date": 1159024182000,
+   "author": "69.115.53.232"
+  },
+  {
+   "type": "add",
+   "id": "5e178d692c8ad4eb",
+   "item": {
+    "type": "markdown",
+    "id": "5e178d692c8ad4eb",
+    "text": "---"
+   },
+   "after": "a28176e88330afed",
+   "date": 1159024182001
+  },
+  {
+   "type": "add",
+   "id": "a2cf4b596d4278f6",
+   "item": {
+    "type": "markdown",
+    "id": "a2cf4b596d4278f6",
+    "text": "I expected we would have colonies on mars [[InMyLifeTime]], still hope we do.  But humanity has largly abandonded the dream appearently since we are not doing it.  --[[JimScarver]]"
+   },
+   "after": "5e178d692c8ad4eb",
+   "date": 1159024182002
+  }
+ ]
+}

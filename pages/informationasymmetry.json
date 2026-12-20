@@ -1,0 +1,32 @@
+{
+ "title": "InformationAsymmetry",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "25e9bd075feb2364",
+   "text": "[http://geocities.com/n8chz/PubwanWiki/InformationAsymmetry.html http://geocities.com/n8chz/PubwanWiki/InformationAsymmetry.html] Information asymmetry is an unfair informational advantage.  The dupermarket loyalty card is the classic example.  The dupermarket knows me better than I know myself.  I wish I knew more about the nuts and bolts of its business model.  Information asymmetry is part of the terminology (jargon) of microeconomics."
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "InformationAsymmetry",
+    "story": []
+   },
+   "date": 1151876429000,
+   "author": "Admin",
+   "summary": "PhpWikiMigration"
+  },
+  {
+   "type": "add",
+   "id": "25e9bd075feb2364",
+   "item": {
+    "type": "markdown",
+    "id": "25e9bd075feb2364",
+    "text": "[http://geocities.com/n8chz/PubwanWiki/InformationAsymmetry.html http://geocities.com/n8chz/PubwanWiki/InformationAsymmetry.html] Information asymmetry is an unfair informational advantage.  The dupermarket loyalty card is the classic example.  The dupermarket knows me better than I know myself.  I wish I knew more about the nuts and bolts of its business model.  Information asymmetry is part of the terminology (jargon) of microeconomics."
+   },
+   "date": 1151876429001
+  }
+ ]
+}
