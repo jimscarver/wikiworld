@@ -28,6 +28,7 @@ friends from 2002 to 2020. This repository restores it as a static
 | `wiki/render/`, `wiki/nav.json`, `wiki/search.json`, `wiki/legacy.json` | reader data (built) |
 | `tools/import_wikis.py` | MediaWiki dump → `pages/` |
 | `tools/build_site.py` | `pages/` → the site |
+| `photos/`, `tools/mirror_photos.py` | copies of the photos pages show (see below) |
 
 ## Rebuild the site
 
@@ -58,3 +59,18 @@ What the import does to the content:
 - CamelCase words that name an existing page become links again, as they were in
   the original PhpWiki the content came from.
 - Main and talk pages are kept; user, template and MediaWiki system pages are not.
+
+## Photos
+
+WikiWorld's pages showed photos from Jim's Gallery at whitescarver.com, which is gone.
+The build now shows them as pictures again: from `photos/` when a copy is kept there,
+otherwise from the Internet Archive's copy. Links into the old Gallery go to the archived
+album, and the generated [Gallery](https://wikiworld.com/view/gallery/) page collects every
+photo by album with the pages that use it. Only photos a page references are kept.
+
+    python3 tools/mirror_photos.py                # copy from the Internet Archive
+    python3 tools/mirror_photos.py --from albums/ # copy from a local backup of the Gallery
+    PYTHONPATH=.wiki-libs python3 tools/build_site.py
+
+`photos/index.json` lists what is copied, what the archive has, and what is still missing.
+The **Mirror photos** workflow runs the first command on GitHub and commits the copies.

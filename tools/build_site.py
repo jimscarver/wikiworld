@@ -22,7 +22,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit
 
 try:
     import markdown
@@ -34,6 +34,52 @@ PAGES = ROOT / "pages"
 SITE = "https://wikiworld.com"
 REPO = "https://github.com/jimscarver/wikiworld"
 WELCOME = "welcome-visitors"
+GALLERY = "gallery"
+PHOTOS = ROOT / "photos"
+
+# whitescarver.com held WikiWorld's photos and its Gallery albums. The host is gone,
+# so a photo is served from photos/ when it has been copied there (tools/mirror_photos.py),
+# and otherwise from the Internet Archive's copy; links into the old gallery go to the archive.
+OLD_HOST = re.compile(r"^https?://(?:www\.)?whitescarver\.com/", re.I)
+IMAGE = re.compile(r"\.(?:jpe?g|gif|png)$", re.I)
+ARCHIVE = "https://web.archive.org/web/2012"
+_manifest = None
+
+
+def manifest():
+    global _manifest
+    if _manifest is None:
+        f = PHOTOS / "index.json"
+        _manifest = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"photos": {}, "archived": {}}
+    return _manifest
+
+
+def is_old_photo(url):
+    return bool(OLD_HOST.match(url) and IMAGE.search(urlsplit(url).path))
+
+
+def photo_src(url):
+    """Where a WikiWorld photo is served from now."""
+    local = manifest()["photos"].get(url)
+    if local:
+        return "/photos/" + quote(local)
+    stamp = manifest()["archived"].get(url) or "2012"
+    return f"https://web.archive.org/web/{stamp}im_/{url}"
+
+
+def fix_href(url):
+    """A link into the old whitescarver.com site goes to the archived copy."""
+    if not OLD_HOST.match(url):
+        return url
+    if is_old_photo(url):
+        return photo_src(url)
+    return f"{ARCHIVE}/{url}"
+
+
+def photo(url, href=None):
+    alt = unquote(urlsplit(url).path.rsplit("/", 1)[-1])
+    return (f'<a class="photo" href="{html.escape(fix_href(href or url))}" target="_blank" rel="noopener">'
+            f'<img src="{html.escape(photo_src(url))}" alt="{html.escape(alt)}" loading="lazy"></a>')
 
 
 def as_slug(title):
@@ -57,7 +103,7 @@ def welcome_page(count, oldest, newest):
         f"This is the wiki restored as a static [http://fed.wiki.org Federated Wiki]: {count} pages, "
         f"each with its full edit history ({oldest}–{newest}) kept as the page's fedWiki journal, "
         "so any fedWiki client can replay how a page grew.",
-        "Start at the old front page, [[HomePage]], or browse [all pages](/view/).",
+        "Start at the old front page, [[HomePage]], browse [all pages](/view/), or look through the [[Gallery]] of photos the pages show.",
         "## What changed in the move",
         "- Spam that bots added over the years has been removed from every page and its history.\n"
         "- CamelCase words that name a page are links again, as they were in the original PhpWiki.\n"
@@ -78,6 +124,60 @@ def welcome_page(count, oldest, newest):
     return {"title": "Welcome Visitors", "story": story, "journal": journal}
 
 
+def old_photos(page):
+    """The whitescarver.com photo URLs a page shows or links to, in order."""
+    seen = []
+    for it in page["story"]:
+        for u in re.findall(r"https?://(?:www\.)?whitescarver\.com/[^\s\]\[\"'<>|]+", it.get("text", ""), re.I):
+            if is_old_photo(u) and u not in seen:
+                seen.append(u)
+    return seen
+
+
+def album_of(url):
+    parts = [unquote(x) for x in urlsplit(url).path.strip("/").split("/")[:-1]]
+    if len(parts) >= 2 and parts[0] in ("albums", "gallery"):
+        return parts[1], f"http://www.whitescarver.com/gallery/{quote(parts[1])}"
+    return " / ".join(parts) or "whitescarver.com", None
+
+
+def gallery_page(pages):
+    """One page that gathers every photo WikiWorld pages show, grouped by album."""
+    albums = {}
+    for slug, page in sorted(pages.items(), key=lambda kv: kv[1]["title"].lower()):
+        for u in old_photos(page):
+            name, link = album_of(u)
+            a = albums.setdefault(name, {"link": link, "photos": [], "pages": []})
+            if u not in a["photos"]:
+                a["photos"].append(u)
+            if page["title"] not in a["pages"]:
+                a["pages"].append(page["title"])
+    count = sum(len(a["photos"]) for a in albums.values())
+    text = [
+        f"The photos WikiWorld's pages show: {count} pictures from {len(albums)} albums of Jim's "
+        "Gallery at whitescarver.com, which hosted them from 2002. That site is gone, so each picture "
+        "here is a copy kept with this wiki or, until one is, the Internet Archive's copy. "
+        "Click a picture for the full size; each album links to the archived Gallery album and to the pages that use it.",
+    ]
+    for name in sorted(albums, key=str.lower):
+        a = albums[name]
+        text.append(f"## {name}")
+        text.append(" ".join(f"[{u} {u}]" for u in a["photos"]))
+        on = "Shown on " + ", ".join(f"[[{t}]]" for t in a["pages"]) + "."
+        if a["link"]:
+            on += f" [{a['link']} The archived Gallery album]."
+        text.append(on)
+    story = [{"type": "markdown", "id": f"g{i:03d}" + "0" * 12, "text": t} for i, t in enumerate(text)]
+    date = 1797811200000  # 2026-12-21
+    journal = [{"type": "create", "item": {"title": "Gallery", "story": []}, "date": date}]
+    for i, it in enumerate(story):
+        act = {"type": "add", "id": it["id"], "item": it, "date": date + i + 1}
+        if i:
+            act["after"] = story[i - 1]["id"]
+        journal.append(act)
+    return {"title": "Gallery", "story": story, "journal": journal}
+
+
 def render_story(page, title_to_slug):
     md = markdown.Markdown(extensions=["extra", "sane_lists"])
 
@@ -89,7 +189,10 @@ def render_story(page, title_to_slug):
         return f'<span class="missing">{html.escape(title)}</span>'
 
     def external(m):
-        return f'<a href="{html.escape(m.group(1))}" target="_blank" rel="noopener nofollow">{html.escape(m.group(2))}</a>'
+        url, label = m.group(1), m.group(2).strip()
+        if re.fullmatch(r"https?://\S+", label) and is_old_photo(label):
+            return photo(label, url)
+        return f'<a href="{html.escape(fix_href(url))}" target="_blank" rel="noopener nofollow">{html.escape(label)}</a>'
 
     def links(text):
         text = re.sub(r"\[\[([^\]]+)\]\]", internal, text)
@@ -132,6 +235,7 @@ def shell(title, description, canonical, body, json_url=""):
       <nav class="top-links" aria-label="Site">
         <a href="/view/">All pages</a>
         <a href="/#/homepage">HomePage</a>
+        <a href="/view/gallery/">Gallery</a>
         <a href="/">Interactive reader</a>
       </nav>
     </header>
@@ -175,6 +279,9 @@ def main():
     year = lambda ms: 1970 + int(ms // 31556952000)
     pages[WELCOME] = welcome_page(len(pages), year(min(dates)), year(max(dates)))
     meta[WELCOME] = {"title": "Welcome Visitors", "group": "Start here", "synopsis": "WikiWorld (2002–2020), restored as a Federated Wiki.", "legacy": []}
+    pages[GALLERY] = gallery_page(pages)
+    meta[GALLERY] = {"title": "Gallery", "group": "Start here", "synopsis": "Every photo WikiWorld's pages show, by album.",
+                     "legacy": ["Gallery"]}
 
     title_to_slug = {p["title"]: s for s, p in pages.items()}
     assert len(title_to_slug) == len(pages), "duplicate titles"
@@ -217,7 +324,7 @@ def main():
     # Reader navigation: a short list; search and /view/ reach everything else.
     most_revised = sorted((s for s in meta if s != WELCOME and meta[s]["group"] == "WikiWorld"),
                           key=lambda s: -meta[s].get("revisions", 0))[:30]
-    nav = {"groups": [{"title": "Start here", "slugs": [WELCOME, "homepage"]},
+    nav = {"groups": [{"title": "Start here", "slugs": [WELCOME, "homepage", GALLERY]},
                       {"title": "Most edited", "slugs": sorted(most_revised, key=lambda s: pages[s]["title"].lower())}]}
 
     (ROOT / "system" / "sitemap.json").write_text(json.dumps(sitemap, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")

@@ -85,6 +85,9 @@ h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; f
   background: var(--card);
   border: 1px solid var(--rule);
 }
+.article a.photo { display: inline-block; margin: 0.25rem 0.4rem 0.25rem 0; vertical-align: top; }
+.article a.photo img { display: block; max-width: 100%; max-height: 22rem; height: auto; border: 1px solid var(--rule); border-radius: 3px; background: var(--rule); }
+.article a.photo img[alt]:not([src]) { min-width: 6rem; min-height: 4rem; }
 .article hr { border: 0; border-top: 1px solid var(--rule); margin: 2.2rem 0; }
 .wiki-figure { margin: 2rem 0; }
 .wiki-figure img {
