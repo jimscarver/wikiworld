@@ -4,6 +4,7 @@ on whitescarver.com (gone) or the Internet Archive.
 
     python3 tools/mirror_photos.py                 # fetch from the Internet Archive
     python3 tools/mirror_photos.py --from DIR      # copy from a local backup first
+    python3 tools/mirror_photos.py --from DIR --offline   # the backup only
     python3 tools/mirror_photos.py --check         # report only, change nothing
 
 Only photos a page actually references are kept, never whole albums. A copy lands at
@@ -13,13 +14,16 @@ photos/<path on whitescarver.com>, and photos/index.json records
     archived  original URL -> Internet Archive timestamp of the copy used
     missing   original URLs with no copy yet
 
---from DIR is for the original Gallery files (for example the albums/ directory of the
-eies.org backup): a file is used when its path ends with the URL's path after the
-album root, e.g. .../albums/061123/S5003654.sized.jpg. Rebuild the site afterwards with
+--from DIR is for the original Gallery files (for example the albums/ folder on Google
+Drive, or the eies.org backup): a file is used when its path ends with the URL's path,
+e.g. .../061123/S5003654.sized.jpg, or with the original's, .../061123/S5003654.jpg. An
+original standing in for a Gallery .thumb or .sized copy is shrunk to that size (150 or
+640 pixels) when Pillow is installed, so only small copies are kept. Rebuild the site afterwards with
 tools/build_site.py; pages then serve the local copies.
 """
 import argparse
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -69,19 +73,43 @@ def archived_stamp(url):
     return None  # unknown: try again next run
 
 
+GALLERY_SIZE = re.compile(r"\.(thumb|sized|highlight)(?=\.[^.]+$)")
+MAX_EDGE = {"thumb": 150, "highlight": 150, "sized": 640}
+
+
 def from_backup(index, rel):
-    parts = rel.split("/")
-    for n in range(len(parts) - 1, 0, -1):
-        hit = index.get("/".join(parts[-n:]))
-        if hit:
-            return hit
+    """The backup file for a photo. Gallery's .thumb/.sized copies match their original."""
+    for cand in (rel, GALLERY_SIZE.sub("", rel)):
+        parts = cand.split("/")
+        for n in range(len(parts), 0, -1):
+            hit = index.get("/".join(parts[-n:]))
+            if hit:
+                return hit
     return None
+
+
+def shrink(data, rel):
+    """An original stands in for a Gallery .thumb/.sized copy at that copy's size."""
+    m = GALLERY_SIZE.search(rel)
+    if not m:
+        return data
+    try:
+        import io
+        from PIL import Image
+    except ImportError:
+        return data
+    im = Image.open(io.BytesIO(data))
+    im.thumbnail((MAX_EDGE[m.group(1)],) * 2)
+    out = io.BytesIO()
+    im.convert("RGB").save(out, "JPEG", quality=85)
+    return out.getvalue()
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--from", dest="source", type=Path, help="a local backup of the Gallery files")
     ap.add_argument("--check", action="store_true", help="report only")
+    ap.add_argument("--offline", action="store_true", help="use --from only; do not ask the Internet Archive")
     args = ap.parse_args()
 
     f = PHOTOS / "index.json"
@@ -107,7 +135,9 @@ def main():
         src = from_backup(backup, rel) if backup else None
         if src:
             data = src.read_bytes()
-        else:
+            if src.name != Path(rel).name:
+                data = shrink(data, rel)
+        elif not args.offline:
             stamp = man["archived"].get(url)
             if stamp is None or stamp == "":
                 stamp = archived_stamp(url)
