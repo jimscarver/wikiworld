@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Copy the photos WikiWorld's pages show into photos/, so the site no longer depends
-on whitescarver.com (gone) or the Internet Archive.
+on whitescarver.com or the Internet Archive.
 
-    python3 tools/mirror_photos.py                 # fetch from the Internet Archive
+    python3 tools/mirror_photos.py                 # fetch from whitescarver.com, then the Internet Archive
     python3 tools/mirror_photos.py --from DIR      # copy from a local backup first
     python3 tools/mirror_photos.py --from DIR --offline   # the backup only
+    python3 tools/mirror_photos.py --no-archive    # the live whitescarver.com server only
     python3 tools/mirror_photos.py --check         # report only, change nothing
 
 Only photos a page actually references are kept, never whole albums. A copy lands at
@@ -13,6 +14,10 @@ photos/<path on whitescarver.com>, and photos/index.json records
     photos    original URL -> path under photos/
     archived  original URL -> Internet Archive timestamp of the copy used
     missing   original URLs with no copy yet
+
+The old whitescarver.com server still serves /albums/ and /images/ over plain HTTP
+while www.whitescarver.com redirects to the Flux landing page, so the live origin is
+tried first, with the Internet Archive as the fallback for anything it no longer has.
 
 --from DIR is for the original Gallery files (for example the albums/ folder on Google
 Drive, or the eies.org backup): a file is used when its path ends with the URL's path,
@@ -35,8 +40,9 @@ import build_site as B  # noqa: E402
 
 ROOT = B.ROOT
 PHOTOS = B.PHOTOS
-MAGIC = (b"\xff\xd8\xff", b"\x89PNG", b"GIF8")
+MAGIC = (b"\xff\xd8\xff", b"\x89PNG", b"GIF8", b"RIFF")
 UA = {"User-Agent": "wikiworld-photo-mirror/1 (+https://github.com/jimscarver/wikiworld)"}
+ORIGIN = "http://whitescarver.com"  # the old server still has /albums and /images over HTTP
 
 
 def referenced():
@@ -88,6 +94,34 @@ def from_backup(index, rel):
     return None
 
 
+def from_origin(url, rel, timeout=60):
+    """Fetch a photo from the still-running whitescarver.com server, or return None.
+
+    The page URLs use www.whitescarver.com, which now redirects to a landing page; the
+    files are still served by whitescarver.com itself over HTTP (HTTPS serves a Plesk
+    default page). If a .thumb/.sized copy is gone, the original is fetched and shrunk.
+    """
+    p = urllib.parse.urlsplit(url)
+    if p.netloc.lower() not in ("whitescarver.com", "www.whitescarver.com"):
+        return None
+    path = urllib.parse.quote(urllib.parse.unquote(p.path), safe="/")
+    cands = [path]
+    base = GALLERY_SIZE.sub("", path)
+    if base != path:
+        cands.append(base)
+    for cand in cands:
+        try:
+            data = get(ORIGIN + cand + (("?" + p.query) if p.query else ""), timeout=timeout)
+        except Exception:
+            continue
+        if data.startswith(MAGIC):
+            got = urllib.parse.unquote(cand.lstrip("/"))
+            if got != rel:
+                data = shrink(data, rel)
+            return data
+    return None
+
+
 def shrink(data, rel):
     """An original stands in for a Gallery .thumb/.sized copy at that copy's size."""
     m = GALLERY_SIZE.search(rel)
@@ -109,7 +143,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--from", dest="source", type=Path, help="a local backup of the Gallery files")
     ap.add_argument("--check", action="store_true", help="report only")
-    ap.add_argument("--offline", action="store_true", help="use --from only; do not ask the Internet Archive")
+    ap.add_argument("--offline", action="store_true", help="use --from only; no network")
+    ap.add_argument("--no-archive", action="store_true", help="fetch from whitescarver.com only; skip the Internet Archive")
     args = ap.parse_args()
 
     f = PHOTOS / "index.json"
@@ -138,6 +173,8 @@ def main():
             if src.name != Path(rel).name:
                 data = shrink(data, rel)
         elif not args.offline:
+            data = from_origin(url, rel)
+        if data is None and not args.offline and not args.no_archive:
             stamp = man["archived"].get(url)
             if stamp is None or stamp == "":
                 stamp = archived_stamp(url)

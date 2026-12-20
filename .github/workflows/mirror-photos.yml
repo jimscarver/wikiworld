@@ -1,6 +1,6 @@
-# Copies the photos WikiWorld's pages reference from the Internet Archive into photos/
-# and rebuilds the site. Runs by hand (Actions > Mirror photos > Run workflow) and when
-# the mirror tool changes; it commits only photos/ and the rebuilt pages.
+# Copies the photos WikiWorld's pages reference from whitescarver.com (or the Internet
+# Archive) into photos/ and rebuilds the site. Runs by hand (Actions > Mirror photos >
+# Run workflow) and when the mirror tool changes; it commits only photos/ and the rebuilt pages.
 name: Mirror photos
 on:
   workflow_dispatch:

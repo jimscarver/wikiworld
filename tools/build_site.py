@@ -37,9 +37,10 @@ WELCOME = "welcome-visitors"
 GALLERY = "gallery"
 PHOTOS = ROOT / "photos"
 
-# whitescarver.com held WikiWorld's photos and its Gallery albums. The host is gone,
-# so a photo is served from photos/ when it has been copied there (tools/mirror_photos.py),
-# and otherwise from the Internet Archive's copy; links into the old gallery go to the archive.
+# whitescarver.com held WikiWorld's photos and its Gallery albums. The old server still
+# serves the files over HTTP, so tools/mirror_photos.py copies them into photos/; a photo
+# is served from photos/ when a copy is kept there, and otherwise from the Internet
+# Archive's copy. Links into the old gallery go to the archive.
 OLD_HOST = re.compile(r"^https?://(?:www\.)?whitescarver\.com/", re.I)
 IMAGE = re.compile(r"\.(?:jpe?g|gif|png)$", re.I)
 ARCHIVE = "https://web.archive.org/web/2012"

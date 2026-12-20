@@ -62,14 +62,18 @@ What the import does to the content:
 
 ## Photos
 
-WikiWorld's pages showed photos from Jim's Gallery at whitescarver.com, which is gone.
-The build now shows them as pictures again: from `photos/` when a copy is kept there,
+WikiWorld's pages showed photos from Jim's Gallery at whitescarver.com. `www.whitescarver.com`
+now redirects to a landing page, but the old server still serves `/albums/` and `/images/`
+over plain HTTP at `whitescarver.com`, so the mirror tool fetches referenced photos from
+there first and falls back to a local backup or the Internet Archive for anything it no
+longer has. The build shows them as pictures: from `photos/` when a copy is kept there,
 otherwise from the Internet Archive's copy. Links into the old Gallery go to the archived
 album, and the generated [Gallery](https://wikiworld.com/view/gallery/) page collects every
 photo by album with the pages that use it. Only photos a page references are kept.
 
-    python3 tools/mirror_photos.py                # copy from the Internet Archive
+    python3 tools/mirror_photos.py                # copy from whitescarver.com, then the Internet Archive
     python3 tools/mirror_photos.py --from albums/ # copy from a local backup of the Gallery
+    python3 tools/mirror_photos.py --no-archive   # whitescarver.com only
     PYTHONPATH=.wiki-libs python3 tools/build_site.py
 
 `photos/index.json` lists what is copied, what the archive has, and what is still missing.

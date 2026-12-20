@@ -28,7 +28,7 @@
 <li>l1</li>
 </ul>
 <p>*** l2 *** l2 <em>'</em>* l3 # one #two #three ;Term1:definition1.1 ;: defintion1.2 ;Term2 :defintion2 ;; Term3:defintion3 ;;;Term4: definition4 ;;; : defintion4.2 ;;; Term5 : defintion5</p>
-<p>Mixed: *ul1 <em>#ul1-ol1 <em>#ul1-ol2 <strong>#</strong>ul1-ol2-ul1 <strong>#</strong>ul1-ol2-ul2 <strong>#</strong></em>ul1-ol2-ul2-ul1 <strong>#</strong></em>ul1-ol2-ul2-ul1</p>
+<p>Mixed: <em>ul1 </em>#ul1-ol1 <em>#ul1-ol2 </em><em>#</em><em>ul1-ol2-ul1 </em><em>#</em><em>ul1-ol2-ul2 </em><em>#</em><strong>ul1-ol2-ul2-ul1 </strong>#***ul1-ol2-ul2-ul1</p>
 <ul>
 <li>l1</li>
 </ul>
@@ -36,11 +36,11 @@
 <hr />
 <pre><code>old lists</code></pre>
 <ul>
-<li>level 1 * l1 *l2 *l2 *l3 *l3 *l4 *l3 *l5 *l3 #one #two #one #two *l1 #three #four *l1 *l2 # one # two</li>
+<li>level 1 * l1 <em>l2 </em>l2 <em>l3 </em>l3 <em>l4 </em>l3 <em>l5 </em>l3 #one #two #one #two <em>l1 #three #four </em>l1 *l2 # one # two</li>
 </ul>
 <pre><code>preformatted text
 some more text</code></pre>
-<p>*l1 *l4 # number # number this is a plain paragraph * bullet this is a plain paragraph again # number</p>
+<p><em>l1 </em>l4 # number # number this is a plain paragraph * bullet this is a plain paragraph again # number</p>
 <hr />
 <p><strong>Link tests</strong> # normal: <a class="internal" href="/view/homepage/" data-slug="homepage">HomePage</a> # in brackets: <a class="internal" href="/view/homepage/" data-slug="homepage">HomePage</a> -- named: The front page # Link in brackets: <a href="http://phpwiki.sourceforge.net/" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/</a> # Link outside brackets: <a href="http://phpwiki.sourceforge.net/" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/</a> # Link with Wiki word: <a href="http://phpwiki.sourceforge.net/phpwiki/index.php?HomePage" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/phpwiki/index.php?HomePage</a> # Two consecutive links: <a href="http://phpwiki.sourceforge.net/" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/</a> <a href="http://phpwiki.sourceforge.net/phpwiki/" target="_blank" rel="noopener nofollow">http://phpwiki.sourceforge.net/phpwiki/</a> # <a class="internal" href="/view/phpwiki/" data-slug="phpwiki">PhpWiki</a> on Sourceforge | # <span class="missing">http://phpwiki.sourceforge.net/phpwiki/index.php?RecentChanges|URL with a [[WikiWord</span> |]] # Javascript: boo==== |  (is now: named internal link)</p>
 <h2>==</h2>

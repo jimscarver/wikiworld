@@ -37,9 +37,9 @@
 <p>This uses the draft <a class="internal" href="#/wikiobjects" data-slug="wikiobjects">WikiObjects</a> 0.5 format.</p>
 <h2>stockQuoteIBM:</h2>
 <p>%%%class: BasicSOAP %%%request:</p>
-<p>&lt;SOAP-ENV:Envelope xmlns:SOAP-ENV<code>"http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi</code>"http://www.w3.org/1999/XMLSchema-instance" xmlns:xsd="http://www.w3.org/1999/XMLSchema"&gt; <SOAP-ENV:Body> &lt;ns1:getQuote xmlns:ns1<code>"urn:xmethods-delayed-quotes" SOAP-ENV:encodingStyle</code>"http://schemas.xmlsoap.org/soap/encoding/"&gt; <symbol xsi:type="xsd:string">IBM</symbol> </ns1:getQuote> </SOAP-ENV:Body> </SOAP-ENV:Envelope></p>
+<p><SOAP-ENV:Envelope xmlns:SOAP-ENV\<code>"http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi\</code>"http://www.w3.org/1999/XMLSchema-instance" xmlns:xsd="http://www.w3.org/1999/XMLSchema"> <SOAP-ENV:Body> <ns1:getQuote xmlns:ns1\<code>"urn:xmethods-delayed-quotes" SOAP-ENV:encodingStyle\</code>"http://schemas.xmlsoap.org/soap/encoding/"> <symbol xsi:type="xsd:string">IBM</symbol> </ns1:getQuote> </SOAP-ENV:Body> </SOAP-ENV:Envelope></p>
 <p>sample response:</p>
-<p>&lt;SOAP-ENV:Envelope xmlns:SOAP-ENV<code>"http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi</code>"http://www.w3.org/1999/XMLSchema-instance" xmlns:xsd="http://www.w3.org/1999/XMLSchema"&gt; <SOAP-ENV:Body> &lt;ns1:getQuoteResponse xmlns:ns1<code>"urn:xmethods-delayed-quotes" SOAP-ENV:encodingStyle</code>"http://schemas.xmlsoap.org/soap/encoding/"&gt; <return xsi:type="xsd:float">133.625</return> </ns1:getQuoteResponse> </SOAP-ENV:Body> </SOAP-ENV:Envelope></p>
+<p><SOAP-ENV:Envelope xmlns:SOAP-ENV\<code>"http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi\</code>"http://www.w3.org/1999/XMLSchema-instance" xmlns:xsd="http://www.w3.org/1999/XMLSchema"> <SOAP-ENV:Body> <ns1:getQuoteResponse xmlns:ns1\<code>"urn:xmethods-delayed-quotes" SOAP-ENV:encodingStyle\</code>"http://schemas.xmlsoap.org/soap/encoding/"> <return xsi:type="xsd:float">133.625</return> </ns1:getQuoteResponse> </SOAP-ENV:Body> </SOAP-ENV:Envelope></p>
 <p>use example:</p>
 <p>The current value of IBM stock is {{thisPage.stockQuoteIBM}.do}.return dollars per share.</p>
 <p>displayed sample result string:</p>
